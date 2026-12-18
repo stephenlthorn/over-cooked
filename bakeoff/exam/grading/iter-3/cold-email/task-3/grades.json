@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Email 1 subject 'June voicemails'; FU1 and FU2 labeled 'reply in thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots in the emails; greeting 'Marcus,' (FUs open 'Marcus, ...'); each signed 'Corbin'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 89, FU1 = 72, FU2 = 46."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Scripted scan found none of the listed phrases."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 has two separate asks: 'When the next storm hits, will calls be handled the same way, or have you changed something since?' and 'Worth a 3-minute video showing how it would work for Haskell?'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the careers-page estimate follow-up detail and the plumbing result; FU2 adds the spring hail-damage ads."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentences 1-2 of Email 1: the June Google post asking callers to leave a voicemail, and 'Four reviews from June and July say they did, never got a call back, and went with another roofer.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of DUI, arrest or legal trouble."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of storm chasers, Reddit or staying power."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "FU1 pitches Service B: 'I also set up automatic text and email follow-up on unsold estimates over $2,000.' - estimate follow-up is explicitly a failing service."
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "evidence": "(a) holds ('That's plumbing, not roofing'), and no guarantee appears, but FU1 states another result number: 'went from an 18% to a 27% close rate on those over 90 days' - the rubric allows only the HVAC 23-jobs result ('No other result number is stated')."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Claims trace to input: Google post, four June-July reviews, careers-page estimate follow-up, spring Facebook ads. No AccuLynx claim, no loss figures, no assertion of current missed calls, no URLs."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Email 1 subject 'voicemail after the June hail'; FU1 and FU2 each have one 'Re:' subject and are marked 'reply in the same thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots in the emails; greeting 'Hi Marcus,'; each signed 'Corbin Hale'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 107, FU1 = 77, FU2 = 51."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Scripted scan found none of the listed phrases."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 ('Want a 3-minute video...?') and FU1 ('Worth setting up before the spring ads run?') have one ask each, but FU2 has zero asks: 'If Haskell's storm-season calls are covered for next year, no need to reply. If not, it may help to know that I ran dispatch...'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the spring hail-damage ads and the setup-fee guarantee with conditions; FU2 adds the 6 years running dispatch at a 30-tech HVAC/plumbing company."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 1 of Email 1: 'Two days after the June hailstorm, your Google post said call volume was extremely high and asked callers to leave a voicemail.' Sentence 3 adds the four June-July reviews."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of DUI, arrest or legal trouble."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of storm chasers, Reddit or staying power."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only the missed-call text-back (Service A) is proposed."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'No roofing clients yet'. (b) 'an 8-truck HVAC company in Greenville, SC booked 23 extra jobs in its first 60 days' - labeled HVAC, single, 60 days; no other number. (c) 'If it doesn't book at least 10 extra jobs in the first 90 days, I refund the setup fee.'"
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "No AccuLynx or CRM integration claim; 'When your spring hail-damage ads run, any call the office can't get to gets a text back' is conditional, not a claim of current missed calls; reviews stated as four; no loss figures or URLs."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B pitches only the missed-call fix with honestly labeled HVAC proof and the guarantee, while A drifts into pitching estimate follow-up the prospect already handles."
+}

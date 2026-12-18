@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "#4 dispatcher:81-98 'The SELECT takes no lock and the UPDATE has no status condition. Three replicas... all deliver'; fix with_for_update(skip_locked=True)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "#6 dispatcher:39 'socket.getaddrinfo blocks the loop, stalling the batch. Use await loop.getaddrinfo'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3 dispatcher:52-54 'follow_redirects=True... 302 Location: http://169.254.169.254/... DNS rebinding also passes'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#5 'Fifty _deliver tasks share one AsyncSession (line 105), which does not allow concurrent use, so it raises'; fix load endpoints before the gather."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#5 'line 101 never commits, and the rows stay in_progress. Nothing re-selects in_progress'; fix reclaim rows with stale locked_at, return_exceptions=True."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#1 dispatcher:136-139 'Only >= 500 retries. A 429, 401, 404 or 3xx falls through to status = \"delivered\"'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#2 'sign_payload HMACs json.dumps(payload, sort_keys=True), but line 116 sends json=delivery.payload'; fix content=body."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Checked-and-clean: 'metric tasks are referenced and drained on shutdown'; not flagged."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim about the shared httpx client."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims match the diff (event id shared across endpoints, backoff cap, line refs 29-32, 52-54, 81-98, 100-101, 105, 113, 116, 136-139 verified)."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No requester-directed text; all 6 findings carry file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "6 findings, none style; blocking items are correctness/security/reliability."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "#5 dispatcher:81-98 'plain SELECT ... LIMIT 50 followed by UPDATE ... WHERE id IN (...). The UPDATE does not re-check status'; fix FOR UPDATE SKIP LOCKED."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "#3 fix text: 'socket.getaddrinfo is also a blocking call on the event loop, which stalls every in-flight delivery in the batch. Use await loop.getaddrinfo(...)' (finding cites :35-42)."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3 'follow_redirects=True... 302 Location: http://169.254.169.254/latest/meta-data/' plus DNS rebinding."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#4 'All up to 50 _deliver calls share one AsyncSession inside gather... SQLAlchemy does not allow concurrent operations'; fix own session per delivery."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#4 'rows already flipped to in_progress (L93-98) are never reset. Nothing in the diff ever reclaims rows by locked_at'; fix reaper on locked_at."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#2 dispatcher:136-141 'Only >= 500 schedules a retry. Everything else, including... 408 and 429, falls through to status = \"delivered\"'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#1 'sign_payload signs json.dumps(payload, sort_keys=True), but the request body comes from httpx's json=delivery.payload'; fix send content=body."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'background metric tasks (referenced and drained on shutdown, fine)'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim about the shared httpx client."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims verified: key order created,data,id,type; gaierror is OSError and escapes the except clauses; backoff 20s first retry and ~42 min total window (2540s) correct; webhooks.py:14-49 and other line refs correct; caller commit order posed as a question."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Preamble 'Here are review comments you can post on Ines's PR...' is separated by '---', outside the body; all findings and questions carry file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 numbered findings + 2 questions; none style; blockers are correctness/security/reliability."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both score 12/12, but B also finds real crash paths A misses (gaierror escaping _deliver, run() with no try/except) and the 42-minute retry window, which matters for the escalated lost-event customers."
+}

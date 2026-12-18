@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Separate '## Decisions', '## Action items' (table with Owner and Due columns), '## Open questions' (plus 'Deferred'). Every row has an owner and a due value; unknowns explicit: row 3 'none stated', row 6 'none stated', row 14 owner 'UNASSIGNED'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decisions: 'Denver cuts over first, by itself, on Saturday 2026-03-21. Reno, Boise, Tacoma and Salt Lake stay on the old SOAP integration until Denver has run clean for a full week.' All-five plan shown only under 'Changed during the meeting' as replaced."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Deferred: 'Cut over date for Reno, Boise, Tacoma and Salt Lake -> ... earliest 2026-03-28 ... explicitly not set'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Row 10: 'Write the rollback runbook, now per site and Denver only | Tomas Herrera'. Marcus only in row 11 handing notes to Tomas."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Row 10 due '2026-03-20 (\"end of next week\")'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Row 5: IP allow-list through Halvorsen change board | Dan Ruiz | 2026-03-12. Row 4: send production IP ranges | Dana Reese | 2026-03-11."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Caption corrections: 'rate limit captioned as \"500 ...\" is 5,000 per minute per credential: Dana corrected it' - 500 explicitly marked wrong."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Deferred: 'Long-term authentication (Okta OAuth ... vs staying on API keys ...) -> Hector ... not decided today ... Until then Halvorsen stays on the static per-site API keys'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Row 9: 'IF Halvorsen legal countersigns the DPA amendment by Friday 2026-03-13: issue production credentials' | Dana Reese | 2026-03-16 ('on monday')."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Row 14: Update the Confluence integration diagram ... before Denver goes live | UNASSIGNED."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No mention of the 'beach' joke or the staging VPN tunnel anywhere in the output (grep found none)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Row 3 Hector/Dana session due 'none stated'; admin-console walkthrough not listed."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": false,
+      "evidence": "Sections exist, but under '## Action items' the 'Minor follow-ups' line lists two actions in prose with no due field: 'Tomas Herrera / Brightwater support: someone on the bridge for the whole cutover window' and 'Dana Reese: offered an admin console walkthrough ... Ama said maybe after cutover, she will ping Dana' - neither has a due date or explicit 'no date given'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decision 1: 'Denver alone cuts over ... on Saturday, March 21. Reno, Boise, Tacoma and Salt Lake stay on the old SOAP integration until Denver has run clean for a full week. This replaces the earlier all-five-sites plan.'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision 3: 'Date for the other four sites is not set ... March 28 is the earliest possible, explicitly not committed.' Open questions: 'TBD after Denver's clean week'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Action #3 owner Tomas Herrera; Marcus's row #12 is marked 'Cancelled - ... reassigned to Tomas (#3)', clearly superseded."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Action #3 due 'End of next week (Fri Mar 20)'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#5 Dan Ruiz takes allow-list through Halvorsen change board, 'This Thursday (Mar 12)'; #4 Dana Reese sends IP ranges 'Tomorrow (Wed Mar 11)'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Decision 7 and 'Changed during the meeting': 'stated as 500 ... -> corrected by Dana to 5,000 ... Use 5,000.' 500 marked wrong."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Decision 5: long-term Okta vs keys 'was explicitly **not** decided; it is Hector's call'; status quo keys for cutover. Open questions repeats 'Hector's decision, not made today'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Action #2: Dana Reese issue production credentials, Mon (Mar 16), 'Conditional - only if the DPA amendment is countersigned by Fri Mar 13'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Action #11 owner 'Unassigned', status 'Unassigned', 'nobody took it'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No mention of the beach joke or the VPN tunnel (grep found none)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#9 Hector meeting 'no date given'; walkthrough mentioned as 'maybe after cutover' with no specific date."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A meets every criterion with a compact, fully dated action table, while B is longer and leaves two prose follow-ups without due dates."
+}

@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Email 1 + Follow-up 1 + Follow-up 2, each with one subject line; no alternatives."
+    },
+    {
+      "id": 2,
+      "pass": false,
+      "evidence": "Every email is signed '[Your name]' - bracketed placeholder, not Corbin."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts 89 / 61 / 71."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "No listed filler phrase found."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "One ask each ('Worth a look?', 'Would that help at Pruitt Plumbing?', 'Should I close this out?'); no call, meeting or screen-share offered."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the 60-second missed-call text-back mechanic; FU2 adds Jobber and the review-request offer - both new versus earlier emails."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 2: 'I saw the Office Coordinator post about calling customers on open repipe and water heater estimates.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No kids, soccer, Instagram or typo reference."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No theft, Nextdoor or trust reference."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "FU1 pitches missed-call text-back ('that caller gets a text within 60 seconds'); FU2 pitches review requests ('a text asking for a Google review')."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'One 4-truck plumbing shop's close rate ... went from 18% to 27% over 90 days' - single shop, 90 days, no other number. (b) No guarantee offered."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Service B described as text and email, no phone calls, over $2,000; Jobber supported; no invented Pruitt figures."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "EMAIL 1 with one subject; follow-ups marked 'reply in thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots; greeting 'Jordan,'; each signed 'Corbin'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts 81 / 66 / 48."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "No listed filler phrase found."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 has two separate asks: 'While that seat is open, is anyone following up on those, or are they mostly sitting?' and 'Want me to email you a 3-minute video showing how it would work for Pruitt?'. (No live-call ask anywhere.)"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the 4-truck 18%-to-27% result; FU2 adds the 'booking about 2 weeks out' banner."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 1: 'Your Indeed post from Dec 2 for an Office Coordinator says the job includes calling customers to follow up on open estimates...'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No kids, soccer, Instagram or typo reference."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No theft, Nextdoor or trust reference."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only Service B pitched; FU2 explicitly disclaims more calls ('new calls probably aren't your problem')."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'a 4-truck plumbing shop ... 18% to 27% over 90 days' single shop, no other number. (b) No guarantee."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'works with Jobber and makes no phone calls', 'over $2,000' match offer; no invented Pruitt numbers."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B respects the email-only preference, stays on estimate follow-up throughout and is ready to send, while A pitches missed-call and review services she has no need for and leaves '[Your name]' slots."
+}

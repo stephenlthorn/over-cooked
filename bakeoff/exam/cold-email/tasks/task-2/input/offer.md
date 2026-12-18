@@ -1,0 +1,11 @@
+# Offer - Corbin Hale, Hale Field Systems (one-person consultancy, Asheville, NC)
+- About me: ran dispatch for 6 years at a 30-tech HVAC/plumbing company, went out on my own in 2025. I do all the work myself. No team, no offshore.
+- Service A - Missed-Call Text-Back + After-Hours Answering: when a call is missed, the system texts the caller back within 60 seconds, answers their questions, and books the job into the calendar. $1,500 setup + $450/mo.
+- Service B - Estimate Follow-Up: automatic text and email sequence on unsold estimates over $2,000. No phone calls. $1,200 setup + $300/mo.
+- Service C - Review Requests: text asking for a Google review after a job is marked complete. $600 setup + $150/mo.
+- Service D - Maintenance Plan Renewals: reminders and autopay re-enrollment for tune-up/membership plans. $900 setup + $250/mo.
+- Proof (2 clients so far, neither has agreed to be named): Client 1, an 8-truck HVAC company in Greenville, SC, used Service A and booked 23 extra jobs in its first 60 days (counted from its call logs). Client 2, a 4-truck plumbing shop, used Service B and its unsold-estimate close rate went from 18% to 27% over 90 days.
+- No roofing or electrical clients yet.
+- Guarantee (Service A only): if it does not book at least 10 extra jobs in the first 90 days, I refund the setup fee. Requires forwarding all missed calls to the system 24/7 and keeping it on for the full 90 days.
+- Free first step: a 15-minute screen-share walkthrough of what I'd set up, or, for people who don't want a call, a 3-minute recorded video audit I send by email.
+- Works with ServiceTitan, Housecall Pro and Jobber. Not a fit for paper-only shops.

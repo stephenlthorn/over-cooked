@@ -1,0 +1,190 @@
+Meeting recorded Wednesday April 8 2026
+Auto-captions - Lantren 3.0 launch readiness (internal)
+Duration 55:12
+
+[00:00:09] Maya Chen: ok let's get going, i know people have other things. this is the lantern three point oh launch readiness check. i want to leave with a ship date we all believe, a rollout plan, and a list of who is doing what between now and launch. jorge can you start with where the build is
+[00:00:31] Jorge Alvarez: yeah so um we're feature complete as of yesterday. the only thing that isn't merged is the database migration pr, which i'm, i'm on that, it's mostly review comments now. everything else is in the release branch. we cut the first release candidate monday and it's been on test flight for the internal group since
+[00:01:05] Speaker 4: sorry is the migration the one that touches the saved reports table
+[00:01:10] Jorge Alvarez: yeah that one dana
+[00:01:13] Dana Whitaker: ok thanks, wanted to make sure it wasn't the notifications one
+[00:01:25] Ines Kowalski: from qa, so i've got four hundred and twelve test cases in the regression suite. as of this morning nine are failing, six of those are flaky tests we already know about, two are real but minor, cosmetic stuff on the small android screens, and one i need to look at more, it's something with the receipts screen
+[00:01:58] Maya Chen: receipts screen as in payments
+[00:02:02] Ines Kowalski: as in the screen that shows you the receipt after you pay. i don't know yet if it's a payments problem or a display problem
+[00:02:10] Maya Chen: ok keep me posted on that one. so ship date. where's everybody's head
+[00:02:25] Jorge Alvarez: so the plan on the board was thursday the sixteenth. that gives us a week for the migration, a couple days of bake, and the app store review window
+[00:02:40] Sam Brooks: backend's ready for the sixteenth. the new endpoints have been in staging for two weeks
+[00:02:52] Ines Kowalski: i think the sixteenth is doable as long as the migration lands by the end of this week
+[00:03:05] Maya Chen: dana
+[00:03:08] Dana Whitaker: sixteenth works for support, we have the help center articles queued
+[00:03:20] Maya Chen: ok so we're agreed. thursday april sixteenth is the ship date
+[00:03:26] Jorge Alvarez: sixteenth, yep
+[00:03:30] Ines Kowalski: yes
+[00:05:15] Ines Kowalski: one thing, on the new consent screen that's in the onboarding flow. do we know if legal has approved the text. because i'm testing against a placeholder
+[00:05:24] Maya Chen: i think they have but i can't swear to it. let me find out
+[00:05:30] Ines Kowalski: ok
+[00:06:40] Maya Chen: next, rollout. jorge what are you thinking
+[00:06:48] Jorge Alvarez: so we're using the feature flags, we've got launch darkly wired in for all the new stuff. i'd say a staged rollout. five percent on day one, then if the crash free rate holds we go to twenty five, then everybody
+[00:07:10] Sam Brooks: five percent of our daily actives is about eleven thousand people, which is plenty of signal for the error rates
+[00:07:20] Maya Chen: and who decides when we step up
+[00:07:25] Jorge Alvarez: me and sam look at the dashboards and we tell you, you make the call
+[00:07:32] Maya Chen: fine. so five, twenty five, hundred. that's the rollout plan
+[00:07:38] Sam Brooks: five twenty five hundred, got it
+[00:08:55] Maya Chen: and rollback. what's our story if something goes sideways at five percent
+[00:09:02] Sam Brooks: the flags are the kill switch. we flip the new onboarding and the new reports off server side and users get the old experience without needing an app update. the part that's not a flag is the migration, so for that we'd need a runbook
+[00:09:25] Maya Chen: ok i want that written down before we ship. sam can you write the rollback runbook
+[00:09:30] Sam Brooks: yeah i can do that. i'll have it done tomorrow, thursday
+[00:09:36] Maya Chen: thursday the ninth. great
+[00:10:50] Jorge Alvarez: ok can we talk about android nine. so we've still got the minimum sdk set to support android nine and it's costing us. there's a whole compat layer for the new camera screen and ines is testing a whole extra device matrix for like three percent of users
+[00:11:20] Ines Kowalski: it is a lot of devices. i'd love to cut it
+[00:11:28] Sam Brooks: it's not just the camera, the new push token handling has a workaround too
+[00:11:40] Maya Chen: and it's three percent
+[00:11:44] Jorge Alvarez: about three, yeah
+[00:11:50] Maya Chen: ok then let's drop it. android nine is out for three point oh, we bump the minimum sdk
+[00:11:58] Jorge Alvarez: great, that'll save us a few days honestly
+[00:12:05] Maya Chen: ok
+[00:12:40] Maya Chen: ines when's the full regression pass going to be done
+[00:12:46] Inez Kowalski: i can have the full pass done by friday
+[00:12:50] Maya Chen: friday the tenth
+[00:12:53] Ines Kowalski: yes friday the tenth, assuming the migration is merged by then
+[00:13:30] Dana Whitaker: question for jorge. are we staying with the crash reporting tool we're on or is there any appetite to switch, i keep hearing the new one has better grouping
+[00:13:42] Jorge Alvarez: i mean yeah the new one is nicer but switching right before a launch is the worst time. we'd lose our baselines for the crash free rate which is the exact number we're using to step up the rollout
+[00:13:58] Maya Chen: so stay
+[00:14:00] Jorge Alvarez: stay where we are. revisit after launch
+[00:14:06] Maya Chen: ok we stay on the current crash reporter. decision made
+[00:16:02] Maya Chen: ok app store listing. new screenshots, new description. who's got the final screenshots
+[00:16:08] Dana Whitaker: i exported all the final ones from the design review, they're in the shared folder, they just need to go into the listing and the description needs tightening
+[00:16:15] Jorge Alvarez: and i can't even log into app store connect, that's maya and dana, i don't have access
+[00:16:20] Jorge Alvarez: ok i'll take the listing update then, i've got the final screenshots and the copy doc, i'll have it done by monday
+[00:16:28] Maya Chen: thanks dana, monday the thirteenth
+[00:16:34] Dana Whitaker: yep
+[00:17:30] Sam Brooks: oh and when's the offsite again because i'm trying to book a flight
+[00:17:35] Maya Chen: it's monday the twenty seventh
+[00:17:38] Sam Brooks: ok good so after launch, that's the important thing
+[00:17:55] Dana Whitaker: for the listing, translations. so we have eleven languages and ten are final. the portuguese came back from the vendor with some wrong strings in the onboarding, they said they'd turn it around tomorrow
+[00:18:08] Ines Kowalski: i can check portuguese once it's in, i don't need a special build, it'll just be in the strings file
+[00:18:15] Dana Whitaker: it's, um, mostly the word for reports, they used the word for the verb instead of the noun
+[00:18:24] Jorge Alvarez: classic
+[00:18:30] Maya Chen: ok that's the vendor's problem, i just want to know it's not going to block us
+[00:18:36] Dana Whitaker: shouldn't, it's a strings only change, no code
+[00:18:50] Jorge Alvarez: and we've got the pseudo locale test passing so layout isn't going to break on the long german strings
+[00:19:20] Sam Brooks: so can i float something. we are doing these big bang releases every six weeks and every time it's a fire drill like this. what if we just went to weekly releases. small changes, flagged, we ship every thursday. i honestly think we'd have fewer incidents
+[00:19:42] Jorge Alvarez: i mean in theory. the app store review cadence is a pain though, [crosstalk] and the qa load
+[00:19:48] Ines Kowalski: [crosstalk] the regression suite takes two days on its own, weekly doesn't work unless
+[00:19:56] Maya Chen: i'm not against it, it's interesting. i think we'd need to think about what it does to support and to the release notes and all that
+[00:20:08] Sam Brooks: sure sure. just planting the seed
+[00:20:12] Dana Whitaker: it'd be nice for support honestly, smaller changes are easier to explain
+[00:20:20] Maya Chen: ok let's, let's keep talking about it. back to launch
+[00:21:50] Jorge Alvarez: i'll tell you what, if this ships on the sixteenth with no p ones i'll shave my head
+[00:21:56] Dana Whitaker: oh i am holding you to that
+[00:22:00] Ines Kowalski: write that down
+[00:22:04] Jorge Alvarez: [laughs] it's not gonna happen, i just wanted to say it out loud
+[00:22:40] Sam Brooks: honestly if we had a fourth backend engineer we could do a proper dark launch of the whole thing for a month, but that's a different budget conversation
+[00:22:50] Maya Chen: yeah that's not happening this quarter [laughs]
+[00:23:10] Ines Kowalski: while it's quiet, the push notification tests, those are all green on ios and on android, including the new token handling, which i was nervous about
+[00:23:22] Sam Brooks: the token thing was a nightmare, i'm glad it's not coming back to bite us
+[00:23:30] Jorge Alvarez: and accessibility, voiceover pass is done on the new reports screen, there were two unlabeled buttons, both fixed
+[00:23:42] Maya Chen: good. anything scary in the performance tests, or is startup the only thing
+[00:23:50] Jorge Alvarez: startup is the headline, memory on the reports screen is a little higher on old devices but inside the budget
+[00:24:02] Maya Chen: fine
+[00:24:10] Maya Chen: ok next item. pricing. there's the proposal to raise the pro tier by two dollars and bundle the reports feature in. dana you did the competitor look
+[00:24:22] Dana Whitaker: yeah i did, two of the three main competitors are above us already. but i'm not confident on the churn side, we don't have good data on how price sensitive the pro users are
+[00:24:40] Jorge Alvarez: and it'd be a code change, the paywall copy and the product ids
+[00:24:48] Maya Chen: right so this isn't a launch blocker and i don't want to decide it half informed. there's a product council on monday the thirteenth, i'd rather take it there with dana's numbers and make the call then
+[00:25:00] Dana Whitaker: i can bring the numbers
+[00:25:04] Maya Chen: ok so the pricing decision waits for the council on the thirteenth, we are not deciding it today
+[00:25:12] Jorge Alvarez: fine with me
+[00:26:30] Mia Chen: and i need launch metrics. adoption, crash free rate, receipts completed, in one place so i'm not asking you all every morning. jorge can you get me a dashboard by end of next week
+[00:26:42] Jorge Alvarez: yeah end of next week is fine, i'll do it in the existing analytics tool
+[00:26:48] Maya Chen: thanks. that's the seventeenth
+[00:26:58] Sam Brooks: on the dashboard, the crash free rate we want it per app version not just overall, because otherwise the old version users hide the signal at five or ten percent
+[00:27:10] Jorge Alvarez: yeah that's in the plan, the tool can split by version
+[00:27:20] Maya Chen: and receipts completed, is that something you can actually measure
+[00:27:26] Jorge Alvarez: there's an event for it, it fires on the receipt screen, so yes. which is funny given what ines found
+[00:27:34] Ines Kowalski: [laughs] if it fires twice we'll know
+[00:27:42] Sam Brooks: that's the best test of the dedupe fix honestly, the count should equal the charge count
+[00:27:52] Maya Chen: ok good. that's a nice check
+[00:28:10] Dana Whitaker: also someone should probably update the status page template, it still says lantern two in the incident wording and the component names are old
+[00:28:20] Sam Brooks: yeah that's a good catch
+[00:28:26] Maya Chen: yeah. ok
+[00:29:40] Ines Kowalski: ok i have to raise the receipts thing now. i looked at it properly this morning and it's real. on ios, when you pay with apple pay in the sandbox, about one in five times the receipt shows up twice and, this is the bad part, the charge record shows up twice too
+[00:30:05] Maya Chen: wait, charged twice or recorded twice
+[00:30:10] Ines Kowalski: i don't know. in the sandbox it's recorded twice. i can't tell you whether production would double charge, i just know i would not want to find out
+[00:30:22] Sam Brooks: that smells like a webhook retry thing on our side honestly. if the confirmation times out the vendor retries and we're not de-duplicating
+[00:30:34] Jorge Alvarez: or the client is sending the confirm twice, i've seen it do that when the sheet is dismissed
+[00:30:42] Maya Chen: ok so who knows. what i know is we are not shipping a possible double charge. can we fix it by the sixteenth
+[00:30:55] Sam Brooks: i can have a fix for the server side in by tuesday the fourteenth. but i don't want to promise it's the only cause
+[00:31:05] Jorge Alvarez: and if there's a client piece, same timeline, i can do tuesday too
+[00:31:14] Ines Kowalski: then i need at least a day or two to retest the whole payments path, and i'd want a full regression again, not just the one flow
+[00:31:25] Maya Chen: so tuesday fix, then retest. does that get us to thursday
+[00:31:32] Ines Kowalski: honestly it's really tight, and if the fix is wrong the first time there's no room at all
+[00:31:44] Sam Brooks: i agree it's tight. these things tend to have two causes
+[00:31:52] Maya Chen: ok i'd rather be late than wrong. what if we push a week
+[00:31:58] Jorge Alvarez: a week from the sixteenth is the twenty third. but i'd say tuesday the twenty first, we've always had better luck with tuesdays, review queues are shorter
+[00:32:10] Maya Chen: ok. tuesday april twenty first. that's the new ship date
+[00:32:16] Sam Brooks: works
+[00:32:18] Ines Kowalski: thank you
+[00:32:22] Maya Chen: and ines, given that, the full regression is no longer friday, it should be after the fix lands. when
+[00:32:30] Ines Kowalski: thursday the sixteenth, that gives me the fix on the fourteenth and two days
+[00:32:36] Maya Chen: thursday the sixteenth for the full regression, replacing friday
+[00:33:10] Maya Chen: oh and ines your legal question from earlier. i checked in slack, legal signed off on the consent text yesterday, so the placeholder gets replaced with the final copy this week
+[00:33:20] Ines Kowalski: great, i'll swap it in tomorrow's build
+[00:34:30] Maya Chen: the other piece on payments is the vendor. if it is their retry behaviour we want to know whether they have a de-duplication option or a documented way to handle it. somebody needs to talk to paywell
+[00:34:42] Jorje Alvarez: i can ping our contact over there, i've got his number from the integration kickoff
+[00:34:50] Maya Chen: actually jorge you're swamped with the migration and the dashboard. sam you know their rep from the webhook setup
+[00:34:58] Sam Brooks: yeah ok, i'll email them. i'll get an answer from them before the offsite
+[00:35:05] Maya Chen: before the offsite, perfect
+[00:36:30] Dana Whitaker: i have to bring something up that's about earlier. android nine. i was looking at the support data for the enterprise accounts this morning and heartwell, the big healthcare customer, their whole field team is on android nine handsets. they're locked on those by their device management policy
+[00:36:55] Maya Chen: how many seats
+[00:36:58] Dana Whitaker: about four hundred. it's one of our top ten accounts by revenue
+[00:37:08] Maya Chen: ugh. ok. that changes it. then we don't touch the minimum sdk for this release, android nine stays. we can plan to sunset it in the fall release with some notice to heartwell
+[00:37:20] Jorge Alvarez: ok. i mean that's the compat layer and the device matrix again but fine
+[00:37:28] Ines Kowalski: [sighs] fine. i'll keep the old devices in the matrix
+[00:37:35] Maya Chen: sorry. ok moving on
+[00:38:10] Maya Chen: how's the beta feedback look. dana you've been watching the channel
+[00:38:16] Dana Whitaker: it's good actually. the three beta customers that are on test flight, two love the new reports screen, one said the onboarding is too long, they wanted to skip the permissions step
+[00:38:30] Jorge Alvarez: we can't skip the permissions, the camera one is needed, but we could reorder it so it comes later
+[00:38:40] Maya Chen: it's a nice to have, i don't want to touch onboarding this close to launch. put it on the post launch list
+[00:38:48] Dana Whitaker: ok. and the startup time complaints are gone, the team that raised it said it feels twice as fast
+[00:38:56] Jorge Alvarez: it's about forty percent faster in the numbers, i'll take it
+[00:39:04] Sam Brooks: that's the cache change, that was a good one
+[00:39:12] Ines Kowalski: and that small screen cosmetic stuff on android, those two real failures, jorge those are small right
+[00:39:20] Jorge Alvarez: yeah those are the text clipping ones, i'll fix those in the same pr as the receipts thing if there's a client part, otherwise they're a quick one
+[00:39:32] Ines Kowalski: ok
+[00:39:50] Ines Kowalski: can i ask a what if. what if apple rejects the build. we've got a very small window before the twenty first, and a reject can cost us three or four days
+[00:40:02] Jorge Alvarez: yeah that's a, that's a real thing. and the guideline they're picky about is the subscription disclosure text
+[00:40:12] Maya Chen: how long does review usually take right now
+[00:40:16] Dana Whitaker: lately it's been one to two days for most of our submissions. the last time we were rejected it took a day to get a response
+[00:40:26] Maya Chen: ok so one to two days. so we have buffer if we submit by thursday or so
+[00:40:34] Ines Kowalski: right but my question was what we do if they reject
+[00:40:40] Jorge Alvarez: yeah. um. i mean we'd fix it and resubmit [trails off]
+[00:40:48] Maya Chen: ok we can come back to that
+[00:42:20] Sam Brooks: another one for the pile. who's on call for the first couple of days after we flip the flag. because i'm out thursday the twenty third and friday for a family thing
+[00:42:30] Jorge Alvarez: i'm around but i don't want to be the only one
+[00:42:36] Maya Chen: yeah we'll need to sort out a rota. let me think about it
+[00:42:42] Sam Brooks: ok
+[00:44:10] Sam Brooks: ok so given the new date i want to revisit the rollout numbers. with the longer runway, the extra week of baking, i'd say start at ten percent instead of five, we'll still have the signal and it speeds up the whole thing. twenty five after that and then everyone
+[00:44:30] Jorge Alvarez: yeah that's fine, ten then. error budget can handle that
+[00:44:36] Maya Chen: ok. ten, twenty five, everyone. that's the plan
+[00:44:42] Ines Kowalski: ok
+[00:45:10] Dana Whitaker: for the help center, the articles for reports and the new onboarding are queued but they reference five percent in one place, the rollout section. i'll go update that, it's a tiny edit
+[00:45:20] Maya Chen: yes please
+[00:45:26] Ines Kowalski: also for the retest do i get a build with the fix on the fourteenth, or on the fifteenth
+[00:45:32] Sam Brooks: server side is not a build, it's on staging the moment it's merged. jorge's client build if there is one, that would be the fourteenth
+[00:45:40] Jorge Alvarez: i'll cut a release candidate the same day if there's a client change
+[00:45:50] Ines Kowalski: ok perfect
+[00:46:15] Maya Chen: the other thing is comms. i'll write the internal launch announcement and send it the day before we ship so sales and support know. dana can you give me the three bullet points support wants in it
+[00:46:28] Dana Whitaker: sure i'll put them in the channel
+[00:46:34] Maya Chen: great
+[00:48:00] Jorge Alvarez: ok and um to be clear the migration pr is what i'm merging by friday, the earlier week, because ines needs it for the retest
+[00:48:12] Ines Kowalski: yes please
+[00:48:18] Jorge Alvarez: yeah, friday
+[00:49:20] Maya Chen: ok let me recap, because there's a lot. ship date is tuesday the twenty first. rollout is ten, twenty five, a hundred. android nine support stays. we stay on the current crash tool. the pricing thing goes to the council on monday. sam's runbook is thursday, sam's talking to paywell before the offsite, jorge's dashboard is the seventeenth, ines's full regression is the sixteenth, and the listing is done by monday
+[00:50:05] Sam Brooks: and the fix on the fourteenth
+[00:50:09] Maya Chen: and the fixes on the fourteenth, sam and jorge. thank you. and i send the announcement the day before we ship
+[00:50:20] Ines Kowalski: and the apple thing, we still have the reject question
+[00:50:26] Maya Chen: yeah, and the rota. those are, we'll pick them up next time. i just don't have the answers yet
+[00:50:40] Dana Whitaker: and the weekly releases thing
+[00:50:45] Maya Chen: that too. all right. thanks all, this was useful
+[00:51:00] Jorge Alvarez: thanks
+[00:51:04] Ines Kowalski: bye
+[00:55:12] Sam Brooks: [end of transcript]

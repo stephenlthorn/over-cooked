@@ -1,0 +1,304 @@
+Auto-generated captions | Fernhill weekly ops sync
+Recording started Wednesday 2026-06-03 10:01
+Captions are automatic and may contain errors. Speaker labels are best-effort.
+
+[00:00:14] Lena Okafor: hello can everybody hear me. hello
+[00:00:17] Dev Patel: yep
+[00:00:19] Jonas Weber: loud and clear
+[00:00:21] Aisha Rahman: hi hi, give me one sec i'm getting my headphones
+[00:00:30] Lena Okafor: no worries. marcus are you here
+[00:00:33] Marcus Bell: yeah i'm here, camera's off, i'm in the car park
+[00:00:38] Lena Okafor: in the car park. ok. priya
+[00:00:42] Pria Nair: hi, here. sorry my mic was muted
+[00:00:47] Lena Okafor: great that's everyone. ok so i put an agenda in the invite and it's too long as usual, but let me read it. one, queue three hiring. two, the helpdeskly renewal. three, the september offsite. four, the on call rotation. five, the office move
+[00:01:12] Lena Okafor: we've got till ten fifty and that is five things so let's try and be quick
+[00:01:19] Dev Patel: before we start, can i just say the coffee machine is dead again
+[00:01:24] Jonas Weber: the third floor one
+[00:01:26] Dev Patel: both of them. i filed a ticket with facilities and i got the automatic reply
+[00:01:32] Aisha Rahman: we should really get a better coffee machine, like a proper one, i would pay into a fund
+[00:01:38] Jonas Weber: i would pay into a fund
+[00:01:41] Lena Okafor: ok that is not on the agenda. hiring
+[00:01:46] Dev Patel: i'm just saying. morale
+[00:01:50] Lena Okafor: dev
+[00:01:52] Dev Patel: ok ok
+[00:01:58] Lena Okafor: so priya you sent the draft plan last week, do you want to start us off
+[00:02:05] Pria Nair: yes. so the plan we sketched was for queue three, we open two support engineer roles and one backend engineer role. i've got the numbers in the headcount sheet. support is the one that's most urgent because aisha's team is
+[00:02:26] Aisha Rahman: underwater
+[00:02:28] Pria Nair: yeah
+[00:02:30] Jonas Weber: how big is the backlog right now actually, i was saying two hundred and something to someone the other day and i don't know if that's true
+[00:02:41] Aisha Rahman: i'd have to look, i don't have it in my head
+[00:02:44] Jonas Weber: ok it was a general question, i just think we should have the number before we justify the hires
+[00:02:52] Lena Okafor: fair. aisha can you grab it while we talk
+[00:02:56] Aisha Rahman: yep
+[00:03:10] Lena Okafor: ok so so, proposal. we open all three. two support, one backend. priya you start sourcing right away. any objections
+[00:03:24] Jonas Weber: no, i've been asking for the backend one since march
+[00:03:28] Dev Patel: no objection from me, i'm not hiring anybody
+[00:03:32] Lena Okafor: it's not a vote dev. ok. marcus
+[00:03:36] Marcus Bell: yeah no i'm fine with the plan in principle. i haven't looked at the actual numbers since friday though
+[00:03:44] Lena Okafor: ok so then we're agreed, three reqs, two support one backend, open them
+[00:03:51] Pria Nair: great
+[00:04:02] Aisha Rahman: sorry, one thing on the support req. the job description. do we have one
+[00:04:08] Pria Nair: we have the old one from last year but it's about a different product
+[00:04:14] Jonas Weber: i can write that. i did the last two for eng
+[00:04:19] Lena Okafor: jonas would you
+[00:04:21] Jonas Weber: yeah, i'll draft it, i can get it done by friday
+[00:04:27] Aisha Rahman: wait. sorry, it's a support role, i should write it, i know what the person actually does. jonas has never closed a ticket
+[00:04:36] Jonas Weber: that is not true i closed one in march
+[00:04:40] Aisha Rahman: [laughs]
+[00:04:43] Lena Okafor: no yeah, aisha should write it. jonas reviews it, you're good at tightening them up. aisha has the pen
+[00:04:52] Jonas Weber: fine. i'll review
+[00:04:55] Lena Okafor: aisha by friday
+[00:04:57] Aisha Rahman: friday works
+[00:05:10] Dev Patel: can i ask about the parking thing
+[00:05:13] Lena Okafor: no
+[00:05:15] Dev Patel: ok
+[00:05:22] Aisha Rahman: ok i have the number. the ticket backlog is two fourteen
+[00:05:27] Jonas Weber: two fourteen. ok so i was close
+[00:05:31] Aisha Rahman: it was one eighty at the start of may so it's growing, about thirty a month
+[00:05:40] Lena Okafor: ok good. that supports it. thanks aisha
+[00:05:46] Jonas Weber: i'm just going to say, i think that's fine as the justification
+[00:06:02] Pria Nair: should i go to marcus on the budget
+[00:06:06] Lena Okafor: yes marcus, how are we on the budget for these
+[00:06:12] Marcus Bell: ok so, i have the number now, i just pulled it up. so for the rest of the year there is room for one new hire. one. i can maybe stretch but not to three
+[00:06:25] Lena Okafor: one
+[00:06:27] Marcus Bell: one, yeah. if we want two it has to be in queue for
+[00:06:34] Pria Nair: is that number with the benefits load or without. because if it's without then it's even less
+[00:06:42] Marcus Bell: i think it's loaded, but don't quote me, let me confirm that later
+[00:06:48] Pria Nair: ok
+[00:06:55] Jonas Weber: that's a big drop from three to one
+[00:06:58] Marcus Bell: i know
+[00:07:03] Lena Okafor: ok so what do we do. aisha, do you want the one to be support
+[00:07:10] Aisha Rahman: obviously support
+[00:07:14] Jonas Weber: eh. i'd argue
+[00:07:16] Lena Okafor: jonas
+[00:07:18] Jonas Weber: it's fine, i'll argue it next quarter
+[00:07:23] Lena Okafor: ok so then, revised. we open one support engineer req now. the second support role and the backend role move to queue for. that's the decision
+[00:07:36] Pria Nair: so one req, support, open now
+[00:07:40] Lena Okafor: yes
+[00:07:42] Marcus Bell: yes that works with the budget
+[00:07:47] Pria Nair: i'll update the headcount sheet
+[00:07:52] Lena Okafor: and marcus, remind me, greg still needs to sign off on any headcount
+[00:07:58] Marcus Bell: yes greg signs everything. he's out until monday, so monday the eighth
+[00:08:06] Lena Okafor: ok
+[00:08:40] Aisha Rahman: sorry, one sec, my phone, it's the northwind account again, they're asking about the export bug
+[00:08:48] Jonas Weber: is that the one from tuesday
+[00:08:51] Aisha Rahman: yeah. they emailed me directly which they're not supposed to do. [crosstalk]
+[00:08:56] Jonas Weber: [crosstalk] i thought we fixed that in the last release, it should be in the patch
+[00:09:02] Aisha Rahman: it's in the patch, they're on the old build. ok. i'll tell them. never mind, sorry
+[00:09:15] Dev Patel: speaking of old builds, my laptop is on like three versions behind
+[00:09:20] Lena Okafor: dev please
+[00:09:24] Dev Patel: i'm just saying everybody's on a different version of everything
+[00:09:31] Pria Nair: that is a very on brand sentence for this company
+[00:09:38] Jonas Weber: also we really should revisit the pto policy at some point, the carry over thing is confusing
+[00:09:45] Pria Nair: yes, i keep getting asked, we should look at it
+[00:09:50] Lena Okafor: ok noted, not today
+[00:09:55] Pria Nair: i'm just saying people are confused
+[00:10:02] Lena Okafor: not today priya. i love you. not today
+[00:10:10] Aisha Rahman: [laughs]
+[00:10:20] Jonas Weber: what time is it, i have a hard stop at ten fifty
+[00:10:24] Lena Okafor: ten twenty. we have time. we're fine
+
+[00:11:12] Dev Patel: so on the offsite, can i raise something
+[00:11:16] Lena Okafor: we're still on hiring dev
+[00:11:19] Dev Patel: ok
+[00:11:25] Jonas Weber: you know what, i just remembered, did anyone confirm the so c two auditor window. because i think they said june and i haven't heard
+[00:11:36] Lena Okafor: i have not
+[00:11:38] Aisha Rahman: not me
+[00:11:40] Marcus Bell: i don't think it's me, finance isn't in the loop on that
+[00:11:45] Jonas Weber: ok, i'll bring it up another time. it's probably nothing
+[00:11:49] Lena Okafor: ok
+
+[00:14:20] Marcus Bell: sorry guys i've got to jump, my bank call just got moved up. i'll be back in fifteen, twenty minutes. just carry on without me
+[00:14:28] Lena Okafor: ok marcus
+[00:14:30] Marcus Bell: [crosstalk] decisions are decisions, i trust you
+[00:14:33] Lena Okafor: [crosstalk] thanks, bye
+[00:14:36] Marcus Bell has left the meeting
+
+[00:14:41] Aisha Rahman: ok can i say something now that he's gone
+[00:14:44] Lena Okafor: sure
+[00:14:46] Aisha Rahman: one support engineer is not going to cut it. we're getting thirty more tickets a month. even with the new person it's thirty a month, we're still underwater. i've got two people looking at other jobs
+[00:15:04] Lena Okafor: i hear you
+[00:15:06] Aisha Rahman: i'm not trying to be dramatic
+[00:15:09] Jonas Weber: you're not being dramatic
+[00:15:12] Pria Nair: i can tell you from the market side, support engineers are taking about six weeks to land, so if we only open in queue for we're not seeing anyone start until december
+[00:15:25] Lena Okafor: honestly, yeah. ok. let's go back to what we said at the start. two support engineers, open both now, backend stays in queue for. marcus will have to find the money for the second one and i'll talk him through it when he's back
+[00:15:46] Aisha Rahman: thank you
+[00:15:48] Jonas Weber: that's fine, the backend is queue for
+[00:15:51] Pria Nair: so two support reqs open, backend in queue for, and we check the money with marcus
+[00:15:57] Lena Okafor: yes
+[00:16:02] Pria Nair: ok i'll put both on the careers page, but only once the job description is done
+[00:16:10] Lena Okafor: right, aisha has that
+[00:16:13] Aisha Rahman: yeah, friday
+[00:16:15] Pria Nair: honestly friday is late for me. if i get it thursday i can post it friday morning. if i get it friday i'm posting monday
+[00:16:25] Lena Okafor: aisha can you do thursday
+[00:16:28] Aisha Rahman: tomorrow. yes. i can do tomorrow
+[00:16:32] Lena Okafor: tomorrow then. thursday
+[00:16:35] Aisha Rahman: thursday
+[00:16:41] Jonas Weber: i'll review it thursday afternoon then
+[00:16:45] Pria Nair: thank you
+
+[00:19:03] Lena Okafor: ok, hiring's mostly done. i do want to talk about the agency. priya
+[00:19:09] Pria Nair: yes. so talentbridge, the agency we used last year. i spoke to them yesterday and they said they can have a first slate of candidates to us by the nineteenth, june nineteenth, if we give them the job description by the end of this week
+[00:19:30] Lena Okafor: and they're okay with the support roles
+[00:19:32] Pria Nair: yes. they've done them before
+[00:19:36] Jonas Weber: what's their fee, is it the same as last year
+[00:19:40] Pria Nair: twenty percent, same as last year. and that's one for marcus, not me
+[00:19:46] Jonas Weber: ok
+[00:19:50] Aisha Rahman: so we send talentbridge the job description
+[00:19:54] Pria Nair: i'll do that, when i have it, i'll send it to them thursday
+[00:20:00] Lena Okafor: good
+
+[00:22:10] Lena Okafor: ok, next. helpdeskly. the renewal. it comes up at the end of the month, the thirtieth. so my proposal is we just renew for twelve months, it's what we always do, it's fine, it works
+[00:22:28] Aisha Rahman: it works. i have no complaints. renew
+[00:22:33] Jonas Weber: fine with me
+[00:22:36] Lena Okafor: dev, you handle the vendor stuff
+[00:22:40] Dev Patel: ok so i did get the renewal quote and it's an eighteen percent increase. i haven't been through it fully but i don't think we should just say yes
+[00:22:52] Lena Okafor: eighteen percent
+[00:22:54] Dev Patel: yeah. they changed the tiers, so what we have is now called legacy and they put it up
+[00:23:02] Aisha Rahman: that's a lot for the same product
+[00:23:05] Lena Okafor: ok but we don't have anywhere else to go by the thirtieth. we're not migrating off by the thirtieth
+[00:23:12] Dev Patel: no, i'm not saying migrate. i'm saying we shouldn't sign it as is, we should ask for the same price
+[00:23:19] Jonas Weber: they're not going to give you the same price
+[00:23:22] Dev Patel: they might. last year i got them to drop five percent
+[00:23:28] Lena Okafor: so we're not renewing then
+[00:23:30] Dev Patel: i'm not saying we're not renewing
+[00:23:33] Lena Okafor: ok i don't want to spend any more time on this. let's park it. dev, can you ask them if they will hold the price, and report back
+[00:23:43] Dev Patel: yes. i'll ask them
+[00:23:46] Lena Okafor: before the end of the month though. before we lose the chance
+[00:23:51] Dev Patel: i'll get an answer before the thirtieth
+[00:23:55] Lena Okafor: good. and that's still a renew, we're just working out the price
+[00:23:59] Dev Patel: i'd rather not say it's a renew until i've seen what they say. it might be that we want the month to month
+[00:24:07] Lena Okafor: ok fine, let's not say it
+
+[00:25:20] Aisha Rahman: sorry did we say helpdeskly is a yes or not
+[00:25:24] Lena Okafor: we said dev is asking. moving on
+[00:25:30] Dev Patel: also the vendor said something about a new ai add on, they're going to pitch us on it, which, i have opinions
+[00:25:38] Jonas Weber: [crosstalk] what kind of ai
+[00:25:40] Dev Patel: [crosstalk] the kind that costs extra
+[00:25:44] Aisha Rahman: ha
+[00:25:48] Lena Okafor: if it's on the quote, we will see it on the quote
+[00:25:55] Jonas Weber: my brother in law works there, i could ask him
+[00:25:59] Lena Okafor: please don't
+[00:26:03] Jonas Weber: i'm not going to
+[00:26:20] Pria Nair: can i ask a dumb question, is the office open on the fourth of july or is that a company holiday
+[00:26:28] Lena Okafor: company holiday, it's a saturday so we get the friday, the third
+[00:26:34] Pria Nair: oh nice. ok thank you
+[00:26:42] Aisha Rahman: that's actually going to matter for the support coverage, [inaudible] holiday
+[00:26:50] Lena Okafor: we have the holiday cover rota from last year. it's fine
+[00:26:55] Aisha Rahman: ok
+[00:27:40] Jonas Weber: i have to be honest, i'm a bit lost on where we are on the agenda
+[00:27:46] Lena Okafor: we're on helpdeskly, we finished it, offsite is next
+[00:27:51] Jonas Weber: oh ok
+[00:27:55] Lena Okafor: so the offsite. priya, you wanted it in september
+[00:28:00] Pria Nair: yes, i was thinking the week of the twenty first. that's a monday. two days, somewhere out of the city
+[00:28:10] Jonas Weber: the twenty first is a problem. the customer conference is twenty second to twenty fourth, half my team is there
+[00:28:18] Pria Nair: oh. i didn't know that
+[00:28:21] Lena Okafor: ok so the week before. the fourteenth
+[00:28:25] Pria Nair: monday the fourteenth. that's fine. two days, fourteenth and fifteenth
+[00:28:30] Aisha Rahman: works for me
+[00:28:33] Dev Patel: i think it works for me. i'll check
+[00:28:36] Lena Okafor: ok so the week of the fourteenth. we need venues. somebody has to get us quotes
+[00:28:44] Pria Nair: i can't do it this month, i'm drowning in hiring
+[00:28:48] Lena Okafor: dev, you did the one in march, you've got the vendor contacts. can you take that
+[00:28:55] Speaker 3: yeah sure, three quotes right
+[00:28:58] Lena Okafor: three quotes. by the end of next week
+[00:29:03] Speaker 3: ok
+[00:29:06] Jonas Weber: dev, are you actually going to remember
+[00:29:09] Dev Patel: i am going to remember, i have a reminder
+[00:29:13] Dev Patel: i'll bring a keg
+[00:29:15] Aisha Rahman: [laughs]
+[00:29:18] Lena Okafor: you're not bringing a keg
+[00:29:22] Dev Patel: it'll be on the quote
+[00:29:25] Lena Okafor: no
+[00:29:31] Jonas Weber: [crosstalk] in other news i volunteer to be on call forever, as long as nobody makes me go to the offsite
+[00:29:36] Aisha Rahman: [crosstalk] you can't do that
+[00:29:40] Lena Okafor: nobody has agreed to anything. keep going
+
+[00:32:07] Pria Nair: sorry, going back for a second, the agency. if marcus comes back and says no to the second support role, what do i tell talentbridge
+[00:32:18] Lena Okafor: good question. so condition. if greg says no to the second support req, then priya, you go back to talentbridge and ask about a contractor, a three month contractor for support, instead of the permanent hire
+[00:32:36] Pria Nair: ok. that's if greg says no
+[00:32:39] Lena Okafor: if greg says no. otherwise you carry on with two
+[00:32:44] Pria Nair: got it
+[00:32:48] Aisha Rahman: and if that contractor happens, there's a contract template, someone's going to have to check that with legal
+[00:32:55] Lena Okafor: yeah we should get ahead of that. jonas, you know raul in legal. can you ping him about the contractor template
+[00:33:03] Jonas Weber: sure, i'll ping raul
+[00:33:07] Lena Okafor: just ask him if the old one still works. don't make it a project
+[00:33:12] Jonas Weber: understood
+[00:33:20] Aisha Rahman: when
+[00:33:22] Lena Okafor: soon. whenever
+[00:33:25] Aisha Rahman: ok
+
+[00:36:50] Dev Patel: i've been thinking about the wifi
+[00:36:53] Lena Okafor: dev
+[00:36:55] Dev Patel: no it's actually relevant, the guest wifi is going to be hammered at the offsite
+[00:37:01] Lena Okafor: it's at a venue dev
+[00:37:03] Dev Patel: right. never mind
+[00:37:20] Jonas Weber: so is the office move still happening in october. i heard something
+[00:37:26] Lena Okafor: i don't know, that's item five and we are not going to get to item five
+[00:37:31] Jonas Weber: so is it happening
+[00:37:33] Lena Okafor: i don't know, jonas
+[00:37:36] Pria Nair: i heard the lease isn't signed yet
+[00:37:40] Lena Okafor: we'll talk about it next week
+
+[00:41:15] Marcus Bell has joined the meeting
+[00:41:19] Marcus Bell: i'm back, sorry, that took forever. what did i miss
+[00:41:25] Lena Okafor: so, quick version. we changed the hiring plan. we're opening two support reqs now, not one. backend stays in queue for. and we said you'd find the money for the second one
+[00:41:41] Marcus Bell: two. ok. i can't do two this quarter on the numbers i showed you. one now, the second one only works if the start date is october first or later, otherwise i blow the quarter
+[00:41:55] Lena Okafor: so you can do two as long as the second one doesn't start until october
+[00:41:59] Marcus Bell: yes. on the numbers i have, yes
+[00:42:05] Pria Nair: that's fine. it takes six weeks anyway, nobody's starting before the middle of july for the first, and for the second i can just say october on the offer
+[00:42:16] Lena Okafor: so two reqs open now, second hire starts no earlier than october first
+[00:42:22] Marcus Bell: correct. and to answer priya's question from earlier, yes, the number was loaded with benefits
+[00:42:30] Pria Nair: thank you
+[00:42:34] Lena Okafor: and greg
+[00:42:36] Marcus Bell: greg signs everything. he's back monday. i'll put it in front of him monday, that's the eighth
+[00:42:44] Lena Okafor: good. and if he says no to the second, priya knows what to do
+[00:42:49] Marcus Bell: what does priya do
+[00:42:52] Lena Okafor: contractor through talentbridge
+[00:42:55] Marcus Bell: fine. i'd want to see the numbers on that but fine
+[00:43:04] Lena Okafor: ok
+
+[00:44:30] Lena Okafor: ok i have to be honest we are way off the agenda. three left and i've got six minutes. let me do quick fire. on call rotation. we need to talk about it because the calendar is a mess
+[00:44:42] Jonas Weber: the shared on call calendar is broken, half the people are double booked, somebody really needs to fix it
+[00:44:50] Aisha Rahman: yeah somebody should
+[00:44:52] Lena Okafor: yes. somebody. ok that's a real thing, and it's a real conversation, and we're doing it next week
+[00:45:00] Dev Patel: ok but who's fixing the calendar
+[00:45:03] Lena Okafor: next week dev
+[00:45:06] Jonas Weber: so on call and the office move, both next week
+[00:45:10] Lena Okafor: both next week. wednesday the tenth. same meeting
+[00:45:16] Pria Nair: i also need to send the updated headcount sheet to marcus so he's got the right numbers for greg, because it's still showing the original three
+[00:45:28] Lena Okafor: right
+[00:45:30] Marcus Bell: i'd need it before monday
+[00:45:33] Aisha Rahman: yeah i'll get the headcount sheet to marcus by thursday
+[00:45:38] Marcus Bell: great thanks priya
+[00:45:41] Lena Okafor: and priya, it's just the two support and the backend in queue for
+[00:45:46] Pria Nair: yes
+[00:45:55] Lena Okafor: ok one more. i want to move this meeting. ten is too early, half of you are late every week. let's say ten thirty, starting next week
+[00:46:08] Aisha Rahman: yes please
+[00:46:10] Jonas Weber: ten thirty is better for me
+[00:46:12] Dev Patel: i'm fine either way
+[00:46:15] Marcus Bell: ten thirty works
+[00:46:18] Pria Nair: yes
+[00:46:21] Lena Okafor: ok ten thirty from next week then
+[00:46:35] Dev Patel: also for the new hires, somebody [inaudible] the badges and the laptop [inaudible] before they [inaudible] i don't know who [inaudible]
+[00:46:48] Lena Okafor: sorry dev you broke up, what was that
+[00:46:52] Dev Patel: [inaudible] no it doesn't matter, i'll come back to it next week
+[00:46:58] Lena Okafor: ok
+[00:47:15] Aisha Rahman: sorry, one last thing, can somebody please tell me who's backfilling my team while i'm out on the twenty second
+[00:47:23] Lena Okafor: jonas has your queue on the twenty second
+[00:47:27] Jonas Weber: do i
+[00:47:29] Lena Okafor: you said you would, in april
+[00:47:32] Jonas Weber: i'll look in my notes
+[00:47:36] Lena Okafor: ok great
+[00:47:50] Marcus Bell: lena can i just confirm. the helpdeskly. we're renewing
+[00:47:55] Lena Okafor: dev is going to see what they say and tell us
+[00:47:59] Marcus Bell: ok but is it a yes or a no
+[00:48:02] Lena Okafor: it is a we'll see
+[00:48:05] Marcus Bell: ok
+[00:48:15] Lena Okafor: right. i'm calling it. thank you all. dev please get the coffee machine fixed
+[00:48:20] Dev Patel: that's a facilities thing
+[00:48:23] Lena Okafor: ok. bye everybody
+[00:48:26] Aisha Rahman: bye
+[00:48:27] Jonas Weber: bye
+[00:48:28] Pria Nair: bye
+[00:48:29] Marcus Bell: bye

@@ -1,0 +1,549 @@
+ticket_id,created_at,resolved_at,status,channel,priority,product_area,subject,customer_id,customer_tier,team,agent,first_response_min,resolution_hours,reopened,csat
+FH-20001,2026-09-01 08:12,2026-09-04 17:35,Resolved,Email,Normal,Integrations,Salesforce sync failing,CUST-1264,Free,Tier 1,J. Patel,124,81.38,N,1
+FH-20002,2026-09-01 08:13,2026-09-02 01:22,Resolved,Email,Low,Reporting,Scheduled report not sent,CUST-1025,Enterprise,Tier 2,S. Lindqvist,267,17.15,N,3
+FH-20003,2026-09-01 09:11,2026-09-01 16:22,Resolved,Chat,Urgent,Reporting,Dashboard not loading,CUST-1123,Pro,Tier 1,K. Osei,5,7.18,N,4
+FH-20004,2026-09-01 11:10,2026-09-01 17:48,Resolved,Chat,P1,Integrations,Webhook not firing,CUST-1323,Free,Tier 2,S. Lindqvist,8,6.63,N,3
+FH-20005,2026-09-01 14:33,2026-09-05 21:11,Resolved,Phone,Low,Integrations,Salesforce sync failing,CUST-1176,Free,Tier 2,D. Mensah,3,6158,N,1
+FH-20006,2026-09-01 14:43,2026-09-01 16:25,Resolved,Email,P2,Billing,Charged twice this month,CUST-1288,Free,Tier 2,S. Lindqvist,170,1.70,N,5
+FH-20007,2026-09-01 16:41,2026-09-01 21:17,Resolved,Email,P4,Billing,Charged twice this month,CUST-1403,Free,Tier 1,L. Brandt,354,4.60,N,4
+FH-20008,2026-09-01 17:10,2026-09-01 23:59,Resolved,Chat,P3,Billing,Refund request,CUST-1032,Enterprise,Tier 1,K. Osei,7,6.82,N,4
+FH-20009,2026-09-01 17:46,2026-09-02 07:47,Resolved,Email,Low,Login & Access,SSO login loop,CUST-1361,Enterprise,Tier 1,K. Osei,119,14.02,N,4
+FH-20010,2026-09-01 18:02,2026-09-01 20:07,Resolved,Chat,Urgent,Billing,Refund request,CUST-1155,Free,Tier 1,K. Osei,5,2.08,N,5
+FH-20011,2026-09-02 08:27,2026-09-03 02:55,Resolved,Chat,low,Reporting,Dashboard not loading,CUST-1322,Enterprise,Tier 1,J. Patel,8,18.47,N,
+FH-20012,2026-09-02 10:37,2026-09-02 16:26,Resolved,Chat,P4,Login & Access,Locked out after MFA change,CUST-1030,Enterprise,Tier 1,K. Osei,1,5.82,N,
+FH-20013,2026-09-02 14:09,2026-11-02 23:59,Resolved,Email,Normal,Reporting,Feature request: custom date ranges,CUST-1077,Free,Tier 1,system (auto-close),349,1473.83,N,
+FH-20014,2026-09-02 16:37,2026-09-03 03:17,Resolved,Email,Normal,Login & Access,Remove former employee access,CUST-1402,Free,Tier 1,K. Osei,281,10.67,N,5
+FH-20015,2026-09-02 17:16,2026-09-06 14:47,Resolved,Email,Low,Mobile App,Push notifications delayed,CUST-1351,Pro,Tier 2,S. Lindqvist,59,93.52,N,4
+FH-20016,2026-09-02 18:06,2026-09-05 22:57,Resolved,Email,P3,Integrations,Webhook not firing,CUST-1081,Pro,Tier 2,S. Lindqvist,321,76.85,N,
+FH-20017,2026-09-02 18:12,2026-09-03 05:58,Resolved,Email,urgent,Reporting,Export to CSV missing columns,CUST-1253,Free,Tier 1,J. Patel,420,11.77,N,
+FH-20018,2026-09-02 19:00,2026-09-05 16:46,Resolved,Phone,P4,Reporting,Numbers don't match last week,CUST-1273,Enterprise,Tier 2,D. Mensah,1,4186,Y,
+FH-20019,2026-09-02 19:05,2026-09-04 22:03,Resolved,Chat,P4,Reporting,Scheduled report not sent,CUST-1418,Pro,Tier 2,S. Lindqvist,2,50.97,N,5
+FH-20020,2026-09-02 19:21,2026-09-04 21:00,Resolved,Email,P1,Mobile App,Offline mode not syncing,CUST-1515,Free,Tier 1,K. Osei,48,49.65,Y,2
+FH-20021,2026-09-03 12:16,2026-11-02 23:59,Resolved,Chat,Normal,Reporting,Feature request: custom date ranges,CUST-1252,Pro,Tier 1,system (auto-close),8,1451.72,N,
+FH-20022,2026-09-03 12:33,2026-09-03 16:34,Resolved,Chat,P3,Billing,Refund request,CUST-1233,Enterprise,Tier 2,R. Takahashi,9,4.02,N,
+FH-20023,2026-09-03 14:35,2026-09-03 19:28,Resolved,Chat,Normal,Billing,Update payment method,CUST-1049,Free,Tier 1,K. Osei,6,4.88,N,5
+FH-20024,2026-09-03 15:13,2026-09-04 07:39,Resolved,Email,High,Reporting,Dashboard not loading,CUST-1373,Enterprise,Tier 2,R. Takahashi,304,16.43,N,
+FH-20025,2026-09-03 17:48,2026-09-04 13:34,Resolved,Phone,Normal,Reporting,Dashboard not loading,CUST-1173,Free,Tier 1,A. Moreno,0,1186,N,
+FH-20026,2026-09-03 18:45,2026-09-05 20:58,Resolved,Email,Normal,Integrations,Slack alerts stopped,CUST-1581,Free,Tier 2,D. Mensah,288,50.22,N,
+FH-20027,2026-09-04 07:28,2026-09-05 17:11,Resolved,Chat,low,Login & Access,Locked out after MFA change,CUST-1528,Free,Tier 1,J. Patel,3,33.72,N,
+FH-20028,2026-09-04 09:43,2026-11-02 23:59,Resolved,Chat,low,Reporting,Feature request: custom date ranges,CUST-1169,Pro,Tier 1,system (auto-close),3,1430.27,N,
+FH-20029,2026-09-04 11:07,2026-09-05 07:13,Resolved,Chat,P4,Login & Access,Locked out after MFA change,CUST-1078,Pro,Tier 1,K. Osei,6,20.10,N,
+FH-20030,2026-09-04 13:42,2026-09-07 00:26,Resolved,Email,P3,Integrations,Webhook not firing,CUST-1439,Enterprise,Tier 2,S. Lindqvist,148,58.73,N,4
+FH-20031,2026-09-05 09:17,2026-09-07 08:14,Resolved,Phone,low,Reporting,Scheduled report not sent,CUST-1270,Free,Tier 1,K. Osei,4,2817,N,5
+FH-20032,2026-09-05 11:03,2026-09-05 21:31,Resolved,Email,normal,Login & Access,SSO login loop,CUST-1016,Enterprise,Tier 1,A. Moreno,137,10.47,N,
+FH-20033,2026-09-05 13:25,2026-09-06 05:27,Resolved,Email,P4,Integrations,Webhook not firing,CUST-1086,Pro,Tier 2,D. Mensah,176,16.03,N,4
+FH-20034,2026-09-05 14:04,2026-09-08 06:43,Resolved,Phone,P4,Reporting,Export to CSV missing columns,CUST-1066,Pro,Tier 1,A. Moreno,2,3879,N,4
+FH-20035,2026-09-05 16:06,2026-09-07 23:06,Resolved,Chat,normal,Mobile App,App crashes on launch,CUST-1273,Enterprise,Tier 2,R. Takahashi,2,55.00,Y,3
+FH-20036,2026-09-06 11:44,2026-09-08 22:05,Resolved,Email,Normal,Integrations,Salesforce sync failing,CUST-1191,Free,Tier 1,K. Osei,354,58.35,N,5
+FH-20037,2026-09-06 11:45,2026-09-06 15:03,Resolved,Phone,P4,Billing,Update payment method,CUST-1117,Pro,Tier 1,J. Patel,2,198,N,3
+FH-20038,2026-09-06 16:48,2026-09-06 23:37,Resolved,Phone,Normal,Billing,Update payment method,CUST-1569,Free,Tier 1,L. Brandt,0,409,N,5
+FH-20039,2026-09-07 07:52,2026-09-07 08:55,Resolved,Chat,Normal,Billing,Refund request,CUST-1342,Enterprise,Tier 1,A. Moreno,8,1.05,N,
+FH-20040,2026-09-07 09:15,2026-09-07 16:39,Resolved,Chat,Normal,Login & Access,Remove former employee access,CUST-1551,Free,Tier 1,K. Osei,5,7.40,N,4
+FH-20041,2026-09-07 10:28,2026-09-09 06:19,Resolved,Chat,P3,Mobile App,App crashes on launch,CUST-1073,Free,Tier 1,A. Moreno,6,43.85,N,4
+FH-20042,2026-09-07 15:06,2026-09-09 08:26,Resolved,Email,Normal,Billing,Invoice shows wrong amount,CUST-1348,Free,Tier 1,K. Osei,296,41.33,Y,1
+FH-20043,2026-09-07 19:41,2026-09-08 00:09,Resolved,Chat,normal,Billing,Update payment method,CUST-1509,Free,Tier 1,J. Patel,8,4.47,N,4
+FH-20044,2026-09-08 07:26,2026-09-08 14:26,Resolved,Email,normal,Login & Access,Remove former employee access,CUST-1177,Free,Tier 1,L. Brandt,231,7.00,N,4
+FH-20045,2026-09-08 08:01,2026-09-09 10:20,Resolved,Chat,Normal,Integrations,Salesforce sync failing,CUST-1233,Enterprise,Tier 2,D. Mensah,8,26.32,N,
+FH-20046,2026-09-08 08:15,2026-09-08 08:21,Resolved,Chat,P4,Login & Access,Password reset request,CUST-1338,Free,Tier 1,A. Moreno,1,0.10,N,
+FH-20047,2026-09-08 08:44,2026-09-09 09:34,Resolved,Email,Normal,Billing,Refund request,CUST-1139,Free,Tier 1,L. Brandt,256,24.83,Y,
+FH-20048,2026-09-08 09:05,2026-11-02 23:59,Resolved,Chat,Low,Reporting,Feature request: custom date ranges,CUST-1493,Free,Tier 1,system (auto-close),5,1334.90,N,
+FH-20049,2026-09-08 10:14,2026-09-10 06:32,Resolved,Email,Low,Billing,Charged twice this month,CUST-1403,Free,Tier 1,J. Patel,384,44.30,Y,
+FH-20050,2026-09-08 11:32,2026-09-13 22:23,Resolved,Email,Normal,Integrations,Slack alerts stopped,CUST-1211,Enterprise,Tier 1,K. Osei,351,130.85,N,5
+FH-20051,2026-09-08 15:26,2026-09-10 11:54,Resolved,Email,High,Mobile App,App crashes on launch,CUST-1469,Free,Tier 2,D. Mensah,48,44.47,N,4
+FH-20052,2026-09-08 16:19,2026-09-08 22:58,Resolved,Email,P4,Billing,Update payment method,CUST-1143,Enterprise,Tier 1,A. Moreno,86,6.65,N,2
+FH-20053,2026-09-08 16:59,2026-09-11 11:28,Resolved,Email,Normal,Integrations,API rate limit errors,CUST-1377,Free,Tier 1,A. Moreno,180,66.48,N,
+FH-20054,2026-09-09 07:57,2026-09-12 19:35,Resolved,Email,Low,Mobile App,Offline mode not syncing,CUST-1509,Free,Tier 1,K. Osei,236,83.63,N,5
+FH-20055,2026-09-09 09:20,2026-09-11 03:20,Resolved,Email,Normal,Mobile App,Can't attach photos,CUST-1012,Free,Tier 1,K. Osei,360,42.00,N,
+FH-20056,2026-09-09 11:43,2026-09-10 20:20,Resolved,Email,Low,Mobile App,Offline mode not syncing,CUST-1258,Free,Tier 1,K. Osei,313,32.62,N,5
+FH-20057,2026-09-09 11:47,2026-09-10 23:29,Resolved,Phone,Low,Integrations,API rate limit errors,CUST-1014,Pro,Tier 1,K. Osei,4,2142,N,5
+FH-20058,2026-09-09 13:05,2026-09-09 15:33,Resolved,Phone,Normal,Billing,Invoice shows wrong amount,CUST-1535,Pro,Tier 1,A. Moreno,1,148,N,5
+FH-20059,2026-09-09 13:18,2026-09-09 21:43,Resolved,Phone,P2,Mobile App,App crashes on launch,CUST-1403,Free,Tier 2,S. Lindqvist,0,505,N,5
+FH-20060,2026-09-09 14:17,2026-11-02 23:59,Resolved,Email,P3,Reporting,Feature request: custom date ranges,CUST-1461,Free,Tier 1,system (auto-close),284,1305.70,N,
+FH-20061,2026-09-09 15:34,2026-09-09 18:54,Resolved,Chat,normal,Mobile App,Offline mode not syncing,CUST-1454,Free,Tier 2,S. Lindqvist,1,3.33,N,2
+FH-20062,2026-09-09 19:12,2026-09-10 01:52,Resolved,Chat,Normal,Reporting,Scheduled report not sent,CUST-1056,Pro,Tier 2,S. Lindqvist,9,6.67,N,
+FH-20063,2026-09-10 07:56,2026-09-10 12:53,Resolved,Email,normal,Billing,Invoice shows wrong amount,CUST-1237,Free,Tier 1,L. Brandt,284,4.95,N,
+FH-20064,2026-09-10 11:00,2026-09-10 17:53,Resolved,Email,Low,Billing,Update payment method,CUST-1326,Enterprise,Tier 1,L. Brandt,17,6.88,N,
+FH-20065,2026-09-10 11:11,2026-09-12 08:04,Resolved,Chat,normal,Reporting,Numbers don't match last week,CUST-1516,Enterprise,Tier 1,J. Patel,5,44.88,N,3
+FH-20066,2026-09-10 11:16,2026-09-10 13:50,Resolved,Chat,P4,Billing,Invoice shows wrong amount,CUST-1292,Pro,Tier 1,K. Osei,2,2.57,N,
+FH-20067,2026-09-10 12:32,2026-09-12 17:23,Resolved,Phone,P4,Reporting,Numbers don't match last week,CUST-1267,Free,Tier 1,J. Patel,2,3171,N,
+FH-20068,2026-09-10 13:30,2026-09-11 10:07,Resolved,Email,normal,Billing,Update payment method,CUST-1205,Free,Tier 1,J. Patel,143,20.62,N,
+FH-20069,2026-09-10 14:26,2026-09-13 15:17,Resolved,Email,Normal,Reporting,Scheduled report not sent,CUST-1018,Pro,Tier 1,J. Patel,285,72.85,N,
+FH-20070,2026-09-10 17:09,2026-09-10 20:31,Resolved,Chat,P2,Billing,Refund request,CUST-1129,Free,Tier 1,J. Patel,4,3.37,N,
+FH-20071,2026-09-10 17:30,2026-09-10 21:12,Resolved,Email,Normal,Billing,Charged twice this month,CUST-1256,Free,Tier 1,J. Patel,127,3.70,N,4
+FH-20072,2026-09-10 18:54,2026-09-11 02:37,Resolved,Email,P4,Login & Access,Remove former employee access,CUST-1109,Free,Tier 1,J. Patel,294,7.72,N,
+FH-20073,2026-09-10 19:28,2026-09-11 01:28,Resolved,Chat,Normal,Billing,Update payment method,CUST-1344,Free,Tier 1,K. Osei,5,6.00,N,4
+FH-20074,2026-09-10 19:51,2026-09-11 18:47,Resolved,Email,Normal,Reporting,Scheduled report not sent,CUST-1590,Free,Tier 1,A. Moreno,145,22.93,N,5
+FH-20075,2026-09-11 07:27,2026-09-11 10:29,Resolved,Chat,Low,Login & Access,SSO login loop,CUST-1262,Free,Tier 1,L. Brandt,9,3.03,N,
+FH-20076,2026-09-11 08:11,2026-09-11 19:05,Resolved,Phone,low,Billing,Update payment method,CUST-1321,Pro,Tier 1,J. Patel,4,654,N,5
+FH-20077,2026-09-11 08:49,2026-09-12 08:46,Resolved,Email,P4,Mobile App,Push notifications delayed,CUST-1159,Free,Tier 1,A. Moreno,171,23.95,N,
+FH-20078,2026-09-11 10:14,2026-09-11 15:33,Resolved,Chat,Urgent,Integrations,API rate limit errors,CUST-1434,Free,Tier 2,S. Lindqvist,2,5.32,N,4
+FH-20079,2026-09-11 12:41,2026-09-12 00:36,Resolved,Chat,Low,Billing,Refund request,CUST-1092,Pro,Tier 1,J. Patel,6,11.92,N,
+FH-20080,2026-09-11 13:24,2026-09-11 15:47,Resolved,Email,P1,Login & Access,Locked out after MFA change,CUST-1226,Pro,Tier 1,L. Brandt,163,2.38,N,
+FH-20081,2026-09-11 14:39,2026-09-12 11:19,Resolved,Email,P3,Integrations,API rate limit errors,CUST-1562,Pro,Tier 2,R. Takahashi,296,20.67,N,5
+FH-20082,2026-09-11 15:52,2026-09-12 10:32,Resolved,Email,P4,Login & Access,Remove former employee access,CUST-1227,Pro,Tier 1,J. Patel,57,18.67,N,4
+FH-20083,2026-09-11 17:21,2026-09-13 23:50,Resolved,Phone,low,Reporting,Numbers don't match last week,CUST-1145,Enterprise,Tier 1,A. Moreno,1,3269,N,3
+FH-20084,2026-09-11 18:14,2026-09-13 20:27,Resolved,Email,Low,Reporting,Numbers don't match last week,CUST-1476,Enterprise,Tier 1,L. Brandt,277,50.22,N,
+FH-20085,2026-09-11 18:31,2026-09-12 02:02,Resolved,Phone,P3,Mobile App,App crashes on launch,CUST-1476,Enterprise,Tier 1,L. Brandt,2,451,N,4
+FH-20086,2026-09-12 08:08,2026-09-12 08:13,Resolved,Chat,low,Login & Access,Password reset request,CUST-1190,Free,Tier 1,L. Brandt,8,0.08,N,
+FH-20087,2026-09-12 16:04,2026-09-14 02:37,Resolved,Chat,Low,Mobile App,App crashes on launch,CUST-1235,Pro,Tier 2,R. Takahashi,3,34.55,N,
+FH-20088,2026-09-13 11:39,2026-09-14 07:34,Resolved,Chat,P3,Reporting,Export to CSV missing columns,CUST-1542,Free,Tier 1,K. Osei,2,19.92,N,5
+FH-20089,2026-09-13 12:37,2026-09-13 14:22,Resolved,Email,P2,Billing,Charged twice this month,CUST-1046,Free,Tier 1,J. Patel,282,1.75,N,
+FH-20090,2026-09-14 08:16,2026-09-17 22:26,Resolved,Phone,P3,Integrations,Salesforce sync failing,CUST-1258,Free,Tier 2,R. Takahashi,2,5170,Y,3
+FH-20091,2026-09-14 09:56,2026-09-14 18:53,Resolved,Phone,Normal,Billing,Update payment method,CUST-1037,Pro,Tier 1,J. Patel,4,537,N,4
+FH-20092,2026-09-14 11:55,2026-09-14 16:12,Resolved,Email,P2,Billing,Refund request,CUST-1454,Free,Tier 1,K. Osei,267,4.28,N,5
+FH-20093,2026-09-14 17:07,2026-09-15 01:44,Resolved,Chat,High,Mobile App,Offline mode not syncing,CUST-1599,Free,Tier 2,D. Mensah,5,8.62,N,
+FH-20094,2026-09-14 17:09,2026-09-16 07:23,Resolved,Email,P3,Integrations,Salesforce sync failing,CUST-1214,Pro,Tier 2,R. Takahashi,201,38.23,N,
+FH-20095,2026-09-14 18:48,2026-09-18 05:53,Resolved,Chat,P4,Mobile App,Push notifications delayed,CUST-1195,Free,Tier 2,D. Mensah,4,83.08,Y,2
+FH-20096,2026-09-15 07:00,2026-09-15 13:17,Resolved,Email,Urgent,Mobile App,Can't attach photos,CUST-1319,Pro,Tier 2,S. Lindqvist,382,6.28,N,
+FH-20097,2026-09-15 08:10,2026-09-18 08:27,Resolved,Chat,Normal,Integrations,Webhook not firing,CUST-1267,Free,Tier 1,L. Brandt,2,72.28,N,4
+FH-20098,2026-09-15 08:37,2026-09-15 12:37,Resolved,Email,normal,Billing,Invoice shows wrong amount,CUST-1116,Free,Tier 1,K. Osei,181,4.00,N,4
+FH-20099,2026-09-15 08:46,2026-09-16 02:26,Resolved,Chat,P3,Mobile App,Can't attach photos,CUST-1556,Free,Tier 1,L. Brandt,6,17.67,N,4
+FH-20100,2026-09-15 11:34,2026-09-16 17:27,Resolved,Email,Normal,Mobile App,Offline mode not syncing,CUST-1018,Pro,Tier 2,D. Mensah,343,29.88,N,5
+FH-20101,2026-09-15 12:27,2026-09-16 21:12,Resolved,Email,P3,Mobile App,Can't attach photos,CUST-1436,Free,Tier 1,K. Osei,282,32.75,N,4
+FH-20102,2026-09-15 14:54,2026-09-16 11:22,Resolved,Chat,P4,Billing,Refund request,CUST-1378,Free,Tier 1,L. Brandt,7,20.47,N,3
+FH-20103,2026-09-15 15:28,2026-09-17 13:13,Resolved,Email,HIGH,Integrations,Salesforce sync failing,CUST-1324,Pro,Tier 2,R. Takahashi,110,45.75,N,
+FH-20104,2026-09-15 16:33,2026-09-15 16:38,Resolved,Chat,P4,Login & Access,Password reset request,CUST-1445,Pro,Tier 1,L. Brandt,1,0.08,N,5
+FH-20105,2026-09-15 18:11,2026-09-16 02:53,Resolved,Chat,Normal,Integrations,API rate limit errors,CUST-1369,Free,Tier 2,D. Mensah,4,8.70,N,
+FH-20106,2026-09-15 18:55,2026-09-16 02:30,Resolved,Email,Normal,Billing,Update payment method,CUST-1346,Pro,Tier 1,J. Patel,295,7.58,N,
+FH-20107,2026-09-16 08:09,2026-09-16 11:04,Resolved,Chat,Urgent,Billing,Refund request,CUST-1043,Enterprise,Tier 1,L. Brandt,4,2.92,N,
+FH-20108,2026-09-16 10:02,2026-09-16 14:25,Resolved,Chat,P2,Billing,Update payment method,CUST-1333,Enterprise,Tier 2,S. Lindqvist,1,4.38,N,1
+FH-20109,2026-09-16 11:18,2026-09-16 15:47,Resolved,Chat,normal,Billing,Invoice shows wrong amount,CUST-1064,Enterprise,Tier 1,J. Patel,5,4.48,N,
+FH-20110,2026-09-16 13:41,2026-09-16 17:57,Resolved,Email,Urgent,Billing,Charged twice this month,CUST-1347,Free,Tier 1,L. Brandt,35,4.27,N,
+FH-20111,2026-09-17 08:34,2026-09-18 13:24,Resolved,Chat,High,Reporting,Export to CSV missing columns,CUST-1303,Free,Tier 2,S. Lindqvist,3,28.83,N,
+FH-20112,2026-09-17 10:07,2026-09-21 03:43,Resolved,Email,low,Reporting,Numbers don't match last week,CUST-1593,Enterprise,Tier 2,S. Lindqvist,123,89.60,Y,3
+FH-20112,2026-09-17 10:07,2026-09-21 03:43,Resolved,Email,low,Reporting,Numbers don't match last week,CUST-1593,Enterprise,Tier 2,S. Lindqvist,123,89.60,Y,3
+FH-20113,2026-09-17 12:27,2026-09-18 00:35,Resolved,Email,P2,Reporting,Scheduled report not sent,CUST-1196,Enterprise,Tier 2,R. Takahashi,192,12.13,N,
+FH-20114,2026-09-17 13:03,2026-09-17 22:41,Resolved,Email,normal,Billing,Charged twice this month,CUST-1538,Free,Tier 1,K. Osei,139,9.63,N,5
+FH-20115,2026-09-17 13:38,2026-09-19 09:57,Resolved,Email,Normal,Mobile App,Can't attach photos,CUST-1115,Pro,Tier 2,S. Lindqvist,24,44.32,Y,3
+FH-20116,2026-09-17 14:03,2026-09-17 23:15,Resolved,Email,P1,Mobile App,Offline mode not syncing,CUST-1135,Free,Tier 1,L. Brandt,230,9.20,N,
+FH-20117,2026-09-17 16:25,2026-09-17 18:53,Resolved,Chat,Urgent,Billing,Update payment method,CUST-1151,Free,Tier 1,A. Moreno,2,2.47,N,
+FH-20118,2026-09-18 07:33,2026-09-19 10:24,Resolved,Email,normal,Mobile App,Push notifications delayed,CUST-1376,Enterprise,Tier 1,L. Brandt,78,26.85,N,4
+FH-20119,2026-09-18 08:33,2026-09-19 10:49,Resolved,Chat,High,Reporting,Export to CSV missing columns,CUST-1287,Free,Tier 1,A. Moreno,9,26.27,N,
+FH-20120,2026-09-18 11:01,2026-09-18 11:03,Resolved,Chat,P3,Login & Access,Password reset request,CUST-1108,Pro,Tier 1,A. Moreno,5,0.03,N,5
+FH-20121,2026-09-18 11:13,2026-09-18 16:18,Resolved,Phone,HIGH,Login & Access,Remove former employee access,CUST-1448,Free,Tier 1,A. Moreno,0,305,N,5
+FH-20122,2026-09-18 13:44,2026-09-18 19:14,Resolved,Phone,High,Billing,Charged twice this month,CUST-1018,Pro,Tier 1,J. Patel,0,330,N,4
+FH-20123,2026-09-18 14:17,2026-09-20 06:33,Resolved,Email,P4,Reporting,Dashboard not loading,CUST-1586,Free,Tier 2,S. Lindqvist,98,40.27,N,4
+FH-20124,2026-09-18 16:13,2026-09-19 18:53,Resolved,Email,Normal,Mobile App,Push notifications delayed,CUST-1124,Free,Tier 1,J. Patel,38,26.67,N,5
+FH-20125,2026-09-18 16:54,2026-09-19 05:34,Resolved,Email,normal,Login & Access,Locked out after MFA change,CUST-1262,Free,Tier 1,J. Patel,96,12.67,N,
+FH-20126,2026-09-18 17:28,2026-09-18 20:41,Resolved,Email,normal,Login & Access,Locked out after MFA change,CUST-1121,Free,Tier 1,J. Patel,142,3.22,N,
+FH-20127,2026-09-18 18:48,2026-09-20 17:44,Resolved,Email,P3,Reporting,Dashboard not loading,CUST-1052,Free,Tier 2,R. Takahashi,366,46.93,N,1
+FH-20128,2026-09-19 09:10,2026-09-19 14:52,Resolved,Chat,P3,Billing,Invoice shows wrong amount,CUST-1491,Pro,Tier 1,A. Moreno,1,5.70,N,3
+FH-20129,2026-09-19 09:52,2026-09-19 17:40,Resolved,Email,normal,Billing,Charged twice this month,CUST-1222,Pro,Tier 1,L. Brandt,312,7.80,N,
+FH-20130,2026-09-19 10:49,2026-09-21 01:02,Resolved,Chat,P3,Integrations,Webhook not firing,CUST-1336,Pro,Tier 1,A. Moreno,8,38.22,N,
+FH-20131,2026-09-19 13:43,2026-09-19 17:43,Resolved,Email,P2,Login & Access,SSO login loop,CUST-1356,Pro,Tier 1,J. Patel,276,4.00,N,
+FH-20132,2026-09-20 10:12,2026-09-21 03:51,Resolved,Email,P3,Integrations,Salesforce sync failing,CUST-1088,Free,Tier 2,S. Lindqvist,375,17.65,N,2
+FH-20133,2026-09-20 10:14,2026-09-21 12:19,Resolved,Email,Normal,Billing,Invoice shows wrong amount,CUST-1515,Free,Tier 2,D. Mensah,234,26.08,Y,
+FH-20134,2026-09-20 13:58,2026-09-20 17:26,Resolved,Email,HIGH,Billing,Refund request,CUST-1069,Free,Tier 1,A. Moreno,155,3.47,N,2
+FH-20134,2026-09-20 13:58,2026-09-20 17:26,Resolved,Email,HIGH,Billing,Refund request,CUST-1069,Free,Tier 1,A. Moreno,155,3.47,N,2
+FH-20135,2026-09-21 08:57,2026-09-24 01:48,Resolved,Phone,P4,Mobile App,Can't attach photos,CUST-1162,Pro,Tier 1,K. Osei,4,3891,N,
+FH-20136,2026-09-21 10:19,2026-09-21 21:58,Resolved,Email,normal,Reporting,Export to CSV missing columns,CUST-1338,Free,Tier 1,L. Brandt,35,11.65,N,1
+FH-20137,2026-09-21 11:20,2026-09-22 20:13,Resolved,Email,P2,Reporting,Numbers don't match last week,CUST-1329,Free,Tier 1,L. Brandt,118,32.88,N,5
+FH-20138,2026-09-21 15:04,2026-09-23 04:19,Resolved,Email,Normal,Reporting,Export to CSV missing columns,CUST-1586,Free,Tier 1,J. Patel,355,37.25,N,4
+FH-20139,2026-09-21 15:49,2026-09-23 14:08,Resolved,Email,low,Integrations,Webhook not firing,CUST-1083,Enterprise,Tier 2,S. Lindqvist,295,46.32,N,
+FH-20140,2026-09-21 16:16,2026-09-23 15:27,Resolved,Chat,P4,Integrations,API rate limit errors,CUST-1548,Free,Tier 2,D. Mensah,9,47.18,N,5
+FH-20141,2026-09-22 10:34,2026-09-24 13:08,Resolved,Chat,P3,Billing,Update payment method,CUST-1388,Pro,Tier 1,L. Brandt,7,50.57,Y,3
+FH-20142,2026-09-22 12:28,2026-09-23 03:11,Resolved,Chat,HIGH,Mobile App,Push notifications delayed,CUST-1309,Pro,Tier 2,R. Takahashi,8,14.72,N,5
+FH-20143,2026-09-22 12:33,2026-09-22 15:52,Resolved,Chat,P3,Billing,Invoice shows wrong amount,CUST-1208,Free,Tier 1,K. Osei,5,3.32,N,5
+FH-20144,2026-09-22 15:27,2026-09-23 07:15,Resolved,Chat,High,Mobile App,Can't attach photos,CUST-1341,Free,Tier 2,D. Mensah,8,15.80,N,1
+FH-20145,2026-09-22 16:33,2026-09-24 17:16,Resolved,Chat,High,Integrations,API rate limit errors,CUST-1498,Free,Tier 1,K. Osei,9,48.72,N,
+FH-20146,2026-09-22 17:33,2026-09-24 20:45,Resolved,Email,P3,Integrations,Webhook not firing,CUST-1171,Free,Tier 2,S. Lindqvist,239,51.20,N,4
+FH-20147,2026-09-23 07:01,2026-09-23 09:21,Resolved,Chat,Urgent,Mobile App,Offline mode not syncing,CUST-1577,Free,Tier 2,R. Takahashi,2,2.33,N,
+FH-20148,2026-09-23 08:27,2026-09-23 09:50,Resolved,Chat,Low,Billing,Charged twice this month,CUST-1592,Pro,Tier 2,R. Takahashi,6,1.38,N,4
+FH-20149,2026-09-23 10:08,2026-09-24 06:38,Resolved,Email,Normal,Login & Access,SSO login loop,CUST-1294,Free,Tier 1,A. Moreno,82,20.50,N,
+FH-20150,2026-09-23 13:16,2026-09-23 13:18,Resolved,Chat,Low,Login & Access,Password reset request,CUST-1236,Free,Tier 1,L. Brandt,6,0.03,N,
+FH-20151,2026-09-23 16:18,2026-09-23 22:06,Resolved,Email,Normal,Billing,Update payment method,CUST-1482,Free,Tier 1,A. Moreno,217,5.80,N,
+FH-20152,2026-09-23 17:23,2026-09-24 05:38,Resolved,Chat,P3,Mobile App,Can't attach photos,CUST-1465,Pro,Tier 2,S. Lindqvist,8,12.25,N,5
+FH-20153,2026-09-23 18:15,2026-09-26 10:50,Resolved,Email,Normal,Mobile App,App crashes on launch,CUST-1434,Free,Tier 1,L. Brandt,95,64.58,N,
+FH-20154,2026-09-23 19:20,2026-09-23 21:24,Resolved,Email,High,Login & Access,Add user to workspace,CUST-1344,Free,Tier 2,S. Lindqvist,191,2.07,N,
+FH-20155,2026-09-23 19:28,2026-09-25 22:34,Resolved,Email,Normal,Integrations,Salesforce sync failing,CUST-1135,Free,Tier 2,R. Takahashi,193,51.10,N,
+FH-20156,2026-09-24 07:19,2026-09-24 12:38,Resolved,Chat,Normal,Billing,Invoice shows wrong amount,CUST-1588,Free,Tier 1,L. Brandt,7,5.32,N,
+FH-20157,2026-09-24 07:51,2026-09-25 09:10,Resolved,Chat,P4,Integrations,Slack alerts stopped,CUST-1223,Free,Tier 2,R. Takahashi,2,25.32,N,5
+FH-20158,2026-09-24 08:49,2026-09-24 15:13,Resolved,Chat,P3,Billing,Update payment method,CUST-1323,Free,Tier 1,L. Brandt,1,6.40,N,4
+FH-20159,2026-09-24 11:29,2026-09-25 01:06,Resolved,Email,P4,Reporting,Scheduled report not sent,CUST-1509,Free,Tier 2,R. Takahashi,49,13.62,N,
+FH-20160,2026-09-24 12:25,2026-09-24 19:01,Resolved,Email,Normal,Login & Access,SSO login loop,CUST-1063,Pro,Tier 2,R. Takahashi,277,6.60,N,4
+FH-20161,2026-09-24 13:46,2026-09-25 20:58,Resolved,Email,Normal,Integrations,Webhook not firing,CUST-1372,Pro,Tier 2,D. Mensah,165,31.20,N,4
+FH-20162,2026-09-24 16:04,2026-09-25 00:39,Resolved,Chat,Urgent,Integrations,API rate limit errors,CUST-1337,Enterprise,Tier 2,R. Takahashi,3,8.58,N,
+FH-20163,2026-09-24 16:35,2026-09-24 22:33,Resolved,Email,Urgent,Mobile App,Can't attach photos,CUST-1067,Free,Tier 1,A. Moreno,181,5.97,N,4
+FH-20164,2026-09-24 18:25,2026-09-25 15:59,Resolved,Phone,P3,Login & Access,Remove former employee access,CUST-1204,Pro,Tier 1,L. Brandt,3,1294,N,4
+FH-20165,2026-09-24 19:16,2026-09-24 21:53,Resolved,Chat,normal,Billing,Refund request,CUST-1010,Free,Tier 1,K. Osei,6,2.62,N,
+FH-20166,2026-09-24 19:36,2026-09-25 05:46,Resolved,Email,Normal,Billing,Invoice shows wrong amount,CUST-1105,Free,Tier 1,A. Moreno,213,10.17,N,
+FH-20167,2026-09-25 09:01,2026-09-25 11:55,Resolved,Email,normal,Billing,Refund request,CUST-1398,Enterprise,Tier 1,L. Brandt,245,2.90,N,4
+FH-20168,2026-09-25 15:53,2026-09-26 17:54,Resolved,Email,P4,Reporting,Export to CSV missing columns,CUST-1025,Enterprise,Tier 1,L. Brandt,200,26.02,N,
+FH-20169,2026-09-25 16:41,2026-09-27 06:19,Resolved,Chat,Low,Mobile App,App crashes on launch,CUST-1235,Pro,Tier 1,L. Brandt,7,37.63,N,5
+FH-20170,2026-09-25 17:06,2026-09-26 00:30,Resolved,Email,normal,Billing,Invoice shows wrong amount,CUST-1483,Free,Tier 1,L. Brandt,172,7.40,N,5
+FH-20171,2026-09-25 17:08,2026-09-25 23:41,Resolved,Chat,P3,Login & Access,Locked out after MFA change,CUST-1113,Free,Tier 1,J. Patel,5,6.55,N,
+FH-20172,2026-09-25 17:35,2026-09-27 03:38,Resolved,Email,P4,Login & Access,Remove former employee access,CUST-1027,Free,Tier 1,L. Brandt,375,34.05,N,2
+FH-20173,2026-09-25 20:00,2026-09-26 02:06,Resolved,Email,Normal,Login & Access,SSO login loop,CUST-1254,Pro,Tier 1,L. Brandt,312,6.10,N,
+FH-20173,2026-09-25 20:00,2026-09-26 02:06,Resolved,Email,Normal,Login & Access,SSO login loop,CUST-1254,Pro,Tier 1,L. Brandt,312,6.10,N,
+FH-20174,2026-09-26 10:08,2026-09-26 15:29,Resolved,Email,Normal,Billing,Update payment method,CUST-1397,Free,Tier 1,L. Brandt,267,5.35,N,
+FH-20175,2026-09-27 09:46,2026-09-29 09:06,Resolved,Email,Low,Reporting,Export to CSV missing columns,CUST-1107,Pro,Tier 2,D. Mensah,16,47.33,Y,3
+FH-20176,2026-09-27 12:03,2026-09-27 12:09,Resolved,Chat,P4,Login & Access,Password reset request,CUST-1332,Enterprise,Tier 1,K. Osei,8,0.10,N,
+FH-20177,2026-09-28 07:41,2026-09-28 19:43,Resolved,Email,P4,Reporting,Dashboard not loading,CUST-1499,Free,Tier 2,D. Mensah,294,12.03,N,5
+FH-20178,2026-09-28 11:13,2026-09-29 04:51,Resolved,Phone,Low,Mobile App,Can't attach photos,CUST-1440,Pro,Tier 1,L. Brandt,0,1058,N,
+FH-20179,2026-09-28 13:12,2026-10-01 03:33,Resolved,Email,normal,Mobile App,App crashes on launch,CUST-1483,Free,Tier 2,D. Mensah,57,62.35,N,
+FH-20180,2026-09-28 16:31,2026-09-29 01:13,Resolved,Phone,Normal,Reporting,Dashboard not loading,CUST-1411,Free,Tier 2,S. Lindqvist,1,522,N,
+FH-20181,2026-09-28 19:45,2026-09-29 06:03,Resolved,Chat,Low,Login & Access,Locked out after MFA change,CUST-1534,Pro,Tier 1,J. Patel,6,10.30,N,
+FH-20182,2026-09-28 19:59,2026-09-28 22:06,Resolved,Phone,P2,Login & Access,Remove former employee access,CUST-1354,Enterprise,Tier 1,L. Brandt,0,127,N,4
+FH-20183,2026-09-29 07:59,2026-10-01 09:31,Resolved,Chat,P3,Reporting,Dashboard not loading,CUST-1458,Free,Tier 1,L. Brandt,6,49.53,N,
+FH-20184,2026-09-29 09:14,2026-09-29 12:00,Resolved,Chat,P3,Billing,Charged twice this month,CUST-1105,Free,Tier 2,R. Takahashi,8,2.77,N,4
+FH-20185,2026-09-29 11:33,2026-09-29 15:33,Resolved,Chat,P2,Billing,Invoice shows wrong amount,CUST-1335,Enterprise,Tier 1,K. Osei,5,4.00,N,4
+FH-20186,2026-09-29 13:56,2026-09-30 11:05,Resolved,Email,Low,Login & Access,Add user to workspace,CUST-1550,Enterprise,Tier 1,K. Osei,193,21.15,N,5
+FH-20187,2026-09-29 17:20,2026-09-30 03:19,Resolved,Chat,Normal,Login & Access,Locked out after MFA change,CUST-1219,Pro,Tier 1,A. Moreno,4,9.98,N,
+FH-20188,2026-09-29 19:53,2026-09-29 22:03,Resolved,Email,Urgent,Billing,Refund request,CUST-1328,Free,Tier 1,L. Brandt,313,2.17,N,1
+FH-20189,2026-09-30 07:36,2026-09-30 23:47,Resolved,Email,P2,Mobile App,App crashes on launch,CUST-1337,Enterprise,Tier 1,A. Moreno,282,16.18,N,3
+FH-20190,2026-09-30 07:38,2026-09-30 12:57,Resolved,Chat,Normal,Billing,Invoice shows wrong amount,CUST-1300,Free,Tier 2,S. Lindqvist,2,5.32,N,5
+FH-20191,2026-09-30 10:06,2026-09-30 14:35,Resolved,Chat,Normal,Login & Access,Add user to workspace,CUST-1404,Enterprise,Tier 1,A. Moreno,3,4.48,N,
+FH-20192,2026-09-30 12:46,2026-10-01 10:30,Resolved,Email,High,Integrations,Salesforce sync failing,CUST-1015,Pro,Tier 2,S. Lindqvist,290,21.73,N,2
+FH-20193,2026-09-30 14:06,2026-10-01 16:57,Resolved,Chat,Normal,Mobile App,Can't attach photos,CUST-1178,Free,Tier 2,D. Mensah,8,26.85,N,2
+FH-20194,2026-09-30 14:42,2026-10-03 01:15,Resolved,Chat,low,Integrations,Webhook not firing,CUST-1567,Pro,Tier 1,L. Brandt,3,58.55,N,
+FH-20195,2026-09-30 15:53,2026-10-01 02:24,Resolved,Email,P2,Login & Access,Add user to workspace,CUST-1140,Free,Tier 1,J. Patel,291,10.52,N,4
+FH-20196,2026-09-30 17:24,2026-10-01 04:59,Resolved,Chat,normal,Billing,Update payment method,CUST-1264,Free,Tier 1,J. Patel,9,11.58,N,
+FH-20197,2026-09-30 19:11,2026-10-03 03:53,Resolved,Chat,Low,Reporting,Dashboard not loading,CUST-1418,Pro,Tier 1,J. Patel,3,56.70,N,5
+FH-20198,2026-09-30 19:20,2026-10-01 08:06,Resolved,Chat,HIGH,Integrations,Webhook not firing,CUST-1157,Free,Tier 2,R. Takahashi,9,12.77,N,
+FH-20199,2026-09-30 19:56,2026-10-01 01:16,Resolved,Email,Normal,Login & Access,Locked out after MFA change,CUST-1561,Pro,Tier 1,A. Moreno,234,5.33,N,
+FH-20200,2026-10-01 10:49,2026-10-02 19:07,Resolved,Email,P3,Integrations,Slack alerts stopped,CUST-1201,Pro,Tier 2,S. Lindqvist,375,32.30,N,
+FH-20201,2026-10-01 12:07,2026-10-03 01:59,Resolved,Email,Normal,Billing,Charged twice this month,CUST-1261,Enterprise,Tier 1,A. Moreno,26,37.87,Y,
+FH-20202,2026-10-01 12:39,2026-10-05 00:40,Resolved,Phone,P3,Integrations,Slack alerts stopped,CUST-1595,Enterprise,Tier 1,K. Osei,4,5041,N,1
+FH-20203,2026-10-01 14:47,2026-10-01 14:50,Resolved,Chat,Low,Login & Access,Password reset request,CUST-1386,Pro,Tier 1,J. Patel,3,0.05,N,5
+FH-20204,2026-10-01 18:19,2026-10-02 06:35,Resolved,Chat,Normal,Mobile App,Offline mode not syncing,CUST-1564,Pro,Tier 2,D. Mensah,9,12.27,N,
+FH-20205,2026-10-01 18:54,2026-10-01 21:08,Resolved,Email,P1,Billing,Refund request,CUST-1143,Enterprise,Tier 1,L. Brandt,160,2.23,N,
+FH-20206,2026-10-02 09:09,2026-10-02 17:49,Resolved,Chat,Normal,Mobile App,Push notifications delayed,CUST-1163,Free,Tier 1,A. Moreno,6,8.67,N,
+FH-20207,2026-10-02 11:29,2026-10-02 11:34,Resolved,Chat,P3,Login & Access,Password reset request,CUST-1196,Enterprise,Tier 1,A. Moreno,7,0.08,N,4
+FH-20208,2026-10-02 18:16,2026-10-03 05:39,Resolved,Email,P2,Reporting,Dashboard not loading,CUST-1032,Enterprise,Tier 1,K. Osei,306,11.38,N,3
+FH-20209,2026-10-02 18:54,2026-10-03 18:32,Resolved,Email,low,Mobile App,Can't attach photos,CUST-1128,Free,Tier 2,R. Takahashi,203,23.63,N,
+FH-20210,2026-10-03 10:02,2026-10-03 16:08,Resolved,Chat,Normal,Login & Access,Locked out after MFA change,CUST-1038,Enterprise,Tier 1,K. Osei,4,6.10,N,
+FH-20211,2026-10-03 13:34,2026-10-05 03:07,Resolved,Email,P4,Integrations,Slack alerts stopped,CUST-1316,Enterprise,Tier 2,D. Mensah,231,37.55,N,
+FH-20212,2026-10-04 09:46,2026-10-05 20:29,Resolved,Chat,Normal,Reporting,Dashboard not loading,CUST-1036,Enterprise,Tier 1,A. Moreno,2,34.72,N,
+FH-20213,2026-10-04 09:46,2026-10-07 04:26,Resolved,Chat,Low,Mobile App,App crashes on launch,CUST-1432,Free,Tier 1,L. Brandt,9,66.67,N,5
+FH-20214,2026-10-04 15:26,2026-10-04 19:54,Resolved,Phone,P3,Billing,Refund request,CUST-1124,Free,Tier 1,A. Moreno,4,268,N,5
+FH-20215,2026-10-04 16:44,2026-10-05 19:03,Resolved,Phone,P4,Reporting,Dashboard not loading,CUST-1589,Enterprise,Tier 2,D. Mensah,0,1579,N,
+FH-20216,2026-10-05 09:44,2026-10-05 20:59,Resolved,Email,Low,Login & Access,Locked out after MFA change,CUST-1519,Free,Tier 1,J. Patel,256,11.25,N,3
+FH-20217,2026-10-05 11:10,2026-10-07 12:27,Resolved,Chat,normal,Integrations,Slack alerts stopped,CUST-1417,Free,Tier 2,S. Lindqvist,4,49.28,Y,
+FH-20218,2026-10-05 12:14,2026-10-06 05:46,Resolved,Chat,Normal,Mobile App,App crashes on launch,CUST-1136,Enterprise,Tier 2,R. Takahashi,5,17.53,N,
+FH-20219,2026-10-05 12:38,2026-10-05 22:38,Resolved,Email,Normal,Billing,Invoice shows wrong amount,CUST-1445,Pro,Tier 1,J. Patel,388,10.00,N,
+FH-20220,2026-10-05 13:03,2026-10-06 01:08,Resolved,Chat,Low,Login & Access,SSO login loop,CUST-1211,Enterprise,Tier 1,J. Patel,9,12.08,N,4
+FH-20221,2026-10-05 13:33,2026-10-05 23:01,Resolved,Chat,Urgent,Integrations,API rate limit errors,CUST-1416,Pro,Tier 2,D. Mensah,5,9.47,N,
+FH-20222,2026-10-05 15:33,2026-10-07 01:33,Resolved,Phone,Low,Mobile App,Push notifications delayed,CUST-1304,Free,Tier 2,R. Takahashi,2,2040,Y,
+FH-20223,2026-10-05 16:56,2026-10-05 20:46,Resolved,Chat,normal,Billing,Update payment method,CUST-1031,Pro,Tier 2,D. Mensah,9,3.83,N,
+FH-20224,2026-10-05 17:24,2026-10-07 08:09,Resolved,Email,P2,Reporting,Export to CSV missing columns,CUST-1594,Free,Tier 1,J. Patel,50,38.75,N,3
+FH-20225,2026-10-05 17:55,2026-10-06 17:21,Resolved,Email,P3,Mobile App,App crashes on launch,CUST-1036,Enterprise,Tier 1,K. Osei,342,23.43,N,4
+FH-20226,2026-10-05 18:28,2026-10-07 09:22,Resolved,Email,Low,Integrations,Salesforce sync failing,CUST-1240,Free,Tier 2,D. Mensah,191,38.90,N,
+FH-20227,2026-10-06 07:49,2026-10-06 15:59,Resolved,Email,Low,Login & Access,Locked out after MFA change,CUST-1347,Free,Tier 1,A. Moreno,27,8.17,N,
+FH-20228,2026-10-06 13:51,2026-10-07 06:16,Resolved,Email,Normal,Billing,Refund request,CUST-1147,Free,Tier 1,A. Moreno,248,16.42,N,4
+FH-20229,2026-10-06 15:55,2026-10-07 01:41,Resolved,Email,normal,Login & Access,Remove former employee access,CUST-1486,Free,Tier 1,J. Patel,354,9.77,N,
+FH-20230,2026-10-06 19:05,2026-10-08 10:19,Resolved,Email,Low,Integrations,API rate limit errors,CUST-1568,Enterprise,Tier 2,R. Takahashi,215,39.23,N,
+FH-20231,2026-10-06 19:26,2026-10-08 04:28,Resolved,Email,P3,Integrations,API rate limit errors,CUST-1136,Enterprise,Tier 2,S. Lindqvist,85,33.03,N,
+FH-20232,2026-10-07 07:03,2026-10-07 08:32,Resolved,Email,Normal,Billing,Charged twice this month,CUST-1112,Free,Tier 1,J. Patel,152,1.48,N,4
+FH-20233,2026-10-07 09:49,2026-10-08 20:03,Resolved,Chat,Normal,Reporting,Export to CSV missing columns,CUST-1575,Free,Tier 1,K. Osei,6,34.23,N,5
+FH-20234,2026-10-07 10:50,2026-10-10 06:56,Resolved,Chat,Low,Integrations,Salesforce sync failing,CUST-1073,Free,Tier 1,J. Patel,6,68.10,N,4
+FH-20235,2026-10-07 13:46,2026-10-07 20:29,Resolved,Email,High,Login & Access,Add user to workspace,CUST-1104,Pro,Tier 1,A. Moreno,404,6.72,N,5
+FH-20236,2026-10-07 14:48,2026-10-07 16:26,Resolved,Chat,High,Login & Access,SSO login loop,CUST-1238,Enterprise,Tier 1,L. Brandt,2,1.63,N,
+FH-20237,2026-10-07 15:46,2026-10-07 18:07,Resolved,Email,P2,Billing,Refund request,CUST-1169,Pro,Tier 1,K. Osei,120,2.35,N,5
+FH-20238,2026-10-08 07:16,2026-10-08 19:29,Resolved,Email,Low,Login & Access,Add user to workspace,CUST-1324,Pro,Tier 1,L. Brandt,161,12.22,N,5
+FH-20237,2026-10-07 15:46,2026-10-07 18:07,Resolved,Email,P2,Billing,Refund request,CUST-1169,Pro,Tier 1,K. Osei,120,2.35,N,5
+FH-20239,2026-10-08 07:44,2026-10-09 11:33,Resolved,Email,Normal,Mobile App,App crashes on launch,CUST-1147,Free,Tier 1,K. Osei,162,27.82,N,5
+FH-20240,2026-10-08 10:11,2026-10-14 15:14,Resolved,Email,P3,Reporting,Scheduled report not sent,CUST-1453,Free,Tier 1,L. Brandt,242,149.05,N,
+FH-20241,2026-10-08 11:16,2026-10-10 23:03,Resolved,Email,P3,Reporting,Scheduled report not sent,CUST-1049,Free,Tier 1,K. Osei,273,59.78,N,5
+FH-20242,2026-10-08 11:52,2026-10-08 22:50,Resolved,Email,normal,Login & Access,Locked out after MFA change,CUST-1304,Free,Tier 1,J. Patel,366,10.97,N,3
+FH-20243,2026-10-08 13:55,2026-10-09 07:05,Resolved,Email,Low,Login & Access,Remove former employee access,CUST-1296,Free,Tier 1,L. Brandt,185,17.17,N,5
+FH-20244,2026-10-08 14:25,2026-10-08 14:30,Resolved,Chat,Normal,Login & Access,Password reset request,CUST-1364,Free,Tier 1,A. Moreno,8,0.08,N,4
+FH-20245,2026-10-08 17:32,2026-10-08 21:35,Resolved,Email,HIGH,Billing,Invoice shows wrong amount,CUST-1257,Pro,Tier 2,S. Lindqvist,311,4.05,N,
+FH-20246,2026-10-08 18:39,2026-10-08 22:27,Resolved,Chat,High,Billing,Update payment method,CUST-1428,Pro,Tier 1,J. Patel,1,3.80,N,
+FH-20247,2026-10-08 19:03,2026-10-09 23:35,Resolved,Email,High,Mobile App,Can't attach photos,CUST-1199,Pro,Tier 1,J. Patel,197,28.53,N,
+FH-20248,2026-10-09 12:35,2026-10-09 17:25,Resolved,Chat,High,Billing,Charged twice this month,CUST-1124,Free,Tier 1,K. Osei,5,4.83,N,5
+FH-20249,2026-10-09 13:52,2026-10-10 23:24,Resolved,Chat,Normal,Integrations,Webhook not firing,CUST-1136,Enterprise,Tier 2,D. Mensah,3,33.53,N,
+FH-20250,2026-10-09 14:04,2026-10-09 16:21,Resolved,Email,Urgent,Billing,Update payment method,CUST-1044,Pro,Tier 1,K. Osei,267,2.28,N,
+FH-20251,2026-10-09 14:10,2026-10-09 16:26,Resolved,Chat,HIGH,Billing,Charged twice this month,CUST-1074,Free,Tier 1,J. Patel,3,2.27,N,
+FH-20252,2026-10-09 15:09,2026-10-10 00:48,Resolved,Phone,P2,Billing,Refund request,CUST-1237,Free,Tier 1,J. Patel,3,579,N,5
+FH-20253,2026-10-10 09:31,2026-10-13 07:20,Resolved,Phone,P4,Integrations,Slack alerts stopped,CUST-1026,Pro,Tier 2,S. Lindqvist,2,4189,N,
+FH-20254,2026-10-11 10:49,2026-10-11 12:59,Resolved,Email,Urgent,Login & Access,SSO login loop,CUST-1046,Free,Tier 1,L. Brandt,252,2.17,N,4
+FH-20255,2026-10-11 12:23,2026-10-13 09:03,Resolved,Chat,P3,Integrations,Slack alerts stopped,CUST-1057,Pro,Tier 2,S. Lindqvist,2,44.67,N,
+FH-20256,2026-10-11 13:35,2026-10-13 08:38,Resolved,Chat,P4,Login & Access,Remove former employee access,CUST-1443,Pro,Tier 1,J. Patel,2,43.05,Y,
+FH-20257,2026-10-11 13:36,2026-10-11 13:40,Resolved,Chat,Low,Login & Access,Password reset request,CUST-1434,Free,Tier 1,L. Brandt,4,0.07,N,4
+FH-20258,2026-10-11 14:33,2026-10-14 05:53,Resolved,Chat,High,Integrations,Salesforce sync failing,CUST-1270,Free,Tier 2,R. Takahashi,3,63.33,N,
+FH-20259,2026-10-11 14:42,2026-10-11 16:56,Resolved,Email,urgent,Billing,Refund request,CUST-1291,Pro,Tier 1,L. Brandt,258,2.23,N,4
+FH-20260,2026-10-11 15:38,2026-10-12 12:32,Resolved,Email,normal,Login & Access,Remove former employee access,CUST-1124,Free,Tier 1,A. Moreno,154,20.90,N,5
+FH-20261,2026-10-11 16:15,2026-10-11 21:33,Resolved,Email,Normal,Billing,Update payment method,CUST-1082,Free,Tier 1,J. Patel,117,5.30,N,
+FH-20262,2026-10-12 07:16,2026-10-13 03:11,Resolved,Phone,P3,Mobile App,Push notifications delayed,CUST-1071,Pro,Tier 2,R. Takahashi,1,1195,N,
+FH-20263,2026-10-12 07:46,2026-10-12 13:35,Resolved,Chat,Low,Billing,Charged twice this month,CUST-1027,Free,Tier 1,L. Brandt,4,5.82,N,3
+FH-20264,2026-10-12 10:13,2026-10-12 22:39,Resolved,Chat,Normal,Login & Access,SSO login loop,CUST-1436,Free,Tier 1,A. Moreno,7,12.43,N,4
+FH-20265,2026-10-12 13:35,2026-10-13 00:04,Resolved,Chat,High,Login & Access,Add user to workspace,CUST-1158,Enterprise,Tier 1,J. Patel,6,10.48,N,
+FH-20266,2026-10-12 16:09,2026-10-14 06:08,Resolved,Chat,High,Mobile App,App crashes on launch,CUST-1524,Free,Tier 1,A. Moreno,6,37.98,N,
+FH-20267,2026-10-12 17:53,2026-10-13 18:59,Resolved,Email,normal,Integrations,Salesforce sync failing,CUST-1469,Free,Tier 2,D. Mensah,341,25.10,N,
+FH-20268,2026-10-12 18:57,2026-10-13 01:32,Resolved,Chat,Urgent,Reporting,Export to CSV missing columns,CUST-1079,Free,Tier 2,D. Mensah,6,6.58,N,
+FH-20269,2026-10-12 19:59,2026-10-13 05:47,Resolved,Chat,P3,Login & Access,SSO login loop,CUST-1593,Enterprise,Tier 1,J. Patel,9,9.80,N,1
+FH-20270,2026-10-13 07:35,2026-10-17 02:48,Resolved,Email,HIGH,Integrations,Webhook not firing,CUST-1376,Enterprise,Tier 1,J. Patel,130,91.22,N,
+FH-20271,2026-10-13 08:13,2026-10-13 13:28,Resolved,Chat,Normal,Billing,Charged twice this month,CUST-1482,Free,Tier 1,K. Osei,3,5.25,N,5
+FH-20272,2026-10-13 13:00,2026-10-15 08:00,Resolved,Email,High,Reporting,Scheduled report not sent,CUST-1502,Free,Tier 1,K. Osei,348,43.00,N,
+FH-20273,2026-10-13 13:25,2026-10-14 10:41,Resolved,Chat,low,Login & Access,SSO login loop,CUST-1530,Free,Tier 1,A. Moreno,8,21.27,N,
+FH-20274,2026-10-13 13:31,2026-10-13 13:35,Resolved,Chat,low,Login & Access,Password reset request,CUST-1509,Free,Tier 1,J. Patel,9,0.07,N,5
+FH-20275,2026-10-13 14:13,2026-10-14 18:16,Resolved,Email,P3,Reporting,Scheduled report not sent,CUST-1101,Free,Tier 2,R. Takahashi,401,28.05,N,
+FH-20276,2026-10-13 14:47,2026-10-15 04:23,Resolved,Email,P3,Reporting,Export to CSV missing columns,CUST-1056,Pro,Tier 2,S. Lindqvist,409,37.60,N,
+FH-20277,2026-10-13 15:11,2026-10-14 03:49,Resolved,Email,P3,Billing,Charged twice this month,CUST-1431,Pro,Tier 1,A. Moreno,105,12.63,N,4
+FH-20278,2026-10-13 15:14,2026-10-15 05:42,Resolved,Chat,normal,Integrations,Slack alerts stopped,CUST-1491,Pro,Tier 2,S. Lindqvist,4,38.47,N,
+FH-20279,2026-10-13 16:40,2026-10-15 02:23,Resolved,Chat,P3,Integrations,API rate limit errors,CUST-1038,Enterprise,Tier 1,K. Osei,2,33.72,N,5
+FH-20280,2026-10-13 16:56,2026-10-15 20:15,Resolved,Email,P3,Mobile App,Push notifications delayed,CUST-1361,Enterprise,Tier 1,K. Osei,375,51.32,N,
+FH-20281,2026-10-13 19:38,2026-10-19 18:15,Resolved,Chat,low,Integrations,API rate limit errors,CUST-1534,Pro,Tier 1,L. Brandt,9,142.62,N,
+FH-20282,2026-10-13 19:59,2026-10-14 07:55,Resolved,Email,HIGH,Mobile App,Push notifications delayed,CUST-1051,Pro,Tier 2,R. Takahashi,79,11.93,N,
+FH-20283,2026-10-14 08:12,2026-10-15 04:29,Resolved,Chat,P1,Integrations,Slack alerts stopped,CUST-1073,Free,Tier 2,S. Lindqvist,4,20.28,N,
+FH-20284,2026-10-14 09:00,2026-10-14 13:01,Resolved,Chat,HIGH,Login & Access,Cannot log in - SSO error,CUST-1310,Enterprise,Tier 2,R. Takahashi,8,4.02,N,
+FH-20285,2026-10-14 09:00,2026-10-14 13:16,Resolved,Email,P2,Login & Access,Cannot log in - SSO error,CUST-1497,Free,Tier 1,K. Osei,397,4.27,N,4
+FH-20286,2026-10-14 09:01,2026-10-14 12:55,Resolved,Email,P2,Login & Access,Cannot log in - SSO error,CUST-1520,Free,Tier 1,K. Osei,165,3.90,N,
+FH-20287,2026-10-14 09:01,2026-10-14 13:09,Resolved,Chat,P2,Login & Access,Cannot log in - SSO error,CUST-1367,Free,Tier 1,J. Patel,3,4.13,N,4
+FH-20288,2026-10-14 09:01,2026-10-14 13:00,Resolved,Chat,P2,Login & Access,Cannot log in - SSO error,CUST-1449,Pro,Tier 1,K. Osei,5,3.98,N,
+FH-20289,2026-10-14 09:02,2026-10-14 12:55,Resolved,Chat,P2,Login & Access,Cannot log in - SSO error,CUST-1254,Pro,Tier 1,J. Patel,3,3.88,N,
+FH-20290,2026-10-14 09:03,2026-10-14 13:09,Resolved,Chat,High,Login & Access,Cannot log in - SSO error,CUST-1331,Pro,Tier 1,J. Patel,9,4.10,N,4
+FH-20291,2026-10-14 09:03,2026-10-14 13:16,Resolved,Email,P2,Login & Access,Cannot log in - SSO error,CUST-1307,Free,Tier 1,J. Patel,311,4.22,N,
+FH-20292,2026-10-14 09:04,2026-10-14 13:16,Resolved,Email,HIGH,Login & Access,Cannot log in - SSO error,CUST-1586,Free,Tier 2,S. Lindqvist,312,4.20,N,
+FH-20291,2026-10-14 09:03,2026-10-14 13:16,Resolved,Email,P2,Login & Access,Cannot log in - SSO error,CUST-1307,Free,Tier 1,J. Patel,311,4.22,N,
+FH-20293,2026-10-14 09:06,2026-10-14 13:02,Resolved,Email,HIGH,Login & Access,Cannot log in - SSO error,CUST-1183,Free,Tier 1,K. Osei,336,3.93,N,3
+FH-20294,2026-10-14 09:07,2026-10-14 13:21,Resolved,Email,HIGH,Login & Access,Cannot log in - SSO error,CUST-1432,Free,Tier 1,A. Moreno,398,4.23,N,4
+FH-20295,2026-10-14 09:07,2026-10-14 13:24,Resolved,Email,HIGH,Login & Access,Cannot log in - SSO error,CUST-1409,Pro,Tier 1,K. Osei,182,4.28,N,
+FH-20296,2026-10-14 09:09,2026-10-14 13:11,Resolved,Chat,High,Login & Access,Cannot log in - SSO error,CUST-1239,Free,Tier 1,K. Osei,2,4.03,N,5
+FH-20297,2026-10-14 09:11,2026-10-14 13:26,Resolved,Chat,High,Login & Access,Cannot log in - SSO error,CUST-1019,Pro,Tier 1,K. Osei,4,4.25,N,
+FH-20298,2026-10-14 09:22,2026-10-14 21:10,Resolved,Email,Normal,Billing,Charged twice this month,CUST-1454,Free,Tier 1,A. Moreno,232,11.80,N,
+FH-20299,2026-10-14 10:43,2026-10-14 16:04,Resolved,Phone,High,Billing,Refund request,CUST-1561,Pro,Tier 1,L. Brandt,2,321,N,
+FH-20300,2026-10-14 11:00,2026-10-17 05:37,Resolved,Email,HIGH,Integrations,Salesforce sync failing,CUST-1422,Free,Tier 1,K. Osei,107,66.62,N,
+FH-20301,2026-10-14 11:26,2026-10-14 16:45,Resolved,Phone,High,Billing,Invoice shows wrong amount,CUST-1308,Free,Tier 1,L. Brandt,1,319,N,
+FH-20302,2026-10-14 15:31,2026-10-14 15:36,Resolved,Chat,Low,Login & Access,Password reset request,CUST-1205,Free,Tier 1,J. Patel,8,0.08,N,
+FH-20303,2026-10-14 16:09,2026-10-16 18:16,Resolved,Email,High,Integrations,Salesforce sync failing,CUST-1274,Free,Tier 2,D. Mensah,28,50.12,N,
+FH-20304,2026-10-15 10:34,2026-10-18 05:27,Resolved,Chat,low,Integrations,Webhook not firing,CUST-1112,Free,Tier 2,D. Mensah,2,66.88,N,
+FH-20305,2026-10-15 10:53,2026-10-15 14:43,Resolved,Chat,High,Login & Access,Add user to workspace,CUST-1414,Free,Tier 1,K. Osei,9,3.83,N,
+FH-20306,2026-10-15 14:59,2026-10-15 19:35,Resolved,Chat,P2,Mobile App,Offline mode not syncing,CUST-1260,Free,Tier 1,J. Patel,3,4.60,N,5
+FH-20307,2026-10-15 17:57,2026-10-16 11:12,Resolved,Email,normal,Login & Access,Locked out after MFA change,CUST-1531,Pro,Tier 1,J. Patel,220,17.25,N,
+FH-20308,2026-10-15 18:36,2026-10-16 15:31,Resolved,Email,Normal,Mobile App,App crashes on launch,CUST-1310,Enterprise,Tier 1,L. Brandt,367,20.92,N,
+FH-20309,2026-10-16 09:11,2026-10-16 11:55,Resolved,Email,Normal,Billing,Update payment method,CUST-1564,Pro,Tier 1,L. Brandt,238,2.73,N,
+FH-20310,2026-10-16 14:42,2026-10-19 05:52,Resolved,Chat,P3,Reporting,Dashboard not loading,CUST-1577,Free,Tier 1,A. Moreno,2,63.17,N,4
+FH-20311,2026-10-16 15:14,2026-10-17 05:40,Resolved,Chat,P3,Billing,Charged twice this month,CUST-1047,Pro,Tier 1,L. Brandt,9,14.43,N,4
+FH-20312,2026-10-16 15:27,2026-10-16 21:56,Resolved,Phone,Urgent,Mobile App,Offline mode not syncing,CUST-1112,Free,Tier 2,D. Mensah,3,389,N,
+FH-20313,2026-10-16 15:31,2026-10-16 19:09,Resolved,Email,urgent,Login & Access,SSO login loop,CUST-1488,Pro,Tier 1,A. Moreno,295,3.63,N,5
+FH-20314,2026-10-16 16:02,2026-10-17 02:26,Resolved,Phone,Normal,Reporting,Scheduled report not sent,CUST-1387,Pro,Tier 2,D. Mensah,3,624,N,
+FH-20315,2026-10-16 16:26,2026-10-17 02:18,Resolved,Email,Low,Login & Access,Add user to workspace,CUST-1443,Pro,Tier 1,L. Brandt,155,9.87,N,5
+FH-20316,2026-10-16 16:35,2026-10-18 03:40,Resolved,Chat,Low,Mobile App,Can't attach photos,CUST-1093,Free,Tier 1,J. Patel,2,35.08,N,
+FH-20317,2026-10-17 13:47,2026-10-17 13:53,Resolved,Chat,low,Login & Access,Password reset request,CUST-1500,Enterprise,Tier 1,J. Patel,3,0.10,N,4
+FH-20318,2026-10-17 15:13,2026-10-19 14:01,Resolved,Email,Normal,Reporting,Numbers don't match last week,CUST-1110,Free,Tier 2,R. Takahashi,379,46.80,N,
+FH-20319,2026-10-18 17:00,2026-10-18 21:47,Resolved,Chat,Low,Login & Access,Add user to workspace,CUST-1420,Free,Tier 1,J. Patel,7,4.78,N,2
+FH-20320,2026-10-19 08:56,2026-10-19 19:55,Resolved,Chat,urgent,Reporting,Dashboard not loading,CUST-1244,Free,Tier 1,L. Brandt,8,10.98,N,
+FH-20321,2026-10-19 09:13,2026-10-24 19:09,Resolved,Email,Normal,Reporting,Export to CSV missing columns,CUST-1038,Enterprise,Tier 1,A. Moreno,287,129.93,N,4
+FH-20322,2026-10-19 09:22,2026-10-19 17:30,Resolved,Email,Normal,Billing,Refund request,CUST-1047,Pro,Tier 1,K. Osei,325,8.13,N,5
+FH-20323,2026-10-19 10:39,2026-10-20 22:40,Resolved,Phone,Normal,Reporting,Numbers don't match last week,CUST-1430,Pro,Tier 1,J. Patel,0,2161,N,
+FH-20324,2026-10-19 11:54,2026-10-19 16:26,Resolved,Chat,P3,Billing,Update payment method,CUST-1324,Pro,Tier 1,K. Osei,3,4.53,N,2
+FH-20325,2026-10-19 17:23,2026-10-20 06:17,Resolved,Chat,normal,Login & Access,Add user to workspace,CUST-1372,Pro,Tier 1,K. Osei,1,12.90,N,
+FH-20326,2026-10-19 17:45,2026-10-21 02:15,Resolved,Email,normal,Integrations,Slack alerts stopped,CUST-1197,Free,Tier 2,R. Takahashi,177,32.50,N,
+FH-20327,2026-10-19 18:25,2026-10-20 02:57,Resolved,Email,low,Login & Access,Locked out after MFA change,CUST-1579,Pro,Tier 1,J. Patel,169,8.53,N,5
+FH-20328,2026-10-19 19:40,2026-10-19 23:18,Resolved,Email,P1,Billing,Update payment method,CUST-1398,Enterprise,Tier 2,D. Mensah,219,3.63,N,
+FH-20329,2026-10-20 07:00,2026-10-21 06:00,Resolved,Email,Normal,Login & Access,Remove former employee access,CUST-1533,Pro,Tier 1,L. Brandt,176,23.00,N,
+FH-20330,2026-10-20 07:48,2026-10-20 10:22,Resolved,Phone,High,Billing,Update payment method,CUST-1594,Free,Tier 1,A. Moreno,2,154,N,4
+FH-20331,2026-10-20 12:31,2026-10-21 05:52,Resolved,Email,P3,Login & Access,Locked out after MFA change,CUST-1548,Free,Tier 1,K. Osei,223,17.35,N,5
+FH-20332,2026-10-20 12:55,2026-10-21 08:35,Resolved,Chat,Urgent,Billing,Update payment method,CUST-1223,Free,Tier 1,J. Patel,2,19.67,Y,
+FH-20333,2026-10-20 13:01,2026-10-23 08:01,Resolved,Email,Low,Integrations,Slack alerts stopped,CUST-1284,Free,Tier 1,J. Patel,64,67.00,N,
+FH-20334,2026-10-20 15:28,2026-10-21 18:07,Resolved,Phone,P4,Reporting,Numbers don't match last week,CUST-1478,Free,Tier 2,R. Takahashi,4,1599,N,
+FH-20335,2026-10-20 15:54,2026-10-23 03:02,Resolved,Email,Low,Reporting,Scheduled report not sent,CUST-1385,Enterprise,Tier 1,K. Osei,80,59.13,Y,
+FH-20336,2026-10-20 16:57,2026-10-20 20:20,Resolved,Chat,P3,Billing,Charged twice this month,CUST-1474,Pro,Tier 1,J. Patel,3,3.38,N,
+FH-20337,2026-10-21 07:09,2026-10-22 06:54,Resolved,Email,normal,Mobile App,Push notifications delayed,CUST-1099,Pro,Tier 1,L. Brandt,150,23.75,N,5
+FH-20338,2026-10-21 09:04,2026-10-22 10:59,Resolved,Chat,Normal,Integrations,Salesforce sync failing,CUST-1130,Pro,Tier 2,S. Lindqvist,2,25.92,N,
+FH-20339,2026-10-21 11:47,2026-10-25 08:22,Resolved,Chat,Low,Mobile App,Push notifications delayed,CUST-1098,Pro,Tier 1,K. Osei,1,92.58,N,
+FH-20340,2026-10-21 12:03,2026-10-22 18:34,Resolved,Email,HIGH,Mobile App,App crashes on launch,CUST-1258,Free,Tier 1,J. Patel,348,30.52,N,4
+FH-20341,2026-10-21 16:48,2026-10-25 07:06,Resolved,Email,P4,Mobile App,Offline mode not syncing,CUST-1173,Free,Tier 1,A. Moreno,267,86.30,Y,
+FH-20342,2026-10-21 17:38,2026-10-23 10:25,Resolved,Email,low,Login & Access,Locked out after MFA change,CUST-1541,Pro,Tier 1,K. Osei,138,40.78,Y,
+FH-20343,2026-10-21 19:24,2026-10-22 19:05,Resolved,Phone,normal,Mobile App,Can't attach photos,CUST-1109,Free,Tier 2,D. Mensah,0,1421,N,
+FH-20344,2026-10-22 10:52,2026-10-23 10:43,Resolved,Phone,Low,Login & Access,Remove former employee access,CUST-1109,Free,Tier 1,L. Brandt,1,1431,N,4
+FH-20345,2026-10-22 11:43,2026-10-23 15:15,Resolved,Chat,Low,Integrations,Webhook not firing,CUST-1574,Pro,Tier 2,S. Lindqvist,1,27.53,N,
+FH-20346,2026-10-22 12:30,2026-10-24 01:36,Resolved,Chat,Normal,Integrations,Webhook not firing,CUST-1558,Free,Tier 1,J. Patel,3,37.10,N,
+FH-20347,2026-10-22 14:07,2026-10-24 13:28,Resolved,Phone,Normal,Reporting,Dashboard not loading,CUST-1568,Enterprise,Tier 1,J. Patel,3,2841,N,
+FH-20348,2026-10-22 17:33,2026-10-23 11:14,Resolved,Email,HIGH,Integrations,Webhook not firing,CUST-1346,Pro,Tier 2,S. Lindqvist,157,17.68,N,
+FH-20349,2026-10-22 17:53,2026-10-22 22:55,Resolved,Chat,Normal,Billing,Charged twice this month,CUST-1350,Free,Tier 1,A. Moreno,7,5.03,N,
+FH-20350,2026-10-22 19:06,2026-10-25 04:53,Resolved,Email,Low,Integrations,Slack alerts stopped,CUST-1010,Free,Tier 1,K. Osei,135,57.78,N,4
+FH-20351,2026-10-22 19:30,2026-10-24 16:31,Resolved,Chat,Normal,Mobile App,Can't attach photos,CUST-1494,Free,Tier 1,L. Brandt,6,45.02,N,
+FH-20352,2026-10-23 07:36,2026-10-23 13:52,Resolved,Email,Low,Login & Access,SSO login loop,CUST-1116,Free,Tier 1,J. Patel,299,6.27,N,2
+FH-20353,2026-10-23 10:06,2026-10-25 16:32,Resolved,Email,P3,Mobile App,Can't attach photos,CUST-1066,Pro,Tier 1,A. Moreno,23,54.43,N,
+FH-20354,2026-10-23 14:37,2026-10-28 09:35,Resolved,Email,P2,Reporting,Scheduled report not sent,CUST-1521,Free,Tier 1,A. Moreno,218,114.97,N,2
+FH-20355,2026-10-23 15:38,2026-10-26 00:21,Resolved,Chat,Urgent,Integrations,API rate limit errors,CUST-1234,Free,Tier 2,D. Mensah,4,56.72,Y,
+FH-20356,2026-10-23 15:46,2026-10-23 15:52,Resolved,Chat,Normal,Login & Access,Password reset request,CUST-1504,Free,Tier 1,K. Osei,1,0.10,N,4
+FH-20356,2026-10-23 15:46,2026-10-23 15:52,Resolved,Chat,Normal,Login & Access,Password reset request,CUST-1504,Free,Tier 1,K. Osei,1,0.10,N,4
+FH-20357,2026-10-23 18:38,2026-10-24 14:54,Resolved,Phone,Normal,Reporting,Scheduled report not sent,CUST-1333,Enterprise,Tier 2,S. Lindqvist,4,1216,N,
+FH-20358,2026-10-23 19:41,2026-10-24 18:24,Resolved,Phone,P2,Reporting,Scheduled report not sent,CUST-1471,Free,Tier 2,R. Takahashi,2,1363,N,
+FH-20359,2026-10-23 19:53,2026-10-24 06:11,Resolved,Chat,normal,Billing,Update payment method,CUST-1398,Enterprise,Tier 1,K. Osei,5,10.30,N,
+FH-20360,2026-10-24 13:26,2026-10-25 06:44,Resolved,Email,Normal,Billing,Update payment method,CUST-1574,Pro,Tier 1,A. Moreno,344,17.30,N,4
+FH-20361,2026-10-24 16:49,2026-10-24 20:16,Resolved,Email,P4,Login & Access,Add user to workspace,CUST-1499,Free,Tier 1,J. Patel,394,3.45,N,
+FH-20362,2026-10-25 11:12,2026-10-25 14:52,Resolved,Email,Normal,Login & Access,Remove former employee access,CUST-1567,Pro,Tier 1,K. Osei,170,3.67,N,3
+FH-20363,2026-10-25 12:36,2026-10-25 19:45,Resolved,Email,High,Login & Access,Add user to workspace,CUST-1406,Pro,Tier 1,K. Osei,381,7.15,N,
+FH-20364,2026-10-25 13:03,2026-10-26 08:55,Resolved,Phone,normal,Mobile App,Can't attach photos,CUST-1119,Pro,Tier 2,S. Lindqvist,4,1192,N,
+FH-20365,2026-10-25 13:09,2026-10-26 01:33,Resolved,Email,Normal,Login & Access,Locked out after MFA change,CUST-1346,Pro,Tier 1,K. Osei,260,12.40,N,5
+FH-20366,2026-10-25 14:51,2026-10-25 22:46,Resolved,Chat,Low,Billing,Invoice shows wrong amount,CUST-1348,Free,Tier 1,L. Brandt,7,7.92,N,
+FH-20367,2026-10-25 16:44,2026-10-30 07:56,Resolved,Chat,Normal,Integrations,Salesforce sync failing,CUST-1519,Free,Tier 2,S. Lindqvist,6,111.20,N,
+FH-20368,2026-10-26 07:32,2026-10-27 09:50,Resolved,Chat,P2,Reporting,Scheduled report not sent,CUST-1251,Pro,Tier 2,D. Mensah,7,26.30,N,
+FH-20369,2026-10-26 11:34,2026-10-27 07:08,Resolved,Email,P2,Mobile App,App crashes on launch,CUST-1415,Free,Tier 1,A. Moreno,389,19.57,N,
+FH-20370,2026-10-26 11:44,2026-10-26 16:24,Resolved,Chat,low,Billing,Update payment method,CUST-1249,Free,Tier 1,A. Moreno,5,4.67,N,3
+FH-20371,2026-10-26 14:10,2026-10-26 14:14,Resolved,Chat,Low,Login & Access,Password reset request,CUST-1025,Enterprise,Tier 1,A. Moreno,1,0.07,N,
+FH-20372,2026-10-26 15:15,2026-10-27 19:33,Resolved,Email,Low,Reporting,Scheduled report not sent,CUST-1070,Free,Tier 2,D. Mensah,95,28.30,N,
+FH-20373,2026-10-26 15:32,2026-10-26 19:56,Resolved,Chat,P4,Billing,Refund request,CUST-1011,Free,Tier 1,J. Patel,1,4.40,N,5
+FH-20374,2026-10-26 16:39,2026-10-28 11:19,Resolved,Email,P3,Reporting,Numbers don't match last week,CUST-1468,Free,Tier 2,D. Mensah,370,42.67,N,
+FH-20375,2026-10-27 07:54,2026-10-27 09:49,Resolved,Email,High,Billing,Charged twice this month,CUST-1133,Enterprise,Tier 1,L. Brandt,211,1.92,N,
+FH-20376,2026-10-27 09:18,2026-10-27 20:51,Resolved,Email,Normal,Reporting,Scheduled report not sent,CUST-1029,Pro,Tier 2,S. Lindqvist,371,11.55,N,
+FH-20377,2026-10-27 10:10,2026-10-29 20:06,Resolved,Email,normal,Reporting,Export to CSV missing columns,CUST-1577,Free,Tier 2,D. Mensah,192,57.93,Y,
+FH-20378,2026-10-27 12:44,2026-10-27 17:22,Resolved,Chat,normal,Reporting,Scheduled report not sent,CUST-1366,Pro,Tier 2,D. Mensah,7,4.63,N,
+FH-20379,2026-10-27 12:56,2026-10-28 03:05,Resolved,Chat,Low,Integrations,API rate limit errors,CUST-1314,Pro,Tier 2,D. Mensah,2,14.15,N,
+FH-20380,2026-10-27 13:23,2026-11-01 01:45,Resolved,Chat,P3,Mobile App,Push notifications delayed,CUST-1391,Free,Tier 1,L. Brandt,1,108.37,N,
+FH-20381,2026-10-27 13:57,2026-10-27 20:12,Resolved,Email,normal,Billing,Refund request,CUST-1567,Pro,Tier 1,J. Patel,223,6.25,N,5
+FH-20382,2026-10-27 15:39,2026-10-28 23:16,Resolved,Email,P2,Integrations,Salesforce sync failing,CUST-1366,Pro,Tier 2,D. Mensah,147,31.62,N,
+FH-20383,2026-10-27 15:59,2026-10-29 09:03,Resolved,Email,Normal,Mobile App,App crashes on launch,CUST-1515,Free,Tier 1,J. Patel,411,41.07,N,
+FH-20384,2026-10-27 16:22,2026-10-31 15:46,Resolved,Chat,P4,Integrations,Salesforce sync failing,CUST-1107,Pro,Tier 2,D. Mensah,2,95.40,Y,
+FH-20385,2026-10-27 17:11,2026-10-29 16:27,Resolved,Email,normal,Billing,Update payment method,CUST-1103,Free,Tier 1,A. Moreno,22,47.27,Y,
+FH-20386,2026-10-27 19:13,2026-10-28 00:47,Resolved,Chat,Low,Login & Access,Remove former employee access,CUST-1286,Pro,Tier 1,K. Osei,1,5.57,N,1
+FH-20387,2026-10-28 09:03,2026-10-29 12:59,Resolved,Chat,Low,Integrations,Webhook not firing,CUST-1388,Pro,Tier 2,S. Lindqvist,2,27.93,N,
+FH-20388,2026-10-28 09:18,2026-10-29 19:05,Resolved,Email,P4,Reporting,Dashboard not loading,CUST-1046,Free,Tier 1,L. Brandt,417,33.78,N,4
+FH-20389,2026-10-28 09:51,2026-10-29 09:39,Resolved,Chat,P3,Integrations,API rate limit errors,CUST-1348,Free,Tier 2,D. Mensah,3,23.80,N,
+FH-20390,2026-10-28 11:19,2026-10-29 02:50,Resolved,Phone,Normal,Integrations,API rate limit errors,CUST-1001,Free,Tier 2,S. Lindqvist,4,931,N,
+FH-20391,2026-10-28 13:52,2026-10-28 17:32,Resolved,Chat,P1,Login & Access,SSO login loop,CUST-1367,Free,Tier 1,L. Brandt,2,3.67,N,
+FH-20392,2026-10-28 16:25,2026-10-28 19:18,Resolved,Email,P4,Billing,Update payment method,CUST-1581,Free,Tier 1,A. Moreno,166,2.88,N,
+FH-20393,2026-10-28 16:58,2026-10-29 23:17,Resolved,Chat,normal,Reporting,Dashboard not loading,CUST-1225,Free,Tier 2,D. Mensah,5,30.32,N,
+FH-20394,2026-10-28 17:04,2026-10-28 21:20,Resolved,Email,High,Billing,Refund request,CUST-1107,Pro,Tier 1,L. Brandt,138,4.27,N,4
+FH-20395,2026-10-28 17:06,2026-10-28 22:52,Resolved,Chat,Normal,Mobile App,Push notifications delayed,CUST-1393,Free,Tier 2,S. Lindqvist,2,5.77,N,
+FH-20396,2026-10-28 18:37,2026-10-29 16:31,Resolved,Email,urgent,Mobile App,Can't attach photos,CUST-1052,Free,Tier 1,J. Patel,180,21.90,N,
+FH-20397,2026-10-28 19:53,2026-10-29 04:26,Resolved,Chat,Normal,Billing,Update payment method,CUST-1211,Enterprise,Tier 1,L. Brandt,8,8.55,N,5
+FH-20398,2026-10-29 08:45,2026-10-29 22:20,Resolved,Chat,Normal,Mobile App,Offline mode not syncing,CUST-1021,Free,Tier 2,S. Lindqvist,1,13.58,N,
+FH-20399,2026-10-29 09:47,2026-11-02 07:55,Resolved,Chat,High,Integrations,Webhook not firing,CUST-1538,Free,Tier 1,L. Brandt,2,94.13,N,
+FH-20400,2026-10-29 12:52,2026-11-01 04:16,Resolved,Chat,Normal,Integrations,API rate limit errors,CUST-1369,Free,Tier 2,R. Takahashi,8,63.40,N,
+FH-20401,2026-10-29 14:11,2026-10-29 18:46,Resolved,Email,P3,Login & Access,Add user to workspace,CUST-1515,Free,Tier 2,S. Lindqvist,151,4.58,N,
+FH-20402,2026-10-29 14:32,2026-10-29 19:09,Resolved,Phone,P4,Login & Access,Add user to workspace,CUST-1068,Free,Tier 1,L. Brandt,0,277,N,4
+FH-20403,2026-10-29 16:17,2026-10-31 07:49,Resolved,Email,High,Billing,Invoice shows wrong amount,CUST-1186,Enterprise,Tier 2,D. Mensah,78,39.53,Y,
+FH-20404,2026-10-29 17:47,2026-10-30 00:54,Resolved,Email,normal,Login & Access,Remove former employee access,CUST-1263,Free,Tier 1,J. Patel,410,7.12,N,
+FH-20405,2026-10-29 18:55,2026-10-30 07:48,Resolved,Email,P4,Integrations,API rate limit errors,CUST-1415,Free,Tier 2,D. Mensah,57,12.88,N,
+FH-20406,2026-10-29 19:24,2026-10-31 03:11,Resolved,Email,P2,Mobile App,Push notifications delayed,CUST-1141,Enterprise,Tier 1,A. Moreno,94,31.78,N,4
+FH-20407,2026-10-30 10:04,2026-10-30 21:53,Resolved,Chat,P3,Mobile App,Push notifications delayed,CUST-1095,Pro,Tier 2,R. Takahashi,3,11.82,N,
+FH-20408,2026-10-30 15:41,2026-11-01 18:01,Resolved,Chat,Normal,Mobile App,App crashes on launch,CUST-1245,Enterprise,Tier 1,K. Osei,2,50.33,N,
+FH-20409,2026-10-31 13:00,2026-11-03 00:05,Resolved,Chat,Normal,Integrations,Slack alerts stopped,CUST-1581,Free,Tier 1,J. Patel,4,59.08,N,
+FH-20410,2026-10-31 14:03,2026-10-31 18:54,Resolved,Chat,P2,Reporting,Scheduled report not sent,CUST-1323,Free,Tier 2,R. Takahashi,7,4.85,N,
+FH-20411,2026-10-31 14:19,2026-11-02 01:03,Resolved,Email,Normal,Integrations,Salesforce sync failing,CUST-1355,Free,Tier 2,D. Mensah,120,34.73,N,
+FH-20412,2026-10-31 15:07,2026-10-31 15:12,Resolved,Chat,P3,Login & Access,Password reset request,CUST-1003,Free,Tier 1,J. Patel,4,0.08,N,5
+FH-20413,2026-10-31 15:34,2026-11-02 17:38,Resolved,Email,P2,Integrations,Salesforce sync failing,CUST-1242,Free,Tier 1,K. Osei,112,50.07,N,5
+FH-20414,2026-11-01 09:45,2026-11-01 22:44,Resolved,Email,Normal,Mobile App,Can't attach photos,CUST-1036,Enterprise,Tier 1,L. Brandt,141,12.98,N,
+FH-20415,2026-11-01 15:31,2026-11-01 15:35,Resolved,Chat,P3,Login & Access,Password reset request,CUST-1312,Free,Tier 1,A. Moreno,9,0.07,N,
+FH-20416,2026-11-02 07:50,2026-11-03 09:22,Resolved,Email,urgent,Reporting,Export to CSV missing columns,CUST-1538,Free,Tier 1,L. Brandt,176,25.53,N,4
+FH-20417,2026-11-02 08:27,2026-11-02 23:24,Resolved,Phone,Normal,Login & Access,Locked out after MFA change,CUST-1154,Free,Tier 1,A. Moreno,4,897,N,
+FH-20418,2026-11-02 09:31,2026-11-02 11:38,Resolved,Chat,HIGH,Login & Access,Add user to workspace,CUST-1567,Pro,Tier 2,S. Lindqvist,5,2.12,N,
+FH-20419,2026-11-02 11:04,2026-11-03 05:07,Resolved,Chat,normal,Reporting,Numbers don't match last week,CUST-1435,Free,Tier 2,S. Lindqvist,3,18.05,N,
+FH-20420,2026-11-02 11:27,2026-11-03 02:33,Resolved,Email,Normal,Reporting,Dashboard not loading,CUST-1104,Pro,Tier 2,R. Takahashi,172,15.10,N,
+FH-20421,2026-11-02 12:22,2026-11-02 20:18,Resolved,Chat,Normal,Billing,Charged twice this month,CUST-1328,Free,Tier 1,K. Osei,9,7.93,N,5
+FH-20422,2026-11-02 13:29,2026-11-05 09:44,Resolved,Email,P3,Integrations,Salesforce sync failing,CUST-1009,Enterprise,Tier 2,R. Takahashi,283,68.25,Y,
+FH-20423,2026-11-02 14:20,2026-11-03 06:13,Resolved,Phone,P3,Billing,Invoice shows wrong amount,CUST-1269,Pro,Tier 1,L. Brandt,4,953,Y,
+FH-20424,2026-11-02 14:51,2026-11-02 21:35,Resolved,Email,Low,Billing,Invoice shows wrong amount,CUST-1229,Free,Tier 1,A. Moreno,45,6.73,N,
+FH-20425,2026-11-02 15:55,2026-11-02 19:20,Resolved,Email,P3,Login & Access,SSO login loop,CUST-1408,Free,Tier 1,K. Osei,219,3.42,N,4
+FH-20426,2026-11-02 16:58,2026-11-03 23:08,Resolved,Email,P4,Reporting,Dashboard not loading,CUST-1219,Pro,Tier 2,D. Mensah,368,30.17,N,
+FH-20427,2026-11-02 17:14,2026-11-02 19:14,Resolved,Email,Normal,Billing,Charged twice this month,CUST-1545,Free,Tier 2,D. Mensah,279,2.00,N,
+FH-20428,2026-11-02 19:13,2026-11-03 23:47,Resolved,Chat,Normal,Mobile App,Push notifications delayed,CUST-1156,Enterprise,Tier 1,J. Patel,8,28.57,N,
+FH-20429,2026-11-02 19:47,2026-11-03 22:50,Resolved,Phone,Normal,Mobile App,App crashes on launch,CUST-1382,Free,Tier 2,S. Lindqvist,4,1623,N,
+FH-20430,2026-11-03 07:11,2026-11-03 14:59,Resolved,Chat,Normal,Billing,Refund request,CUST-1569,Free,Tier 1,L. Brandt,1,7.80,N,5
+FH-20429,2026-11-02 19:47,2026-11-03 22:50,Resolved,Phone,Normal,Mobile App,App crashes on launch,CUST-1382,Free,Tier 2,S. Lindqvist,4,1623,N,
+FH-20431,2026-11-03 07:42,2026-11-04 12:22,Resolved,Email,P3,Reporting,Dashboard not loading,CUST-1255,Free,Tier 1,L. Brandt,191,28.67,N,
+FH-20432,2026-11-03 10:44,2026-11-04 04:14,Resolved,Email,Low,Mobile App,Offline mode not syncing,CUST-1021,Free,Tier 2,S. Lindqvist,188,17.50,N,
+FH-20433,2026-11-03 10:59,2026-11-04 02:59,Resolved,Chat,Normal,Billing,Charged twice this month,CUST-1216,Enterprise,Tier 1,J. Patel,8,16.00,N,5
+FH-20434,2026-11-03 11:26,2026-11-03 20:48,Resolved,Phone,Low,Billing,Update payment method,CUST-1272,Pro,Tier 1,K. Osei,2,562,N,1
+FH-20433,2026-11-03 10:59,2026-11-04 02:59,Resolved,Chat,Normal,Billing,Charged twice this month,CUST-1216,Enterprise,Tier 1,J. Patel,8,16.00,N,5
+FH-20435,2026-11-03 11:32,2026-11-03 19:34,Resolved,Chat,HIGH,Billing,Charged twice this month,CUST-1275,Free,Tier 1,J. Patel,3,8.03,N,2
+FH-20436,2026-11-03 11:42,2026-11-04 08:34,Resolved,Email,High,Reporting,Numbers don't match last week,CUST-1566,Pro,Tier 1,A. Moreno,406,20.87,N,5
+FH-20437,2026-11-03 12:11,2026-11-03 14:00,Resolved,Email,P3,Login & Access,Locked out after MFA change,CUST-1372,Pro,Tier 2,R. Takahashi,381,1.82,N,
+FH-20435,2026-11-03 11:32,2026-11-03 19:34,Resolved,Chat,HIGH,Billing,Charged twice this month,CUST-1275,Free,Tier 1,J. Patel,3,8.03,N,2
+FH-20438,2026-11-03 13:07,2026-11-04 19:58,Resolved,Email,P3,Integrations,Webhook not firing,CUST-1444,Free,Tier 2,R. Takahashi,402,30.85,N,
+FH-20439,2026-11-03 13:23,2026-11-04 01:42,Resolved,Email,Low,Login & Access,SSO login loop,CUST-1304,Free,Tier 1,A. Moreno,412,12.32,N,
+FH-20440,2026-11-03 14:05,2026-11-04 02:12,Resolved,Email,Normal,Reporting,Export to CSV missing columns,CUST-1598,Pro,Tier 2,S. Lindqvist,56,12.12,N,
+FH-20441,2026-11-03 15:38,2026-11-04 03:32,Resolved,Chat,High,Mobile App,App crashes on launch,CUST-1067,Free,Tier 2,D. Mensah,9,11.90,N,
+FH-20442,2026-11-03 15:50,2026-11-03 19:07,Resolved,Email,High,Billing,Invoice shows wrong amount,CUST-1298,Free,Tier 1,L. Brandt,307,3.28,N,
+FH-20443,2026-11-03 16:49,2026-11-04 09:22,Resolved,Chat,normal,Reporting,Dashboard not loading,CUST-1366,Pro,Tier 2,D. Mensah,1,16.55,N,
+FH-20444,2026-11-03 19:13,2026-11-06 00:24,Resolved,Email,P3,Billing,Invoice shows wrong amount,CUST-1083,Enterprise,Tier 1,J. Patel,91,53.18,Y,
+FH-20445,2026-11-04 11:15,2026-11-04 23:23,Resolved,Phone,High,Billing,Refund request,CUST-1485,Pro,Tier 1,L. Brandt,3,728,N,5
+FH-20446,2026-11-04 11:40,2026-11-08 05:45,Resolved,Email,normal,Mobile App,Offline mode not syncing,CUST-1042,Free,Tier 2,R. Takahashi,343,90.08,N,
+FH-20447,2026-11-04 12:03,2026-11-04 16:26,Resolved,Email,P2,Billing,Invoice shows wrong amount,CUST-1333,Enterprise,Tier 1,A. Moreno,141,4.38,N,5
+FH-20448,2026-11-04 15:10,2026-11-06 19:35,Resolved,Chat,low,Integrations,API rate limit errors,CUST-1593,Enterprise,Tier 2,D. Mensah,9,52.42,N,
+FH-20449,2026-11-04 15:28,2026-11-05 00:29,Resolved,Email,Normal,Login & Access,Add user to workspace,CUST-1185,Pro,Tier 1,J. Patel,352,9.02,N,2
+FH-20450,2026-11-04 17:48,2026-11-06 17:28,Resolved,Phone,Low,Mobile App,Push notifications delayed,CUST-1135,Free,Tier 1,K. Osei,1,2860,N,2
+FH-20451,2026-11-04 18:59,2026-11-06 11:58,Resolved,Chat,P2,Mobile App,Push notifications delayed,CUST-1510,Free,Tier 2,S. Lindqvist,2,40.98,N,
+FH-20452,2026-11-05 07:19,2026-11-05 23:22,Resolved,Chat,low,Mobile App,Can't attach photos,CUST-1436,Free,Tier 2,D. Mensah,1,16.05,N,
+FH-20453,2026-11-05 07:27,2026-11-06 09:50,Resolved,Email,Normal,Mobile App,Offline mode not syncing,CUST-1324,Pro,Tier 2,S. Lindqvist,283,26.38,N,
+FH-20454,2026-11-05 07:36,2026-11-05 11:18,Resolved,Email,normal,Login & Access,Locked out after MFA change,CUST-1088,Free,Tier 1,A. Moreno,88,3.70,N,3
+FH-20455,2026-11-05 07:44,2026-11-06 03:50,Resolved,Phone,P3,Mobile App,App crashes on launch,CUST-1516,Enterprise,Tier 1,J. Patel,1,1206,N,4
+FH-20456,2026-11-05 08:16,2026-11-06 12:16,Resolved,Email,Normal,Integrations,Salesforce sync failing,CUST-1524,Free,Tier 2,D. Mensah,228,28.00,N,
+FH-20457,2026-11-05 08:43,2026-11-06 11:36,Resolved,Email,Urgent,Reporting,Dashboard not loading,CUST-1299,Free,Tier 1,K. Osei,17,26.88,N,5
+FH-20458,2026-11-05 16:45,2026-11-06 14:42,Resolved,Email,Low,Integrations,Slack alerts stopped,CUST-1084,Free,Tier 2,R. Takahashi,123,21.95,N,
+FH-20459,2026-11-05 18:18,2026-11-07 02:46,Resolved,Chat,Low,Integrations,API rate limit errors,CUST-1328,Free,Tier 1,A. Moreno,2,32.47,N,5
+FH-20460,2026-11-06 07:45,2026-11-06 10:49,Resolved,Phone,Low,Login & Access,Add user to workspace,CUST-1302,Free,Tier 2,S. Lindqvist,2,184,N,
+FH-20461,2026-11-06 12:26,2026-11-07 07:29,Resolved,Phone,Normal,Integrations,Slack alerts stopped,CUST-1353,Pro,Tier 2,R. Takahashi,4,1143,N,
+FH-20462,2026-11-06 15:20,2026-11-08 02:06,Resolved,Chat,HIGH,Mobile App,Can't attach photos,CUST-1371,Free,Tier 1,A. Moreno,6,34.77,N,5
+FH-20463,2026-11-06 15:37,2026-11-07 11:07,Resolved,Email,Low,Mobile App,Offline mode not syncing,CUST-1554,Enterprise,Tier 1,J. Patel,68,19.50,N,5
+FH-20464,2026-11-07 14:31,2026-11-10 12:24,Resolved,Email,Normal,Integrations,Webhook not firing,CUST-1132,Free,Tier 1,J. Patel,70,69.88,N,5
+FH-20465,2026-11-07 14:59,2026-11-07 23:52,Resolved,Chat,P3,Billing,Invoice shows wrong amount,CUST-1435,Free,Tier 1,A. Moreno,7,8.88,N,5
+FH-20466,2026-11-08 09:05,2026-11-09 17:33,Resolved,Email,High,Billing,Invoice shows wrong amount,CUST-1159,Free,Tier 1,L. Brandt,16,32.47,Y,
+FH-20467,2026-11-08 11:10,2026-11-09 05:42,Resolved,Email,P4,Billing,Update payment method,CUST-1154,Free,Tier 1,A. Moreno,148,18.53,N,4
+FH-20468,2026-11-08 14:45,2026-11-09 18:53,Resolved,Chat,Normal,Integrations,Salesforce sync failing,CUST-1550,Enterprise,Tier 2,R. Takahashi,3,28.13,N,
+FH-20469,2026-11-09 07:19,2026-11-09 10:00,Resolved,Email,Normal,Billing,Update payment method,CUST-1206,Free,Tier 1,J. Patel,187,2.68,N,5
+FH-20470,2026-11-09 07:25,2026-11-11 06:43,Resolved,Email,P4,Mobile App,Push notifications delayed,CUST-1185,Pro,Tier 1,A. Moreno,55,47.30,N,3
+FH-20471,2026-11-09 09:22,2026-11-10 12:32,Resolved,Chat,P4,Mobile App,App crashes on launch,CUST-1354,Enterprise,Tier 1,A. Moreno,5,27.17,N,4
+FH-20472,2026-11-09 09:27,2026-11-10 05:59,Resolved,Email,Normal,Integrations,Slack alerts stopped,CUST-1306,Free,Tier 2,R. Takahashi,360,20.53,N,
+FH-20472,2026-11-09 09:27,2026-11-10 05:59,Resolved,Email,Normal,Integrations,Slack alerts stopped,CUST-1306,Free,Tier 2,R. Takahashi,360,20.53,N,
+FH-20473,2026-11-09 14:22,2026-11-10 07:18,Resolved,Email,High,Reporting,Export to CSV missing columns,CUST-1437,Free,Tier 1,A. Moreno,263,16.93,N,2
+FH-20474,2026-11-09 15:23,2026-11-11 02:45,Resolved,Chat,P4,Reporting,Export to CSV missing columns,CUST-1347,Free,Tier 1,K. Osei,6,35.37,N,5
+FH-20475,2026-11-09 15:54,2026-11-11 10:44,Resolved,Phone,Normal,Integrations,API rate limit errors,CUST-1342,Enterprise,Tier 1,L. Brandt,3,2570,N,4
+FH-20476,2026-11-09 15:58,2026-11-10 06:12,Resolved,Chat,Normal,Mobile App,Offline mode not syncing,CUST-1436,Free,Tier 2,R. Takahashi,7,14.23,N,
+FH-20477,2026-11-09 16:08,2026-11-09 20:05,Resolved,Phone,Normal,Billing,Invoice shows wrong amount,CUST-1448,Free,Tier 1,A. Moreno,4,237,N,5
+FH-20478,2026-11-09 16:23,2026-11-13 10:59,Resolved,Email,Low,Reporting,Dashboard not loading,CUST-1337,Enterprise,Tier 1,K. Osei,114,90.60,N,4
+FH-20479,2026-11-09 17:57,2026-11-11 20:35,Resolved,Email,Normal,Integrations,Salesforce sync failing,CUST-1309,Pro,Tier 1,L. Brandt,354,50.63,N,
+FH-20480,2026-11-09 18:36,2026-11-10 12:30,Resolved,Email,Low,Login & Access,Add user to workspace,CUST-1486,Free,Tier 1,A. Moreno,145,17.90,N,
+FH-20481,2026-11-09 18:49,2026-11-09 20:06,Resolved,Email,Normal,Billing,Invoice shows wrong amount,CUST-1291,Pro,Tier 1,J. Patel,285,1.28,N,3
+FH-20482,2026-11-10 09:32,2026-11-12 06:16,Resolved,Chat,Normal,Integrations,Salesforce sync failing,CUST-1262,Free,Tier 1,L. Brandt,8,44.73,N,5
+FH-20483,2026-11-10 17:28,2026-11-10 23:44,Resolved,Chat,normal,Billing,Invoice shows wrong amount,CUST-1145,Enterprise,Tier 1,J. Patel,8,6.27,N,4
+FH-20484,2026-11-10 17:36,2026-11-10 21:24,Resolved,Phone,HIGH,Login & Access,Remove former employee access,CUST-1466,Enterprise,Tier 1,J. Patel,2,228,N,5
+FH-20485,2026-11-11 09:00,2026-11-13 13:46,Resolved,Phone,Low,Reporting,Dashboard not loading,CUST-1410,Enterprise,Tier 1,L. Brandt,4,3166,N,5
+FH-20486,2026-11-11 11:36,2026-11-11 15:43,Resolved,Email,Normal,Billing,Invoice shows wrong amount,CUST-1597,Free,Tier 2,R. Takahashi,109,4.12,N,
+FH-20487,2026-11-11 11:42,2026-11-13 01:50,Resolved,Chat,High,Integrations,Webhook not firing,CUST-1589,Enterprise,Tier 1,L. Brandt,9,38.13,N,
+FH-20488,2026-11-11 14:00,2026-11-12 05:40,Resolved,Chat,P3,Integrations,Salesforce sync failing,CUST-1549,Pro,Tier 2,R. Takahashi,1,15.67,N,
+FH-20489,2026-11-11 15:27,2026-11-12 23:25,Resolved,Chat,P4,Integrations,API rate limit errors,CUST-1451,Pro,Tier 2,R. Takahashi,6,31.97,N,
+FH-20490,2026-11-11 16:14,2026-11-13 03:13,Resolved,Email,Normal,Mobile App,Can't attach photos,CUST-1469,Free,Tier 2,D. Mensah,223,34.98,N,
+FH-20491,2026-11-11 17:24,2026-11-12 02:35,Resolved,Chat,Normal,Billing,Charged twice this month,CUST-1111,Pro,Tier 1,A. Moreno,9,9.18,N,4
+FH-20492,2026-11-12 08:12,2026-11-12 19:11,Resolved,Email,normal,Mobile App,Push notifications delayed,CUST-1168,Free,Tier 2,S. Lindqvist,369,10.98,N,
+FH-20493,2026-11-12 10:13,2026-11-12 17:19,Resolved,Email,High,Mobile App,Can't attach photos,CUST-1187,Free,Tier 2,D. Mensah,22,7.10,N,
+FH-20494,2026-11-12 10:30,2026-11-13 23:41,Resolved,Email,P3,Mobile App,App crashes on launch,CUST-1481,Pro,Tier 2,R. Takahashi,201,37.18,N,
+FH-20495,2026-11-12 10:41,2026-11-12 23:24,Resolved,Email,normal,Billing,Refund request,CUST-1319,Pro,Tier 1,A. Moreno,72,12.72,N,
+FH-20496,2026-11-12 12:03,2026-11-14 20:56,Resolved,Chat,Normal,Reporting,Numbers don't match last week,CUST-1218,Enterprise,Tier 2,S. Lindqvist,2,56.88,N,
+FH-20495,2026-11-12 10:41,2026-11-12 23:24,Resolved,Email,normal,Billing,Refund request,CUST-1319,Pro,Tier 1,A. Moreno,72,12.72,N,
+FH-20497,2026-11-12 13:13,2026-11-12 17:34,Resolved,Email,HIGH,Billing,Charged twice this month,CUST-1100,Free,Tier 1,A. Moreno,121,4.35,N,
+FH-20498,2026-11-12 15:41,2026-11-12 20:06,Resolved,Phone,Normal,Login & Access,Locked out after MFA change,CUST-1396,Free,Tier 1,A. Moreno,3,265,N,4
+FH-20499,2026-11-12 17:17,2026-11-13 03:38,Resolved,Email,low,Billing,Invoice shows wrong amount,CUST-1388,Pro,Tier 1,A. Moreno,389,10.35,N,5
+FH-20500,2026-11-12 18:12,2026-11-14 07:19,Resolved,Chat,Normal,Reporting,Numbers don't match last week,CUST-1335,Enterprise,Tier 1,L. Brandt,7,37.12,N,4
+FH-20501,2026-11-12 18:45,2026-11-12 23:20,Resolved,Phone,Low,Login & Access,Add user to workspace,CUST-1013,Free,Tier 2,R. Takahashi,3,275,N,
+FH-20502,2026-11-12 18:46,2026-11-13 06:12,Resolved,Email,Urgent,Reporting,Export to CSV missing columns,CUST-1024,Pro,Tier 1,L. Brandt,95,11.43,N,
+FH-20503,2026-11-13 07:14,2026-11-13 13:24,Resolved,Chat,Normal,Login & Access,Add user to workspace,CUST-1529,Free,Tier 1,J. Patel,5,6.17,N,4
+FH-20504,2026-11-13 08:32,2026-11-13 18:50,Resolved,Email,High,Integrations,Slack alerts stopped,CUST-1097,Pro,Tier 2,D. Mensah,179,10.30,N,
+FH-20505,2026-11-13 09:48,2026-11-13 11:18,Resolved,Chat,HIGH,Billing,Charged twice this month,CUST-1064,Enterprise,Tier 2,D. Mensah,8,1.50,N,
+FH-20506,2026-11-13 11:01,2026-11-13 23:46,Resolved,Email,P4,Reporting,Numbers don't match last week,CUST-1134,Pro,Tier 2,S. Lindqvist,405,12.75,N,
+FH-20507,2026-11-13 11:56,2026-11-15 09:27,Resolved,Chat,High,Integrations,Salesforce sync failing,CUST-1474,Pro,Tier 1,J. Patel,7,45.52,N,
+FH-20508,2026-11-13 14:43,2026-11-14 09:56,Resolved,Chat,Normal,Integrations,Slack alerts stopped,CUST-1593,Enterprise,Tier 1,L. Brandt,8,19.22,N,5
+FH-20509,2026-11-13 17:16,2026-11-13 17:21,Resolved,Chat,low,Login & Access,Password reset request,CUST-1569,Free,Tier 1,L. Brandt,3,0.08,N,
+FH-20510,2026-11-13 17:47,2026-11-13 20:52,Resolved,Chat,P4,Login & Access,SSO login loop,CUST-1384,Free,Tier 2,S. Lindqvist,3,3.08,N,
+FH-20511,2026-11-13 17:54,2026-11-14 02:13,Resolved,Chat,normal,Login & Access,SSO login loop,CUST-1108,Pro,Tier 1,K. Osei,9,8.32,N,
+FH-20512,2026-11-13 18:51,2026-11-14 23:27,Resolved,Email,P3,Mobile App,App crashes on launch,CUST-1376,Enterprise,Tier 1,L. Brandt,136,28.60,N,
+FH-20513,2026-11-14 14:44,2026-11-15 18:23,Resolved,Phone,Normal,Mobile App,Can't attach photos,CUST-1471,Free,Tier 1,J. Patel,0,1659,N,
+FH-20514,2026-11-14 16:12,2026-11-14 19:49,Resolved,Chat,P1,Login & Access,Locked out after MFA change,CUST-1495,Free,Tier 2,D. Mensah,3,3.62,N,
+FH-20515,2026-11-15 10:02,2026-11-16 22:50,Resolved,Chat,High,Reporting,Scheduled report not sent,CUST-1546,Pro,Tier 2,S. Lindqvist,9,36.80,N,
+FH-20516,2026-11-15 10:56,2026-11-18 01:41,Resolved,Email,Normal,Integrations,API rate limit errors,CUST-1302,Free,Tier 2,R. Takahashi,405,62.75,N,
+FH-20517,2026-11-15 13:50,2026-11-16 05:03,Resolved,Chat,P3,Login & Access,Remove former employee access,CUST-1222,Pro,Tier 2,R. Takahashi,1,15.22,N,
+FH-20518,2026-11-15 16:33,2026-11-16 01:45,Resolved,Chat,P3,Login & Access,Remove former employee access,CUST-1070,Free,Tier 1,K. Osei,7,9.20,N,
+FH-20519,2026-11-16 13:59,2026-11-16 18:21,Resolved,Chat,Low,Login & Access,Add user to workspace,CUST-1136,Enterprise,Tier 1,K. Osei,1,4.37,N,
+FH-20520,2026-11-16 14:33,,Pending,Email,low,Integrations,Salesforce sync failing,CUST-1153,Free,Tier 1,K. Osei,26,,N,
+FH-20521,2026-11-16 15:05,2026-11-17 09:08,Resolved,Chat,Low,Integrations,Slack alerts stopped,CUST-1309,Pro,Tier 2,D. Mensah,1,18.05,N,
+FH-20522,2026-11-16 15:48,2026-11-17 18:52,Resolved,Email,low,Mobile App,Push notifications delayed,CUST-1382,Free,Tier 2,R. Takahashi,176,27.07,N,
+FH-20523,2026-11-16 17:54,,Open,Email,Normal,Reporting,Numbers don't match last week,CUST-1522,Free,Tier 1,A. Moreno,242,,N,
+FH-20524,2026-11-16 18:41,2026-11-17 00:03,Resolved,Email,Normal,Reporting,Numbers don't match last week,CUST-1187,Free,Tier 2,R. Takahashi,95,5.37,N,
+FH-20525,2026-11-17 08:05,,Pending,Email,Normal,Integrations,API rate limit errors,CUST-1425,Pro,Tier 2,D. Mensah,134,,N,
+FH-20526,2026-11-17 08:24,2026-11-17 13:43,Resolved,Chat,Normal,Billing,Refund request,CUST-1404,Enterprise,Tier 1,J. Patel,7,5.32,N,5
+FH-20527,2026-11-17 08:50,2026-11-17 12:58,Resolved,Email,P4,Login & Access,Locked out after MFA change,CUST-1346,Pro,Tier 1,L. Brandt,176,4.13,N,5
+FH-20528,2026-11-17 10:12,2026-11-17 20:42,Resolved,Chat,Normal,Login & Access,Remove former employee access,CUST-1161,Enterprise,Tier 1,J. Patel,3,10.50,N,
+FH-20529,2026-11-17 10:35,2026-11-18 06:28,Resolved,Email,Low,Integrations,Webhook not firing,CUST-1286,Pro,Tier 2,R. Takahashi,160,19.88,N,
+FH-20530,2026-11-17 13:34,2026-11-17 16:38,Resolved,Chat,Normal,Login & Access,SSO login loop,CUST-1536,Free,Tier 1,J. Patel,3,3.07,N,5
+FH-20531,2026-11-17 16:30,2026-11-18 06:15,Resolved,Email,normal,Reporting,Export to CSV missing columns,CUST-1126,Free,Tier 2,D. Mensah,28,13.75,N,
+FH-20532,2026-11-17 17:03,,Open,Email,P2,Integrations,Webhook not firing,CUST-1311,Free,Tier 1,K. Osei,249,,N,
+FH-20533,2026-11-18 09:11,,Pending,Phone,Normal,Mobile App,Offline mode not syncing,CUST-1311,Free,Tier 2,R. Takahashi,0,,N,
+FH-20534,2026-11-18 09:25,,Open,Email,Normal,Mobile App,Can't attach photos,CUST-1458,Free,Tier 1,K. Osei,352,,N,
+FH-20535,2026-11-18 10:55,2026-11-18 16:27,Resolved,Email,P2,Billing,Charged twice this month,CUST-1526,Pro,Tier 1,J. Patel,131,5.53,N,4
+FH-20536,2026-11-18 13:47,,Open,Chat,Normal,Billing,Charged twice this month,CUST-1191,Free,Tier 1,L. Brandt,2,,N,
+FH-20537,2026-11-18 14:49,,Pending,Chat,Normal,Billing,Invoice shows wrong amount,CUST-1517,Free,Tier 1,J. Patel,9,,N,

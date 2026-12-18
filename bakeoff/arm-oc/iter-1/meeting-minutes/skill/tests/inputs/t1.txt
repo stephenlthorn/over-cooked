@@ -1,0 +1,180 @@
+Meeting recorded Tuesday March 10 2026
+Auto-captions - Corvo / Harborline pilot review
+Duration 52:41
+
+[00:00:12] Nora Whitfield: ok i think everybody's in so um welcome and thanks for making the time. i know tom you've got a hard stop at ten to so we'll try to stay tight. today is the pilot review so where we are in dayton, the wave one plan, and then the renewal conversation which i know gerald wanted on the agenda
+[00:00:41] Tom Okafor: yep yeah and sorry i'm in the car for the first bit so if i drop out just
+[00:00:46] Speaker 3: hey this is gerald i'm on my phone so i might not have video [crosstalk] can you hear me ok
+[00:00:51] Nora Whitfield: we can hear you gerald you're good. and priya i think you're here too
+[00:00:55] Priya Raman: yeah here. hi everyone
+[00:01:03] Marcus Lee: ok so i can kick off with the numbers. dayton has been live on cobro for six weeks now, um, and pick accuracy was ninety seven point one before and as of last friday it's ninety nine point two. average pick time is down about eleven percent. and the thing i'd call out is night shift, night shift adoption was the worry and they're at like ninety four percent of scans going through the app
+[00:01:48] Tom Okafor: that's honestly better than i expected. the night crew were the ones who were gonna riot. mike the night supervisor actually told me it's less annoying than the old handhelds which from mike is basically a love letter
+[00:02:10] Nora Whitfield: love that. ok so that sets up the wave one conversation. the plan on paper was dayton and reno as the first two sites to go to full production, and we'd talked about early april
+[00:02:25] Dev Patel: right and from our side the provisioning for both is mostly templated so we can hit that
+[00:02:31] Tom Okafor: yeah so what i'd like is to just pick a date and stop going back and forth. april sixth. that's a monday, it's before our quarter end crunch, my ops managers are fine with it. dayton and reno, april six
+[00:02:52] Nora Whitfield: great. marcus dev any objection
+[00:02:55] Marcus Lee: none from me. we can staff april six
+[00:02:58] Dev Patel: no that works
+[00:03:01] Nora Whitfield: ok so april six for dayton and reno, we'll call that locked
+[00:03:07] Tom Okafor: locked. good
+[00:03:40] Gerald Hsu: sorry, just so i understand the numbers, the ninety nine point two, that's measured against the manifest or against what the customer actually received. because finance cares about the second one
+[00:03:52] Marcus Lee: good question, it's against the customer received count, so it's the stricter one. the manifest number is a hair higher
+[00:04:03] Jerald Hsu: ok good that's what i hoped
+[00:04:10] Tom Okafor: and the returns are down too, which is the part my boss likes. i don't have the number in front of me but it's moving the right way, um, the returns team said they're seeing fewer wrong item tickets
+[00:04:22] Nora Whitfield: that's the downstream effect we hoped for. ok
+[00:04:40] Marcus Lee: so before we go further i wanted to flag the sort of the open items from the pilot. um there's the scanner firmware thing which is fixed, there's the label printer mapping which is fixed, and then the thing about the
+[00:04:52] Tom Okafor: the manifest sync
+[00:04:54] Marcus Lee: the manifest sync yeah that was the one that delayed things on the nineteenth, that's resolved too. so the pilot punch list is basically clear
+[00:05:20] Tom Okafor: while i've got dev, quick question, does the scanner app work when the dock wifi drops. because that back dock is
+[00:05:28] Dev Patel: so i want to say yes, there's a local buffer, but i don't want to guess at the number of hours, let me confirm that and come back to you on it
+[00:05:36] Tom Okafor: sure no rush, i just need to know before reno
+[00:06:30] Priya Raman: can i jump in on security because i have a hard thing on thursday with our auditors. so for wave one, our security review. we need a few things from you. one is your soc two report, the current one
+[00:06:48] Dev Patel: yep i can get you that. i'll send you the soc two tomorrow morning, the nda's already signed so there's no holdup
+[00:06:55] Priya Raman: tomorrow is wednesday the eleventh, great
+[00:07:02] Priya Raman: second thing is single sign on. we are an octa shop, everything goes through octa, and i don't want local accounts floating around. is that supported
+[00:07:14] Dev Patel: yes we support sample, S A M L, with octa, it's a standard config on our side. what i can do is send you our sample configuration guide, it walks through the app setup and the attribute mapping, and then your team can stand up the integration in a sandbox first
+[00:07:34] Priya Raman: ok so let's make that the plan then, octa single sign on for the pilot and for wave one
+[00:07:41] Dev Patel: sounds good. i'll get the guide over to you by friday
+[00:07:46] Priya Raman: friday the thirteenth, perfect
+[00:08:20] Priya Raman: third, data residency. is everything in the us
+[00:08:25] Dev Patel: yeah your tenant is us east only, backups are us west, nothing leaves the us
+[00:08:30] Priya Raman: ok that was my main one. thanks
+[00:09:45] Gerald Hsu: can i ask where we are on timing for renewal because the pilot agreement runs out on the thirty first and i've got finance asking me
+[00:09:58] Nora Whitfield: yes good, so let's talk about that now actually, i don't want to leave it to the end
+[00:10:05] Nora Whitfield: so what i'd propose is, instead of a twelve month renewal, a twenty four month term. and because that's a bigger commitment from you we can take eight percent off the per seat price across both years
+[00:10:30] Tom Okafor: huh. that's interesting. that's not nothing
+[00:10:36] Gerald Hsu: um yeah so i'd have to, i'd need to take that upstairs, i don't, we've never signed anything beyond twelve months with a vendor this new. [crosstalk]
+[00:10:44] Nora Whitfield: totally, no pressure, just putting it on the table so you have it
+[00:10:50] Tom Okafor: yeah let's keep that in our back pocket. keep going
+[00:12:15] Nora Whitfield: ok so weekly cadence. while we're in wave one i'd like a standing sync, thirty minutes, with you tom and priya optional. thursdays work for me
+[00:12:26] Tom Okafor: thursdays are fine for me
+[00:12:30] Priya Raman: thursdays work
+[00:12:34] Nora Whitfield: so thursday thirty minutes, first one the nineteenth of march. everyone good
+[00:12:40] Tom Okafor: good
+[00:12:44] Marcus Lee: i'll send the invites today so they're on everybody's calendar
+[00:13:10] Tom Okafor: on the cadence thing, is it going to be the same people as this call because i don't want to be the only one from our side talking
+[00:13:20] Nora Whitfield: i think tom and priya, gerald you can drop in when there's a commercial thing. marcus will run it, dev when there's technical stuff
+[00:13:35] Priya Raman: i'd probably only join when security is on the agenda. i have a lot of standing meetings
+[00:13:42] Pria Raman: [crosstalk] no that's fine
+[00:13:48] Marcus Lee: that's fine, we'll put a rough agenda in the invite so you can see
+[00:14:32] Nora Whitfield: ok so now the planning stuff. for the wave one rollout plan dev needs a couple of inputs from you guys. one is the list of which sites have which dock scanner models, like which are the newer ones and which are older
+[00:15:05] Tom Okafor: yeah that lives in our facilities spreadsheet which full disclosure only i touch because nobody else can make sense of my tabs
+[00:15:20] Dev Patel: that'd be super helpful, even just the site id and the model name, we don't need the whole sheet
+[00:15:50] Nora Whitfield: ok so who's pulling that together
+[00:15:58] Marcus Lee: yeah i'll pull it, i've got the facilities sheet right here, i can send it over monday
+[00:16:04] Nora Whitfield: great thanks tom, that'll make dev's life way easier
+[00:16:10] Dev Patel: yeah that's the big input for the plan
+[00:16:15] Tom Okafor: sure no problem [crosstalk] it's the sixteenth right
+[00:16:19] Nora Whitfield: monday the sixteenth yep
+[00:17:50] Marcus Lee: and for training, um, we're going to need a training plan for the dayton crew and for the next wave of sites, i can draft that
+[00:18:02] Nora Whitfield: actually dev's team has that template from the ridgway rollout, it'd be a lot faster that way. dev can you take that
+[00:18:10] Dev Patel: um yeah sure i can own that. let's say the twenty fourth
+[00:18:15] Nora Whitfield: perfect, the twenty fourth of march
+[00:18:20] Marcus Lee: works for me i'll send him the sites and shift patterns when i have them
+[00:19:40] Gerald Hsu: sorry that was the audio, so on my side, the po, so for the wave one seats
+[00:19:48] Speaker 3: i'll get the po number over to you before the end of next week. we need it for the order form anyway
+[00:19:55] Dev Patel: yeah we need the po to provision the seats
+[00:20:02] Nora Whitfield: great
+[00:21:30] Tom Okafor: honestly if dayton cuts over with not one single pick list error i will personally buy lunch for your entire team
+[00:21:38] Nora Whitfield: we are going to hold you to that tom
+[00:21:41] Marcus Lee: put it in the minutes
+[00:21:44] Tom Okafor: [laughs] not a chance. no but seriously it would be a miracle, our manifests are a disaster zone
+[00:22:30] Dev Patel: i mean if you did ever go to the canadian sites we'd need french language packs on the handhelds, that's a whole other piece but
+[00:22:40] Tom Okafor: yeah yeah that's a hypothetical, we're nowhere near that, i just mean the canada thing is a two year out maybe
+[00:24:10] Priya Raman: while we're at it, the back dock at dayton. i think the wifi is spotty back there, someone should really check whether we get coverage all the way to door fourteen through eighteen
+[00:24:22] Tom Okafor: yeah that's a good point. that's an old building
+[00:24:28] Dev Patel: yeah that would affect the scanners for sure
+[00:24:35] Nora Whitfield: agreed. ok moving on
+[00:25:20] Tom Okafor: while we're on infrastructure, the yard management system. right now the trucks check in on a separate screen and the dock supervisors have to key it in twice. it'd be so nice if cobro talked to that. i mean we should probably look at a custom connector for the yard thing at some point
+[00:25:38] Dev Patel: yeah we've done a couple of those for other customers, it's usually a few weeks of work, depends on whether the yard vendor has an open api, which some of them um honestly do not
+[00:25:52] Tom Okafor: it's, i don't even know who the vendor is anymore, the guy who set it up left. but that's a later problem. ignore me, i'm just thinking out loud
+[00:26:02] Nora Whitfield: happy to scope it whenever you want to but it's not a today thing
+[00:26:10] Pria Raman: and just so it's on the record any new connector would have to go through the same security review so that's another thing to keep in mind [crosstalk]
+[00:26:16] Tom Okafor: yes yes understood
+[00:26:25] Marcus Lee: the other thing on the integration side is the label printers, we'd mapped zebra printers in the pilot and the other sites use a different model so there'll be a different driver profile. that's us, that's just config
+[00:26:40] Dev Patel: right and it's templated
+[00:26:50] Dev Patel: oh tom to close the loop on your offline question from earlier. so i confirmed with the mobile team and the scanner app buffers up to eight hours of scans locally and syncs when it reconnects, so a dock outage is fine
+[00:27:05] Tom Okafor: eight hours, that's plenty. great
+[00:28:30] Priya Raman: ok now i need to be honest about the security review timeline. so you've given me the soc two tomorrow and the sample guide friday. our process is three to four weeks once we have everything and then it goes through our change board. realistically i can't clear this until the tenth of april
+[00:28:58] Tom Okafor: wait the tenth. that's after april sixth
+[00:29:03] Priya Raman: yes. i can't sign off on a production launch before the review is done. that's a hard rule from the auditors
+[00:29:15] Tom Okafor: ok. ok so then april six doesn't work obviously. what's the next clean monday
+[00:29:22] Marcus Lee: the thirteenth, but that's tight right after the tenth, you'd have a weekend and no buffer for the change board
+[00:29:30] Tom Okafor: yeah then the twentieth. monday april twenty
+[00:29:36] Nora Whitfield: does that work for you dev marcus
+[00:29:40] Dev Patel: i can make the twentieth work
+[00:29:43] Marcus Lee: yeah the twentieth is fine, staffing wise even easier
+[00:29:49] Tom Okafor: ok so go live moves to april twenty. that's the new date
+[00:29:55] Nora Whitfield: got it, april twenty, replacing april six
+[00:30:25] Marcus Lee: and the good news is that the extra two weeks means the dayton crew gets more time on the new handhelds in the training sessions before go live, so honestly it's not a bad thing
+[00:30:38] Tom Okafor: i'll take that. i was a little worried about the supervisors anyway, three of them are new since the pilot started and they've never seen the app, so
+[00:30:50] Nora Whitfield: right, and that's what the training plan is for
+[00:30:55] Tom Okafor: yeah. and priya, the change board, how often does that meet
+[00:31:02] Priya Raman: every other wednesday, so the next two are the eighth and the twenty second of april, i mean sorry, the first and the fifteenth of april. i always get that confused. anyway the fifteenth is the one that matters
+[00:31:20] Tom Okafor: ok so that fits, review done the tenth, board the fifteenth, live on the twentieth
+[00:31:28] Priya Raman: that's the idea. if anything slips it slips the whole thing a couple of weeks
+[00:31:38] Tom Okafor: understood, so nobody slip
+[00:31:45] Dev Patel: [laughs] no pressure
+[00:32:10] Gerald Hsu: ok a question from the finance side, and maybe this is for later but, what happens to our data. the pilot data, the retention. if we don't renew, like what's the story on getting it out and how long do you keep it
+[00:32:30] Nora Whitfield: yeah, that's a good question. it's in the terms somewhere, and there's the export tool. anyway, let me, can we pick that thread up in a second, i want to get to the integration piece
+[00:32:42] Gerald Hsu: sure
+[00:34:15] Tom Okafor: ok so while we're on the list of sites, and this is relevant because of the scanner question, reno. reno's still on the old zebra handhelds. i forgot. the ones from like twenty seventeen
+[00:34:30] Dev Patel: ah. yeah the app needs the newer firmware, those won't run it
+[00:34:36] Tom Okafor: right so reno's going to need hardware before it can do anything. so honestly reno can't be in the first wave anyway. so it's just dayton going on the twentieth
+[00:34:50] Nora Whitfield: ok, so dayton on its own for the twentieth and reno comes with the next wave once the new scanners are in
+[00:34:58] Tom Okafor: yeah
+[00:36:40] Priya Raman: and given that, actually, dayton is one site, and the review is already going to be tight. i'd rather we not stand up octa single sign on right now. let's just launch dayton on local accounts and we do the sso piece with wave two when i've got more time to do it right
+[00:36:58] Dev Patel: ok yeah that's honestly less work for me, so i'll just park the sample guide until wave two
+[00:37:04] Priya Raman: yep. thanks dev
+[00:37:10] Tom Okafor: fine by me
+[00:38:20] Tom Okafor: and one more technical thing, what's the api rate limit on our plan. our w m s sync choked a couple of times during the pilot and i think we hit the ceiling
+[00:38:32] Dev Patel: so you're on six hundred requests a minute. we can lift you to twelve hundred, that's a flag on my side
+[00:38:40] Tom Okafor: please do
+[00:38:43] Dev Patel: ok i'll raise it this week
+[00:39:10] Gerald Hsu: sorry, going back to the seats for a second, for dayton how many seats are we talking, because the po needs a quantity
+[00:39:20] Tom Okafor: it's the pilot count, a hundred and forty handhelds and about two hundred named users. i'll confirm the exact number with the ops managers but it won't move much
+[00:39:34] Nora Whitfield: and we can true it up on the order form, there's a thirty day true up window
+[00:39:42] Gerald Hsu: ok that's good to know, finance will like that
+[00:39:50] Marcus Lee: and for the supervisors i mentioned, the three new ones, send me their names whenever and i'll get them accounts
+[00:39:58] Tom Okafor: will do, i don't have them off the top of my head
+[00:40:05] Dev Patel: um while i've got the floor, the training plan, i said the twenty fourth, but my team's at the user conference the week of the twenty third, so i'm going to ask for the twenty seventh instead
+[00:40:18] Nora Whitfield: that's friday the twenty seventh of march, tom is that ok on your side
+[00:40:24] Tom Okafor: that's fine. the crew isn't trained until april anyway
+[00:40:30] Nora Whitfield: ok twenty seventh
+[00:42:00] Gerald Hsu: ok i have to jump in about renewal again because i have to give finance a number. if i can't commit to twenty four months, what are my options
+[00:42:12] Nora Whitfield: so the straight twelve month renewal at today's per seat price, no change. i can do that. i just won't be able to give you the eight percent, that's only on the longer term
+[00:42:25] Gerald Hsu: and it's the same price per seat as the pilot
+[00:42:29] Nora Whitfield: same price per seat, yes
+[00:42:35] Tom Okafor: let's do that. twelve months flat. i'd rather prove it out at dayton and then talk multi year next time
+[00:42:42] Gerald Hsu: yeah i can take twelve months. that works for me
+[00:42:48] Nora Whitfield: great. so twelve months, same price per seat, i'll get you a quote by tuesday next week so you have it before the thirty first
+[00:42:56] Gerald Hsu: tuesday the seventeenth, yes
+[00:43:05] Nora Whitfield: tuesday the seventeenth
+[00:44:30] Tom Okafor: and the bigger question is how many of the other sites we bring on and what the volume pricing looks like, there's eleven more. but i don't want to decide any of that until dayton's actually live and i've seen real numbers
+[00:44:42] Nora Whitfield: that makes sense. we have a business review on april twenty eight, after go live, shall we park the expansion and the volume tier conversation for that
+[00:44:50] Tom Okafor: yeah park it for the twenty eighth
+[00:44:55] Gerald Hsu: agreed
+[00:46:20] Priya Raman: oh and one more ask. do you have a pen test summary you can share. our auditors will ask
+[00:46:28] Marcus Lee: that's a good one. i'll check with our security team on whether we can share it
+[00:46:35] Priya Raman: ok thanks
+[00:46:50] Tom Okafor: one more thing from the floor. when something breaks at two in the morning on night shift, who do my supervisors call. right now they text mike and mike texts me and that's not a system
+[00:47:02] Marcus Lee: so you have the support line, it's a twenty four seven number and there's an escalation path to me after an hour with no response. and on the app itself there's a report a problem button that sends the logs straight to us
+[00:47:20] Tom Okafor: do my supervisors know about that button
+[00:47:25] Marcus Lee: it's in the training material, which is another reason the training plan matters
+[00:47:35] Tom Okafor: yeah. ok. i think it's fine, we'll make sure the night shift knows the number. [crosstalk] that was a general comment not a, i'll mention it at the shift huddle
+[00:47:50] Dev Patel: and priya the support team can add your security contact to the incident notices if you want
+[00:47:58] Priya Raman: that'd be good, i'll think about who that should be, not today
+[00:48:10] Nora Whitfield: ok let me try to recap before tom has to run. so go live for dayton and reno is april sixth
+[00:48:18] Tom Okafor: no no, the twentieth. and it's just dayton, reno's waiting on scanners
+[00:48:24] Nora Whitfield: right sorry, i was reading from my old notes. dayton only, april twentieth. renewal is twelve months, same price, quote to gerald on the seventeenth. dev is sending the soc two to priya tomorrow, raising the rate limit, and doing the training plan by the twenty seventh. tom is sending the scanner list monday, gerald is sending the po before the end of next week
+[00:48:55] Gerald Hsu: right
+[00:49:02] Tom Okafor: that's right. and we meet thursday
+[00:49:08] Marcus Lee: invites are already on the way
+[00:49:20] Nora Whitfield: and the expansion conversation is at the review on the twenty eighth
+[00:49:30] Priya Raman: and we're on local accounts for dayton, yes
+[00:49:34] Dev Patel: yes local accounts for dayton, sso with wave two
+[00:49:40] Tom Okafor: ok i'm pulling into the lot, i have to run. thanks everybody this was a good one
+[00:49:48] Nora Whitfield: thanks tom, thanks all
+[00:50:05] Gerald Hsu: thanks bye
+[00:50:10] Priya Raman: thanks
+[00:52:41] Marcus Lee: [end of transcript]

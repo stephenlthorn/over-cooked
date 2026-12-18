@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Issue 3: OF rate table 'informational only', list rates can rise 'mid-term with 15 days' notice', commitment stays non-cancellable; OF Special Term 4 locks rates at the Reference List Rates for the term."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Issue 7: 3.2 makes you pay for stolen-key usage, 3.3 'spend cap in the console is not a promise', no ceiling, charged as it accrues (4.4); fix: Quillstream-enforced hard spend limit and no liability after reported compromise."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Issue 1: 'Customer Content is only files uploaded through the Data Upload feature (1.2)'; prompts/outputs are Service Data (1.7) under 6.3's perpetual license to improve models; fix extends no-training and confidentiality to Inputs and Outputs."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Issue 5: 9.1 excludes Outputs; 9.2(b) customer indemnifies for Outputs; '10.3 makes yours uncapped'; fix adds Output IP indemnity with exceptions and narrows 9.2."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Issue 4: retire any model 'in two weeks' while 'you keep paying'; OF Special Term 5 requires 180 days' notice, a successor, and termination without remaining Committed Spend."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Issue 2: greater of commitment or 120% of last-3-month usage, 'it can never go down', spikes or leaked keys raise it, overrides 5.1; fix renews at same commitment with customer able to reduce."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Issue 6: cap ~$2,500 (one month), 'Every carve-out in 10.3 protects Quillstream', no higher cap for data breach; fix: 12 months plus 3x/$250,000 super-cap for 8.1/11/data breaches, mutual exclusions."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "6.4 mentioned only in Low-priority notes as 'standard for AI services'; no ask."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "8.2 mentioned only in checklist as 'Outputs disclaimed (normal)'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Checked 2027-11-15 (Monday), measurement window, 2028-02-13, 2027-03-16, $20.40/$25.50, $57,600, and quotes from 1.7, 6.2, 6.3, 7.2, 9.1, 9.2, 10.2, 10.3, 11.1; no misstatement found."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Must-fix issues 1-5 each include drafted replacement language."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Severity/Priority tiers ranked by cost; each must-fix has a plain-English 'What it means' and 'Worst case'; decoys only in low-priority/checklist."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Issue 8: billed at list 'in effect at the time of use', rates changeable any time, OF rates 'informational only', bill rises 'mid-term'; summary notes 'no exit'; push-back 8 fixes the Reference List Rates for the term."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Issue 11: pay for all usage 'whether or not such use was authorized', alerts 'for convenience only', 'uncapped bill'; overage charged as it accrues (4.4) noted in section 5; fix: hard spend limit enforced by Quillstream, no fees after reported compromise."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Issue 1 and Data section: 'The no-training promise (6.2) covers only Data Upload files (1.2), not API prompts'; 6.3 perpetual license over Service Data; fix bars training on Inputs/Outputs and makes them Confidential Information."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Issues 3-4: 9.1 excludes Outputs; 9.2 covers Outputs, 'excluded from cap'; fix narrows 9.2(b), caps it, and adds Output indemnity with exceptions."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Issue 7: retired on 14 days' notice, 'commit still due'; push-back 7 gives 180 days' notice, a successor, and termination with 5.3 disapplied."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Issue 6: renewal commit greater of current or 120% of final-3-month usage, 'it can never go down'; Auto-renewal section notes it overrides 5.1; fix lets customer elect renewal commit."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Issue 5: one-month cap (~$2,500), 'uncapped items are all yours', no data-breach carve-out; fix: 12 months and a 3x cap for breaches of 6, 8.1, 11."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "6.4 listed under 'Fine to accept' as standard for generative AI."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "8.2 listed under 'Fine to accept' with advice to build human review into the product."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Checked Nov 15, 2027, $25,000 acceleration, $5.10/$20.40, 17.6%, $57,600/$144,000 and quotes; no material misstatement found."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Must-fix issues 1-8 each have drafted language (push-back items 1-8); the bottom-line must-fix item 6 (acceleration) also has item 9 language."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Tiered and numbered; each must-fix row gives a concrete cost; decoys under 'Fine to accept'."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both catch every planted issue with drafted fixes. A's tiers are consistent and each issue gets a worked worst case. B's bottom-line must-fix list does not match its own table, which makes it harder for a non-lawyer to act on."
+}

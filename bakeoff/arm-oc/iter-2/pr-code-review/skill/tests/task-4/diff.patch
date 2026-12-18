@@ -1,0 +1,288 @@
+diff --git a/alembic/versions/0094_events_org_created_id_index.py b/alembic/versions/0094_events_org_created_id_index.py
+new file mode 100644
+index 0000000..015354e
+--- /dev/null
++++ b/alembic/versions/0094_events_org_created_id_index.py
+@@ -0,0 +1,25 @@
++"""keyset index for the events feed
++
++Revision ID: 0094
++Revises: 0093
++Create Date: 2026-12-11 16:20:05.447120
++"""
++from alembic import op
++
++revision = "0094"
++down_revision = "0093"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.execute(
++            "CREATE INDEX CONCURRENTLY ix_events_org_created_id "
++            "ON events (org_id, created_at DESC, id DESC)"
++        )
++
++
++def downgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.execute("DROP INDEX CONCURRENTLY IF EXISTS ix_events_org_created_id")
+diff --git a/app/exports.py b/app/exports.py
+new file mode 100644
+index 0000000..b620a56
+--- /dev/null
++++ b/app/exports.py
+@@ -0,0 +1,16 @@
++import csv
++import io
++import json
++
++from app.models.event import Event
++
++COLUMNS = ["id", "created_at", "kind", "actor_id", "payload"]
++
++
++def events_to_csv(rows: list[Event]) -> bytes:
++    buf = io.StringIO()
++    w = csv.writer(buf)
++    w.writerow(COLUMNS)
++    for r in rows:
++        w.writerow([r.id, r.created_at.isoformat(), r.kind, r.actor_id or "", json.dumps(r.payload, sort_keys=True)])
++    return buf.getvalue().encode("utf-8")
+diff --git a/app/models/event.py b/app/models/event.py
+index df71104..f567f7c 100644
+--- a/app/models/event.py
++++ b/app/models/event.py
+@@ -1,7 +1,8 @@
+ import uuid
+ from datetime import datetime
+ 
+-from sqlalchemy import DateTime, ForeignKey, String, func
++from sqlalchemy import DateTime, ForeignKey, Index, String, func
++from sqlalchemy import text
+ from sqlalchemy.dialects.postgresql import JSONB, UUID
+ from sqlalchemy.orm import Mapped, mapped_column
+ 
+@@ -10,6 +11,9 @@ from app.models.base import Base
+ 
+ class Event(Base):
+     __tablename__ = "events"
++    __table_args__ = (
++        Index("ix_events_org_created_id", "org_id", text("created_at DESC"), text("id DESC")),
++    )
+ 
+     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+     org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), nullable=False)
+diff --git a/app/pagination.py b/app/pagination.py
+new file mode 100644
+index 0000000..7523d44
+--- /dev/null
++++ b/app/pagination.py
+@@ -0,0 +1,27 @@
++import base64
++import binascii
++from datetime import datetime, timezone
++from uuid import UUID
++
++
++class InvalidCursor(ValueError):
++    pass
++
++
++def encode_cursor(created_at: datetime, event_id: UUID) -> str:
++    """Opaque cursor: epoch milliseconds + row id, url-safe base64 without padding."""
++    millis = int(created_at.timestamp() * 1000)
++    raw = f"{millis}|{event_id}".encode()
++    return base64.urlsafe_b64encode(raw).decode().rstrip("=")
++
++
++def decode_cursor(token: str) -> tuple[datetime, UUID]:
++    try:
++        padded = token + "=" * (-len(token) % 4)
++        raw = base64.urlsafe_b64decode(padded.encode()).decode()
++        millis_s, sep, id_s = raw.partition("|")
++        if not sep:
++            raise InvalidCursor(token)
++        return datetime.fromtimestamp(int(millis_s) / 1000, tz=timezone.utc), UUID(id_s)
++    except (binascii.Error, UnicodeDecodeError, ValueError) as exc:
++        raise InvalidCursor(token) from exc
+diff --git a/app/routers/events.py b/app/routers/events.py
+index 9d60346..8a4fa64 100644
+--- a/app/routers/events.py
++++ b/app/routers/events.py
+@@ -1,9 +1,14 @@
+-from fastapi import APIRouter, Query
+-from sqlalchemy import select
++import asyncio
++
++from fastapi import APIRouter, HTTPException, Query, Response, status
++from pydantic import AwareDatetime
++from sqlalchemy import select, tuple_
+ 
+ from app.deps import DbSession, Scope
++from app.exports import events_to_csv
+ from app.models.event import Event
+-from app.schemas.events import EventOut
++from app.pagination import InvalidCursor, decode_cursor, encode_cursor
++from app.schemas.events import EventOut, EventPage
+ 
+ router = APIRouter(prefix="/events", tags=["events"])
+ 
+@@ -15,16 +20,50 @@ def list_kinds() -> list[str]:
+     return KINDS
+ 
+ 
+-@router.get("", response_model=list[EventOut])
++def _filtered(org_id, kind: list[str], since: AwareDatetime | None):
++    stmt = select(Event).where(Event.org_id == org_id)
++    if kind:
++        stmt = stmt.where(Event.kind.in_(kind))
++    if since is not None:
++        stmt = stmt.where(Event.created_at >= since)
++    return stmt
++
++
++@router.get("", response_model=EventPage)
+ async def list_events(
++    response: Response,
+     scope: Scope,
+     session: DbSession,
+     kind: list[str] = Query(default=[]),
++    since: AwareDatetime | None = None,
++    cursor: str | None = None,
+     limit: int = Query(50, ge=1, le=200),
+-    offset: int = Query(0, ge=0),
+ ):
+-    stmt = select(Event).where(Event.org_id == scope.org_id)
+-    if kind:
+-        stmt = stmt.where(Event.kind.in_(kind))
+-    stmt = stmt.order_by(Event.created_at.desc(), Event.id.desc()).limit(limit).offset(offset)
+-    return (await session.execute(stmt)).scalars().all()
++    stmt = _filtered(scope.org_id, kind, since)
++    if cursor is not None:
++        try:
++            cursor_ts, cursor_id = decode_cursor(cursor)
++        except InvalidCursor:
++            raise HTTPException(status.HTTP_400_BAD_REQUEST, "invalid cursor")
++        stmt = stmt.where(tuple_(Event.created_at, Event.id) < tuple_(cursor_ts, cursor_id))
++
++    stmt = stmt.order_by(Event.created_at.desc(), Event.id.desc()).limit(limit + 1)
++    rows = (await session.execute(stmt)).scalars().all()
++
++    items = rows[:limit]
++    next_cursor = encode_cursor(items[-1].created_at, items[-1].id) if len(rows) > limit else None
++    response.headers["Cache-Control"] = "private, no-store"
++    return EventPage(items=[EventOut.model_validate(r) for r in items], next_cursor=next_cursor)
++
++
++@router.get("/export.csv")
++async def export_events(
++    scope: Scope,
++    session: DbSession,
++    kind: list[str] = Query(default=[]),
++    since: AwareDatetime | None = None,
++):
++    stmt = _filtered(scope.org_id, kind, since).order_by(Event.created_at.desc(), Event.id.desc()).limit(10_000)
++    rows = (await session.execute(stmt)).scalars().all()
++    body = await asyncio.to_thread(events_to_csv, rows)
++    return Response(body, media_type="text/csv", headers={"Content-Disposition": 'attachment; filename="events.csv"'})
+diff --git a/app/schemas/events.py b/app/schemas/events.py
+index f01261c..5536891 100644
+--- a/app/schemas/events.py
++++ b/app/schemas/events.py
+@@ -12,3 +12,8 @@ class EventOut(BaseModel):
+     kind: str
+     payload: dict
+     created_at: datetime
++
++
++class EventPage(BaseModel):
++    items: list[EventOut]
++    next_cursor: str | None = None
+diff --git a/tests/test_events_pagination.py b/tests/test_events_pagination.py
+new file mode 100644
+index 0000000..7a06b2a
+--- /dev/null
++++ b/tests/test_events_pagination.py
+@@ -0,0 +1,79 @@
++import uuid
++from datetime import datetime, timedelta, timezone
++
++import pytest
++
++from app.models.event import Event
++from app.pagination import InvalidCursor, decode_cursor, encode_cursor
++
++pytestmark = pytest.mark.asyncio
++
++T0 = datetime(2026, 3, 1, 12, 0, 0, tzinfo=timezone.utc)
++
++
++def make_event(org_id, *, at, kind="login", n=0):
++    return Event(id=uuid.uuid4(), org_id=org_id, kind=kind, payload={"n": n}, created_at=at)
++
++
++async def collect_all(client, headers, **params):
++    seen, cursor = [], None
++    while True:
++        q = {**params, **({"cursor": cursor} if cursor else {})}
++        page = (await client.get("/events", params=q, headers=headers)).json()
++        seen.extend(i["id"] for i in page["items"])
++        cursor = page["next_cursor"]
++        if cursor is None:
++            return seen
++
++
++async def test_pages_cover_all_events_once(client, session, org, headers):
++    for i in range(120):
++        session.add(make_event(org.id, at=T0 + timedelta(seconds=i), n=i))
++    await session.commit()
++    seen = await collect_all(client, headers, limit=25)
++    assert len(seen) == 120
++    assert len(set(seen)) == 120
++
++
++async def test_ties_on_created_at_are_not_skipped(client, session, org, headers):
++    for i in range(60):
++        session.add(make_event(org.id, at=T0, n=i))
++    await session.commit()
++    seen = await collect_all(client, headers, limit=7)
++    assert len(set(seen)) == 60
++
++
++async def test_filters_by_kind(client, session, org, headers):
++    for i in range(10):
++        session.add(make_event(org.id, at=T0 + timedelta(seconds=i), kind="invite" if i % 2 else "login", n=i))
++    await session.commit()
++    resp = await client.get("/events", params={"kind": "invite"}, headers=headers)
++    assert {i["kind"] for i in resp.json()["items"]} == {"invite"}
++
++
++async def test_other_orgs_events_are_not_returned(client, session, org, headers):
++    session.add(make_event(uuid.uuid4(), at=T0))
++    await session.commit()
++    resp = await client.get("/events", headers=headers)
++    assert resp.json()["items"] == []
++
++
++async def test_naive_since_is_rejected(client, headers):
++    resp = await client.get("/events", params={"since": "2026-03-01T00:00:00"}, headers=headers)
++    assert resp.status_code == 422
++
++
++async def test_garbage_cursor_is_400(client, headers):
++    resp = await client.get("/events", params={"cursor": "not-a-cursor!!"}, headers=headers)
++    assert resp.status_code == 400
++
++
++def test_cursor_roundtrip():
++    eid = uuid.uuid4()
++    ts, got = decode_cursor(encode_cursor(T0, eid))
++    assert (ts, got) == (T0, eid)
++
++
++def test_decode_rejects_missing_separator():
++    with pytest.raises(InvalidCursor):
++        decode_cursor("MTIzNDU2")

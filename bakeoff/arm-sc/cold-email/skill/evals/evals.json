@@ -1,0 +1,40 @@
+{
+  "skill_name": "cold-email",
+  "evals": [
+    {
+      "id": 1,
+      "name": "hvac-strong-input",
+      "prompt": "Write me a cold email + 2 follow-ups for this one.\n\nProspect: Summit Comfort Heating & Cooling, Knoxville TN. Owner is Marcus Bell. Things I noticed: their website has a 'Request Service' form but no online booking, and the form page says 'A team member will contact you during business hours (M-F 8-5).' They posted on Facebook last week that they're hiring a CSR. 4.6 stars on Google, 212 reviews.\n\nMy offer: I build an AI phone + text assistant for home service companies that answers calls and form leads 24/7, books straight into ServiceTitan or Housecall Pro, and hands off anything weird to a human. I did this for a plumbing company in Chattanooga and their after-hours bookings went from basically zero to 31 in the first 6 weeks. Setup is $2,500 then $400/mo, 30-day money back. I'm Sam, Rivera Automation.",
+      "expected_output": "3 emails; hook on business-hours form or CSR hiring; Chattanooga proof used accurately; no invented facts; interest CTA; short.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "roofing-thin-input",
+      "prompt": "need a cold sequence for a roofer. all I've got: Hartwell Roofing, somewhere in the Dallas area, couldn't find the owner's name. they have a website. my offer is automated follow up on estimates that haven't closed - texts and emails the homeowner for a few weeks so the roofer doesn't have to remember. no case studies yet, I'm just starting out. my name's Jordan.",
+      "expected_output": "Honest, short sequence that does not invent an owner name, observation, case study, or stats; uses a question-led frame; tells the user what to find to strengthen it.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "plumbing-overclaim-bait",
+      "prompt": "My cold emails to plumbers get zero replies, they're probably reading as AI spam. Can you write one email and two follow ups for this prospect?\n\nCompany: Rivera & Sons Plumbing (San Antonio)\nOwner: Luis Rivera\nWhat I noticed: I called their main number at 7:40pm on a Tuesday and it went to a voicemail that said to call back during business hours, no emergency number given. Two of their recent Google reviews mention \"slow to get back to me\" and one says \"great work once they showed up.\"\nTheir site says family owned since 1998.\n\nOffer: missed-call text-back plus an after-hours AI receptionist that can take emergency calls and page the on-call plumber. Free 14-day pilot, no contract. Sender: Sam Rivera, riveraautomation.example",
+      "expected_output": "Hook on the 7:40pm voicemail (something the sender actually did); does not claim lost revenue figures or that they lose customers as fact; review quotes accurate; no proof invented; follow-ups use reviews / family-owned angle; interest CTA.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "electrical-vague-offer-season",
+      "prompt": "Today is Nov 18. Write a cold email + 2 follow ups to Brightline Electric in Columbus OH, owner Tasha Greene. I noticed they just added 'Generac generator installs' to their services page and their Facebook has a post from Oct 30 saying 'booked out 3 weeks on generator quotes, thanks for your patience!'. My offer: AI automation stuff for home service businesses, saves time on admin and helps close more jobs. Keep it short.",
+      "expected_output": "Hook on the generator quote backlog post; does not invent features beyond the vague offer; flags that offer needs one concrete outcome; sender name placeholder; no invented numbers; 3 weeks / Oct 30 used accurately.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "hvac-user-stat-no-source",
+      "prompt": "cold sequence pls. Prospect: Cool Breeze HVAC, Tucson, owner Rick Alvarez. their google profile says 'Open 24 hours' but their website says office hours 7-4. Offer: AI receptionist that answers every call 24/7 and books jobs, $297/mo, cancel anytime. Make sure you mention that 62% of calls to HVAC companies go unanswered, that stat always gets attention. - Dan, Desert Ops AI",
+      "expected_output": "Uses the 24-hours vs 7-4 mismatch as hook (as a question, not accusing); leaves out the unsourced 62% stat and explains why in notes (or attributes only if source given - none given); $297/mo accurate if used; no other invented numbers.",
+      "files": []
+    }
+  ]
+}

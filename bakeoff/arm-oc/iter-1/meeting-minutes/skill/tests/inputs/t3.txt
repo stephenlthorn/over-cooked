@@ -1,0 +1,225 @@
+Auto-generated captions | Routeline + Brightwell Freight - dispatch outage follow-up
+Recording started Tuesday 2026-05-12 14:02
+Captions are automatic and may contain errors. Speaker labels are best-effort.
+
+[00:00:09] Mia Chen: ok i think we're recording yeah it says recording. hi everybody thanks for making the time. so i've got dana and raj from brightwell, tomas and ewan from our side. carol i think is going to join late she's coming off another thing
+[00:00:24] Dana Whitfield: yep she said around quarter past
+[00:00:27] Mia Chen: perfect. so the plan for today, recap what happened on the thirtieth, talk about what we're doing to make it right, the root cause report, how you reach us when something is on fire, and then i've got a couple of contract things
+[00:00:41] Dana Whitfield: can i say something before we start
+[00:00:44] Mia Chen: of course
+[00:00:46] Dana Whitfield: i want it on the record that this was the worst day we have had as a customer of yours. three hours and forty minutes. our dispatchers were building routes in a spreadsheet. we had twenty two hundred deliveries go out late, we paid overtime to forty people, and i had a customer call me personally at nine at night
+[00:01:12] Mia Chen: that's completely fair dana and i'm not going to try and spin it. i'm sorry. it should not have happened
+[00:01:19] Dana Whitfield: and the first message we got from you said degraded performance. degraded. we were down
+[00:01:26] Tomas Herrera: yeah that one's on us, the wording on the first notice was wrong, we templated it as a performance incident
+[00:01:34] Dana Whitfield: and the status page was green for like forty minutes while my phone was melting
+[00:01:40] Raj Menon: it was green until almost ten
+[00:01:43] Tomas Herrera: i hear you. i don't have a good answer on why it stayed green that long yet, the status page pulls from a health check that was passing, which is its own problem
+[00:01:55] Dana Whitfield: ok well somebody needs to figure that out
+[00:01:58] Tomas Herrera: agreed. [crosstalk]
+[00:02:01] Mia Chen: sorry go ahead tomas
+[00:02:03] Tomas Herrera: no no you go
+[00:02:05] Mia Chen: i was going to say ewan can you walk through the timeline so everybody's looking at the same facts
+[00:02:12] Ewan Brooks: sure. so thursday april thirtieth, at nine fourteen eastern we pushed a config change to the dispatch api gateway. it was a routing table update, it was supposed to be a no op for existing tenants. it wasn't. the new table dropped the regional prefix for about a third of tenants and brightwell was one of them
+[00:02:41] Ewan Brooks: requests started failing at nine sixteen, we got the first alert at nine twenty two, and it took us until a little after ten to connect the alert to the config push
+[00:02:55] Raj Menon: a little after ten that's forty five minutes
+[00:02:58] Ewan Brooks: yeah. it is. we rolled back at twelve fifty four and traffic was normal by one oh five or so
+[00:03:10] Raj Menon: and between nine twenty and noon you had no one who could just roll it back
+[00:03:15] Ewan Brooks: we had a rollback but it needed a second approver and the second approver was on a flight. that's one of the things in the review
+[00:03:25] Dana Whitfield: a flight
+[00:03:27] Ewan Brooks: yes
+[00:03:29] Dana Whitfield: wow ok
+[00:03:31] Raj Menon: one thing i want to ask now so i don't forget. was the retry storm our fault. because our client was hammering you, i watched the logs, and i want to know if we made it worse or if we caused it
+[00:03:48] Ewan Brooks: i don't want to answer that off the cuff, i'd rather get the numbers in front of me. let me come back to it
+[00:03:54] Raj Menon: ok but i do want an answer today
+[00:03:57] Ewan Brooks: understood, i'll get to it before we're done
+[00:04:02] Mia Chen: so let me frame the rest. there's the review, which is what we call the root cause thing, there's credits, there's the escalation path, and then the contract stuff. ewan, how are you thinking about the review
+[00:04:19] Ewan Brooks: so my proposal is a written root cause report. timeline, contributing factors, what we're changing. i can have that to you friday, that's the fifteenth
+[00:04:33] Dana Whitfield: friday works for me
+[00:04:36] Mia Chen: great so let's call that the plan, written report friday the fifteenth
+[00:04:41] Raj Menon: can i push on that though. honestly i'd rather not read a pdf. i've read your last two post incident documents and they were fine, they were also written by someone in marketing. i want to talk to the engineers who actually pushed the change
+[00:05:02] Ewan Brooks: i mean, i'm one of those engineers
+[00:05:05] Raj Menon: then i want to talk to you for an hour and ask questions
+[00:05:10] Ewan Brooks: ok that's fair. i'm fine with a live walkthrough. if we do a live session i'd say we skip the formal document, it's a lot of work to do both in the same week
+[00:05:23] Dana Whitfield: raj is that what you want
+[00:05:25] Raj Menon: yes. live. screen share, the actual graphs
+[00:05:30] Dana Whitfield: ok then do that instead. scrap the written one
+[00:05:35] Ewan Brooks: ok. then live walkthrough, this thursday the fourteenth, two pm eastern, an hour
+[00:05:44] Raj Menon: works
+[00:05:46] Dana Whitfield: works for me, and carol is going to want to hear about it but she's not going to come to an hour long engineering thing so
+[00:05:55] Mia Chen: we'll deal with carol when she gets here. i'll send the invite for thursday
+[00:06:01] Raj Menon: thanks
+[00:06:03] Raj Menon: ok one more thing for that session. i need the exact sequence of alerts that fired and when, from your side, so i can line it up with ours. can somebody send me the paging timeline
+[00:06:17] Ewan Brooks: tomas you have the pager export, can you take that
+[00:06:22] Speaker 2: yep i can do that
+[00:06:25] Ewan Brooks: by when raj
+[00:06:27] Raj Menon: thursday morning at the latest, i want to read it before the session
+[00:06:32] Tomas Herrera: thursday morning, got it
+[00:06:36] Mia Chen: you mean the one from pagerduty
+[00:06:38] Tomas Herrera: and the status page audit log, i'll attach both
+[00:06:44] Dana Whitfield: oh and while we're at it, tomas can you also sign raj and me up for the status page notifications, right now we're not subscribed to anything, which i found out the hard way
+[00:06:56] Tomas Herrera: yes absolutely, i'll do that today. dana and raj, and carol when she's here
+[00:07:03] Dana Whitfield: great
+[00:07:12] Mia Chen: ok so, credits. i want to be upfront that i have some authority here but not unlimited. what i can put on the table today is one month of service credit
+[00:07:26] Dana Whitfield: one month
+[00:07:28] Mia Chen: one month of the platform fee, applied to your next invoice
+[00:07:33] Dana Whitfield: mia with respect. that does not begin to cover what this cost us. the overtime alone
+[00:07:42] Mia Chen: i know. i know. let me come back with two months. two months of platform fees
+[00:07:52] Dana Whitfield: i mean it's better. it's still not the number i want but it's the first one that's not insulting. if you're asking me would i take it to carol as the minimum, then yes, two months is the floor i would take to carol
+[00:08:08] Mia Chen: ok. and i'd apply it to the june and july invoices, one each, so it's visible
+[00:08:15] Dana Whitfield: fine
+[00:08:17] Raj Menon: honestly i'd also take a fruit basket
+[00:08:20] Mia Chen: i will personally hand deliver one, ha. i'm kidding. kind of
+[00:08:26] Dana Whitfield: [laughs]
+[00:08:30] Tomas Herrera: i'll bring the pastries to the walkthrough. everybody loves pastries
+[00:08:35] Dana Whitfield: we do not need pastries tomas we need uptime
+[00:08:40] Tomas Herrera: fair, fair
+[00:09:48] Mia Chen: while we wait for carol, ewan, anything on the retry question
+[00:09:55] Ewan Brooks: not yet, i'm still pulling it
+[00:10:20] Dana Whitfield: should we just move on to the escalation thing
+[00:10:23] Mia Chen: yes. so how do you reach us when something is on fire. tomas this is yours
+[00:10:30] Tomas Herrera: right so today you open a ticket, which is fine for a billing question and awful for an outage. what i'd like to move to is a dedicated shared slack channel, brightwell escalations, with a fifteen minute response commitment from us
+[00:10:51] Raj Menon: slack for an outage though, i don't love that. when everything is down i want a phone number that rings a human
+[00:11:01] Tomas Herrera: i mean we can do that
+[00:11:04] Mia Chen: yeah let's give them the on call number then. direct line to whoever is on call, for any severity
+[00:11:12] Raj Menon: great. so that's the decision, we get the on call phone
+[00:11:17] Dana Whitfield: ok good
+[00:11:19] Tomas Herrera: hold on. hold on. i said we can do that but i can't give a customer the on call number for any severity, it's a rotating pager, it's my engineers' personal phones basically, if every severity two goes to a phone at two in the morning i'll lose half my team
+[00:11:41] Mia Chen: ok that's a real point
+[00:11:44] Tomas Herrera: so what i'd say is the shared channel for everything, with the fifteen minute commitment, and i'd rather not do the direct phone
+[00:11:55] Raj Menon: tomas you're not hearing me. total outage. i'm not typing in slack
+[00:12:03] Tomas Herrera: ok. what if sev one only, a total outage, you get a hotline that pages the on call engineer. everything else goes through the channel
+[00:12:15] Raj Menon: sev one, phone. sev two and below, slack. fine
+[00:12:21] Dana Whitfield: and the slack channel is in addition not instead right
+[00:12:25] Tomas Herrera: the channel is for everything, sev one too, you'd post and call
+[00:12:30] Mia Chen: ok so we're settled. channel for all severities, fifteen minute response, plus the sev one hotline
+[00:12:38] Raj Menon: yes
+[00:12:42] Dana Whitfield: yes
+[00:12:50] Tomas Herrera: and i'll draft the escalation matrix, who we call, in what order, who the exec contacts are, i'll put that together
+[00:13:01] Mia Chen: you know what, tomas, you're already doing the pager export and the status page work. priya on my side owns our customer success playbook and the matrices live there. let's have priya write it and you review it
+[00:13:18] Tomas Herrera: yeah that's better honestly, priya's done a bunch of them
+[00:13:24] Dana Whitfield: when can we see it
+[00:13:27] Mia Chen: i'd say before our next call. which should be when
+[00:13:32] Dana Whitfield: let's say tuesday june second, same time
+[00:13:36] Mia Chen: tuesday june second two pm. i'll send that invite as well
+[00:13:44] Raj Menon: ok
+
+[00:21:05] Speaker 4: hi sorry i'm here, sorry i'm late, can you hear me
+[00:21:09] Dana Whitfield: yes carol hi, we're glad you're here
+[00:21:12] Mia Chen: carol hi, mia chen, i'm the account manager at routeline. thank you for joining
+[00:21:19] Speaker 4: yes i know who you are. i'm carol ostrander, i run operations for brightwell. dana give me the short version of where we are
+[00:21:30] Dana Whitfield: so we've agreed to a, well, two months of service credit as a minimum, we've agreed on an escalation path, they were going to send a written report and then we changed it to a live walkthrough on thursday
+[00:21:46] Speaker 4: a live walkthrough
+[00:21:48] Dana Whitfield: with raj, with their engineer
+[00:21:51] Speaker 4: and who is that for. i'm not going to sit in an engineering thing. what do i give my board. my board met last thursday and asked me what happened and i said i didn't know
+[00:22:04] Raj Menon: we can brief you after
+[00:22:06] Speaker 4: i don't want a brief i want a document. something i can forward
+[00:22:12] Dana Whitfield: ok yeah. carol's right, we need something in writing for the board. let's go back to the first thing, the written report. we still want the walkthrough but we need the document
+[00:22:25] Ewan Brooks: ok. i can do both, but i'd have to move the date. friday the fifteenth for a real report is too tight, i'm waiting on the raw load balancer logs from our cloud provider and i don't have them yet
+[00:22:42] Dana Whitfield: how long
+[00:22:44] Ewan Brooks: a week from tomorrow, so wednesday the twentieth
+[00:22:49] Carol Austrander: a week from tomorrow. that's two and a half weeks after the outage
+[00:22:55] Ewan Brooks: i know. i'd rather it be right than fast. and here's how i'd protect the date. i asked the provider for the logs, if they aren't back by monday i'm going to reconstruct from our own telemetry and i'll tell you how confident i am in each section
+[00:23:15] Carol Austrander: so if the logs come late you still deliver on the twentieth
+[00:23:19] Ewan Brooks: yes. on the twentieth either way, with a lower confidence label if i'm reconstructing
+[00:23:26] Raj Menon: then the walkthrough shouldn't be thursday, it should be after we've read the thing. i don't want to do the walkthrough before the document exists
+[00:23:36] Ewan Brooks: agreed. day after. thursday the twenty first
+[00:23:41] Raj Menon: ok. thursday the twenty first, we still keep the same time, two pm
+[00:23:47] Ewan Brooks: two pm eastern, fine
+[00:23:50] Mia Chen: so i'll cancel the thursday the fourteenth invite, which i hadn't sent yet anyway, and send the twenty first
+[00:24:00] Carol Austrander: good. now let's talk about the credit, because dana tells me it's two months, and i'm going to be honest, i don't want a credit. a credit means i keep paying you. i want a refund
+[00:24:17] Mia Chen: i understand the instinct. refunds are not something i can approve. credits i can. what i can do is take the refund question to my vp
+[00:24:28] Carol Austrander: and i want three months, not two
+[00:24:32] Mia Chen: i can't commit to three. i can take three to my vp. his name's gareth lowe, he's not on this call
+[00:24:41] Carol Austrander: so when do i hear back
+[00:24:44] Mia Chen: i'll ask him this week and i'll come back to you by the end of next week
+[00:24:50] Carol Austrander: end of next week, so the twenty second
+[00:24:54] Mia Chen: friday the twenty second yes
+[00:24:58] Carol Austrander: and in the meantime two months stands
+[00:25:01] Mia Chen: two months of platform fees on the june and july invoices, that is confirmed, that's not conditional on gareth
+[00:25:10] Carol Austrander: fine. and if gareth says yes to three
+[00:25:14] Mia Chen: then the third month goes on the august invoice. same mechanism. and if he says a refund is possible, i'll come back and we'll talk about whether you want that instead of the credit
+[00:25:27] Carol Austrander: ok. and i'd like that in writing
+[00:25:30] Mia Chen: i'll send a confirmation letter for the two months, thursday this week, that's the fourteenth
+[00:25:37] Carol Austrander: thank you
+[00:25:42] Dana Whitfield: and carol's other point, the exit clause
+[00:25:46] Carol Austrander: yes. if this happens again i want the right to leave at renewal without penalty. termination for convenience, or something like it
+[00:25:58] Mia Chen: that's a contract change and i'm not able to say yes to that. if you want to propose language that goes through legal on both sides
+[00:26:07] Carol Austrander: our lawyers will draft it, they're going to hate it, but they'll draft it
+[00:26:13] Mia Chen: ok. when they have something send it to me and i'll route it
+[00:26:19] Dana Whitfield: do we have a date
+[00:26:21] Carol Austrander: no. when legal gets to it. they are slammed
+[00:26:26] Mia Chen: understood
+[00:26:34] Carol Austrander: one more thing. how many other customers did this hit. i want to know if we were singled out or if it was everyone
+[00:26:43] Ewan Brooks: i mean, about a third of tenants had the prefix problem, that's what i said
+[00:26:50] Carol Austrander: i don't want a fraction, i want a number. how many customers, and were any of them competitors of ours
+[00:26:58] Mia Chen: i'm not sure i'm allowed to share that. i'd have to check what we can disclose about other customers
+[00:27:06] Carol Austrander: well that's a no then
+[00:27:09] Mia Chen: it's not a no it's a i don't know
+[00:27:13] Carol Austrander: [crosstalk] ok
+
+[00:30:22] Dana Whitfield: ok can we do cleveland. we have a new depot opening in cleveland on june eighth, that's the one that's going live on routeline. carol are we still going or do we pause it
+[00:30:37] Carol Austrander: we are not pausing it. june eighth stays. the depot lease is signed, the drivers are hired, we'll go live and watch it
+[00:30:48] Dana Whitfield: ok june eighth stays
+[00:30:52] Mia Chen: understood and we'll have extra eyes on that go live
+[00:30:57] Dana Whitfield: oh sure and i'll just rewrite our entire integration this weekend for fun, no problem
+[00:31:04] Raj Menon: please don't
+[00:31:08] Ewan Brooks: ok so can i answer raj's question from earlier. the retry storm
+[00:31:14] Raj Menon: yes please
+[00:31:17] Ewan Brooks: so from our logs, your client was retrying with no backoff, about forty requests a second per session. that made the gateway load roughly three times worse once it was already failing. it did not cause the failure. the failure was ours, the routing table. but the retry behavior is why recovery was slower than it should have been after the rollback, we had a queue to drain
+[00:31:52] Raj Menon: ok. that's a fair answer. and i'll own the retry thing, that's a bug in our client
+[00:32:00] Ewan Brooks: if you can send me your retry config, the exact settings, i'd like to look at it, i can recommend values
+[00:32:08] Raj Menon: i'll send that tomorrow
+[00:32:11] Ewan Brooks: thanks
+[00:32:30] Mia Chen: ok that's a good one to have closed
+[00:33:10] Ewan Brooks: and related, while we're making each other's lives better. during the incident our support asked you to regenerate your api tokens as a workaround, and the old ones are still active. i'd like those rotated. dana you said raj holds the vault
+[00:33:32] Dana Whitfield: yes that's raj. raj you're the only one with access
+[00:33:37] Raj Menon: yes
+[00:33:39] Dana Whitfield: ok i'll rotate them, end of day tomorrow
+[00:33:44] Ewan Brooks: thank you raj, that's the thirteenth
+[00:33:50] Raj Menon: yep
+[00:34:40] Tomas Herrera: also for the record the old tokens went through a ticket, so a couple of our people saw them. it's not great
+[00:34:51] Raj Menon: that's why i want them rotated
+
+[00:38:12] Ewan Brooks: and for the walkthrough on the twenty first it would help if raj you have a sandbox, a staging environment where we can [inaudible] the new gateway build against [inaudible]
+[00:38:30] Raj Menon: we have a staging but it's [inaudible] last month, i think [inaudible] stale
+[00:38:41] Ewan Brooks: [inaudible] could refresh it before [inaudible]
+[00:38:50] Raj Menon: [inaudible] i'll look at it
+[00:38:55] Ewan Brooks: ok. [inaudible] great
+[00:39:05] Mia Chen: sorry you cut out for a second there, can you say that again ewan
+[00:39:10] Ewan Brooks: it's not important, we can sort it out offline
+[00:39:16] Mia Chen: ok
+
+[00:42:17] Mia Chen: so one more commercial thing and then the sla. we want to make a gesture on top of the credit. what i'd propose is we move brightwell to our premium support tier at no cost for six months
+[00:42:34] Dana Whitfield: that sounds good to me
+[00:42:37] Carol Austrander: that sounds fine
+[00:42:40] Raj Menon: wait. i'm not saying no. i just don't know what premium includes. does premium get the sev one hotline, or is that already what we just agreed, and does the fifteen minute response change. i'd want to see the tier sheet before we say yes
+[00:42:58] Mia Chen: sure, i can send the tier sheet
+[00:43:02] Dana Whitfield: raj you're being picky
+[00:43:05] Raj Menon: i'm being careful. i'm not going to sign us up for something i haven't read
+[00:43:11] Mia Chen: no that's fair. i'll send you the tier sheet and we'll circle back
+[00:43:18] Carol Austrander: fine
+[00:43:25] Mia Chen: and the sla. our standard is ninety nine point nine five. and i'd propose a credit ladder when we miss it
+[00:43:36] Carol Austrander: ninety nine point nine five on a system that was down for almost four hours in one morning. no. i want ninety nine point nine nine and i want teeth
+[00:43:48] Mia Chen: that's a big step up from where we are
+[00:43:52] Carol Austrander: i know what it is
+[00:43:55] Dana Whitfield: carol i think we should probably park it, we've spent most of the hour on the incident and we need legal in the room for sla language anyway
+[00:44:06] Carol Austrander: fine. next call
+[00:44:09] Mia Chen: ok so sla language, we park it, next call, june second
+[00:44:15] Dana Whitfield: yes
+[00:44:19] Ewan Brooks: i'll want to be in that conversation, i can tell you what ninety nine nine nine would require architecturally
+[00:44:28] Mia Chen: noted
+
+[00:49:31] Dana Whitfield: ok i think we're out of time and we've been long. let me read back what i have
+[00:49:38] Dana Whitfield: written root cause report wednesday the twentieth, walkthrough thursday the twenty first. two months credit confirmed on june and july, mia is talking to gareth about three. escalation path is the channel plus the hotline for sev one. cleveland june eighth stays. sla is next call
+[00:50:02] Carol Austrander: and i want to know who is making sure all of this actually happens. is it you mia
+[00:50:08] Mia Chen: yes. i'm the single point of contact. i'll send a summary of this call by end of day tomorrow
+[00:50:16] Carol Austrander: thank you
+[00:50:19] Mia Chen: and i'll send the walkthrough invite, the next call invite, the confirmation letter, the tier sheet
+[00:50:27] Dana Whitfield: ok good
+[00:50:31] Tomas Herrera: sorry, can i just add, the status page thing, i know i didn't give a real answer on that. i'm going to be honest we don't have one yet
+[00:50:40] Carol Austrander: well that's not great
+[00:50:43] Tomas Herrera: i know. it's on our list
+[00:50:47] Dana Whitfield: ok. thanks everyone
+[00:50:50] Mia Chen: thank you all, again i'm sorry
+[00:50:55] Raj Menon: bye
+[00:50:57] Carol Austrander: bye

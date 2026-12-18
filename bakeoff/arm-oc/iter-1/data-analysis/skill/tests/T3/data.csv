@@ -1,0 +1,526 @@
+user_id,email_domain,signup_date,onboarding_version,segment,country,activated_14d,days_to_activate,sessions_first_7d
+U40001,wayne-ent.com,2025-09-01,v1,Enterprise Trial,US,N,999,1
+U40002,initech.io,2025-09-02,v1,Self-Serve,IN,N,999,1
+U40003,umbrella.co,2025-09-02,v1,Self-Serve,US,Y,0,7
+U40004,soylent.org,2025-09-02,v1,Enterprise Trial,IN,Y,11,5
+U40005,blackmesa.org,2025-09-02,v1,Enterprise Trial,DE,Y,0,9
+U40006,hooli.com,2025-09-02,v1,Enterprise Trial,US,Y,13,17
+U40007,massive-dyn.com,2025-09-02,v1,Enterprise Trial,US,Y,0,6
+U40008,oscorp.com,2025-09-02,v1,Enterprise Trial,IN,Y,0,6
+U40009,blackmesa.org,2025-09-02,v1,Self-Serve,US,N,999,2
+U40010,gmail.com,2025-09-02,v1,Self-Serve,US,N,999,4
+U40011,dundermifflin.com,2025-09-03,v1,Enterprise Trial,US,Y,1,16
+U40012,gringotts.co,2025-09-03,v1,Enterprise Trial,IN,Y,0,16
+U40013,globex.com,2025-09-03,v1,Enterprise Trial,US,Y,1,6
+U40014,umbrella.co,2025-09-03,v1,Enterprise Trial,UK,N,999,0
+U40015,gmail.com,2025-09-03,v1,Self-Serve,BR,N,999,3
+U40016,gmail.com,2025-09-03,v1,Self-Serve,IN,N,999,3
+U40017,initech.io,2025-09-03,v1,Enterprise Trial,US,Y,0,6
+U40018,gmail.com,2025-09-03,v1,Self-Serve,IN,N,999,3
+U40019,umbrella.co,2025-09-03,v1,Enterprise Trial,DE,Y,3,12
+U40020,gmail.com,2025-09-04,v1,Self-Serve,UK,N,999,1
+U40021,initech.io,2025-09-04,v1,Enterprise Trial,US,Y,5,12
+U40022,umbrella.co,2025-09-04,v1,Enterprise Trial,BR,Y,0,10
+U40023,gmail.com,2025-09-04,v1,Self-Serve,US,N,999,2
+U40024,wayne-ent.com,2025-09-04,v1,Enterprise Trial,US,Y,1,8
+U40025,blackmesa.org,2025-09-04,v1,Enterprise Trial,CA,N,999,3
+U40026,gmail.com,2025-09-04,v1,Self-Serve,US,Y,1,7
+U40027,yahoo.com,2025-09-04,v1,Self-Serve,IN,N,999,1
+U40028,stark-ind.com,2025-09-05,v1,Enterprise Trial,US,N,999,2
+U40029,gringotts.co,2025-09-05,v1,Enterprise Trial,IN,N,999,1
+U40030,outlook.com,2025-09-05,v1,Self-Serve,IN,N,999,2
+U40031,acmecorp.com,2025-09-05,v1,Enterprise Trial,IN,Y,3,5
+U40032,gmail.com,2025-09-05,v1,Self-Serve,CA,N,999,1
+U40033,gmail.com,2025-09-05,v1,Self-Serve,CA,Y,1,6
+U40034,wayne-ent.com,2025-09-05,v1,Enterprise Trial,UK,Y,6,15
+U40035,monsters-inc.com,2025-09-05,v1,Enterprise Trial,IN,Y,4,9
+U40036,outlook.com,2025-09-06,v1,Self-Serve,US,Y,7,16
+U40037,initech.io,2025-09-06,v1,Enterprise Trial,UK,Y,0,14
+U40038,aperture.io,2025-09-06,v1,Enterprise Trial,CA,Y,3,18
+U40039,hooli.com,2025-09-06,v1,Enterprise Trial,CA,Y,3,15
+U40040,hooli.com,2025-09-06,v1,Self-Serve,US,N,999,3
+U40041,gmail.com,2025-09-06,v1,Self-Serve,DE,N,999,2
+U40042,gmail.com,2025-09-06,v1,Self-Serve,US,N,999,2
+U40043,gmail.com,2025-09-06,v1,Self-Serve,UK,N,999,1
+U40044,cyberdyne.ai,2025-09-06,v1,Enterprise Trial,IN,N,999,0
+U40045,gmail.com,2025-09-06,v1,Self-Serve,DE,N,999,2
+U40046,vandelay.co,2025-09-07,v1,Self-Serve,DE,N,999,2
+U40047,oscorp.com,2025-09-07,v1,Enterprise Trial,UK,Y,3,16
+U40048,wayne-ent.com,2025-09-07,v1,Enterprise Trial,BR,N,999,3
+U40049,vandelay.co,2025-09-07,v1,Enterprise Trial,US,Y,3,9
+U40050,gmail.com,2025-09-07,v1,Self-Serve,US,Y,5,17
+U40051,wonka.biz,2025-09-07,v1,Enterprise Trial,US,Y,0,4
+U40052,hooli.com,2025-09-08,v1,Enterprise Trial,US,Y,0,10
+U40053,blackmesa.org,2025-09-08,v1,Enterprise Trial,US,Y,7,13
+U40054,wonka.biz,2025-09-08,v1,Enterprise Trial,UK,Y,8,15
+U40055,outlook.com,2025-09-08,v1,Self-Serve,IN,N,999,0
+U40056,tyrell.co,2025-09-08,v1,Enterprise Trial,US,Y,1,14
+U40057,massive-dyn.com,2025-09-08,v1,Enterprise Trial,IN,Y,9,13
+U40058,monsters-inc.com,2025-09-08,v1,Self-Serve,IN,Y,2,15
+U40059,gmail.com,2025-09-09,v1,Self-Serve,US,N,999,1
+U40060,aperture.io,2025-09-09,v1,Enterprise Trial,US,Y,4,14
+U40061,piedpiper.net,2025-09-09,v1,Enterprise Trial,US,Y,1,18
+U40062,blackmesa.org,2025-09-09,v1,Self-Serve,US,N,999,5
+U40063,gringotts.co,2025-09-09,v1,Enterprise Trial,US,Y,5,20
+U40064,cyberdyne.ai,2025-09-09,v1,Enterprise Trial,US,Y,0,16
+U40065,gmail.com,2025-09-09,v1,Self-Serve,BR,Y,4,5
+U40066,gmail.com,2025-09-09,v1,Self-Serve,IN,N,999,0
+U40067,piedpiper.net,2025-09-09,v1,Enterprise Trial,DE,N,999,0
+U40068,oscorp.com,2025-09-09,v1,Enterprise Trial,IN,Y,0,4
+U40069,blackmesa.org,2025-09-09,v1,Enterprise Trial,US,N,999,1
+U40070,wayne-ent.com,2025-09-10,v1,Enterprise Trial,US,Y,3,16
+U40071,dundermifflin.com,2025-09-10,v1,Enterprise Trial,US,Y,3,6
+U40072,umbrella.co,2025-09-10,v1,Enterprise Trial,US,N,999,1
+U40073,piedpiper.net,2025-09-10,v1,Enterprise Trial,CA,N,999,0
+U40074,initech.io,2025-09-10,v1,Enterprise Trial,DE,Y,0,16
+U40075,wayne-ent.com,2025-09-10,v1,Enterprise Trial,IN,Y,0,6
+U40076,cyberdyne.ai,2025-09-10,v1,Self-Serve,US,N,999,1
+U40077,dundermifflin.com,2025-09-10,v1,Self-Serve,US,N,999,1
+U40078,hooli.com,2025-09-10,v1,Enterprise Trial,US,Y,0,17
+U40079,cyberdyne.ai,2025-09-11,v1,Enterprise Trial,IN,Y,9,4
+U40080,wayne-ent.com,2025-09-11,v1,Self-Serve,US,N,999,0
+U40081,gmail.com,2025-09-11,v1,Self-Serve,US,N,999,0
+U40082,yahoo.com,2025-09-11,v1,Self-Serve,US,Y,10,10
+U40083,outlook.com,2025-09-11,v1,Self-Serve,IN,N,999,2
+U40084,outlook.com,2025-09-11,v1,Self-Serve,US,N,999,0
+U40085,cyberdyne.ai,2025-09-12,v1,Enterprise Trial,US,Y,0,4
+U40086,hooli.com,2025-09-12,v1,Enterprise Trial,BR,Y,5,15
+U40087,vandelay.co,2025-09-12,v1,Self-Serve,DE,N,999,2
+U40088,outlook.com,2025-09-12,v1,Self-Serve,BR,N,999,4
+U40089,yahoo.com,2025-09-12,v1,Self-Serve,US,N,999,3
+U40090,proton.me,2025-09-13,v1,Self-Serve,IN,Y,2,20
+U40091,globex.com,2025-09-13,v1,Self-Serve,US,Y,6,12
+U40092,gmail.com,2025-09-13,v1,Self-Serve,US,N,999,0
+U40093,outlook.com,2025-09-13,v1,Self-Serve,IN,Y,2,14
+U40094,gringotts.co,2025-09-13,v1,Self-Serve,US,N,999,1
+U40095,soylent.org,2025-09-13,v1,Enterprise Trial,US,Y,3,10
+U40096,vandelay.co,2025-09-13,v1,Self-Serve,US,Y,1,5
+U40097,outlook.com,2025-09-14,v1,Self-Serve,US,Y,6,13
+U40098,gmail.com,2025-09-14,v1,Self-Serve,DE,N,999,1
+U40099,blackmesa.org,2025-09-14,v1,Self-Serve,US,Y,4,19
+U40100,acmecorp.com,2025-09-14,v1,Enterprise Trial,US,Y,0,8
+U40101,acmecorp.com,2025-09-14,v1,Self-Serve,BR,N,999,2
+U40102,outlook.com,2025-09-14,v1,Self-Serve,US,N,999,1
+U40103,aperture.io,2025-09-14,v1,Enterprise Trial,BR,Y,9,12
+U40104,acmecorp.com,2025-09-14,v1,Enterprise Trial,US,Y,1,20
+U40105,aperture.io,2025-09-15,v1,Enterprise Trial,US,Y,1,18
+U40106,vandelay.co,2025-09-15,v1,Enterprise Trial,BR,Y,2,6
+U40107,cyberdyne.ai,2025-09-15,v1,Enterprise Trial,US,Y,7,7
+U40108,massive-dyn.com,2025-09-15,v1,Enterprise Trial,DE,Y,3,18
+U40109,yahoo.com,2025-09-16,v1,Self-Serve,US,N,999,1
+U40110,wonka.biz,2025-09-16,v1,Enterprise Trial,IN,Y,8,10
+U40111,stark-ind.com,2025-09-16,v1,Self-Serve,IN,N,999,0
+U40112,gmail.com,2025-09-16,v1,Self-Serve,US,Y,3,6
+U40113,gmail.com,2025-09-16,v1,Self-Serve,US,N,999,2
+U40114,umbrella.co,2025-09-16,v1,Self-Serve,US,N,999,1
+U40115,wonka.biz,2025-09-16,v1,Enterprise Trial,UK,Y,0,16
+U40116,tyrell.co,2025-09-16,v1,Enterprise Trial,DE,Y,2,9
+U40117,stark-ind.com,2025-09-16,v1,Self-Serve,UK,Y,0,17
+U40118,outlook.com,2025-09-16,v1,Self-Serve,BR,Y,1,9
+U40119,umbrella.co,2025-09-16,v1,Self-Serve,IN,Y,6,14
+U40120,wayne-ent.com,2025-09-16,v1,Enterprise Trial,US,Y,3,12
+U40121,proton.me,2025-09-17,v1,Self-Serve,CA,N,999,3
+U40122,gmail.com,2025-09-17,v1,Self-Serve,UK,Y,2,9
+U40123,gmail.com,2025-09-17,v1,Self-Serve,UK,Y,7,16
+U40124,gmail.com,2025-09-17,v1,Self-Serve,US,N,999,1
+U40125,stark-ind.com,2025-09-17,v1,Self-Serve,US,Y,4,10
+U40126,blackmesa.org,2025-09-17,v1,Enterprise Trial,US,Y,1,18
+U40127,umbrella.co,2025-09-17,v1,Enterprise Trial,US,Y,4,17
+U40128,hooli.com,2025-09-17,v1,Enterprise Trial,UK,Y,5,10
+U40129,initech.io,2025-09-17,v1,Enterprise Trial,US,Y,2,12
+U40130,gmail.com,2025-09-17,v1,Self-Serve,IN,N,999,3
+U40131,oscorp.com,2025-09-17,v1,Self-Serve,IN,N,999,3
+U40132,dundermifflin.com,2025-09-17,v1,Enterprise Trial,US,Y,3,19
+U40133,yahoo.com,2025-09-18,v1,Self-Serve,US,N,999,0
+U40134,tyrell.co,2025-09-18,v1,Enterprise Trial,BR,N,999,4
+U40135,gringotts.co,2025-09-18,v1,Enterprise Trial,US,Y,0,14
+U40136,monsters-inc.com,2025-09-18,v1,Enterprise Trial,UK,Y,8,5
+U40137,globex.com,2025-09-18,v1,Enterprise Trial,US,Y,11,8
+U40138,gmail.com,2025-09-18,v1,Self-Serve,US,N,999,3
+U40139,umbrella.co,2025-09-18,v1,Enterprise Trial,IN,Y,2,19
+U40140,stark-ind.com,2025-09-18,v1,Enterprise Trial,CA,N,999,2
+U40141,cyberdyne.ai,2025-09-18,v1,Enterprise Trial,US,N,999,1
+U40142,soylent.org,2025-09-18,v1,Enterprise Trial,BR,N,999,2
+U40143,initech.io,2025-09-18,v1,Self-Serve,CA,Y,0,17
+U40144,acmecorp.com,2025-09-19,v1,Enterprise Trial,BR,Y,0,19
+U40145,yahoo.com,2025-09-19,v1,Self-Serve,BR,N,999,1
+U40146,initech.io,2025-09-19,v1,Enterprise Trial,BR,Y,0,4
+U40147,gmail.com,2025-09-19,v1,Self-Serve,US,N,999,2
+U40148,gmail.com,2025-09-19,v1,Self-Serve,US,N,999,0
+U40149,soylent.org,2025-09-19,v1,Enterprise Trial,US,Y,0,20
+U40150,acmecorp.com,2025-09-19,v1,Self-Serve,US,Y,0,16
+U40151,wonka.biz,2025-09-19,v1,Enterprise Trial,US,Y,1,20
+U40152,dundermifflin.com,2025-09-19,v1,Enterprise Trial,BR,Y,7,8
+U40153,globex.com,2025-09-19,v1,Enterprise Trial,US,N,999,3
+U40154,proton.me,2025-09-19,v1,Self-Serve,BR,N,999,0
+U40155,vandelay.co,2025-09-20,v1,Enterprise Trial,US,Y,6,18
+U40156,hooli.com,2025-09-20,v1,Enterprise Trial,CA,N,999,1
+U40157,initech.io,2025-09-20,v1,Enterprise Trial,US,Y,1,11
+U40158,gmail.com,2025-09-20,v1,Self-Serve,US,N,999,0
+U40159,vandelay.co,2025-09-20,v1,Self-Serve,CA,N,999,2
+U40160,wonka.biz,2025-09-20,v1,Enterprise Trial,US,N,999,2
+U40161,gmail.com,2025-09-20,v1,Self-Serve,US,N,999,4
+U40162,gmail.com,2025-09-20,v1,Self-Serve,US,N,999,1
+U40163,proton.me,2025-09-20,v1,Self-Serve,US,N,999,2
+U40164,yahoo.com,2025-09-20,v1,Self-Serve,US,Y,4,11
+U40165,proton.me,2025-09-20,v1,Self-Serve,IN,N,999,1
+U40166,gmail.com,2025-09-20,v1,Self-Serve,US,N,999,1
+U40167,yahoo.com,2025-09-21,v1,Self-Serve,DE,Y,7,7
+U40168,umbrella.co,2025-09-21,v1,Enterprise Trial,CA,Y,9,6
+U40169,globex.com,2025-09-21,v1,Enterprise Trial,DE,N,999,0
+U40170,hooli.com,2025-09-21,v1,Enterprise Trial,IN,Y,1,18
+U40171,vandelay.co,2025-09-21,v1,Enterprise Trial,UK,N,999,1
+U40172,outlook.com,2025-09-21,v1,Self-Serve,DE,Y,9,17
+U40173,soylent.org,2025-09-21,v1,Enterprise Trial,UK,Y,1,10
+U40174,outlook.com,2025-09-21,v1,Self-Serve,US,N,999,1
+U40175,cyberdyne.ai,2025-09-21,v1,Enterprise Trial,BR,Y,2,7
+U40176,vandelay.co,2025-09-21,v1,Enterprise Trial,BR,Y,0,8
+U40177,wayne-ent.com,2025-09-21,v1,Enterprise Trial,CA,N,999,0
+U40178,vandelay.co,2025-09-21,v1,Enterprise Trial,BR,Y,2,10
+U40179,globex.com,2025-09-21,v1,Enterprise Trial,DE,Y,0,9
+U40180,gringotts.co,2025-09-22,v1,Self-Serve,US,N,999,4
+U40181,hooli.com,2025-09-22,v1,Enterprise Trial,IN,Y,3,10
+U40182,acmecorp.com,2025-09-22,v1,Enterprise Trial,BR,Y,0,19
+U40183,wonka.biz,2025-09-22,v1,Enterprise Trial,IN,Y,6,6
+U40184,cyberdyne.ai,2025-09-22,v1,Enterprise Trial,CA,Y,2,17
+U40185,tyrell.co,2025-09-23,v1,Enterprise Trial,CA,Y,6,5
+U40186,aperture.io,2025-09-23,v1,Enterprise Trial,UK,N,999,3
+U40187,stark-ind.com,2025-09-23,v1,Enterprise Trial,BR,Y,3,10
+U40188,wonka.biz,2025-09-23,v1,Enterprise Trial,IN,N,999,1
+U40189,hooli.com,2025-09-24,v1,Enterprise Trial,US,Y,4,6
+U40190,globex.com,2025-09-24,v1,Enterprise Trial,CA,Y,5,12
+U40191,soylent.org,2025-09-24,v1,Enterprise Trial,UK,Y,1,10
+U40192,gmail.com,2025-09-24,v1,Self-Serve,UK,Y,2,10
+U40193,soylent.org,2025-09-24,v1,Enterprise Trial,US,Y,1,8
+U40194,wonka.biz,2025-09-25,v1,Enterprise Trial,CA,N,999,0
+U40195,gmail.com,2025-09-25,v1,Self-Serve,US,N,999,4
+U40196,globex.com,2025-09-25,v1,Enterprise Trial,US,N,999,1
+U40197,gmail.com,2025-09-25,v1,Self-Serve,CA,N,999,1
+U40198,oscorp.com,2025-09-25,v1,Enterprise Trial,US,Y,1,20
+U40199,piedpiper.net,2025-09-25,v1,Self-Serve,US,Y,1,17
+U40200,cyberdyne.ai,2025-09-25,v1,Self-Serve,US,N,999,1
+U40201,gmail.com,2025-09-25,v1,Self-Serve,US,N,999,3
+U40202,aperture.io,2025-09-25,v1,Enterprise Trial,CA,N,999,2
+U40203,piedpiper.net,2025-09-25,v1,Enterprise Trial,IN,Y,1,10
+U40204,vandelay.co,2025-09-25,v1,Enterprise Trial,US,N,999,2
+U40205,blackmesa.org,2025-09-26,v1,Self-Serve,US,N,999,3
+U40206,wonka.biz,2025-09-26,v1,Enterprise Trial,BR,Y,7,4
+U40207,wayne-ent.com,2025-09-27,v1,Enterprise Trial,US,Y,1,7
+U40208,blackmesa.org,2025-09-27,v1,Enterprise Trial,US,Y,8,17
+U40209,gmail.com,2025-09-27,v1,Self-Serve,US,N,999,0
+U40210,vandelay.co,2025-09-27,v1,Enterprise Trial,US,Y,0,11
+U40211,acmecorp.com,2025-09-27,v1,Enterprise Trial,IN,N,999,0
+U40212,piedpiper.net,2025-09-27,v1,Self-Serve,DE,Y,1,13
+U40213,outlook.com,2025-09-27,v1,Self-Serve,IN,Y,3,6
+U40214,monsters-inc.com,2025-09-28,v1,Enterprise Trial,CA,N,999,0
+U40215,monsters-inc.com,2025-09-28,v1,Enterprise Trial,UK,Y,0,7
+U40216,dundermifflin.com,2025-09-28,v1,Enterprise Trial,US,N,999,0
+U40217,gringotts.co,2025-09-28,v1,Enterprise Trial,US,Y,4,6
+U40218,soylent.org,2025-09-28,v1,Enterprise Trial,US,Y,2,14
+U40219,vandelay.co,2025-09-28,v1,Self-Serve,DE,N,999,0
+U40220,outlook.com,2025-09-28,v1,Self-Serve,US,N,999,2
+U40221,gringotts.co,2025-09-28,v1,Enterprise Trial,US,Y,4,11
+U40222,wonka.biz,2025-09-28,v1,Enterprise Trial,CA,Y,5,13
+U40223,gmail.com,2025-09-28,v1,Self-Serve,BR,N,999,1
+U40224,gmail.com,2025-09-29,v1,Self-Serve,US,N,999,0
+U40225,soylent.org,2025-09-29,v1,Enterprise Trial,UK,Y,0,6
+U40226,globex.com,2025-09-29,v1,Self-Serve,BR,N,999,2
+U40227,initech.io,2025-09-29,v1,Self-Serve,DE,N,999,3
+U40228,gmail.com,2025-09-29,v1,Self-Serve,US,N,999,2
+U40229,outlook.com,2025-09-30,v1,Self-Serve,US,N,999,1
+U40230,dundermifflin.com,2025-09-30,v1,Self-Serve,CA,N,999,3
+U40231,gmail.com,2025-09-30,v1,Self-Serve,US,N,999,1
+U40232,globex.com,2025-09-30,v1,Enterprise Trial,US,Y,2,6
+U40233,piedpiper.net,2025-09-30,v1,Self-Serve,IN,Y,2,4
+U40234,aperture.io,2025-09-30,v1,Enterprise Trial,UK,Y,1,19
+U40235,outlook.com,2025-09-30,v1,Self-Serve,US,N,999,3
+U40236,cyberdyne.ai,2025-09-30,v1,Self-Serve,IN,Y,4,13
+U40237,globex.com,2025-09-30,v1,Enterprise Trial,US,Y,1,11
+U40238,stark-ind.com,2025-09-30,v1,Enterprise Trial,US,N,999,0
+U40239,massive-dyn.com,2025-09-30,v1,Enterprise Trial,UK,N,999,0
+U40240,oscorp.com,2025-09-30,v1,Enterprise Trial,US,Y,0,12
+U40241,gmail.com,2025-10-01,v1,Self-Serve,BR,N,999,2
+U40242,gmail.com,2025-10-01,v1,Self-Serve,IN,Y,3,11
+U40243,wayne-ent.com,2025-10-01,v1,Enterprise Trial,US,N,999,0
+U40244,yahoo.com,2025-10-01,v1,Self-Serve,US,N,999,1
+U40245,wayne-ent.com,2025-10-01,v1,Enterprise Trial,UK,N,999,2
+U40246,tyrell.co,2025-10-01,v1,Enterprise Trial,US,Y,1,10
+U40247,vandelay.co,2025-10-01,v1,Enterprise Trial,US,N,999,1
+U40248,piedpiper.net,2025-10-02,v1,Enterprise Trial,US,Y,2,10
+U40249,dundermifflin.com,2025-10-02,v1,Enterprise Trial,US,Y,6,19
+U40250,blackmesa.org,2025-10-02,v1,Enterprise Trial,US,Y,0,8
+U40251,gringotts.co,2025-10-02,v1,Enterprise Trial,US,Y,5,17
+U40252,acmecorp.com,2025-10-02,v1,Enterprise Trial,US,N,999,1
+U40253,gmail.com,2025-10-02,v1,Self-Serve,IN,Y,4,10
+U40254,initech.io,2025-10-02,v1,Enterprise Trial,CA,Y,8,11
+U40255,cyberdyne.ai,2025-10-02,v1,Enterprise Trial,US,Y,4,15
+U40256,gmail.com,2025-10-02,v1,Self-Serve,BR,N,999,3
+U40257,stark-ind.com,2025-10-03,v1,Enterprise Trial,US,Y,0,10
+U40258,monsters-inc.com,2025-10-03,v1,Self-Serve,UK,Y,10,10
+U40259,vandelay.co,2025-10-03,v1,Self-Serve,CA,N,999,1
+U40260,dundermifflin.com,2025-10-03,v1,Enterprise Trial,US,Y,7,19
+U40261,globex.com,2025-10-04,v1,Enterprise Trial,US,Y,3,17
+U40262,globex.com,2025-10-04,v1,Self-Serve,US,N,999,0
+U40263,massive-dyn.com,2025-10-04,v1,Enterprise Trial,US,N,999,2
+U40264,initech.io,2025-10-04,v1,Enterprise Trial,US,N,999,1
+U40265,dundermifflin.com,2025-10-04,v1,Enterprise Trial,UK,Y,0,20
+U40266,aperture.io,2025-10-04,v1,Enterprise Trial,UK,Y,4,13
+U40267,massive-dyn.com,2025-10-04,v1,Self-Serve,CA,N,999,3
+U40268,umbrella.co,2025-10-04,v1,Enterprise Trial,IN,Y,1,13
+U40269,monsters-inc.com,2025-10-04,v1,Enterprise Trial,IN,Y,1,16
+U40270,oscorp.com,2025-10-04,v1,Enterprise Trial,IN,N,999,0
+U40271,aperture.io,2025-10-04,v1,Enterprise Trial,US,Y,1,16
+U40272,aperture.io,2025-10-05,v1,Enterprise Trial,US,Y,5,14
+U40273,stark-ind.com,2025-10-05,v1,Self-Serve,US,Y,7,5
+U40274,initech.io,2025-10-05,v1,Enterprise Trial,IN,Y,0,5
+U40275,oscorp.com,2025-10-06,v1,Enterprise Trial,US,N,999,1
+U40276,monsters-inc.com,2025-10-06,v1,Enterprise Trial,US,Y,0,4
+U40277,umbrella.co,2025-10-06,v1,Enterprise Trial,US,Y,1,13
+U40278,gmail.com,2025-10-06,v1,Self-Serve,UK,N,999,2
+U40279,soylent.org,2025-10-06,v1,Enterprise Trial,US,Y,7,8
+U40280,outlook.com,2025-10-06,v1,Self-Serve,US,Y,1,4
+U40281,wonka.biz,2025-10-06,v1,Enterprise Trial,DE,Y,1,14
+U40282,dundermifflin.com,2025-10-06,v1,Enterprise Trial,US,Y,2,8
+U40283,soylent.org,2025-10-06,v1,Enterprise Trial,DE,N,999,1
+U40284,gmail.com,2025-10-07,v1,Self-Serve,US,Y,1,15
+U40285,gmail.com,2025-10-07,v1,Self-Serve,CA,N,999,1
+U40286,wonka.biz,2025-10-07,v1,Enterprise Trial,UK,Y,11,7
+U40287,vandelay.co,2025-10-07,v1,Enterprise Trial,US,Y,6,7
+U40288,yahoo.com,2025-10-07,v1,Self-Serve,UK,N,999,0
+U40289,dundermifflin.com,2025-10-07,v1,Enterprise Trial,US,N,999,2
+U40290,umbrella.co,2025-10-08,v1,Enterprise Trial,US,Y,2,19
+U40291,globex.com,2025-10-08,v1,Enterprise Trial,DE,Y,0,10
+U40292,stark-ind.com,2025-10-08,v1,Self-Serve,US,N,999,0
+U40293,piedpiper.net,2025-10-08,v1,Enterprise Trial,US,Y,1,16
+U40294,blackmesa.org,2025-10-08,v1,Enterprise Trial,BR,Y,6,11
+U40295,soylent.org,2025-10-08,v1,Self-Serve,CA,N,999,1
+U40296,yahoo.com,2025-10-09,v1,Self-Serve,US,N,999,3
+U40297,piedpiper.net,2025-10-09,v1,Enterprise Trial,US,N,999,2
+U40298,soylent.org,2025-10-09,v1,Enterprise Trial,US,Y,3,12
+U40299,yahoo.com,2025-10-09,v1,Self-Serve,US,N,999,2
+U40300,hooli.com,2025-10-10,v1,Enterprise Trial,US,Y,4,5
+U40301,gringotts.co,2025-10-10,v1,Enterprise Trial,US,Y,4,7
+U40302,hooli.com,2025-10-10,v1,Enterprise Trial,US,N,999,2
+U40303,monsters-inc.com,2025-10-10,v1,Self-Serve,IN,Y,4,10
+U40304,dundermifflin.com,2025-10-10,v1,Enterprise Trial,US,N,999,3
+U40305,piedpiper.net,2025-10-11,v1,Self-Serve,CA,N,999,4
+U40306,aperture.io,2025-10-11,v1,Enterprise Trial,DE,Y,5,15
+U40307,wonka.biz,2025-10-11,v1,Self-Serve,DE,N,999,1
+U40308,gmail.com,2025-10-11,v1,Self-Serve,US,Y,2,9
+U40309,massive-dyn.com,2025-10-11,v1,Enterprise Trial,US,Y,0,9
+U40310,tyrell.co,2025-10-11,v1,Self-Serve,US,Y,1,5
+U40311,gmail.com,2025-10-11,v1,Self-Serve,US,N,999,1
+U40312,vandelay.co,2025-10-11,v1,Enterprise Trial,US,Y,2,8
+U40313,outlook.com,2025-10-12,v1,Self-Serve,US,N,999,3
+U40314,gringotts.co,2025-10-12,v1,Enterprise Trial,CA,N,999,3
+U40315,umbrella.co,2025-10-12,v1,Enterprise Trial,CA,Y,2,4
+U40316,acmecorp.com,2025-10-12,v1,Enterprise Trial,UK,Y,0,8
+U40317,soylent.org,2025-10-12,v1,Self-Serve,US,N,999,3
+U40318,acmecorp.com,2025-10-12,v1,Enterprise Trial,US,N,999,1
+U40319,wonka.biz,2025-10-13,v1,Enterprise Trial,IN,N,999,1
+U40320,piedpiper.net,2025-10-13,v1,Enterprise Trial,US,N,999,3
+U40321,umbrella.co,2025-10-13,v1,Self-Serve,UK,N,999,2
+U40322,proton.me,2025-10-13,v1,Self-Serve,UK,Y,3,18
+U40323,outlook.com,2025-10-13,v1,Self-Serve,US,N,999,3
+U40324,aperture.io,2025-10-13,v1,Enterprise Trial,BR,N,999,2
+U40325,soylent.org,2025-10-13,v1,Enterprise Trial,US,N,999,3
+U40326,acmecorp.com,2025-10-13,v1,Enterprise Trial,US,Y,0,16
+U40327,massive-dyn.com,2025-10-13,v1,Enterprise Trial,US,Y,2,20
+U40328,outlook.com,2025-10-13,v1,Self-Serve,US,N,999,2
+U40329,monsters-inc.com,2025-10-13,v1,Enterprise Trial,UK,N,999,4
+U40330,piedpiper.net,2025-10-13,v1,Enterprise Trial,UK,Y,1,4
+U40331,yahoo.com,2025-10-13,v1,Self-Serve,IN,N,999,1
+U40332,stark-ind.com,2025-10-13,v1,Self-Serve,BR,N,999,1
+U40333,outlook.com,2025-10-13,v1,Self-Serve,UK,Y,3,4
+U40334,gmail.com,2025-10-13,v1,Self-Serve,US,N,999,2
+U40335,oscorp.com,2025-10-14,v1,Enterprise Trial,DE,Y,13,17
+U40336,vandelay.co,2025-10-14,v1,Self-Serve,US,N,999,1
+U40337,gmail.com,2025-10-14,v1,Self-Serve,DE,N,999,0
+U40338,massive-dyn.com,2025-10-14,v1,Enterprise Trial,UK,Y,4,20
+U40339,stark-ind.com,2025-10-14,v1,Self-Serve,US,N,999,1
+U40340,soylent.org,2025-10-15,v2,Self-Serve,US,N,999,2
+U40341,aperture.io,2025-10-15,v2,Self-Serve,CA,N,999,2
+U40342,gmail.com,2025-10-15,v2,Self-Serve,US,N,999,2
+U40343,massive-dyn.com,2025-10-15,v2,Self-Serve,BR,Y,3,16
+U40344,ourco.com,2025-10-15,v2,Self-Serve,CA,Y,1,40
+U40345,gmail.com,2025-10-16,v2,Self-Serve,US,N,999,1
+U40346,cyberdyne.ai,2025-10-16,v2,Enterprise Trial,US,N,999,1
+U40347,outlook.com,2025-10-16,v2,Self-Serve,US,Y,0,13
+U40348,wayne-ent.com,2025-10-16,v2,Self-Serve,CA,N,999,4
+U40349,monsters-inc.com,2025-10-16,v2,Enterprise Trial,IN,Y,0,19
+U40350,ourco.com,2025-10-16,v2,Self-Serve,US,Y,0,32
+U40351,outlook.com,2025-10-17,v2,Self-Serve,US,N,999,0
+U40352,ourco.com,2025-10-17,v2,Self-Serve,US,Y,0,25
+U40353,gmail.com,2025-10-18,v2,Self-Serve,CA,N,999,2
+U40354,gmail.com,2025-10-18,v2,Self-Serve,IN,Y,0,6
+U40355,soylent.org,2025-10-18,v2,Self-Serve,US,N,999,0
+U40356,gmail.com,2025-10-18,v2,Self-Serve,IN,Y,5,16
+U40357,gmail.com,2025-10-18,v2,Self-Serve,IN,N,999,1
+U40358,hooli.com,2025-10-18,v2,Self-Serve,US,Y,3,4
+U40359,gmail.com,2025-10-18,v2,Self-Serve,CA,N,999,2
+U40360,blackmesa.org,2025-10-18,v2,Enterprise Trial,US,Y,1,9
+U40361,ourco.com,2025-10-18,v2,Self-Serve,IN,Y,1,32
+U40362,vandelay.co,2025-10-19,v2,Self-Serve,UK,N,999,4
+U40363,gmail.com,2025-10-19,v2,Self-Serve,US,N,999,1
+U40364,ourco.com,2025-10-19,v2,Self-Serve,IN,Y,0,31
+U40365,wonka.biz,2025-10-20,v2,Enterprise Trial,US,Y,0,7
+U40366,stark-ind.com,2025-10-20,v2,Self-Serve,BR,N,999,2
+U40367,cyberdyne.ai,2025-10-20,v2,Self-Serve,CA,N,999,1
+U40368,initech.io,2025-10-20,v2,Enterprise Trial,UK,Y,5,10
+U40369,ourco.com,2025-10-20,v2,Self-Serve,IN,Y,0,36
+U40370,gmail.com,2025-10-21,v2,Self-Serve,CA,Y,3,20
+U40371,blackmesa.org,2025-10-21,v2,Self-Serve,UK,Y,5,7
+U40372,outlook.com,2025-10-21,v2,Self-Serve,US,N,999,2
+U40373,outlook.com,2025-10-21,v2,Self-Serve,US,Y,2,18
+U40374,soylent.org,2025-10-21,v2,Self-Serve,IN,N,999,1
+U40375,outlook.com,2025-10-21,v2,Self-Serve,IN,N,999,1
+U40376,ourco.com,2025-10-21,v2,Self-Serve,DE,Y,0,22
+U40377,monsters-inc.com,2025-10-22,v2,Enterprise Trial,US,N,999,3
+U40378,globex.com,2025-10-22,v2,Enterprise Trial,US,Y,1,10
+U40379,tyrell.co,2025-10-22,v2,Self-Serve,BR,N,999,0
+U40380,blackmesa.org,2025-10-22,v2,Self-Serve,US,N,999,1
+U40381,gmail.com,2025-10-22,v2,Self-Serve,US,Y,4,18
+U40382,gmail.com,2025-10-22,v2,Self-Serve,IN,N,999,2
+U40383,gmail.com,2025-10-22,v2,Self-Serve,CA,Y,0,17
+U40384,ourco.com,2025-10-22,v2,Self-Serve,UK,Y,0,32
+U40385,yahoo.com,2025-10-23,v2,Self-Serve,BR,Y,2,19
+U40386,outlook.com,2025-10-23,v2,Self-Serve,DE,N,999,1
+U40387,gmail.com,2025-10-23,v2,Self-Serve,CA,N,999,0
+U40388,outlook.com,2025-10-23,v2,Self-Serve,DE,Y,0,7
+U40389,cyberdyne.ai,2025-10-23,v2,Enterprise Trial,US,Y,0,19
+U40390,ourco.com,2025-10-23,v2,Self-Serve,IN,Y,1,29
+U40391,gmail.com,2025-10-24,v2,Self-Serve,UK,Y,3,19
+U40392,dundermifflin.com,2025-10-24,v2,Self-Serve,UK,N,999,2
+U40393,yahoo.com,2025-10-24,v2,Self-Serve,DE,N,999,4
+U40394,gmail.com,2025-10-24,v2,Self-Serve,DE,N,999,0
+U40395,acmecorp.com,2025-10-24,v2,Self-Serve,US,N,999,0
+U40396,gmail.com,2025-10-24,v2,Self-Serve,US,N,999,1
+U40397,gmail.com,2025-10-24,v2,Self-Serve,US,N,999,2
+U40398,ourco.com,2025-10-24,v2,Self-Serve,IN,Y,1,34
+U40399,stark-ind.com,2025-10-25,v2,Enterprise Trial,DE,Y,8,13
+U40400,umbrella.co,2025-10-25,v2,Self-Serve,CA,N,999,1
+U40401,umbrella.co,2025-10-25,v2,Enterprise Trial,US,Y,0,4
+U40402,hooli.com,2025-10-25,v2,Enterprise Trial,DE,Y,3,10
+U40403,cyberdyne.ai,2025-10-25,v2,Enterprise Trial,US,Y,0,12
+U40404,gringotts.co,2025-10-25,v2,Enterprise Trial,US,Y,1,14
+U40405,blackmesa.org,2025-10-25,v2,Self-Serve,CA,N,999,1
+U40406,outlook.com,2025-10-25,v2,Self-Serve,UK,Y,1,9
+U40407,stark-ind.com,2025-10-25,v2,Enterprise Trial,UK,N,999,3
+U40408,gmail.com,2025-10-25,v2,Self-Serve,CA,N,999,1
+U40409,ourco.com,2025-10-25,v2,Self-Serve,US,Y,1,31
+U40410,gmail.com,2025-10-26,v2,Self-Serve,BR,Y,7,16
+U40411,yahoo.com,2025-10-26,v2,Self-Serve,US,N,999,0
+U40412,cyberdyne.ai,2025-10-26,v2,Self-Serve,US,Y,2,16
+U40413,gmail.com,2025-10-26,v2,Self-Serve,US,N,999,2
+U40414,gmail.com,2025-10-26,v2,Self-Serve,CA,N,999,1
+U40415,gmail.com,2025-10-26,v2,Self-Serve,US,N,999,2
+U40416,aperture.io,2025-10-26,v2,Enterprise Trial,IN,Y,10,12
+U40417,proton.me,2025-10-26,v2,Self-Serve,IN,Y,1,6
+U40418,gmail.com,2025-10-27,v2,Self-Serve,US,Y,2,19
+U40419,gmail.com,2025-10-27,v2,Self-Serve,US,Y,0,14
+U40420,gringotts.co,2025-10-27,v2,Self-Serve,US,Y,0,9
+U40421,gmail.com,2025-10-27,v2,Self-Serve,US,N,999,0
+U40422,blackmesa.org,2025-10-27,v2,Enterprise Trial,US,Y,0,4
+U40423,gmail.com,2025-10-27,v2,Self-Serve,BR,N,999,0
+U40424,proton.me,2025-10-27,v2,Self-Serve,CA,N,999,1
+U40425,gmail.com,2025-10-28,v2,Self-Serve,US,N,999,3
+U40426,gmail.com,2025-10-28,v2,Self-Serve,US,N,999,4
+U40427,dundermifflin.com,2025-10-28,v2,Self-Serve,DE,N,999,1
+U40428,yahoo.com,2025-10-28,v2,Self-Serve,UK,N,999,1
+U40429,monsters-inc.com,2025-10-28,v2,Enterprise Trial,US,Y,3,19
+U40430,gmail.com,2025-10-29,v2,Self-Serve,US,Y,1,5
+U40431,aperture.io,2025-10-29,v2,Self-Serve,DE,Y,3,7
+U40432,initech.io,2025-10-29,v2,Self-Serve,DE,N,999,1
+U40433,wonka.biz,2025-10-29,v2,Self-Serve,DE,Y,2,6
+U40434,gmail.com,2025-10-29,v2,Self-Serve,US,N,999,2
+U40435,initech.io,2025-10-29,v2,Enterprise Trial,US,N,999,2
+U40436,stark-ind.com,2025-10-29,v2,Enterprise Trial,US,Y,6,18
+U40437,gmail.com,2025-10-29,v2,Self-Serve,BR,Y,0,11
+U40438,gmail.com,2025-10-29,v2,Self-Serve,DE,N,999,1
+U40439,wonka.biz,2025-10-29,v2,Self-Serve,US,Y,7,20
+U40440,yahoo.com,2025-10-29,v2,Self-Serve,US,N,999,1
+U40441,acmecorp.com,2025-10-29,v2,Self-Serve,CA,Y,1,18
+U40442,gmail.com,2025-10-30,v2,Self-Serve,IN,Y,3,14
+U40443,acmecorp.com,2025-10-30,v2,Enterprise Trial,BR,Y,1,11
+U40444,cyberdyne.ai,2025-10-30,v2,Enterprise Trial,CA,Y,4,5
+U40445,hooli.com,2025-10-30,v2,Self-Serve,US,N,999,0
+U40446,cyberdyne.ai,2025-10-30,v2,Enterprise Trial,US,Y,1,11
+U40447,acmecorp.com,2025-10-30,v2,Self-Serve,IN,Y,1,9
+U40448,yahoo.com,2025-10-30,v2,Self-Serve,BR,Y,2,8
+U40449,acmecorp.com,2025-10-30,v2,Self-Serve,UK,N,999,0
+U40450,gmail.com,2025-10-30,v2,Self-Serve,CA,N,999,2
+U40451,piedpiper.net,2025-10-30,v2,Self-Serve,CA,Y,1,18
+U40452,gmail.com,2025-10-31,v2,Self-Serve,US,N,999,3
+U40453,umbrella.co,2025-10-31,v2,Self-Serve,US,N,999,1
+U40454,tyrell.co,2025-10-31,v2,Self-Serve,US,N,999,2
+U40455,wonka.biz,2025-10-31,v2,Enterprise Trial,US,Y,0,18
+U40456,dundermifflin.com,2025-11-01,v2,Enterprise Trial,DE,Y,0,7
+U40457,gmail.com,2025-11-01,v2,Self-Serve,DE,Y,1,15
+U40458,outlook.com,2025-11-01,v2,Self-Serve,UK,Y,1,4
+U40459,yahoo.com,2025-11-01,v2,Self-Serve,US,Y,0,12
+U40460,oscorp.com,2025-11-01,v2,Enterprise Trial,US,Y,0,17
+U40461,acmecorp.com,2025-11-01,v2,Self-Serve,BR,N,999,0
+U40462,aperture.io,2025-11-01,v2,Self-Serve,IN,Y,0,15
+U40463,yahoo.com,2025-11-01,v2,Self-Serve,US,N,999,1
+U40464,massive-dyn.com,2025-11-01,v2,Enterprise Trial,US,Y,0,5
+U40465,yahoo.com,2025-11-01,v2,Self-Serve,US,N,999,1
+U40466,gmail.com,2025-11-02,v2,Self-Serve,UK,N,999,2
+U40467,hooli.com,2025-11-02,v2,Self-Serve,CA,Y,0,7
+U40468,gmail.com,2025-11-02,v2,Self-Serve,DE,Y,1,9
+U40469,monsters-inc.com,2025-11-02,v2,Enterprise Trial,CA,N,999,1
+U40470,gmail.com,2025-11-03,v2,Self-Serve,CA,N,999,1
+U40471,yahoo.com,2025-11-03,v2,Self-Serve,US,N,999,4
+U40472,globex.com,2025-11-03,v2,Enterprise Trial,UK,N,999,0
+U40473,yahoo.com,2025-11-03,v2,Self-Serve,BR,N,999,0
+U40474,soylent.org,2025-11-03,v2,Enterprise Trial,CA,Y,2,9
+U40475,gmail.com,2025-11-03,v2,Self-Serve,UK,N,999,1
+U40476,initech.io,2025-11-04,v2,Self-Serve,US,N,999,3
+U40477,gmail.com,2025-11-04,v2,Self-Serve,US,N,999,2
+U40478,proton.me,2025-11-04,v2,Self-Serve,BR,N,999,2
+U40479,yahoo.com,2025-11-04,v2,Self-Serve,BR,N,999,0
+U40480,gmail.com,2025-11-04,v2,Self-Serve,IN,N,999,0
+U40481,yahoo.com,2025-11-04,v2,Self-Serve,IN,N,999,3
+U40482,gmail.com,2025-11-04,v2,Self-Serve,UK,N,999,1
+U40483,initech.io,2025-11-05,v2,Enterprise Trial,UK,Y,2,20
+U40484,gmail.com,2025-11-05,v2,Self-Serve,US,N,999,0
+U40485,yahoo.com,2025-11-05,v2,Self-Serve,US,Y,3,15
+U40486,wayne-ent.com,2025-11-05,v2,Enterprise Trial,BR,N,999,0
+U40487,soylent.org,2025-11-05,v2,Self-Serve,DE,Y,0,8
+U40488,cyberdyne.ai,2025-11-05,v2,Self-Serve,UK,Y,4,7
+U40489,dundermifflin.com,2025-11-05,v2,Enterprise Trial,DE,Y,2,10
+U40490,yahoo.com,2025-11-06,v2,Self-Serve,BR,Y,2,6
+U40491,hooli.com,2025-11-06,v2,Self-Serve,BR,N,999,4
+U40492,proton.me,2025-11-06,v2,Self-Serve,US,Y,1,10
+U40493,blackmesa.org,2025-11-06,v2,Enterprise Trial,US,Y,3,7
+U40494,gmail.com,2025-11-06,v2,Self-Serve,US,Y,3,10
+U40495,gmail.com,2025-11-06,v2,Self-Serve,CA,N,999,3
+U40496,umbrella.co,2025-11-06,v2,Self-Serve,CA,N,999,0
+U40497,gmail.com,2025-11-06,v2,Self-Serve,US,N,999,0
+U40498,gmail.com,2025-11-06,v2,Self-Serve,US,N,999,3
+U40499,tyrell.co,2025-11-07,v2,Self-Serve,US,N,999,2
+U40500,outlook.com,2025-11-07,v2,Self-Serve,IN,Y,1,16
+U40501,tyrell.co,2025-11-07,v2,Enterprise Trial,US,Y,11,20
+U40502,yahoo.com,2025-11-07,v2,Self-Serve,US,Y,0,18
+U40503,hooli.com,2025-11-07,v2,Enterprise Trial,IN,Y,3,8
+U40504,hooli.com,2025-11-07,v2,Self-Serve,US,Y,3,9
+U40505,outlook.com,2025-11-07,v2,Self-Serve,US,N,999,1
+U40506,gringotts.co,2025-11-08,v2,Self-Serve,BR,N,999,2
+U40507,soylent.org,2025-11-08,v2,Self-Serve,US,Y,3,16
+U40508,gmail.com,2025-11-08,v2,Self-Serve,CA,N,999,4
+U40509,outlook.com,2025-11-09,v2,Self-Serve,US,N,999,2
+U40510,gmail.com,2025-11-09,v2,Self-Serve,US,N,999,1
+U40511,proton.me,2025-11-09,v2,Self-Serve,US,N,999,0
+U40512,outlook.com,2025-11-09,v2,Self-Serve,US,N,999,1
+U40513,oscorp.com,2025-11-09,v2,Self-Serve,BR,N,999,4
+U40514,gmail.com,2025-11-09,v2,Self-Serve,UK,N,999,3
+U40515,piedpiper.net,2025-11-09,v2,Self-Serve,US,Y,1,7
+U40516,gmail.com,2025-11-09,v2,Self-Serve,US,N,999,0
+U40517,acmecorp.com,2025-11-09,v2,Self-Serve,US,N,999,1
+U40518,gmail.com,2025-11-09,v2,Self-Serve,US,Y,0,18
+U40519,gmail.com,2025-11-09,v2,Self-Serve,US,Y,1,12
+U40520,piedpiper.net,2025-11-10,v2,Enterprise Trial,US,Y,2,14
+U40521,wonka.biz,2025-11-10,v2,Self-Serve,CA,Y,0,6
+U40522,wonka.biz,2025-11-10,v2,Self-Serve,DE,N,999,0
+U40523,gmail.com,2025-11-10,v2,Self-Serve,CA,N,999,3
+U40524,outlook.com,2025-11-10,v2,Self-Serve,BR,N,999,1
+U40525,globex.com,2025-11-10,v2,Self-Serve,CA,N,999,4

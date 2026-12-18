@@ -1,0 +1,247 @@
+diff --git a/app/deps.py b/app/deps.py
+index 8d82195..d608630 100644
+--- a/app/deps.py
++++ b/app/deps.py
+@@ -4,6 +4,7 @@ from sqlalchemy import select
+ from sqlalchemy.ext.asyncio import AsyncSession
+ 
+ from app.db import SessionLocal
++from app.models.project import Project
+ from app.models.tenant import Tenant
+ from app.models.user import User
+ from app.security import decode_token
+@@ -33,3 +34,20 @@ async def get_tenant(
+     if tenant is None:
+         raise HTTPException(status_code=403, detail="no tenant")
+     return tenant
++
++
++async def get_tenant_project(
++    project_id: int,
++    tenant: Tenant = Depends(get_tenant),
++    session: AsyncSession = Depends(get_session),
++) -> Project:
++    project = await session.scalar(
++        select(Project).where(
++            Project.id == project_id,
++            Project.tenant_id == tenant.id,
++            Project.archived_at.is_(None),
++        )
++    )
++    if project is None:
++        raise HTTPException(status_code=404, detail="project not found")
++    return project
+diff --git a/app/main.py b/app/main.py
+index 4345ab0..a55c3c0 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,6 +1,15 @@
++from contextlib import asynccontextmanager
++
+ from fastapi import FastAPI
+ 
+ from app.routers import projects
+ 
+-app = FastAPI(title="workspace-api")
++
++@asynccontextmanager
++async def lifespan(app: FastAPI):
++    projects.register_export_format("csv", projects.csv_export)
++    yield
++
++
++app = FastAPI(title="workspace-api", lifespan=lifespan)
+ app.include_router(projects.router)
+diff --git a/app/routers/projects.py b/app/routers/projects.py
+index cd37699..8b6354d 100644
+--- a/app/routers/projects.py
++++ b/app/routers/projects.py
+@@ -1,19 +1,43 @@
+-from fastapi import APIRouter, Depends
+-from pydantic import BaseModel
+-from sqlalchemy import select
++import csv
++import io
++from collections.abc import Callable
++from datetime import datetime, timezone
++
++from fastapi import APIRouter, Depends, HTTPException, Query
++from fastapi.responses import PlainTextResponse
++from pydantic import BaseModel, Field
++from sqlalchemy import select, text
+ from sqlalchemy.ext.asyncio import AsyncSession
+ 
+-from app.deps import get_session, get_tenant
++from app.deps import get_session, get_tenant, get_tenant_project
+ from app.models.project import Project
+ 
+ router = APIRouter(prefix="/projects", tags=["projects"])
+ 
++SORT_COLUMNS = {"name": "name", "created": "created_at", "updated": "updated_at"}
++EXPORT_FORMATS: dict[str, Callable[[Project], str]] = {}
++
++
++def register_export_format(name: str, fn: Callable[[Project], str]) -> None:
++    EXPORT_FORMATS[name] = fn
++
++
++def csv_export(project: Project) -> str:
++    buf = io.StringIO()
++    csv.writer(buf).writerow([project.id, project.name, project.description])
++    return buf.getvalue()
++
+ 
+ class ProjectCreate(BaseModel):
+-    name: str
++    name: str = Field(min_length=1, max_length=120)
+     description: str = ""
+ 
+ 
++class ProjectUpdate(BaseModel):
++    name: str | None = Field(default=None, min_length=1, max_length=120)
++    description: str | None = None
++
++
+ class ProjectOut(BaseModel):
+     id: int
+     name: str
+@@ -35,6 +59,57 @@ async def create_project(
+ 
+ 
+ @router.get("", response_model=list[ProjectOut])
+-async def list_projects(tenant=Depends(get_tenant), session: AsyncSession = Depends(get_session)):
+-    rows = await session.scalars(select(Project).where(Project.tenant_id == tenant.id))
+-    return list(rows)
++async def list_projects(
++    sort: str = "created",
++    desc: bool = True,
++    limit: int = Query(25, ge=1, le=100),
++    offset: int = Query(0),
++    tenant=Depends(get_tenant),
++    session: AsyncSession = Depends(get_session),
++):
++    column = SORT_COLUMNS.get(sort, "created_at")
++    direction = "DESC" if desc else "ASC"
++    result = await session.execute(
++        text(
++            f"SELECT id, name, description FROM projects "
++            f"WHERE tenant_id = :t AND archived_at IS NULL "
++            f"ORDER BY {column} {direction} LIMIT :n OFFSET :o"
++        ),
++        {"t": tenant.id, "n": limit, "o": offset},
++    )
++    return [ProjectOut(id=r.id, name=r.name, description=r.description) for r in result]
++
++
++@router.get("/{project_id}", response_model=ProjectOut)
++async def get_project(project: Project = Depends(get_tenant_project)):
++    return project
++
++
++@router.patch("/{project_id}", response_model=ProjectOut)
++async def update_project(
++    body: ProjectUpdate,
++    project: Project = Depends(get_tenant_project),
++    session: AsyncSession = Depends(get_session),
++):
++    for field, value in body.model_dump(exclude_unset=True).items():
++        setattr(project, field, value)
++    project.updated_at = datetime.now(timezone.utc)
++    await session.commit()
++    return project
++
++
++@router.delete("/{project_id}", status_code=204)
++async def archive_project(
++    project: Project = Depends(get_tenant_project),
++    session: AsyncSession = Depends(get_session),
++):
++    project.archived_at = datetime.now(timezone.utc)
++    await session.commit()
++
++
++@router.get("/{project_id}/export", response_class=PlainTextResponse)
++async def export_project(fmt: str = "csv", project: Project = Depends(get_tenant_project)):
++    exporter = EXPORT_FORMATS.get(fmt)
++    if exporter is None:
++        raise HTTPException(status_code=422, detail="unsupported format")
++    return exporter(project)
+diff --git a/migrations/versions/0051_projects_tenant_name_idx.py b/migrations/versions/0051_projects_tenant_name_idx.py
+new file mode 100644
+index 0000000..a654c2c
+--- /dev/null
++++ b/migrations/versions/0051_projects_tenant_name_idx.py
+@@ -0,0 +1,32 @@
++"""index projects by tenant and name
++
++Revision ID: 0051
++Revises: 0050
++"""
++from alembic import op
++
++revision = "0051"
++down_revision = "0050"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.create_index(
++            "ix_projects_tenant_name",
++            "projects",
++            ["tenant_id", "name"],
++            postgresql_concurrently=True,
++            if_not_exists=True,
++        )
++
++
++def downgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.drop_index(
++            "ix_projects_tenant_name",
++            table_name="projects",
++            postgresql_concurrently=True,
++            if_exists=True,
++        )
+diff --git a/tests/test_projects.py b/tests/test_projects.py
+new file mode 100644
+index 0000000..dc9b8c1
+--- /dev/null
++++ b/tests/test_projects.py
+@@ -0,0 +1,35 @@
++import pytest
++
++
++@pytest.mark.asyncio
++async def test_get_project_in_other_tenant_is_404(client, auth_headers, foreign_project):
++    resp = await client.get(f"/projects/{foreign_project.id}", headers=auth_headers)
++    assert resp.status_code == 404
++
++
++@pytest.mark.asyncio
++async def test_patch_updates_name_only(client, auth_headers, project):
++    resp = await client.patch(f"/projects/{project.id}", json={"name": "Renamed"}, headers=auth_headers)
++    assert resp.status_code == 200
++    assert resp.json()["name"] == "Renamed"
++    assert resp.json()["description"] == project.description
++
++
++@pytest.mark.asyncio
++async def test_archived_project_is_hidden(client, auth_headers, project):
++    await client.delete(f"/projects/{project.id}", headers=auth_headers)
++    resp = await client.get(f"/projects/{project.id}", headers=auth_headers)
++    assert resp.status_code == 404
++
++
++@pytest.mark.asyncio
++async def test_unknown_sort_falls_back_to_created(client, auth_headers, project):
++    resp = await client.get("/projects", params={"sort": "name; DROP TABLE projects"}, headers=auth_headers)
++    assert resp.status_code == 200
++
++
++@pytest.mark.asyncio
++async def test_export_csv(client, auth_headers, project):
++    resp = await client.get(f"/projects/{project.id}/export", headers=auth_headers)
++    assert resp.status_code == 200
++    assert project.name in resp.text

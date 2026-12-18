@@ -1,0 +1,553 @@
+STRATUM DATA CLOUD
+ORDER FORM No. SD-2027-5528
+
+This Order Form is entered into as of the Effective Date below between Stratum Data Cloud, Inc., a Delaware corporation with offices at 225 Pioneer Way, Suite 400, Seattle, Washington 98104 ("Stratum"), and the customer named below ("Customer"). It incorporates the Stratum Master Subscription Agreement, Version 7.0 (the "MSA"), and Exhibits A (Service Level Agreement), B (Data Processing Addendum) and C (Support and Professional Services Schedule), each of which follows the MSA and forms part of the agreement between the parties (together, the "Agreement").
+
+CUSTOMER AND DATES
+Customer: Tidewater Logistics Group, Inc.
+Address: 150 Granby Street, Suite 800, Norfolk, Virginia 23510
+Technical Contact: dataplatform@tidewaterlogistics.example
+Notice and Billing Contact: finance@tidewaterlogistics.example
+Effective Date: April 1, 2027
+Initial Term: Twenty-four (24) months from the Effective Date.
+Contract Years: Contract Year 1 is April 1, 2027 through March 31, 2028. Contract Year 2 is April 1, 2028 through March 31, 2029.
+Renewal: Automatic, as provided in Section 5.2 of the MSA.
+
+SERVICES
+Edition: Enterprise
+Cloud Platform and Region: Amazon Web Services, US East (N. Virginia)
+Support: Standard Support (see Exhibit C)
+
+COMMITMENT AND PRICING
+
+Item                                        Amount
+Committed Annual Spend                      $60,000.00 per Contract Year
+Credit Price                                $2.50 per Credit
+Purchased Credits per Contract Year         24,000 Credits ($60,000.00 / $2.50)
+On-Demand Rate                              $3.50 per Credit
+Storage                                     $23.00 per terabyte per month (see Section 4.7 of the MSA)
+Data Transfer                               Per the Consumption Table; as of the Effective Date, $90.00 per terabyte transferred out of the Region or to another cloud platform
+Onboarding Services                         Forty (40) hours, included
+
+Billing: The Committed Annual Spend is invoiced annually in advance on the Effective Date and on each anniversary of it, due thirty (30) days after the invoice date. On-Demand Credits, Storage and Data Transfer are invoiced monthly in arrears, due thirty (30) days after the invoice date.
+Rollover: Unused Purchased Credits roll over to the next Contract Year as described in Section 4.5 of the MSA.
+Credit Price Protection: The Credit Price is fixed for the Initial Term.
+
+SPECIAL TERMS
+
+1. Expansion. Notwithstanding Section 4.2 of the MSA, if On-Demand Credits consumed in any Contract Year exceed ten percent (10%) of the Purchased Credits for that Contract Year, the Committed Annual Spend for each subsequent Contract Year (including each Renewal Term) will be reset to the greater of (a) the Committed Annual Spend then in effect and (b) one hundred ten percent (110%) of all Credits consumed in the immediately preceding Contract Year (including On-Demand Credits), multiplied by the Credit Price.
+
+2. Onboarding. The forty (40) hours of Onboarding Services must be used within ninety (90) days after the Effective Date.
+
+3. Customer Reference. Customer agrees that Stratum may identify Customer as a customer in its marketing materials.
+
+4. Technical Account Contact. Stratum will assign a solutions engineer to Customer for the first ninety (90) days of the Initial Term.
+
+PRICING NOTES
+Pricing in this Order Form is in U.S. dollars and excludes taxes. The Committed Annual Spend is based on Customer's estimate of its consumption, as discussed with Stratum during the sales process, and is not a guarantee of any level of performance. Customer may request an additional Order Form to purchase Credits at any time. Stratum's list prices, editions and features are described on its website and in the Documentation.
+
+SIGNATURES
+
+Stratum Data Cloud, Inc.
+By: ______________________  Name: Priya Venkataraman  Title: Enterprise Account Director  Date: __________
+
+Tidewater Logistics Group, Inc.
+By: ______________________  Name: __________________  Title: __________________  Date: __________
+
+----------------------------------------------------------------------
+
+STRATUM MASTER SUBSCRIPTION AGREEMENT
+Version 7.0 - Last updated January 18, 2027
+
+This Master Subscription Agreement governs Customer's access to and use of the Stratum cloud data platform identified in an Order Form. It is entered into by the parties to the Order Form as of the Effective Date.
+
+1. DEFINITIONS
+
+1.1 "Authorized User" means any individual or application that accesses the Services using credentials issued under Customer's account, including employees, contractors, service accounts and automated processes.
+
+1.2 "Committed Annual Spend" means the annual commitment stated in the Order Form.
+
+1.3 "Consumption Table" means Stratum's table of Credit consumption rates and usage-based charges located at https://stratumdata.example/pricing/consumption, as updated from time to time.
+
+1.4 "Contract Year" means each twelve (12) month period beginning on the Effective Date or an anniversary of it.
+
+1.5 "Credit" means the unit of measurement of consumption of the Services, calculated in accordance with the Consumption Table.
+
+1.6 "Customer Data" means data that Customer or its Authorized Users load into or store in the Services, excluding Service Metadata.
+
+1.7 "Documentation" means Stratum's technical documentation for the Services located at https://docs.stratumdata.example, as updated from time to time.
+
+1.8 "Fees" means all amounts payable under the Agreement, including the Committed Annual Spend, charges for On-Demand Credits, Storage, Data Transfer and professional services, interest and taxes.
+
+1.9 "On-Demand Credits" means Credits consumed in a Contract Year in excess of the Purchased Credits and Rollover Credits available for that Contract Year.
+
+1.10 "On-Demand Rate" means the price per On-Demand Credit stated in the Order Form.
+
+1.11 "Policies" means the Acceptable Use and Fair Use Policy located at https://stratumdata.example/legal/aup, the Support Policy and the Security Documentation located at https://stratumdata.example/trust, each as updated from time to time.
+
+1.12 "Preview Features" means features that Stratum identifies as preview, beta or early access.
+
+1.13 "Purchased Credits" means the Credits purchased through the Committed Annual Spend for a Contract Year, calculated by dividing the Committed Annual Spend by the Credit Price.
+
+1.14 "Region" means the cloud platform region stated in the Order Form.
+
+1.15 "Rollover Credits" has the meaning given in Section 4.5.
+
+1.16 "Service Metadata" means information about the configuration, operation and use of the Services, including query text, query plans, names of databases, schemas, tables and columns, roles and grants, performance statistics and logs of operations, whether or not it contains or reveals Customer Data.
+
+1.17 "Services" means the Stratum cloud data platform in the Edition stated in the Order Form, together with the related support and updates that Stratum makes generally available.
+
+1.18 "Warehouse" means a cluster of compute resources that Customer configures in the Services to execute queries and other operations.
+
+2. THE SERVICES
+
+2.1 Access. Subject to the Agreement, Stratum grants Customer a non-exclusive, non-transferable right to access and use the Services during the Term for Customer's internal business purposes.
+
+2.2 Features. (a) The Services include the features of the Edition stated in the Order Form, as described in the Documentation. (b) Stratum may enable Preview Features in Customer's account by default. (c) Certain features, including artificial intelligence and machine learning functions, may process Customer Data using models hosted by third parties or in locations outside the Region, as described in the Documentation.
+
+2.3 Provisioning. Stratum will make the Purchased Credits for each Contract Year available in Customer's account within five (5) business days after Stratum receives payment of the Committed Annual Spend.
+
+2.4 Consumption Table. Stratum may update the Consumption Table by posting the update at the address in Section 1.3 and notifying Customer's technical contact by email. Updates take effect thirty (30) days after posting and apply to consumption from that date. Stratum will not increase the number of Credits consumed per hour by a Warehouse size that is listed in the Consumption Table as of the Effective Date during a Contract Year. Stratum may add, remove or change the Credit rates and charges for all other features and services, including serverless features, automated maintenance, search optimization, materialized views, replication, data sharing and artificial intelligence functions.
+
+2.5 Cloud Infrastructure. The Services are hosted on the cloud platform stated in the Order Form. Stratum is not responsible for the acts, omissions or availability of that cloud platform provider, except as stated in Exhibit A.
+
+2.6 Support. Stratum will provide support in accordance with Exhibit C.
+
+2.7 Professional Services. Stratum will provide the professional services described in the Order Form and Exhibit C.
+
+2.8 Service Levels. Stratum will make the Services available in accordance with the service levels in Exhibit A, at least ninety-nine and nine-tenths percent (99.9%) of the time in each calendar month.
+
+2.9 Account Structure. Stratum will provision one primary account for Customer in the Region. Customer may request additional accounts, including accounts in other regions or on other cloud platforms, which are provisioned under the same Agreement and consume Credits from the same pool unless the Order Form states otherwise. Replication of data between accounts is a feature of the Services that consumes Credits and incurs Storage and Data Transfer charges in accordance with the Consumption Table.
+
+2.10 Reservation of Rights. Except for the rights expressly granted in the Agreement, Stratum and its licensors retain all right, title and interest in the Services, the Documentation and all related intellectual property. No rights are granted by implication or estoppel. Stratum may freely use any suggestions, enhancement requests or other feedback about the Services that Customer provides, without obligation to Customer.
+
+2.11 Subcontractors and Affiliates. Stratum may use its affiliates and subcontractors to provide the Services and remains responsible for their performance of Stratum's obligations under the Agreement.
+
+2.12 Usage Reports. Stratum will make available in the Customer console reports of Credit consumption, Storage and Data Transfer by day, by Warehouse and by feature, and the balance of Purchased Credits and Rollover Credits. The reports are provided for Customer's information; the metering records referred to in Section 4.3 are the basis for invoicing.
+
+2.13 Support for Third-Party Tools. The Services interoperate with a range of third-party tools, drivers and connectors. Compatibility with those tools is described in the Documentation. Stratum does not control third-party tools and is not responsible for them.
+
+3. CUSTOMER RESPONSIBILITIES
+
+3.1 Policies. Customer will comply, and will ensure that its Authorized Users comply, with the Policies and applicable law.
+
+3.2 Responsibility for Consumption. Customer is responsible for all Credits consumed and all other Fees incurred through its account, including consumption by Authorized Users, service accounts, applications and integrations that use Customer's credentials, consumption by recipients of Customer's shared data through reader or managed accounts, consumption resulting from scheduled tasks, pipelines, misconfigured or runaway queries or Warehouses, and consumption following the compromise of credentials, whether or not authorized by Customer and whether or not Customer was aware of it.
+
+3.3 Customer Data. Customer is responsible for the legality of Customer Data and for obtaining all rights and consents necessary to load it into the Services.
+
+3.4 Security Configuration. Customer is responsible for configuring the security features of the Services, including network policies, multi-factor authentication, role-based access controls, encryption keys that Customer manages and resource monitors, in accordance with the Documentation.
+
+3.5 Acceptable Use. Customer will not, and will not permit any Authorized User to: (a) use the Services to store or process data that Customer does not have the right to use; (b) reverse engineer, decompile or attempt to derive the source code of the Services; (c) interfere with or disrupt the integrity or performance of the Services; (d) attempt to gain unauthorized access to the Services or to the data of other customers; (e) use the Services to build a competing product or to conduct benchmarking for publication without Stratum's consent; (f) resell or make the Services available to third parties other than as permitted by the data sharing features of the Services; or (g) use the Services in violation of applicable law, including export control and sanctions laws.
+
+3.6 Cooperation. Customer will provide Stratum with the information, access and decisions that Stratum reasonably requires to provide the Services and support, and will promptly notify Stratum of any unauthorized access to its account of which it becomes aware.
+
+3.7 Authorized Users. Customer is responsible for all acts and omissions of its Authorized Users. Customer will maintain accurate records of the individuals and applications to which it has issued credentials and will promptly deactivate credentials that are no longer needed.
+
+4. CREDITS, FEES AND PAYMENT
+
+4.1 Committed Annual Spend. Customer commits to pay the Committed Annual Spend for each Contract Year of the Term. The Committed Annual Spend is payable in full whether or not Customer consumes the Purchased Credits.
+
+4.2 Fixed Commitment. The Committed Annual Spend and the Credit Price are fixed for the Initial Term.
+
+4.3 Consumption. (a) Credits are consumed in accordance with the Consumption Table. (b) Warehouses consume Credits for the time they are running, billed per second with a minimum of sixty (60) seconds each time a Warehouse is started or resumed. (c) Credits are consumed during all Warehouse run time, including time during which queries are queued, fail or are re-executed. (d) Stratum meters consumption using its own systems and makes consumption data available in the Customer console, which may be delayed by up to seventy-two (72) hours.
+
+4.4 Order of Application. Stratum applies Credits in this order: first, the Purchased Credits for the then-current Contract Year; second, any Rollover Credits; and third, On-Demand Credits at the On-Demand Rate.
+
+4.5 Expiration and Rollover. Purchased Credits expire at 11:59 p.m. Coordinated Universal Time on the last day of the Contract Year for which they were purchased. Unused Purchased Credits roll over to the next Contract Year in an amount not exceeding ten percent (10%) of the Purchased Credits for the Contract Year in which they expire ("Rollover Credits"); all other unused Purchased Credits expire without refund. Rollover Credits expire at the end of the Contract Year into which they were rolled. Credits that are unused at the end of the Initial Term roll over only if the Order Form renews.
+
+4.6 On-Demand Consumption and Additional Credits. If the Purchased Credits and Rollover Credits are consumed, the Services continue to operate and Stratum will invoice On-Demand Credits at the On-Demand Rate. Stratum has no obligation to notify Customer of the level of consumption or to suspend the Services. Customer may purchase additional Credits at Stratum's then-current list price in increments of $10,000, which expire at the end of the Contract Year in which they are purchased and are not applied to On-Demand Credits already consumed.
+
+4.7 Storage and Data Transfer. (a) Storage is billed monthly in arrears at the rate stated in the Order Form, based on the average daily volume, after compression, of all data stored for Customer, including data retained for time travel and fail-safe recovery, cloned objects and staged files. (b) Data Transfer is billed at the rates in the Consumption Table for data transferred out of the Region or to another cloud platform, including by export of Customer Data. (c) Storage and Data Transfer are not drawn from Credits and are not part of the Committed Annual Spend.
+
+4.8 Invoicing. Stratum will invoice Fees as stated in the Order Form. Payments are due in U.S. dollars thirty (30) days after the invoice date.
+
+4.9 Disputes and Metering. Customer must notify Stratum in writing of any dispute regarding an invoice, or regarding the consumption on which it is based, within thirty (30) days after the invoice date. Stratum's metering records are conclusive absent manifest error. Customer may not withhold payment of undisputed amounts.
+
+4.10 Taxes. Fees exclude sales, use, value-added and similar taxes, which Customer will pay, other than taxes based on Stratum's net income.
+
+4.11 Late Payment and Suspension. Overdue amounts accrue interest at one percent (1%) per month or the maximum lawful rate, whichever is lower. Stratum may suspend the Services if an undisputed amount remains unpaid fifteen (15) days after written notice.
+
+4.12 Renewal Pricing. For each Renewal Term the Credit Price and the Committed Annual Spend will be Stratum's then-current list prices, unless the Order Form states otherwise. As of the date of this Version of the MSA, Stratum's list price for Credits in the Enterprise Edition on the cloud platform stated in the Order Form is $3.00 per Credit.
+
+4.13 Payment Method and Purchase Orders. Customer will pay by wire transfer, ACH credit or another method that Stratum accepts. Customer's issuance of a purchase order is for its internal purposes only; a failure to issue or to reference a purchase order does not excuse or delay payment.
+
+4.14 Statements. Stratum will make a statement of the Purchased Credits, Rollover Credits, On-Demand Credits, Storage and Data Transfer for each month available in the Customer console within ten (10) days after the end of the month. The statement is for information and does not modify the metering records.
+
+4.15 No Set-Off. Customer may not set off or deduct amounts that it claims Stratum owes it against Fees, except for credits issued by Stratum under the Agreement.
+
+5. TERM AND RENEWAL
+
+5.1 Initial Term. The Initial Term begins on the Effective Date and continues for the period stated in the Order Form.
+
+5.2 Renewal. At the end of the Initial Term and each Renewal Term, the Order Form renews automatically for a successive term of twelve (12) months (each a "Renewal Term" and together with the Initial Term, the "Term"), unless either party gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.
+
+5.3 Notice. A notice of non-renewal may be given by email to renewals@stratumdata.example and is effective when sent.
+
+5.4 Renewal Reminders. Stratum may, but is not required to, send Customer a reminder of an upcoming renewal. The absence of a reminder does not affect the renewal of an Order Form.
+
+5.5 Multiple Order Forms. Each Order Form has its own Initial Term and Renewal Terms. The Agreement continues for as long as any Order Form is in effect. Credits purchased under one Order Form may be consumed only against consumption under that Order Form unless the Order Form states otherwise.
+
+6. TERMINATION
+
+6.1 Termination for Cause. Either party may terminate the Agreement by written notice if the other party materially breaches it and does not cure the breach within thirty (30) days after written notice describing it.
+
+6.2 Suspension. Stratum may suspend the Services, on notice where practicable, if necessary to prevent or address a security threat to the Services or to other customers, or to comply with law.
+
+6.3 Termination for Policy Violation. Stratum may terminate the Agreement immediately on written notice if Customer or an Authorized User violates the Policies.
+
+6.4 Effect of Termination. If Stratum terminates the Agreement under Section 6.1 or 6.3, or if Customer terminates or purports to terminate other than under Section 6.1, the unpaid Committed Annual Spend for the remainder of the Term becomes immediately due.
+
+6.5 Refund. If Customer terminates under Section 6.1 for Stratum's uncured material breach, Stratum will refund the prepaid Committed Annual Spend for the then-current Contract Year, less the value of all Credits consumed in that Contract Year through the effective date of termination, with consumed Credits valued at the On-Demand Rate.
+
+6.6 Credits. All unused Credits expire on the effective date of expiration or termination.
+
+6.7 Customer Data After Termination. For thirty (30) days after the effective date of expiration or termination, Customer may export Customer Data using the standard functionality of the Services, subject to the Data Transfer charges in Section 4.7. After that period Stratum may delete Customer Data.
+
+6.8 Survival. Sections 1, 4.7, 4.9, 6.4 through 6.8, 7, 8.2, 10, 11 and 12 survive expiration or termination.
+
+6.9 Transition. On Customer's request made before the effective date of expiration or termination, Stratum will provide reasonable assistance with the export of Customer Data as a professional service at the rates in Exhibit C. Stratum has no other obligation to assist with transition.
+
+6.10 Accrued Rights. Expiration or termination does not affect any rights or obligations that accrued before it, including the obligation to pay Fees for Credits consumed and for Storage and Data Transfer through the effective date.
+
+7. CONFIDENTIALITY
+
+7.1 Definition. "Confidential Information" means non-public information disclosed by one party to the other that is designated as confidential or that a reasonable person would understand to be confidential, including Customer Data. Confidential Information does not include Service Metadata.
+
+7.2 Obligations. The recipient will use the discloser's Confidential Information only to perform or exercise rights under the Agreement, will protect it with at least reasonable care, and will disclose it only to its personnel, subcontractors and advisors who need to know it and are bound by obligations at least as protective as these.
+
+7.3 Exclusions. Confidential Information does not include information that is or becomes public through no fault of the recipient, was known to the recipient before disclosure, is independently developed by the recipient or is rightfully received from a third party without restriction. A recipient may disclose Confidential Information to the extent required by law after giving the discloser prompt notice where legally permitted.
+
+7.4 Duration. These obligations continue for five (5) years after the end of the Term and, as to a trade secret, for as long as it remains a trade secret.
+
+8. DATA AND SECURITY
+
+8.1 Customer Data. As between the parties, Customer owns the Customer Data. Customer grants Stratum a non-exclusive, worldwide license during the Term to host, copy, process and use Customer Data to provide, secure, support and improve the Services.
+
+8.2 Service Metadata. As between the parties, Stratum owns the Service Metadata. Stratum may use, disclose and commercialize Service Metadata for any purpose, during and after the Term, including to develop and train its products, features and machine learning models.
+
+8.3 Aggregated Statistics. Stratum may compile and use aggregated, de-identified statistics about the performance and use of the Services, and may publish them, provided that the statistics do not identify Customer or any individual.
+
+8.4 Security. Stratum maintains administrative, technical and physical safeguards for the Services as described in the Security Documentation. Stratum currently maintains SOC 2 Type II and ISO/IEC 27001 attestations and will provide reports to Customer on request under confidentiality obligations. Stratum may update the Security Documentation and its safeguards from time to time.
+
+8.5 Data Location. Stratum stores Customer Data in the Region. Stratum may process Customer Data in other locations as necessary for support, for the operation of features described in the Documentation, and as described in Section 2.2(c).
+
+8.6 Data Sharing. The Services include features that allow Customer to share data with other accounts of the Services and with recipients who do not have an account. Customer is responsible for deciding what data to share, with whom, and on what terms, and for the acts of recipients. Stratum is not responsible for any use of shared data by recipients.
+
+8.7 Customer Data Protection Obligations. Customer will ensure that its use of the Services complies with the data protection and privacy laws applicable to it. Customer is responsible for responding to requests of individuals regarding Customer Data and, where Customer Data includes personal data, for providing any notices and obtaining any consents required by law.
+
+8.8 Logs. Stratum retains operational logs of the Services, including access and security logs, for as long as it considers necessary for security, support and legal compliance.
+
+9. WARRANTIES AND DISCLAIMERS
+
+9.1 Stratum Warranty. Stratum warrants that the Services will perform materially in accordance with the Documentation during the Term. Customer's sole and exclusive remedy for breach of this warranty is for Stratum to use commercially reasonable efforts to correct the non-conformity.
+
+9.2 Preview Features. Preview Features are provided "as is," are not covered by Exhibit A and may be modified or withdrawn at any time.
+
+9.3 Compliance. Each party represents that it has the authority to enter into the Agreement and that it will comply with the laws applicable to its performance of the Agreement. Stratum will maintain the licenses and registrations that it is required to hold to provide the Services.
+
+9.4 Disclaimer. EXCEPT AS EXPRESSLY STATED IN THIS SECTION 9, THE SERVICES ARE PROVIDED "AS IS" AND STRATUM DISCLAIMS ALL OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. STRATUM DOES NOT WARRANT THAT THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE.
+
+10. INDEMNIFICATION
+
+10.1 By Stratum. Stratum will defend Customer against any third-party claim alleging that the Services, as provided by Stratum, infringe a United States patent, copyright or trademark or misappropriate a trade secret, and will pay damages finally awarded or agreed in settlement. Stratum has no obligation for claims arising from Customer Data, from combination of the Services with items not provided by Stratum, or from use in breach of the Agreement. If the Services become subject to such a claim, Stratum may procure the right to continue use, modify the Services, or terminate the affected Order Form and refund prepaid Fees for the period after termination.
+
+10.2 By Customer. Customer will defend and indemnify Stratum against any third-party claim arising out of Customer Data, Customer's use of the Services in violation of law or the Policies, or the acts of its Authorized Users.
+
+10.3 Procedure. The indemnified party will give prompt notice, allow the indemnifying party to control the defense and settlement (provided no settlement may impose liability on the indemnified party without its consent), and cooperate at the indemnifying party's expense.
+
+10.4 Exclusive Remedy. Sections 10.1 and 10.2 state the entire liability of the indemnifying party, and the exclusive remedy of the indemnified party, for the third-party claims described in them.
+
+11. LIMITATION OF LIABILITY
+
+11.1 Exclusion of Certain Damages. NEITHER PARTY WILL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE OR GOODWILL, ARISING OUT OF THE AGREEMENT, EVEN IF ADVISED OF THEIR POSSIBILITY.
+
+11.2 Cap. EACH PARTY'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THE AGREEMENT WILL NOT EXCEED THE FEES PAID BY CUSTOMER DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE FIRST EVENT GIVING RISE TO THE LIABILITY.
+
+11.3 Exceptions. Sections 11.1 and 11.2 do not apply to (a) Customer's obligation to pay Fees, (b) Customer's obligations under Section 10.2, or (c) Customer's breach of Section 3.1.
+
+12. GENERAL
+
+12.1 Governing Law and Venue. The Agreement is governed by the laws of the State of New York, without regard to conflict-of-laws principles. The state and federal courts located in New York County, New York have exclusive jurisdiction over any dispute arising out of the Agreement, and each party waives trial by jury.
+
+12.2 Assignment. Neither party may assign the Agreement without the other's written consent, except to a successor to all or substantially all of its business or assets that assumes the Agreement.
+
+12.3 Force Majeure. Neither party is liable for delay or failure to perform (other than payment obligations) caused by events beyond its reasonable control.
+
+12.4 Notices. Notices must be in writing and may be sent by email to the notice contact stated in the Order Form (for Customer) or to legal@stratumdata.example (for Stratum), and are effective when sent.
+
+12.5 Order of Precedence. If there is a conflict among the documents that make up the Agreement, the following order applies: (a) the Order Form, including its Special Terms; (b) Exhibit B, as to the processing of personal data; (c) Exhibits A and C, as to the subject matter they address; (d) the body of this MSA; and (e) the Policies, the Consumption Table and the Documentation. A term of the Order Form controls whether or not it refers to the provision with which it conflicts.
+
+12.6 Changes to Policies. Stratum may update the Policies, the Documentation, the Consumption Table (as provided in Section 2.4), and the list of Subprocessors by posting the updated version. Updates to the Policies take effect on posting. Customer's continued use of the Services after an update takes effect constitutes acceptance of it. Any other amendment of the Agreement must be in writing and signed by both parties.
+
+12.7 Entire Agreement. The Agreement is the entire agreement of the parties on its subject matter and supersedes prior discussions. Any purchase order terms submitted by Customer are rejected. The parties are independent contractors. There are no third-party beneficiaries. If a provision is unenforceable, the remainder stays in effect.
+
+12.8 Publicity. Stratum may identify Customer as a customer as stated in the Order Form.
+
+12.9 Export. Each party will comply with the export control and sanctions laws applicable to it.
+
+12.10 Counterparts. The Order Form may be signed in counterparts and electronically.
+
+12.11 Anti-Corruption. Each party will comply with applicable anti-corruption laws in connection with the Agreement and will not offer or accept bribes or improper payments.
+
+12.12 U.S. Government. If Customer is a U.S. government entity, the Services are commercial items and are provided under the Agreement and the standard commercial license terms in it.
+
+12.13 Interpretation. Headings are for convenience only. The word "including" means "including without limitation." References to a Section or Exhibit are to a Section of or Exhibit to the MSA unless stated otherwise. Each Exhibit uses the defined terms of the MSA unless it defines them differently.
+
+12.14 Language. The Agreement is in English. Any translation is for convenience only.
+
+----------------------------------------------------------------------
+
+EXHIBIT A
+SERVICE LEVEL AGREEMENT
+
+1. SERVICE AVAILABILITY
+
+1.1 Core Query Service. "Core Query Service" means the ability of an Authorized User to submit a query to, and receive results from, a running Warehouse in the production environment of the Services in the Region.
+
+1.2 Monthly Uptime Percentage. Stratum targets a Monthly Uptime Percentage of ninety-nine and nine-tenths percent (99.9%) for the Core Query Service. "Monthly Uptime Percentage" is the total minutes in a calendar month, less minutes of Excluded Events and Downtime, divided by the total minutes in the month less minutes of Excluded Events, expressed as a percentage, calculated separately for each Region.
+
+1.3 Downtime. "Downtime" means a period of ten (10) or more consecutive minutes during which the Core Query Service is unavailable to all Authorized Users in the Region, as determined by Stratum's monitoring systems.
+
+2. EXCLUDED EVENTS
+
+"Excluded Events" means: (a) scheduled maintenance of up to eight (8) hours in a calendar month and the periods of weekly releases, announced on Stratum's status page; (b) emergency maintenance; (c) failures or unavailability of the cloud platform provider, its network or its infrastructure, or of any other third party; (d) Preview Features; (e) the unavailability of any function other than the Core Query Service, including data loading and ingestion, storage, data sharing, replication, serverless features, the web interface and application programming interfaces; (f) queries or Warehouses that Customer has misconfigured, suspended or cancelled; (g) suspension under the Agreement; and (h) events described in Section 12.3 of the MSA.
+
+3. SERVICE CREDITS
+
+3.1 Credits. If the Monthly Uptime Percentage in a calendar month is (a) below 99.9% but at least 99.0%, Customer may claim a credit of five percent (5%) of the Monthly Fee; (b) below 99.0% but at least 95.0%, ten percent (10%); or (c) below 95.0%, twenty percent (20%).
+
+3.2 Monthly Fee. "Monthly Fee" means one-twelfth of the Committed Annual Spend for the Contract Year in which the shortfall occurs.
+
+3.3 Form of Credit. Service credits are issued as Credits, valued at the Credit Price, and are added to Customer's account. Credits issued under this Exhibit expire at the end of the Contract Year in which they are issued and are not redeemable for cash.
+
+4. ELIGIBILITY AND CLAIMS
+
+4.1 Eligibility. Service credits are available to customers who subscribe to Premier Support under Exhibit C.
+
+4.2 Claims. A request for a credit must be submitted through the support portal within fifteen (15) days after the end of the calendar month in which the shortfall occurred and must identify the dates and times of each period of Downtime. Credits are not available while any amount is past due.
+
+5. CHRONIC FAILURE
+
+If the Monthly Uptime Percentage is below ninety-nine percent (99.0%) in any three (3) months in a rolling period of twelve (12) months, Customer may terminate the Agreement by written notice given within thirty (30) days after the end of the third such month, and any refund will be determined in accordance with Section 6.5 of the MSA. If Customer does not give notice within that period, its right to terminate for those months lapses.
+
+6. SOLE REMEDY
+
+Service credits and the termination right in Section 5 are Customer's sole and exclusive remedies for any failure to meet the service levels in the Agreement, including Section 2.8 of the MSA.
+
+7. BUSINESS CONTINUITY
+
+Stratum maintains business continuity and disaster recovery plans for the Services, tests them at least annually, and replicates Customer Data across multiple availability zones within the Region.
+
+8. STATUS AND REPORTS
+
+Stratum maintains a status page at https://status.stratumdata.example. Stratum will make its monthly availability results available to Customer on request.
+
+9. CALCULATION OF AVAILABILITY
+
+9.1 Minutes. For a calendar month with thirty (30) days, the total number of minutes is 43,200. Ninety-nine and nine-tenths percent (99.9%) of that total is 43,156.8 minutes, and the corresponding permitted Downtime is therefore 43.2 minutes, before the exclusion of minutes attributable to Excluded Events.
+
+9.2 Regions. If Customer has accounts in more than one Region, the Monthly Uptime Percentage is calculated for each Region and a service credit is calculated separately for the Region in which the shortfall occurred, using the portion of the Monthly Fee that Stratum attributes to that Region.
+
+9.3 Disputes. Stratum's determination of the Monthly Uptime Percentage is based on its monitoring systems and is conclusive absent manifest error.
+
+10. SCHEDULED MAINTENANCE AND RELEASES
+
+10.1 Scheduled maintenance is performed during maintenance windows that Stratum announces on its status page at least seventy-two (72) hours in advance. Stratum uses reasonable efforts to schedule maintenance outside of business hours in the Region's time zone.
+
+10.2 Stratum deploys updates to the Services in weekly releases. Weekly releases ordinarily do not interrupt the Services. Where a release requires a brief interruption, that interruption is treated as scheduled maintenance.
+
+11. CHANGES
+
+Stratum may update this Exhibit as provided in Section 12.6 of the MSA, provided that no update will reduce the Monthly Uptime Percentage target in Section 1.2.
+
+----------------------------------------------------------------------
+
+EXHIBIT B
+DATA PROCESSING ADDENDUM
+
+This Data Processing Addendum ("DPA") applies to the processing of Customer Personal Data by Stratum on behalf of Customer under the Agreement.
+
+1. DEFINITIONS
+
+1.1 "Customer Personal Data" means personal data contained in Customer Data that Stratum processes on behalf of Customer. Customer Personal Data does not include Service Metadata.
+
+1.2 "Security Incident" means a confirmed breach of security of Stratum's systems that leads to the unauthorized acquisition of, or access to, Customer Personal Data. Security Incident does not include unsuccessful attempts, or incidents affecting the systems of the cloud platform provider or of third-party services that Customer enables or connects to the Services.
+
+1.3 "Subprocessor" means a third party engaged by Stratum to process Customer Personal Data.
+
+1.4 "Applicable Data Protection Law" means data protection and privacy laws applicable to Stratum's processing of Customer Personal Data.
+
+2. ROLES AND INSTRUCTIONS
+
+2.1 Customer is the controller (or business) and Stratum is the processor (or service provider) of Customer Personal Data.
+
+2.2 Stratum will process Customer Personal Data only on Customer's documented instructions, which consist of the Agreement and Customer's configuration and use of the Services, and as required by law. Stratum will notify Customer if it believes that an instruction infringes Applicable Data Protection Law.
+
+2.3 Stratum will ensure that personnel authorized to process Customer Personal Data are bound by confidentiality obligations.
+
+3. SECURITY AND SECURITY INCIDENTS
+
+3.1 Stratum will implement the technical and organizational measures described in the Security Documentation. Stratum may modify the measures from time to time provided it does not materially decrease the overall security of the Services.
+
+3.2 Stratum will notify Customer of a Security Incident without undue delay and in any event within seventy-two (72) hours after Stratum becomes aware of it, and will provide information about the Security Incident that it reasonably has available and take reasonable steps to contain and remediate it.
+
+3.3 Notice of a Security Incident is not an acknowledgment of fault. Each party's liability for a Security Incident is subject to Section 11 of the MSA.
+
+4. SUBPROCESSORS
+
+4.1 Customer authorizes Stratum to engage the Subprocessors listed at https://stratumdata.example/legal/subprocessors, including the cloud platform provider.
+
+4.2 Stratum will give notice of a new Subprocessor by updating that list. Customer may subscribe to notifications of updates. A new Subprocessor may begin processing Customer Personal Data thirty (30) days after the update.
+
+4.3 Customer may object to a new Subprocessor on reasonable data protection grounds by written notice within fourteen (14) days after the update. The parties will discuss the objection in good faith.
+
+4.4 If the parties do not resolve an objection, Customer may terminate the Agreement by written notice before the new Subprocessor begins processing Customer Personal Data, and any refund will be determined in accordance with Section 6.5 of the MSA.
+
+4.5 Stratum imposes data protection obligations on Subprocessors that are no less protective in substance than those in this DPA, and remains responsible for their performance. Third-party models and services that Customer enables, or that are described in Section 2.2(c) of the MSA, are provided under their own terms and are not Subprocessors.
+
+5. ASSISTANCE AND AUDIT
+
+5.1 Stratum will provide reasonable assistance to Customer in responding to requests from individuals to exercise their rights and in carrying out data protection impact assessments, using the tools and information available in the Services. Assistance beyond those tools may be charged at Stratum's professional services rates.
+
+5.2 Stratum will make available to Customer its SOC 2 Type II report and ISO/IEC 27001 certificate and will respond to reasonable written security questionnaires once per year. An on-site audit is available only where required by Applicable Data Protection Law, on thirty (30) days' notice, at Customer's expense.
+
+6. INTERNATIONAL TRANSFERS
+
+Where Applicable Data Protection Law requires a transfer mechanism for Customer Personal Data transferred outside the country of origin, the parties will use the standard contractual clauses approved under that law, which are incorporated by reference with the roles and annexes completed as set out in this DPA.
+
+7. RETURN AND DELETION
+
+7.1 During the Term, Customer may export Customer Personal Data using the standard functionality of the Services.
+
+7.2 After the effective date of expiration or termination, Customer has the thirty (30) day export period described in Section 6.7 of the MSA. Within thirty (30) days after that period, Stratum will delete Customer Personal Data, except that Stratum may retain backup copies for up to ninety (90) days and copies that it is required by law to retain.
+
+8. LIABILITY AND PRECEDENCE
+
+Each party's liability arising out of or related to this DPA is subject to Section 11 of the MSA. If this DPA conflicts with the MSA as to the processing of Customer Personal Data, this DPA controls.
+
+9. REQUESTS FROM AUTHORITIES
+
+If Stratum receives a legal demand from a governmental authority for Customer Personal Data, it will direct the authority to request the data from Customer unless prohibited by law, and will give Customer notice of the demand where legally permitted.
+
+10. RECORDS
+
+Stratum will keep records of its processing of Customer Personal Data as required by Applicable Data Protection Law and will make them available to Customer on reasonable request.
+
+11. TERM
+
+This DPA remains in effect for as long as Stratum processes Customer Personal Data on Customer's behalf.
+
+12. CUSTOMER RESPONSIBILITIES
+
+12.1 Customer is responsible for determining whether the Services, and the security measures described in the Security Documentation, are appropriate for the data that it loads, including any special categories of personal data, health information, payment card data or other regulated data. Customer will not load payment card data or protected health information unless the Edition and the terms of the Order Form expressly permit it.
+
+12.2 Customer will configure the Services, including role-based access controls, network policies, masking policies and encryption options, in a manner appropriate to the sensitivity of the data. Customer is responsible for the content of the instructions that it gives the Services, including queries that may contain personal data.
+
+12.3 Customer will notify Stratum promptly if it becomes aware of any unauthorized access to its account or of any other event that may affect the security of Customer Personal Data.
+
+12.4 Customer is responsible for the legal basis for, and the lawfulness of, its processing of Customer Personal Data, and for providing any notices and obtaining any consents that Applicable Data Protection Law requires.
+
+ANNEX 1 - DESCRIPTION OF PROCESSING
+
+Subject matter: Provision of the cloud data platform. Duration: the Term and the retention periods in Section 7. Nature and purpose: hosting, storing, querying, transforming and sharing data as instructed by Customer. Categories of data subjects and data: determined by Customer; Customer may load any categories of data allowed by the Policies. Frequency: continuous.
+
+ANNEX 2 - SECURITY MEASURES
+
+The measures that Stratum applies are described in the Security Documentation and include: encryption of Customer Data in transit and at rest; support for customer-managed encryption keys on Editions that include that feature; network access controls and optional network policies configurable by Customer; multi-factor authentication support; role-based access control; logging and monitoring of access to production systems; vulnerability management and periodic penetration testing; secure development practices; background screening and security training of personnel; and the business continuity measures described in Exhibit A.
+
+----------------------------------------------------------------------
+
+EXHIBIT C
+SUPPORT AND PROFESSIONAL SERVICES SCHEDULE
+
+1. SUPPORT
+
+1.1 Standard Support. Standard Support is included in the Fees. It is available Monday through Friday, 8:00 a.m. to 8:00 p.m. Eastern Time, excluding Stratum holidays, through the support portal.
+
+1.2 Response Targets. Stratum's targets for initial response are: Severity 1 (production Warehouses unavailable), four (4) business hours; Severity 2 (material function impaired), one (1) business day; Severity 3 (other), two (2) business days. Response targets are goals and are not commitments. Stratum does not commit to a time for resolution.
+
+1.3 Premier Support. Premier Support adds twenty-four (24) hours a day, seven (7) days a week support for Severity 1 issues with a target response of one (1) hour, a named technical account manager and eligibility for service credits under Exhibit A. Premier Support is ordered on an Order Form or amendment and costs ten percent (10%) of the Committed Annual Spend, which is $6,000 per Contract Year at the Committed Annual Spend in the Order Form.
+
+1.4 Support Exclusions. Support does not include query tuning, performance optimization, design of data models, assistance with Customer's own applications, or troubleshooting of third-party tools. Stratum may provide those services as professional services.
+
+2. CONSUMPTION CONTROLS
+
+2.1 Resource Monitors. Stratum makes resource monitors available that allow Customer to set thresholds on Credit consumption and to receive notifications or suspend Warehouses. Resource monitors are not enabled by default. Customer is responsible for configuring them. Notifications are provided on a best-efforts basis and Stratum is not liable if a notification is delayed or not delivered.
+
+2.2 Default Settings. The default settings for new Warehouses include automatic resumption, an automatic suspension period of ten (10) minutes of inactivity and, for multi-cluster Warehouses, a maximum cluster count of ten (10). Customer is responsible for reviewing and changing the default settings.
+
+2.3 Preview Features. Preview Features that Stratum enables by default under Section 2.2(b) of the MSA may be disabled by Customer's administrators through account settings. Credits consumed by Preview Features are consumed in accordance with the Consumption Table and are Fees.
+
+3. PROFESSIONAL SERVICES
+
+3.1 Onboarding. The Onboarding Services consist of forty (40) hours of remote assistance with account setup, security configuration and migration planning. Onboarding hours that are not used within ninety (90) days after the Effective Date expire without refund or credit.
+
+3.2 Additional Services. Additional professional services requested by Customer are provided on a time-and-materials basis at two hundred eighty-five dollars ($285) per hour, plus travel expenses. Estimates are not binding.
+
+3.3 Customer Readiness. Stratum's provision of professional services depends on Customer making its personnel, systems and data available in a timely way. Delay by Customer does not extend the Contract Year, the expiration of Credits or any other date in the Agreement.
+
+3.4 Migration. Customer is responsible for the migration of its data and workloads to the Services, including data quality, schema design and validation of results. Stratum is not responsible for migration errors or delays.
+
+4. CUSTOMER RESPONSIBILITIES
+
+Customer will designate technical contacts who are trained on the Services, will respond promptly to Stratum's requests, and will keep its technical contact and billing contact information current. Stratum may rely on notices sent to the technical contact.
+
+4.1 Support Requests. Only Customer's designated technical contacts may submit support requests. Customer will provide the information that Stratum reasonably requests to diagnose an issue, including account identifiers, query identifiers, error messages and the time at which the issue occurred.
+
+4.2 Access. Where necessary to diagnose an issue, Customer authorizes Stratum's support personnel to access the relevant Service Metadata and, to the minimum extent necessary, Customer Data in Customer's account. Customer may restrict that access through the settings of the Services, in which case Stratum may be unable to resolve the issue.
+
+4.3 Maintenance Notices. Stratum will send notices of scheduled maintenance, security advisories and changes to the Services to the technical contact and may also post them to the status page and the Documentation.
+
+5. SEVERITY CLASSIFICATION
+
+Customer will identify the severity of each request when it submits it. Stratum may reclassify the severity of a request based on its assessment of the impact on Customer's business.
+
+6. TRAINING
+
+Stratum makes self-paced training available at no charge. Instructor-led training is available as a professional service.
+
+7. COMMUNITY AND DOCUMENTATION
+
+Stratum maintains an online community and the Documentation. Information in the community is provided by users and is not supported by Stratum.
+
+8. CHANGES
+
+Stratum may update this Exhibit as provided in Section 12.6 of the MSA, and may update the Support Policy by posting it.
+
+9. CONTACT
+
+Support requests are submitted at https://support.stratumdata.example or by email to support@stratumdata.example. Telephone support is available to Premier Support customers.
+
+10. ESCALATION
+
+10.1 Customer may request escalation of a Severity 1 or Severity 2 request through the support portal. Stratum will assign an escalation manager during its support hours and will provide status updates at intervals that it considers appropriate to the severity of the issue.
+
+10.2 Premier Support customers may escalate outside Standard Support hours by telephone for Severity 1 issues.
+
+11. TECHNICAL ACCOUNT MANAGER
+
+A technical account manager provided with Premier Support is a shared resource who helps Customer with onboarding, best practices and release planning. The technical account manager is not responsible for the operation of Customer's workloads and does not provide hands-on engineering.
+
+12. PROFESSIONAL SERVICES TERMS
+
+12.1 Deliverables. Professional services are provided on the basis of a statement of work or an Order Form. Unless a statement of work expressly states that a deliverable is accepted on written approval, a deliverable is deemed accepted ten (10) business days after delivery unless Customer notifies Stratum in writing of a material non-conformity.
+
+12.2 Ownership. Stratum owns all work product created by it in the course of professional services, other than Customer Data, and grants Customer the right to use deliverables with the Services during the Term.
+
+12.3 Personnel. Stratum may assign and replace the personnel who perform professional services, and may use subcontractors.
+
+12.4 Expenses. Customer will reimburse reasonable travel and living expenses incurred in providing professional services at Customer's request on site, in accordance with Stratum's travel policy.
+
+13. BASIS OF CONSUMPTION CHARGES
+
+13.1 Examples. The following examples use the Credit rates in the Consumption Table as of the Effective Date and are provided to illustrate the application of Section 4.3 of the MSA; they do not limit that Section. A Warehouse of size Medium consumes four (4) Credits for each hour it runs. A Warehouse of size X-Large consumes sixteen (16) Credits for each hour. A Warehouse of size 4X-Large consumes one hundred twenty-eight (128) Credits for each hour. Each additional cluster of a multi-cluster Warehouse consumes the same number of Credits per hour as the first cluster for the time it runs.
+
+13.2 Serverless Features. Serverless features, including automated clustering, search optimization, materialized view maintenance, replication and artificial intelligence functions, consume Credits at the rates in the Consumption Table for the compute resources used and are not tied to a Warehouse.
+
+13.3 Rounding. Consumption is calculated to the nearest second and is displayed in the Customer console to two decimal places of a Credit.
+
+13.4 Information Only. This Section 13 describes how consumption is calculated and does not commit Stratum to any level of performance of a Warehouse of a given size.
+
+14. EXCLUSIONS FROM SUPPORT AND SERVICES
+
+Stratum is not responsible for issues that result from Customer's modification of the Services, use of the Services other than as described in the Documentation, Customer's failure to apply a recommended configuration, or the systems, networks or software of Customer or third parties.

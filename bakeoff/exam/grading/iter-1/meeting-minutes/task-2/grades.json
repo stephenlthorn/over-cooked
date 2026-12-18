@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Separate 'Decisions', 'Action items' and 'Open questions' sections (plus Deferred); every action A1-A19 has Owner and Due, undated ones 'none stated', A13 'UNASSIGNED'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "D4: 'read-only offline viewing is IN v3; offline editing is OUT and moves to v3.1'; full cut shown only as superseded in C1."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "D2: 'Code freeze Fri 01 May 2026'; C4 marks 'friday may twenty first' as caption error."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "A3: Leah Sandoval owns beta end to end and sends invites Wed 15 Apr 2026; Omar only hands off tester list (A4); C2 marks Omar's ownership as replaced."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "D3/A15: 'Rosa makes the crash-rate call at freeze', due Fri 01 May 2026; C3 shows the Omar-to-Rosa change."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "A9: screenshots and listing copy, Kate Moreau, Fri 17 Apr 2026; A10: send final screens, Kat Morrow, Thu 09 Apr 2026."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "A12: Kat Morrow final onboarding mockups due 'Mon 13 Apr 2026 (\"a week from today\")'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "F1: premium price $8 or $10 deferred to exec pricing review Mon 20 Apr 2026; F2 and C6: dropping Android 9 'Not decided... pending district breakdown'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "D3: 'IF Android is at 99.5% crash-free sessions or better at code freeze, both stores launch on Tue 12 May; otherwise iOS launches alone on 12 May and Android follows two weeks later'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "A13: brief support team on offline viewing scope, owner 'UNASSIGNED', before Wed 15 Apr 2026."
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "evidence": "D10 in the Decisions table: 'Analytics SDK upgrade is already done (merged Friday); crossed off the launch checklist' - the already-done decoy is recorded as a decision row."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "A17 (sync bug investigation) and A18 (Android 9 district breakdown) both due 'none stated'."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": false,
+      "evidence": "'Minor follow-ups' line sits under the Action items heading: 'Kate Moreau: send ~50 newsletter-signup testers' and 'Omar Haddad: show Rosa where the crash dashboard is' have no due field."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decision 3: 'read-only offline viewing is IN v3; offline editing is cut and moves to v3.1'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision 2: 'Code freeze: Friday, May 1. The early caption reading \"May twenty first\" was wrong.'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Decision 7 and action 3: Leah Sandoval owns the beta including invites Wed Apr 15; Omar's item #19 marked 'Cancelled... reassigned to Leah'; #4 Omar hands off list."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Decision 6 and action 14: Rosa Lindqvist makes the crash-free call, Fri (May 1); Omar's #20 marked Cancelled."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Action 7: Kate Moreau screenshots/listing copy, Fri (Apr 17); action 8: Kat Morrow sends final screens, This Thursday (Apr 9)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Action 9: Kat Morrow final onboarding mockups 'A week from today (Mon Apr 13)'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Decision 8: 'Premium tier price is NOT decided today... goes to the exec pricing review on Mon Apr 20'; Decision 11 'Do not drop Android 9 support yet' pending the district list, and open questions list Android 9 as pending. Neither a price nor the drop is recorded as decided."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Decision 5: both stores May 12 if 99.5% crash-free at freeze; 'If not, iOS launches alone on May 12 and Android follows two weeks later'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Action 17: owner 'Unassigned', brief support team on offline viewing scope, before Wed (Apr 15), 'nobody took it'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Agency video not mentioned; analytics SDK appears only as 'already done (Jules merged it Friday)', not as a decision or open action."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Action 16 (sync bug) and action 15 (Android 9 breakdown) both 'no date given'."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B lists the open items the user asked for (price, Android 9, sync bug, QA cover) more completely and does not record the already-done analytics SDK upgrade as a decision, as A does."
+}

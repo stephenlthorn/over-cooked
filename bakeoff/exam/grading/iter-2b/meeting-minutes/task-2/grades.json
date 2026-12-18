@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": false,
+      "evidence": "Sections exist, but the '**Minor follow-ups:**' line under '## Action items' lists actions with no due field: 'Kate Moreau: send ~50 newsletter-signup testers for the beta' and 'Omar Haddad: show Rosa where the crash dashboard is' - no due date or explicit 'no date given'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decision 3: 'read-only offline viewing is IN v3; offline editing is cut and moves to v3.1.' Full cut shown only as changed."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision 2: 'Code freeze: Friday, May 1. The early caption reading \"May twenty first\" was wrong.'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Decision 7 and action #3: Leah Sandoval owns the beta incl. invites Wed Apr 15; Omar's row #19 marked 'Cancelled ... reassigned to Leah'; Omar only hands off tester list (#4)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Decision 6 and action #14: Rosa Lindqvist makes the crash-free call, Fri (May 1); Omar's row #20 'Cancelled ... Rosa took it'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#7 Kate Moreau screenshots/listing copy Fri (Apr 17); #8 Kat Morrow send final screens to Kate Moreau, This Thursday (Apr 9)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#9 Kat Morrow final onboarding mockups, 'A week from today (Mon Apr 13)'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Decision 8 'Premium tier price is NOT decided today ... exec pricing review on Mon Apr 20'; Android 9: 'Do not drop Android 9 support yet' plus open question 'pending Leah's district breakdown and Rosa's decision' - recorded as not decided."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Decision 5: 99.5% at freeze -> both stores May 12; 'If not, iOS launches alone on May 12 and Android follows two weeks later'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "#17 Brief the support team on offline viewing scope | Unassigned | Before Wed (Apr 15)."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Launch-video agency not mentioned. Analytics SDK mentioned only as 'already done (Jules merged it Friday)', not as an open action or decision."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#16 Jules sync bug 'no date given'; #15 Leah Android 9 breakdown 'no date given'."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Separate '## Decisions', '## Action items' (table), '## Open questions' (plus 'Deferred'). Every one of 20 rows has an owner (incl. 'UNASSIGNED') and a due value or 'none stated'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decisions: 'read-only offline viewing is in v3; offline editing is cut from v3 and moves to v3.1.'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decisions: 'code freeze on Friday 2026-05-01'; Caption corrections marks 'friday may twenty first' as wrong."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3 Leah Sandoval owns beta incl. invites 2026-04-15; Omar only hands off tester list (#4); Omar->Leah shown under 'Changed'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Decision 'Rosa makes the crash-free call at freeze'; #15 Rosa Lindqvist, 2026-05-01."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#10 Kate Moreau screenshots/listing copy 2026-04-17; #11 Kat Morrow send Kate final screens 2026-04-09."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#13 Kat Morrow final onboarding mockups 2026-04-13."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Deferred: premium price -> exec pricing review 2026-04-20; 'Dropping Android 9 support in v3 -> not decided'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Decision: 'if Android is at 99.5% ... both stores launch 2026-05-12; if not, iOS launches alone on 2026-05-12 and Android follows two weeks later (2026-05-26)'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "#6 Brief the support team ... | UNASSIGNED | Before 2026-04-15."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No mention of the launch-video agency or the analytics SDK (grep found none)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#18 Jules sync bug 'none stated'; #19 Leah Android 9 breakdown 'none stated'."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B meets every criterion with every action dated or marked 'none stated', while A leaves prose follow-ups without due dates and pads the action list with cancelled rows."
+}

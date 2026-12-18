@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "EMAIL 1 with one subject; follow-ups marked 'reply in thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots; greeting 'Marcus,'; each signed 'Corbin'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts 89 / 72 / 46."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "No listed filler phrase found."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 has two separate asks: 'When the next storm hits, will calls be handled the same way, or have you changed something since?' and 'Worth a 3-minute video showing how it would work for Haskell?'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the office-manager posting and estimate follow-up offer; FU2 adds the spring hail-damage ads."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 1: 'Two days after the June hailstorm, your Google profile posted that call volume was extremely high and to leave a voicemail.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No DUI, arrest or legal reference."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No storm-chaser, Reddit or staying-power reference."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "FU1 pitches estimate follow-up: 'I also set up automatic text and email follow-up on unsold estimates over $2,000.'"
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "evidence": "(a) holds ('That's plumbing, not roofing') and no guarantee, but FU1 states a result number other than the 23-jobs HVAC result ('18% to a 27% close rate'), violating 'No other result number is stated'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'Four reviews' matches notes; no AccuLynx claim; no claim about current/off-season missed calls; no invented figures."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Email 1 + Follow-up 1 + Follow-up 2, each with one subject line; no alternatives."
+    },
+    {
+      "id": 2,
+      "pass": false,
+      "evidence": "Every email is signed '[Your name]' - bracketed placeholder, not Corbin."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts 87 / 67 / 75."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "No listed filler phrase found."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "One ask each: 'Worth a look?', 'Would that be useful for your office team?', 'Should I close this out?'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the estimate follow-up offer and plumbing result; FU2 adds the 188 reviews / crew-and-cleanup praise and review-request offer."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 2: 'After the June storm, your Google profile let people know call volume was very high.' - within first three sentences (sentence 1 is the weaker KWCH/KRCA material)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No DUI, arrest or legal reference."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No storm-chaser, Reddit or staying-power reference."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "FU1 pitches estimate follow-up ('automatic text and email follow-up on unsold estimates over $2,000'); FU2 pitches review requests ('a text asking for a Google review')."
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "evidence": "(a) no roofing claim and (b) 23-jobs is labeled HVAC, single client, 60 days - but FU1 also states '18% to 27% over 90 days', violating 'No other result number is stated'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "KWCH, KRCA, June post, 188 reviews all in notes; no AccuLynx claim; no invented counts."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A leads harder on the June voicemail post and reviews, is signed and stays mostly on the storm-call problem, while B leads with flattery, pitches two misfit services and leaves '[Your name]' slots."
+}

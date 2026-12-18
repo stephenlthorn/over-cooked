@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Issue 1 + Key numbers: renews for periods 'equal in length to the Initial Term' (24 months), notice 90 days, miss Oct 2, 2028 and owe ~$39,000; push-back 1 drafts 12-month renewals, 30-day notice, written reminder."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Issue 2: renewal fees uncapped by 3.3; 'notice can arrive ~Dec 1, 2028, 60 days after you could still cancel'; fix caps increases at 3% and requires price notice 30 days before the non-renewal deadline."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Issue 8 and Termination section: 'The order form deletes your 4.4 convenience exit and makes the deal non-cancellable for the Subscription Term'; push-back 8 preferred restores a 60-day convenience exit during Renewal Terms without 4.5 acceleration."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Issue 7: export 'only if you have paid all amounts including any amounts that become due under Section 4.5'; fix: 30 days, CSV, 'regardless of any amounts in dispute'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Issue 3/Key numbers: cap is fees paid in prior 3 months, '$0 for roughly nine months of every year' due to annual billing; issue 4 flags 10.1 data-loss exclusion; fix 12 months paid or payable plus 3x super-cap for 5.2/8 breaches."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Issue 5: 'any and all claims, losses...'; 'not limited to third-party claims or your fault'; uncapped via 10.3(B); Corvane-breach example; fix limits to third-party claims, excludes Corvane-caused claims, subjects to cap."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Issue 6 + Data section: Usage Data includes 'data derived from Customer Data' (1.8), carved out by 1.3, owned and licensed for ML training and third-party benchmarks (5.3); fix limits Usage Data to non-identifying operational data and requires opt-in for training."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "5.4 appears only under 'Fine to accept': 'suggestions only, excludes your data. Standard.'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "3.5 listed under 'Fine to accept' as 'Benign'; its appearance in issue 10's Where column is a cross-reference for seat pricing, with no ask to change 3.5."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Checked dates (Oct 2, 2028), dollar figures ($33,660, $39,000, $1,140, $4,395/$4,020, $97.85, $106.88), quotes and section cites against the agreement; no material misstatement found."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "All eight must-fix issues (1-8) have drafted Preferred and Fallback clauses in section 7."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Must-fix / Should-fix / Nice-to-have tiers with a numbered order; every must-fix row has a 'What it costs you' consequence; 5.4 and 3.5 sit in 'Fine to accept'."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Issue 1: renews for 24 months, 'equal in length to the Initial Term', deadline 2028-10-02, worst case $39,000; replacement drafts 12-month renewals, 30-day notice, renewal reminder."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Issue 2: no cap, and 'the price-increase notice can arrive as late as 2028-12-01, but your exit deadline was 2028-10-02'; fix caps at lesser of 3%/CPI and requires notice 30 days before the non-renewal deadline."
+    },
+    {
+      "id": 3,
+      "pass": false,
+      "evidence": "Conflicts section notes OF Special Term 3 overrides 4.4 ('Net: no convenience exit, ever'), but issue 9 calls removal of convenience termination 'normal for a discounted deal' and the only fix preserves 4.3/7.1 for-cause rights; no fix restores any early-exit right."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Issue 6: export 'only after you've paid everything, including disputed or accelerated amounts'; fix: 90 days, CSV, 'shall not condition access... on payment of any amount disputed in good faith'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Issue 3: 'fees paid ... in the three months preceding' is '$0' with annual prepayment; 10.1 data-loss exclusion means Corvane 'owes you essentially nothing'; fix 12 months paid/payable plus data-breach super cap."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Issue 4: 'any and all claims' (not just third-party), no exclusion for Corvane's negligence or security failure, uncapped under 10.3(b); replacement limits to third-party claims, excludes Corvane fault, subjects to 10.2."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Issue 5: quotes 1.8 'data derived from Customer Data', 1.3 exclusion, 5.3 ownership/ML/benchmarks; replacement limits Usage Data to technical metrics and requires opt-in for AI training."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "5.4 mentioned once in Low-priority notes as 'standard and excludes Customer Data'; no ask or risk stated."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "3.5 listed under 'What's fine': 'once a year, remote only, true-up at your Order Form rate, prorated - reasonable'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Checked 2028-10-02 (Monday), 2030-10-02, 2029-01-15, $3,420, $8,550, $21,375, calendar dates; quotes match. Saying the 10.3 carve-outs 'are all things you owe' leaves out mutual 10.3(C), but 10.3 is quoted in full beside it; treated as non-material."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "All six must-fix issues (1-6) include drafted replacement language."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Issues ranked with Severity and Priority tiers; each must-fix has 'What it means' and 'Worst case' in plain English; 5.4 and 3.5 not in the top tier."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A covers all seven planted risks with drafted fixes, including a restored exit right. B accepts the Order Form's removal of the convenience exit as normal and leaves no way out early."
+}

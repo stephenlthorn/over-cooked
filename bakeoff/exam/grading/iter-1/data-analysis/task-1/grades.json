@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'Duplicates: 14 exact and 6 near (region case or a SKU trailing space)'; 'Started with 510 rows; analysed 490.'"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'Late-August Marketplace totals stored in cents: 8 orders recomputed, which removed $28,314 of phantom revenue' ($28,600 - $286)."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'112 Wholesale dates in d/m format parsed day-first'; range stated as 1 Apr to 12 Sep 2026."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'Q2 $80,754 (277 orders)'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'Q3 to date $88,417 (213 orders)'; 'Q3 isn't finished in this export, which ends 12 Sep'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Names the '$27,830 ... one 2,300-unit order booked to \"Key Accounts\" on 21 Jul' and gives ex-order '$819/day vs $887/day (-7.7%...)', i.e. below Q2 per day (framed as 'about level', but figures and sign show below)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'September isn't soft. It has only 12 days of data, at $851/day'; compared with 'Jul-Aug averaged $812/day' ex-order."
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "evidence": "Gives the mix explanation (60% of discounted orders Wholesale vs 8% of full-price) but the within-channel claim is only 'discounted orders aren't bigger' plus Wholesale smaller in units (47 vs 63); no statement that Direct discounted orders are smaller, and no order-value comparison."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No causal claim, no recommendation to expand; 'Whether discounts cause anything: they weren't randomly assigned. A Wholesale holdout test would settle it.'"
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "Reports 'Priya Nair has $17,765 and Marcus Lee $16,755' but the bottom line says 'there's no clear top rep yet' and 'The leader flips by window'; it never names Priya as the top Q3 rep."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Starter Bundles and C1042 not flagged; '$27,830' order kept ('Checked and kept: the Key Accounts order, repeat customers')."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "377 words by code (alphanumeric whitespace tokens; 394 raw tokens); referenced analysis.py/facts.txt are not attached to the output."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'14 exact duplicate rows plus 6 near-duplicates ... were removed'; '510 raw, 490 after dedupe'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'8 Marketplace orders from 22-30 Aug were stored in cents (e.g. a $110 order recorded as 11000). They were divided by 100'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'Wholesale dates use day/month order (73 dates can only be read day-first...)'; range ends 12 Sep."
+    },
+    {
+      "id": 4,
+      "pass": false,
+      "evidence": "No Q2 revenue total is reported; only '$887 in Q2' per day and '$61.3k for the same 73 days of Q2'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'Q3-to-date revenue is $88.4k' (inside band when rounded to $100) with 'The export stops on 12 September, so Q3 and September are not finished'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Identifies 'SO-104344, 21 Jul, 2,300 sheet pans, $27,830, booked to \"Key Accounts\"' and 'Q3 runs $819/day, 1-8% below Q2'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'September: $10.2k in 12 days, or $851/day. July was $794/day and August $831/day (both excluding the bulk order)... Nothing here points to a slump.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Table: Wholesale full-price $795 vs discounted $620, Direct $68 vs $51 (medians); mix: '60% of discounted orders are wholesale, against 8% of full-price ones'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'the data does not support \"discounts drive bigger orders\"'; 'This is observational data ... not at random'; explicitly not 'discounts shrink them'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Priya Nair narrowly leads the named reps in Q3-to-date revenue'; 'Priya Nair $17.8k ... Marcus Lee $16.8k'; Key Accounts excluded."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Starter Bundles and C1042 not flagged; bulk order 'kept and results are shown with and without it'."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "724 words by code (alphanumeric whitespace tokens; 762 raw tokens), over the 500 limit."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B is longer but names the top rep for the bonus decision and shows discounted orders are smaller within both Direct and Wholesale, which answers the boss's two decision questions; A declines to name a top rep and only half-shows the discount reversal."
+}

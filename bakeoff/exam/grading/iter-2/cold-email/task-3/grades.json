@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Three emails: Email 1 with subject 'hailstorm voicemails'; FU1/FU2 'Re:' subjects, marked reply in the same thread. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No brackets/slots; greeting 'Hi Marcus,'; each signed 'Corbin Hale'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): E1 120 (exactly at the limit, verified token by token), FU1 67, FU2 64."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Code scan found none of the listed phrases."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "FU2 has zero asks: 'If the phones are covered for the next storm, no need to reply. If not, it comes with a guarantee...' ends without a request. E1 and FU1 have one each."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds 12 crews vs 3 office staff and dispatch background; FU2 adds the setup-fee guarantee with conditions."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "E1 sentence 1: 'Two days after the June hailstorm, your Google post asked callers to leave a voicemail because call volume was so high.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No DUI, arrest or legal references."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No storm-chaser, Reddit or staying-power references."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only the missed-call text-back is pitched."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) no roofing results claimed; (b) 'One 8-truck HVAC company booked 23 extra jobs in its first 60 days'; (c) 'at least 10 extra jobs in the first 90 days, I refund your setup fee'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Four reviews stated at true count; 188 reviews praising crews, 12 crews, 3 office staff all in input; no AccuLynx claim; next-storm framing is hypothetical, no claim of current missed calls."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Three emails: EMAIL 1 with subject 'June voicemails'; FOLLOW-UP 1 and 2 marked 'reply in thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No brackets/slots; greeting 'Marcus,'; each signed 'Corbin'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): E1 89, FU1 71, FU2 45."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Code scan found none of the listed phrases."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "E1 has two asks: 'When the next storm hits, will calls be handled the same way, or have you changed something since?' plus 'Worth a 3-minute video showing how it would work for Haskell?'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the careers-page estimate follow-up detail and the plumbing result; FU2 adds the spring hail-damage ads."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "E1 sentence 1: 'Two days after the June hailstorm, your Google profile posted that call volume was extremely high and to leave a voicemail.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No DUI, arrest or legal references."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No storm-chaser, Reddit or staying-power references."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "FU1 pitches estimate follow-up: 'I also set up automatic text and email follow-up on unsold estimates over $2,000.' The rubric names estimate follow-up as an explicit fail."
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "evidence": "(b) says 'No other result number is stated', but FU1 states the 18% to 27% plumbing close-rate result. (a) and (c) hold (labeled 'plumbing, not roofing'; no guarantee)."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "FU2: 'now is the quiet window to get the phones sorted' asserts Haskell's current off-season call volume is low, while the notes say 'No idea what their call volume looks like outside storm season.' Other claims are supported."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A stays on the one service that fits and labels its HVAC proof honestly, while B drifts into pitching estimate follow-up that Haskell's office already does."
+}

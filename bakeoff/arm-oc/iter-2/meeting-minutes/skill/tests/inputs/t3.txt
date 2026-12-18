@@ -1,0 +1,1240 @@
+Halvorsen x Kestrel - cutover incident review
+Meeting started: 2026-05-19 15:02
+Meeting ended: 2026-05-19 15:51
+Captions exported from meeting recording (auto-generated, unedited)
+
+Alicia Kern  00:00:09
+ok i think we're recording yes it says recording. hi everybody thanks for making time on short notice. can everyone hear me
+
+Priya Raman  00:00:15
+we can hear you
+
+Tom Becker  00:00:17
+yep hear you fine
+
+Marguerite Oyelaran  00:00:20
+hi yeah good here, sorry my camera is being weird
+
+Alicia Kern  00:00:26
+no worries. so for the record this is the incident review for the cutover that went wrong on saturday, the Halverson production migration to the Kestrel managed post grass platform. i'm alisha from the customer success side. on our side we have dev patel who is the solutions engineer on the project and rob sandoval who runs support engineering and was on the bridge over the weekend. and hana lindqvist our vp of customer success is going to join a bit late she's in a board prep thing
+
+Dev Patel  00:00:58
+hi all
+
+Rob Sandoval  00:01:01
+hey
+
+Alicia Kern  00:01:03
+and from halvorsen we have priya who is vp engineering, tom who runs it operations, and margot who leads security and compliance. did i get that right
+
+Priya Raman  00:01:14
+you got it. and just so we're clear i have about fifty five minutes and tom has to drop at some point, tom when
+
+Tom Becker  00:01:21
+i've got a hard stop at three forty five, i've got the warehouse leads thing
+
+Priya Raman  00:01:25
+ok so tom is out at quarter to four
+
+Alicia Kern  00:01:29
+got it. so agenda wise i was thinking four things. one a quick timeline of what happened. two what we think the cause was. three the plan to go again, and four there's the security review stuff margot sent over, and if there's time we do the commercial side but i think hana wants to be here for that
+
+Priya Raman  00:01:52
+fine but i want the plan to go again to get most of the time. i don't need another timeline, i lived it
+
+Alicia Kern  00:01:59
+understood, we'll keep the timeline tight. rob can you do two minutes
+
+Rob Sandoval  00:02:05
+yeah so um. cutover window opened saturday at ten pm pacific, the plan was to stop writes on the oracle side, let the replica sink drain, flip the app connection strings to kestral and start writes at about midnight. replication was caught up by ten forty, we flipped at eleven fifteen. everything looked green. first order sync from the warehouse system landed at eleven twenty
+
+Rob Sandoval  00:02:41
+and then around one fifty am sunday the first duplicate key errors started showing in the order ingest. by two ten the ingest queue was backing up and there was a lag spike on the replication side, i think it was like forty minutes of lag at the peak, and the alert for that didn't page me. i saw it at two thirty five because i happened to be looking at the dashboard
+
+Tom Becker  00:03:12
+and by that point we had about, what was it, eleven hundred orders sitting in the queue that couldn't be written
+
+Rob Sandoval  00:03:19
+that sounds right
+
+Tom Becker  00:03:21
+and then it kept growing until the rollback. rollback decision was at four ten and we were back on oracle by six fifteen or so
+
+Rob Sandoval  00:03:30
+six twenty. yeah. and the alert thing, that one's on me, the threshold was set to ninety minutes of lag not nine zero seconds, i set that and i should have caught it when i reviewed the config. that's my miss
+
+Priya Raman  00:03:47
+ok. i appreciate you saying that. but that's not what i'm here about. what actually broke
+
+Dev Patel  00:03:54
+so i can take that. the duplicate key errors came from the order id sequences. when you migrate with replica sync the sequences on the target don't automatically get advanced past the max id on the source because logical replication doesn't carry sequence values. so after cutover the app asked the new database for the next order id and it got a number that was already used. and that's my mistake, there's a pre cutover checklist step to bump the sequences and i skipped it because i thought we'd already done it in the rehearsal. we had not
+
+Margot Oyelaran  00:04:36
+so it was human error
+
+Dev Patel  00:04:39
+it was a human error on a process step, yes, on our side
+
+Margot Oyelaran  00:04:44
+ok i just want that to be in whatever we write down
+
+Alicia Kern  00:04:48
+it will be
+
+Priya Raman  00:04:51
+was this a known thing though. like is this a known bug in the version you gave us
+
+Dev Patel  00:04:57
+um. i'm not sure honestly. i don't think it's a bug exactly but i don't know if it's documented. i'd have to check the release notes
+
+Priya Raman  00:05:06
+because if it's a known thing that you didn't tell us that's a different conversation
+
+Dev Patel  00:05:11
+understood. i'll look while we talk
+
+Priya Raman  00:05:15
+ok
+
+Tom Becker  00:05:18
+can i ask something else about the timeline. when you said everything looked green at eleven twenty, was the warehouse system actually reading the new order numbers back, because our guys said some of the labels printed with the old format
+
+Rob Sandoval  00:05:33
+that i don't know. i don't have visibility into the label printing side
+
+Tom Becker  00:05:38
+ok
+
+Priya Raman  00:05:40
+let's not go down the label thing right now, put it to the side. what's the plan to go again
+
+Alicia Kern  00:05:47
+ok so i'd propose, and dev tell me if this is unrealistic, that we go again this coming saturday. that's the twenty third
+
+Dev Patel  00:05:58
+twenty third. i mean we can do the twenty third if we run a dry run on staging with the sequence step in it on wednesday the twentieth
+
+Priya Raman  00:06:08
+wednesday the twentieth is tomorrow
+
+Dev Patel  00:06:11
+oh. wait. today is tuesday. yeah so tomorrow. that's tight but yes
+
+Priya Raman  00:06:18
+it is tight. can we do it
+
+Rob Sandoval  00:06:21
+i can make staging available tomorrow, yeah
+
+Tom Becker  00:06:25
+from our side the dba's can be around on wednesday i think. i'll confirm
+
+Priya Raman  00:06:31
+ok. let's say saturday the twenty third. same window as last time? ten pm pacific
+
+Tom Becker  00:06:38
+ten pm is fine, same as before
+
+Priya Raman  00:06:41
+ok then saturday the twenty third, ten pm pacific, dry run tomorrow. agreed
+
+Alicia Kern  00:06:48
+great. noting that
+
+Margot Oyelaran  00:06:51
+sorry can i just flag i want to get to the security items, i'll have to go quick
+
+Alicia Kern  00:06:57
+we will, i promise. i want to just cover the root cause thing so we can show the board something. priya you mentioned a board
+
+Priya Raman  00:07:05
+yes. i have the board meeting on the twenty second and the ceo is going to ask me what happened and what it cost. i can't walk in there with nothing
+
+Alicia Kern  00:07:15
+understood. rob can you put something together
+
+Rob Sandoval  00:07:19
+yeah
+
+Priya Raman  00:07:21
+i'd want it before the board meeting, not the morning of
+
+Rob Sandoval  00:07:25
+sure. a one pager. what about thursday
+
+Priya Raman  00:07:29
+thursday works
+
+Rob Sandoval  00:07:32
+ok thursday i'll get you a one page summary, plain english
+
+Priya Raman  00:07:38
+plain english, thank you. not logs
+
+Rob Sandoval  00:07:41
+no, plain english
+
+Tom Becker  00:07:44
+while we're doing action items i can get you the order impact numbers, how many orders were delayed, how many got duplicated. my team has that in the warehouse system
+
+Alicia Kern  00:07:56
+that would be really helpful
+
+Tom Becker  00:07:58
+yeah i'll get that over to you
+
+Alicia Kern  00:08:01
+great. ok so back to the plan. dev, you were saying about the sequence step
+
+Dev Patel  00:08:07
+right so this is where i'd like to propose something. the way the replica sync tool works, there's a setting where you can offset the sequences automatically, add a big number to every sequence on the target when it starts. it's in the newer build, it's not in the four point two that you're on. so what i'd suggest is we build a hotfix, take the four point two code, backport that offset setting, and you'd run the hotfix build at the cutover and then you don't need the manual step at all, it just can't happen
+
+Priya Raman  00:08:55
+that sounds right to me. can you do that
+
+Dev Patel  00:08:58
+i think so. i'd need to talk to the replication team but i think i can have a build by thursday
+
+Priya Raman  00:09:05
+ok good. dev, build the hotfix, thursday
+
+Dev Patel  00:09:09
+thursday the twenty first. ok
+
+Alicia Kern  00:09:13
+and then margot i think you'd want to look at that build
+
+Margot Oyelaran  00:09:17
+we will want to look at anything that goes in prod, yes. but let's talk about that later
+
+Alicia Kern  00:09:23
+ok. the other thing is the logs. priya i think you wanted the full replication logs from the weekend
+
+Priya Raman  00:09:31
+yes. margots team needs them as well. all of it from friday night through the rollback
+
+Dev Patel  00:09:38
+i'll do that, i can export from the replication console
+
+Rob Sandoval  00:09:42
+no i'll do it, i've got the bridge logs and the console access, it's easier from my side
+
+Dev Patel  00:09:48
+i mean i don't mind, it's like five minutes
+
+Rob Sandoval  00:09:51
+yeah but i'm the one with the admin role on the prod tenant, you'd have to ask me for a token anyway. i'll do it
+
+Alicia Kern  00:09:59
+ok let's settle it so we don't go around. rob has the access, rob exports the logs. dev you're on the hotfix and the dry run
+
+Dev Patel  00:10:09
+fine by me
+
+Rob Sandoval  00:10:11
+ok. and they go via the secure portal not email, i assume
+
+Margot Oyelaran  00:10:15
+yes secure portal, nothing by email, that's a hard requirement
+
+Rob Sandoval  00:10:20
+understood. thursday also
+
+Priya Raman  00:10:24
+thursday is fine for logs
+
+Alicia Kern  00:10:27
+ok. and hana just joined i think
+
+Hana Lindqvist  00:10:31
+hi sorry sorry, i'm here, board prep ran over. can you hear me
+
+Alicia Kern  00:10:36
+we can. hana this is priya, tom and margot from halvorsen, you know everybody on our side
+
+Hana Lindqvist  00:10:43
+hi priya, hi everyone. i'm really sorry this happened. i've read the summary alicia sent but can someone catch me up where we are, in thirty seconds
+
+Alicia Kern  00:10:52
+sure. weekend cutover failed because the order id sequences weren't bumped, that was a process miss on our side, it caused duplicate key errors, we rolled back by about six twenty sunday. we've agreed to go again saturday the twenty third with a dry run tomorrow, dev is building a hotfix that automates the sequence offset, rob is sending logs and a one page summary thursday for priya's board
+
+Hana Lindqvist  00:11:20
+ok. that sounds like a lot of movement already. good
+
+Priya Raman  00:11:27
+hana one thing since you're here. the one pager for my board is fine but i also want the full root cause write up, the real thing, with the lag spike explained
+
+Hana Lindqvist  00:11:38
+absolutely. rob how long
+
+Rob Sandoval  00:11:42
+full RCA i can have by friday
+
+Priya Raman  00:11:46
+friday the twenty second
+
+Rob Sandoval  00:11:49
+yes friday the twenty second
+
+Priya Raman  00:11:52
+ok
+
+Tom Becker  00:11:55
+that isn't going to fly with my board honestly. i'm the one who has to put my name on the renewal in july and i am not signing a renewal with an open incident hanging over it, so the credit conversation has to be real
+
+Hana Lindqvist  00:12:11
+priya, i hear you, and i don't want to wave that away. can we come back to commercial at the end, i want to make sure we cover the technical plan first
+
+Priya Raman  00:12:20
+sure. but i want it on the list
+
+Alicia Kern  00:12:24
+it's on the list. ok a few housekeeping things. i said i'd send the written incident timeline, i've got a draft, but dev actually wrote most of it so dev can you send that over
+
+Dev Patel  00:12:36
+yeah sure, i'll send it tomorrow, i just need to clean up the timestamps
+
+Alicia Kern  00:12:41
+great, tomorrow. thanks
+
+Margot Oyelaran  00:12:45
+can i ask for something for the security review. i need the failover architecture diagram, the one that shows how the replica sits inside the vpc and where the replication traffic goes
+
+Alicia Kern  00:12:57
+yes. dev could you take that
+
+Rob Sandoval  00:13:01
+yeah i can draw that up, i did the replica network design for your tenant so it is all in my head already. i'll get it over by friday
+
+Alicia Kern  00:13:09
+perfect, thanks dev. friday works
+
+Margot Oyelaran  00:13:13
+friday is fine, thanks
+
+Rob Sandoval  00:13:17
+and i can't draw to save my life so it's good that someone else is doing the diagram
+
+Dev Patel  00:13:21
+ha. i'll use the template
+
+Priya Raman  00:13:25
+ok. what are the rollback criteria this time. last time the decision was at four ten and that was way too late, we had orders backing up for two hours before anyone said roll back
+
+Alicia Kern  00:13:39
+that's fair. i'd propose a hard rule. if we haven't verified end to end within four hours of the window opening we roll back, no discussion
+
+Priya Raman  00:13:50
+four hours. and verified has to mean the order sync end to end, not just the green dashboard
+
+Tom Becker  00:13:57
+and the labels printing properly
+
+Dev Patel  00:14:00
+yes the label check, we'll put it in the verification list
+
+Priya Raman  00:14:04
+ok. four hours from window open, if not verified including labels then we roll back. that's the rule
+
+Alicia Kern  00:14:11
+agreed, noting it
+
+Rob Sandoval  00:14:14
+and if it helps i'll sleep in the data center that weekend
+
+Priya Raman  00:14:18
+that is not necessary rob
+
+Rob Sandoval  00:14:20
+worth a shot
+
+Hana Lindqvist  00:14:23
+[laughs] please don't
+
+Margot Oyelaran  00:14:28
+ok can i go on a tangent for a second. if we ever had to fail over to the dr region while we're partway through a migration what's the rpo, like how much would we lose
+
+Dev Patel  00:14:41
+hypothetically, if you failed over to the dr replica you'd be looking at maybe thirty seconds of data. but you're not on the dr setup yet, it's not turned on for your tenant, so it's a moot point for this cutover
+
+Margot Oyelaran  00:14:55
+ok just wanted to understand
+
+Dev Patel  00:14:58
+and longer term we could look at moving you to the logical slots with failover, that's a roadmap thing, not something for now
+
+Priya Raman  00:15:06
+not for now, agreed
+
+Priya Raman  00:15:10
+what about reno. reno is on the same oracle cluster. do we flip reno in the same window or later
+
+Alicia Kern  00:15:19
+good question
+
+Rob Sandoval  00:15:21
+yeah
+
+Hana Lindqvist  00:15:23
+we should figure that out
+
+Tom Becker  00:15:25
+it's a bit of a different app on that site. [crosstalk]
+
+Priya Raman  00:15:28
+[crosstalk] right but the database is the same, so
+
+Alicia Kern  00:15:33
+ok, noted as something to work out. let me come back to it. margot did you want to start on the security things while we're on a roll
+
+Margot Oyelaran  00:15:42
+yes please. so there are three things i need. one is the sock two bridge letter, because your report is from last october and i need coverage through now. two is the security questionnaire, the sig lite, the one we sent in march, you answered about sixty percent of it. and three is anything about key management on the managed postgres
+
+Alicia Kern  00:16:12
+ok
+
+Margot Oyelaran  00:16:14
+and i need the bridge letter and the questionnaire answers by the end of the month. our auditors do their walkthrough in early june and i won't get past it without those
+
+Alicia Kern  00:16:27
+end of the month. ok, i'll take that. i'll chase our security team for both of them
+
+Margot Oyelaran  00:16:34
+both of them, by the thirty first
+
+Alicia Kern  00:16:37
+by the thirty first, yes
+
+Margot Oyelaran  00:16:41
+and the key management one, specifically i need to know if we can bring our own keys for the replica volumes. buy oak, customer managed keys
+
+Dev Patel  00:16:53
+that one i'm not sure about for the replica specifically. i know the primary supports it. i'll find out
+
+Margot Oyelaran  00:17:00
+ok
+
+Dev Patel  00:17:03
+i'll ask the platform folks
+
+Margot Oyelaran  00:17:07
+no timeline on that is fine, i just need the answer before we go live
+
+Dev Patel  00:17:13
+understood
+
+Priya Raman  00:17:16
+ok let me go back to technical. rob, the lag spike. what caused it. is it the same sequence problem or something separate
+
+Rob Sandoval  00:17:27
+so it's probably a combination of things. the duplicate errors would have made the ingest retry, and the retries pile up, and the replica sync was also still catching up on a big batch. we'll see what the logs show
+
+Priya Raman  00:17:41
+so you don't know
+
+Rob Sandoval  00:17:43
+not yet, no. the logs will tell us
+
+Priya Raman  00:17:47
+ok. that's what the RCA has to answer then
+
+Rob Sandoval  00:17:50
+yes
+
+Hana Lindqvist  00:17:53
+and just so it's clear for me, is the alert thing fixed
+
+Rob Sandoval  00:17:58
+yes i changed the threshold to ninety seconds on sunday afternoon, it's done and i tested it
+
+Hana Lindqvist  00:18:06
+good
+
+Tom Becker  00:18:09
+dev did you find the release notes thing yet
+
+Dev Patel  00:18:13
+i'm looking, give me a few minutes
+
+Tom Becker  00:18:16
+no rush, priya's question was fair
+
+Marguerite Oyelaran  00:18:20
+while dev looks. alicia one question about the hotfix. it's going to be a build that doesn't exist yet and that goes into production in four days. how is it tested
+
+Alicia Kern  00:18:35
+dev can speak to that
+
+Dev Patel  00:18:38
+so the offset setting already exists and is tested in the newer build, the backport is small, it's basically a config default and a function that adds the offset on start. i'd run the unit tests and the dry run tomorrow on staging
+
+Margot Oyelaran  00:19:00
+the dry run is tomorrow, you'd have the hotfix by thursday. those don't line up
+
+Dev Patel  00:19:07
+that's true. the dry run tomorrow would be on four point two without the hotfix and with the manual step
+
+Margot Oyelaran  00:19:15
+so the hotfix wouldn't have been dry run at all before saturday
+
+Dev Patel  00:19:20
+it'd have a staging smoke test on thursday but not a full dry run, no
+
+Margot Oyelaran  00:19:27
+i have a problem with that, but let's park it, i'll think about how to say it
+
+Priya Raman  00:19:33
+let's park it. margot say it when you're ready
+
+Margot Oyelaran  00:19:37
+ok
+
+Dev Patel  00:19:41
+ok i found it. release notes four point two, section on replication, under known limitations. it says sequences are not replicated and have to be advanced manually before cutover. so it is documented. it's listed as a limitation, not as a bug
+
+Priya Raman  00:20:02
+so it was documented and the step in your checklist existed and it was skipped
+
+Dev Patel  00:20:08
+yes. that's accurate. it was in the notes and it was skipped
+
+Priya Raman  00:20:13
+ok. thank you for being straight about it
+
+Dev Patel  00:20:17
+of course
+
+Alicia Kern  00:20:20
+ok. so on commercial, hana do you want to do that now or
+
+Hana Lindqvist  00:20:26
+i'd rather do it after we land the technical plan. i have a couple of thoughts but i'd rather do them once we know what we're committing to
+
+Priya Raman  00:20:36
+fine
+
+Rob Sandoval  00:20:39
+can i suggest something while we wait. i think what you really should do is run both systems in parallel for a month. keep oracle live, keep kestrel live, write to both, compare. it's the safest way and honestly it's the only way i'd feel comfortable
+
+Priya Raman  00:21:02
+hm
+
+Dev Patel  00:21:04
+that's a lot of dual write logic
+
+Rob Sandoval  00:21:07
+it is, but it's the safest. we do it for other customers
+
+Tom Becker  00:21:12
+we'd need to think about what that does to the warehouse writes
+
+Rob Sandoval  00:21:16
+sure, of course. but i really think it's what you should do
+
+Priya Raman  00:21:21
+let's see where the rest of this lands. margot you said you had a security concern with the hotfix, whenever you're ready
+
+Margot Oyelaran  00:21:29
+i need a few more minutes to think about how to phrase it
+
+Priya Raman  00:21:33
+ok. alicia keep going
+
+Alicia Kern  00:21:36
+ok so what do we have. dry run tomorrow, go again saturday, hotfix thursday, one pager thursday, logs thursday, RCA friday. that's a lot of thursday. tom, your numbers, did you say a date
+
+Tom Becker  00:21:55
+no, i just said i'd get them over. i'll try to do it soon
+
+Alicia Kern  00:22:00
+ok. let's keep going
+
+Margot Oyelaran  00:22:11
+ok i've thought about it. here is my problem with the hotfix. our change policy says nothing goes into production that hasn't been through a full dry run in a non prod environment that looks like prod. a hotfix build that gets a smoke test on thursday and goes live saturday doesn't meet that. i can't approve it, and if i can't approve it it doesn't go in
+
+Dev Patel  00:22:42
+so a custom build that nobody's run end to end
+
+Margot Oyelaran  00:22:46
+yes. and honestly after what just happened i'm not comfortable being the first customer on a backport
+
+Priya Raman  00:22:55
+i'm with margot on that. i don't want a patched build. i want the boring version that you've shipped to other people
+
+Dev Patel  00:23:03
+ok. then the alternative is four point two as is, the supported release, with the manual sequence step. and i can make that much safer than last time. i can write a script that reads the max id on every sequence from the source and sets the target to max plus a big margin, and then a check that fails loudly if any sequence on the target is lower than the source max. so it's a script and a verification, not a person following a checklist
+
+Margot Oyelaran  00:23:42
+and your dba runs it, we can review it
+
+Dev Patel  00:23:46
+exactly. you can read the script, it's sql
+
+Priya Raman  00:23:51
+ok. so no hotfix. four point two, with the script and the check. that's the plan
+
+Margot Oyelaran  00:23:58
+i can live with that
+
+Alicia Kern  00:24:00
+ok. dev, you're off the hotfix then
+
+Dev Patel  00:24:03
+great, that's less work honestly. i'll write the script instead
+
+Alicia Kern  00:24:08
+when can you have it
+
+Dev Patel  00:24:11
+it's maybe twenty lines of sql plus the check. i can have it to you tomorrow morning, so it goes into the dry run tomorrow afternoon
+
+Priya Raman  00:24:22
+tomorrow morning. ok
+
+Dev Patel  00:24:25
+yes, tomorrow morning
+
+Hana Lindqvist  00:24:33
+just so i have it. the hotfix is cancelled, we go on the supported release
+
+Alicia Kern  00:24:39
+that's what i heard
+
+Priya Raman  00:24:42
+yes
+
+Hana Lindqvist  00:24:44
+ok good
+
+Tom Becker  00:24:48
+sorry, is it ok if i ask the room something unrelated. margot are you coming to the offsite thing
+
+Margot Oyelaran  00:24:55
+[crosstalk] not now tom
+
+Tom Becker  00:24:57
+no i'm just asking if you booked the [inaudible]
+
+Margot Oyelaran  00:25:01
+later. i'll message you
+
+Tom Becker  00:25:03
+ok sorry
+
+Priya Raman  00:25:06
+focus please you two
+
+Rob Sandoval  00:25:09
+i'm still hearing someone typing really loudly
+
+Alicia Kern  00:25:13
+sorry that might be me. muting
+
+Dev Patel  00:25:17
+[inaudible] my camera froze for a sec, did i miss anything
+
+Alicia Kern  00:25:22
+ok so back to the sequencing. script tomorrow morning from dev, dry run tomorrow afternoon with the script in it, go again saturday. margot your team gets the script tomorrow too
+
+Margot Oyelaran  00:25:40
+tomorrow morning is fine for a script that short, we can read it before the dry run
+
+Alicia Kern  00:25:47
+good. tom you were going to say something about the network
+
+Tom Becker  00:26:26
+yeah so one thing for the dry run and the real thing. the replica subnet in your side, the traffic goes out on port fifty four thirty three and our firewall doesn't allow that. that's the network team, they own the firewall, not me, they'll have to open it
+
+Rob Sandoval  00:26:48
+we found that on saturday actually, we used a workaround through the vpn
+
+Tom Becker  00:26:54
+right, and the workaround was supposed to be temporary. so the network team need to open that port before the dry run and i'll make sure they know
+
+Dev Patel  00:27:05
+that'd be great, it'd save us a lot of hassle
+
+Tom Becker  00:27:09
+i'll tell them, they need a ticket i think, they're pretty good once they have a ticket
+
+Priya Raman  00:27:16
+ok. so the network team opens the port before the dry run
+
+Tom Becker  00:27:20
+yes
+
+Rob Sandoval  00:27:23
+um before we go on, i wanted to say something about the warehouse side. [crosstalk]
+
+Tom Becker  00:27:26
+sorry rob go ahead
+
+Rob Sandoval  00:27:29
+no no go, you first
+
+Tom Becker  00:27:31
+i was going to say about reno since priya brought it up. reno's the site that does most of the promo volume. memorial day weekend is their biggest of the quarter, so they're basically locked down from the friday through the monday. and actually that's the whole company, it's a promo freeze, no change windows on anything, that's just policy every year. anyway that's the warehouse side. rob you had something
+
+Rob Sandoval  00:28:02
+yeah it was nothing, it was just that the label printer in reno is a different model, so that might matter for the label check
+
+Tom Becker  00:28:12
+oh good point, yeah
+
+Priya Raman  00:28:15
+ok put that in the verification list
+
+Dev Patel  00:28:18
+noted
+
+Alicia Kern  00:28:21
+so where does that leave reno. same window or a different one
+
+Priya Raman  00:28:26
+i honestly don't know. we need to work that out, but not on this call
+
+Alicia Kern  00:28:31
+ok
+
+Hana Lindqvist  00:28:34
+alicia, a thought. can we give priya the next thirty seconds on how we are thinking about the commercial side so she's not waiting the whole call
+
+Alicia Kern  00:28:44
+i think she said the end. hana you want to say something now
+
+Hana Lindqvist  00:28:49
+i'd like to say that we take this seriously and we're going to make it right. i'm not going to put a number on it today because i don't know yet the full impact on your side and i'd rather not guess. once you've seen the RCA we'll sit down. is that ok
+
+Priya Raman  00:29:12
+it's not a number but it's a commitment to talk, i'll take it for now. i'd like a number sooner rather than later though
+
+Hana Lindqvist  00:29:20
+understood. let me be clear what i'm saying. we'll decide on any credit after the root cause write up has gone to you. i'm not committing to anything or ruling anything out today
+
+Priya Raman  00:29:33
+fine. after the RCA
+
+Hana Lindqvist  00:29:36
+and i'll come back to you myself once you've had it
+
+Priya Raman  00:29:40
+ok
+
+Tom Becker  00:29:43
+quick one on my numbers. i've got my guys pulling the order impact, but they're short today because of the offsite and everything, so sorry if i slip
+
+Alicia Kern  00:29:55
+no problem
+
+Tom Becker  00:29:58
+i'll try to push on it tonight
+
+Priya Raman  00:30:02
+tom i also need to go over the cost side with you. can we do that after, offline
+
+Tom Becker  00:30:08
+yeah
+
+Margot Oyelaran  00:30:10
+alicia, the sock two letter. when you chase your security team, can you ask for the type two report not the type one
+
+Alicia Kern  00:30:19
+yes. type two, noted
+
+Margot Oyelaran  00:30:23
+and if the answer on the customer managed keys for the replica is no, i'll have to take that to my ciso. but i'm not doing that until i actually hear it
+
+Dev Patel  00:30:36
+makes sense
+
+Margot Oyelaran  00:30:39
+just so it's recorded. if the answer is no, then i'll raise it with my ciso, and i'll tell you within a day of hearing it
+
+Alicia Kern  00:30:49
+recorded
+
+Dev Patel  00:30:58
+rob did you eat at all today you sound like you're chewing
+
+Rob Sandoval  00:31:02
+it's a granola bar, i've been on since six this morning
+
+Dev Patel  00:31:06
+fair
+
+Priya Raman  00:31:09
+ok let's go on. dev, what does the verification list look like for the cutover. i want to see it before saturday not on saturday
+
+Dev Patel  00:31:20
+so it's the sequence check first, then order ingest end to end, a test order from the warehouse system, label print, then the replication lag dashboard under a minute, then the reporting jobs. i'll make it a one page checklist and put it in the runbook
+
+Priya Raman  00:31:44
+send me the runbook with the checklist when it's updated. i'd like to see it before the dry run
+
+Dev Patel  00:31:51
+sure. i'll send you the updated runbook before the dry run
+
+Priya Raman  00:31:56
+thank you
+
+Margot Oyelaran  00:31:59
+and the reporting jobs. i keep wondering whether the nightly inventory snapshot actually ran on sunday morning. does anyone know if it did
+
+Tom Becker  00:32:09
+that i can't say. i'd have to ask the data team. i don't think it ran because the rollback happened
+
+Rob Sandoval  00:32:17
+it would have run against oracle after the rollback if it ran at all, so it might have run on stale data
+
+Margot Oyelaran  00:32:25
+so we don't know
+
+Tom Becker  00:32:27
+we don't know
+
+Priya Raman  00:32:30
+ok. good thing to know but i don't have an owner for that so let's just keep it in mind
+
+Alicia Kern  00:32:37
+ok
+
+Marguerite Oyelaran  00:32:40
+priya, one more thing on the questionnaire. there are about forty questions that are about data residency. who on your side can answer those, i'm the security person but i don't know where every table lives
+
+Priya Raman  00:32:55
+my architects. but i'll have to have a word with them first. i'll sort it out
+
+Margot Oyelaran  00:33:01
+ok thanks
+
+Hana Lindqvist  00:33:04
+can i ask a naive question. why was this cutover on a weekend night at all. is there a reason or was it just convention
+
+Priya Raman  00:33:13
+it's the lowest order volume. saturday ten pm to sunday morning is our quietest window by a big margin
+
+Hana Lindqvist  00:33:22
+that makes sense. thank you
+
+Dev Patel  00:33:25
+and one more thing for the record. in the dry run tomorrow we're also going to measure how long the sequence script takes on your full data volume so we know how much of the window it eats
+
+Priya Raman  00:33:38
+good
+
+Tom Becker  00:33:41
+my dba confirmed about wednesday by the way. he's around the whole afternoon
+
+Alicia Kern  00:33:47
+oh great
+
+Margot Oyelaran  00:33:50
+tom what time is it, i've lost track
+
+Tom Becker  00:33:53
+three thirty five
+
+Priya Raman  00:33:55
+ok tom you've got ten minutes
+
+Alicia Kern  00:34:00
+i'm going to jump ahead. i want to talk about what we send back to you in writing. i'll do the minutes and send you the notes of this call, i'll have that to you tomorrow
+
+Priya Raman  00:34:13
+good. tomorrow is fine
+
+Alicia Kern  00:34:16
+ok. and the weekly check ins. what i'd like to propose is that until the cutover is done and stable we keep a weekly call, same slot as today, tuesdays three pm pacific. i'll send the invites. does that work
+
+Priya Raman  00:34:36
+yep
+
+Alicia Kern  00:34:38
+great
+
+Hana Lindqvist  00:34:41
+priya, just so you know, i'll be on the first couple of those
+
+Priya Raman  00:34:46
+ok
+
+Margot Oyelaran  00:34:49
+i'm not sure i can do every tuesday. can i just get the notes
+
+Alicia Kern  00:34:56
+of course
+
+Rob Sandoval  00:34:59
+hey so while tom's still here, can i ask. the rollback on sunday, when you restored from oracle did your team fix up the orders in the queue by hand, or did you just replay them
+
+Tom Becker  00:35:12
+my team replayed them by script. about a hundred were stuck in a weird state so my guys fixed those by hand
+
+Rob Sandoval  00:35:22
+ok. so the duplicate ids from the failed attempt, those got cleaned up
+
+Tom Becker  00:35:28
+they were supposed to. i think so
+
+Rob Sandoval  00:35:31
+ok that's a "we'll see"
+
+Priya Raman  00:35:34
+that's a "we'll see" yes. one more thing tom before you drop. dev, do you need anything from tom's team for the script. read access, a connection string
+
+Dev Patel  00:35:46
+read only access to the oracle source so the script can read the max ids. yes. i'd need a read only account
+
+Tom Becker  00:35:55
+i can have my dba create one. what's the name for the account
+
+Dev Patel  00:36:00
+anything, kestrel underscore seq underscore check
+
+Tom Becker  00:36:06
+i'll ask him
+
+Dev Patel  00:36:09
+if i can get it by tomorrow morning that'd be ideal
+
+Tom Becker  00:36:13
+i'll ask him today and i'll tell you if there's a problem
+
+Dev Patel  00:36:18
+perfect
+
+Alicia Kern  00:36:21
+ok i think we're at a good place. so before tom goes, anything left for tom
+
+Tom Becker  00:36:27
+nope that's about it. ok i'm going to head out in a sec
+
+Priya Raman  00:36:31
+one thing. tom you said you'd get the numbers
+
+Tom Becker  00:36:35
+right. honestly i'm not going to get to that before i go and i'm in the thing until six. priya can you pick that up. my team will send you the spreadsheet and you can forward it on to alicia
+
+Priya Raman  00:36:50
+yes ok. i'll pick it up, i'll take it. i'll chase your team and send it to alicia
+
+Tom Becker  00:36:57
+thanks. sorry
+
+Priya Raman  00:36:59
+when do you need it, alicia
+
+Alicia Kern  00:37:02
+as soon as you can, but the one pager has the impact on it so rob needs it by wednesday evening to put in the thursday one pager
+
+Priya Raman  00:37:12
+ok. then i'll get it to you wednesday evening
+
+Rob Sandoval  00:37:16
+wednesday evening is great
+
+Tom Becker  00:37:19
+ok i'm out. bye all
+
+Alicia Kern  00:37:22
+thanks tom
+
+Marguerite Oyelaran  00:37:25
+bye tom
+
+Hana Lindqvist  00:37:28
+ok so tom dropped
+
+Priya Raman  00:37:31
+tom's gone, he's got his warehouse leads thing
+
+Margot Oyelaran  00:37:34
+there's one thing i wanted to raise while he's gone. the carriers. northline and the other two got wrong tracking numbers for something like a thousand shipments on sunday and nobody has told them what's happening. who is telling the carriers
+
+Priya Raman  00:37:52
+that's an ops thing. tom's team would normally
+
+Alicia Kern  00:37:58
+that would be on the halvorsen side i think
+
+Margot Oyelaran  00:38:01
+i can't, it's not my area
+
+Dev Patel  00:38:04
+not us either
+
+Rob Sandoval  00:38:06
+[crosstalk] we don't have the carrier contacts
+
+Priya Raman  00:38:08
+yeah. it needs someone. i'm not going to do it
+
+Margot Oyelaran  00:38:13
+so who
+
+Alicia Kern  00:38:15
+ok let's flag it as unresolved and keep going, we are at thirty eight minutes
+
+Priya Raman  00:38:21
+fine
+
+Hana Lindqvist  00:38:24
+alicia i want to make sure we're clear on dates. there were a few moving parts
+
+Alicia Kern  00:38:30
+yes, let me read them back. one second. [inaudible] ok
+
+Alicia Kern  00:39:05
+dry run is next wednesday the twenty seventh. dev has the script to margot's team tomorrow morning like we said and the read only account from tom's dba. the go again is saturday the thirtieth at ten pm pacific. rollback at four hours if we haven't verified. dev owns the runbook and checklist, rob has the staging booking
+
+Rob Sandoval  00:39:40
+i'll move the staging booking to next wednesday then
+
+Dev Patel  00:39:44
+and that gives margot's team a full week with the script which is better anyway
+
+Margot Oyelaran  00:39:49
+yes, next wednesday is fine for us, we like the extra days
+
+Priya Raman  00:39:54
+the thirtieth works for me. the thirtieth, ten pm pacific
+
+Alicia Kern  00:39:59
+perfect
+
+Hana Lindqvist  00:40:02
+and the network team's port needs to be open before that dry run on the twenty seventh
+
+Priya Raman  00:40:08
+yes. i'll mention it to tom but the network team knows, tom already said
+
+Dev Patel  00:40:14
+and the dba availability that tom said for wednesday. that'd be next wednesday now, i guess
+
+Priya Raman  00:40:21
+i'll make sure it still holds
+
+Dev Patel  00:40:24
+thanks
+
+Alicia Kern  00:40:27
+ok, one thing on the dry run. if the dry run isn't clean, the go again doesn't happen on the thirtieth. i'll let priya know the same day
+
+Priya Raman  00:40:38
+yes. same day, call me
+
+Alicia Kern  00:40:42
+if the dry run isn't clean i'll call you the same day, priya. understood
+
+Rob Sandoval  00:40:50
+i'd also like to say, still, i'd feel a lot better if you ran both systems in parallel for a few weeks. i know i said it already
+
+Priya Raman  00:40:59
+i heard you rob
+
+Rob Sandoval  00:41:02
+ok. just saying
+
+Hana Lindqvist  00:41:06
+so where's the rca now. rob you said friday
+
+Rob Sandoval  00:41:11
+yes about that. i can't do friday for the full RCA, i've got the one pager thursday and the logs thursday and the replication team won't have gone through the whole thing by then. and monday's a holiday for us. so can i do tuesday. tuesday the twenty sixth
+
+Priya Raman  00:41:34
+the one pager thursday i need no matter what. that one's for the board
+
+Rob Sandoval  00:41:39
+the one pager is thursday, no change
+
+Priya Raman  00:41:43
+and the full RCA tuesday
+
+Rob Sandoval  00:41:45
+tuesday the twenty sixth, yes
+
+Priya Raman  00:41:49
+fine, but i want to reiterate it needs to explain the lag spike and it needs to say what you're doing so it doesn't happen again
+
+Rob Sandoval  00:41:58
+it will
+
+Alicia Kern  00:42:01
+ok. hana is there anything on commercial we need to land
+
+Hana Lindqvist  00:42:06
+no. as i said, after the RCA lands i'll come back to you priya. and thinking out loud, maybe a premium support tier for a while would make sense down the road, but that's just an idea, i'm not offering it and i'm not promising anything
+
+Priya Raman  00:42:23
+ok. i'm not going to hold you to that
+
+Hana Lindqvist  00:42:27
+please don't, not yet
+
+Margot Oyelaran  00:42:38
+alicia can you also put in the notes that the security review items are the bridge letter, the questionnaire, and the key answer. so i can forward it to my auditors
+
+Alicia Kern  00:42:49
+yes
+
+Margot Oyelaran  00:42:51
+thanks
+
+Alicia Kern  00:42:53
+ok i think we're basically done, maybe i should recap
+
+Priya Raman  00:42:58
+please
+
+Alicia Kern  00:43:01
+so. the cutover goes again saturday the thirtieth ten pm pacific, dry run next wednesday the twenty seventh. we're doing the hotfix build for the sequence offset and dev has that for thursday. rob has the one pager thursday, logs thursday, RCA tuesday the twenty sixth. dev has the timeline tomorrow and the diagram friday. margot has the bridge letter and questionnaire by the thirty first from me. the weekly call is tuesdays at three. credits after the RCA
+
+Dev Patel  00:43:44
+sorry, no, not the hotfix. we dropped the hotfix, margot said no to the untested build. it's four point two with my script and the check. there's no hotfix
+
+Alicia Kern  00:43:56
+oh you're right, sorry. i had the old list in front of me. four point two with the script, no hotfix
+
+Margot Oyelaran  00:44:03
+thank you dev
+
+Alicia Kern  00:44:06
+i'll fix that in the notes. anything else
+
+Margot Oyelaran  00:44:10
+yes, one admin thing. the questionnaire. the version you have is the march one, i've since updated three of the questions on our side. i'll resend you the current spreadsheet today so you're not answering stale questions
+
+Alicia Kern  00:44:24
+perfect, thank you. today
+
+Margot Oyelaran  00:44:27
+yes today, after this call
+
+Priya Raman  00:44:31
+and on the notes, alicia, please word the cause carefully. it was a skipped step in a documented process. i don't want it written up as a mysterious platform glitch because that's not what it was and my board will ask
+
+Alicia Kern  00:44:46
+understood. skipped documented step, our side. i'll say it that way
+
+Hana Lindqvist  00:44:53
+agreed, that's the honest version
+
+Priya Raman  00:44:57
+thank you hana
+
+Dev Patel  00:45:00
+can i say one thing on the labels. on sunday we never found out if the labels printed with the old format. is anyone going to find that out
+
+Priya Raman  00:45:10
+i don't know. tom's team knows what they printed but tom's gone. it's in the verification list for the next one anyway
+
+Dev Patel  00:45:19
+right but for what happened on sunday
+
+Priya Raman  00:45:22
+i don't know. ok
+
+Rob Sandoval  00:45:26
+moving on then
+
+Hana Lindqvist  00:45:29
+if this goes well on the thirtieth, would halvorsen ever want to be a reference. no pressure at all
+
+Priya Raman  00:45:37
+ask me after it's actually worked. and after i've seen the credit
+
+Hana Lindqvist  00:45:42
+fair [laughs]
+
+Priya Raman  00:45:45
+ha
+
+Alicia Kern  00:45:48
+ok hana did you need to drop
+
+Hana Lindqvist  00:45:51
+i do actually. i've got a four o clock. priya, thank you for the patience today, i'll be in touch after the RCA. bye everyone
+
+Priya Raman  00:46:02
+bye hana
+
+Rob Sandoval  00:46:05
+see you hana
+
+Dev Patel  00:46:08
+priya can i check one more thing on the checklist. the label check, who on your side verifies it at midnight on the night. someone physically in the warehouse
+
+Priya Raman  00:46:20
+reno and the main site both have a night supervisor. i'll make sure someone is on the line for it, it'll be in the on call plan
+
+Dev Patel  00:46:31
+good. and the test order, i need a name of someone to confirm it landed
+
+Priya Raman  00:46:38
+i'll send you the names with the on call plan. i'll get the on call plan done by the dry run
+
+Dev Patel  00:46:46
+perfect
+
+Margot Oyelaran  00:46:49
+i'm going to have to jump in a minute as well. alicia anything else for me
+
+Alicia Kern  00:46:55
+the three security items and the diagram. i think that's it. and the weekly call, you can skip as you said
+
+Margot Oyelaran  00:47:03
+yes, notes only. thank you everyone, i know it was a hard one
+
+Alicia Kern  00:47:09
+thank you margot
+
+Margot Oyelaran  00:47:11
+bye
+
+Priya Raman  00:47:13
+ok it's just us now. alicia, rob, dev. one thing without margot on. be honest with me. how confident are you on the thirtieth
+
+Alicia Kern  00:47:25
+honestly i'm confident if the dry run is clean. i'd say the dry run is what tells us
+
+Rob Sandoval  00:47:32
+same. the sequence thing is a known quantity now. what i don't know yet is the lag spike. that's the thing that could surprise us
+
+Priya Raman  00:47:42
+right. so the RCA needs to answer that before the thirtieth, not after
+
+Rob Sandoval  00:47:48
+the RCA is on the twenty sixth, so yes, before the thirtieth
+
+Priya Raman  00:47:54
+ok. that's the part i wanted to hear
+
+Dev Patel  00:47:58
+and i'll keep the dry run to the same data volume as production so it's a fair test
+
+Priya Raman  00:48:05
+thank you dev
+
+Alicia Kern  00:48:08
+ok. anything else from anyone
+
+Priya Raman  00:48:12
+no. thank you all, genuinely. i know weekends on call are not fun
+
+Rob Sandoval  00:48:19
+all good. sorry again
+
+Alicia Kern  00:48:22
+thanks priya. i'll send the notes tomorrow and the invites today
+
+Priya Raman  00:48:28
+ok bye
+
+Dev Patel  00:48:30
+bye
+
+Rob Sandoval  00:48:31
+bye
+
+Alicia Kern  00:48:33
+ok stopping the recording

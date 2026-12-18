@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": false,
+      "evidence": "Decisions, Action items and Open questions sections exist and the table rows have owner and due, but the 'Minor follow-ups' item 'Chris Bauer: send Pinecrest's on-call alias email address to Kris' has no due field or explicit 'no date'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decision 1: 'Tallyline sync stays ON for Black Friday weekend, on three conditions: (a) ... hotfix ... (b) hourly reconciliation report ... (c) a 10% stock buffer ... on the top 200 SKUs. This reverses Renee's earlier decision'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision 4: 'There will be a service credit, but no amount was agreed ... SLA terms ... finance sign-off ... final RCA. Kris's earlier offer of a full December invoice credit was withdrawn'; row #15 marked Cancelled."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Decision 3 and actions #5/#6: Nadia Petrov owns the RCA, Wes Tran main contributor; Wes's row #14 marked Cancelled."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#5 preliminary RCA 'Fri (Nov 20)'; #6 final RCA 'Two weeks from today (Wed Dec 2)'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#7 Chris Bauer (Pinecrest) export nginx logs + deploy history 'Tomorrow morning (Thu Nov 19)'; #10 Kris Bowers (Tallyline) set up daily 9:00 am CT call 'Starts Thu (Nov 19)'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Background: 'about 1,200 oversold orders (corrected from \"12,000\" ...)'; Needs verification: '1,200, not 12,000'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Decision 5 'No contract decision today ... decide ... after reading the final RCA'; open question 'Decision deferred until Renee reads the final RCA'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Decision 7 Sev 1 through the weekend; open question: zero failures through Sunday -> Sev 2 on Monday, any failure keeps Sev 1; Needs verification resolves it as 'most likely ... Sun Nov 22 / Mon Nov 23'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "#12 brief store managers: 'Unassigned', Kris's one-pager noted as an offer, 'nobody owns it'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No VP-of-engineering escalation, 'lawyers' hypothetical or pony joke in decisions or actions."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#8 October comparison 'No date given - Wes to get back on timing'; #9 $38K breakdown 'no date given'."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Separate '## Decisions', '## Action items' (13 rows, each with Owner and Due, e.g. 'none stated', 'UNASSIGNED') and '## Open questions'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decisions: 'Tallyline sync stays ON for Black Friday weekend ... on three conditions: the hotfix is in, the hourly reconciliation report is running, and a 10% buffer is held on the top 200 SKUs.'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision: credit 'calculated from the SLA terms with finance sign-off; the amount comes in the final RCA'; Changed: full December credit 'withdrawn by Nadia'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Decision and #6/#7: Nadia Petrov owns the RCA, 'with Wes Tran on the technical sections' as contributor."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#6 preliminary '2026-11-20 (\"this friday\")'; #7 final '2026-12-02 (\"two weeks from today\")'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#3 Chris Bauer export nginx logs + deploy history '2026-11-19, morning'; #9 Kris Bowers set up daily 9 am Central call 'Starts 2026-11-19'. Company affiliations correct in Participants."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Background: 'overselling about 1,200 orders'; 12,000 never stated."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Deferred: 'Whether Pinecrest invokes the termination-for-cause clause ... -> decided by Renee after reading the final RCA'."
+    },
+    {
+      "id": 9,
+      "pass": false,
+      "evidence": "Condition and fallback are recorded (Deferred: zero failures through Sunday -> Sev 2 on Monday; any failure keeps Sev 1), but the downgrade Monday is not resolved to November 23: Needs confirmation offers 'Reading A ... downgrade would be on Cyber Monday 2026-11-30' alongside 'Reading B ... Monday 2026-11-23' without choosing, so the Nov 23 downgrade the rubric requires is not clearly recorded."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "#13 brief store managers: 'UNASSIGNED', Kris's one-pager offer 'not taken up'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No VP escalation, lawyers hypothetical or pony joke in decisions or actions."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#12 October comparison 'none stated (Wes will confirm timing ...)'; #8 $38,000 breakdown 'none stated'."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "For minutes going to both teams, A commits to the Sev 2 downgrade being Monday Nov 23 and sets out the open items fully, while B leaves the key severity and briefing timing as an unresolved either/or (Nov 23 vs Nov 30)."
+}

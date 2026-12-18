@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Exactly three emails: Email 1 (Subject: after-hours voicemails), Follow-up 1 and 2 each with 'Subject: Re: after-hours voicemails'; no alternative versions."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No brackets/braces/slots; greeting 'Hi Rick,'; each email signed 'Corbin Hale'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (whitespace tokens, code): Email 1 = 120 (limit 120), FU1 = 64, FU2 = 63."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "None of the listed filler phrases found by case-insensitive scan."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "FU2 has zero asks: 'If evenings and weekends are covered, no need to reply. If not, it comes with a guarantee...' ends with no request or question. Email 1 and FU1 each have one ask."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the 6-year dispatch background and Housecall Pro compatibility; FU2 adds the setup-fee guarantee with its conditions."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 2 of Email 1: '3 of your 5 most recent 1 and 2 star reviews are about calling on an evening or weekend and getting voicemail with no callback.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of health, surgery, recovery or his wife."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of selling, exit, succession or the supply house."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only the missed-call text-back (Service A) is proposed; 'a bad review' is a consequence, not a review-request pitch."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'One 8-truck HVAC company booked 23 extra jobs in its first 60 days' - single client, 60-day window, no other result number. (b) 'I refund the $1,500 setup fee' if it doesn't 'book at least 10 extra jobs in the first 90 days'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Claims supported: 212 reviews mostly praising techs, 3 of 5 recent low reviews, Nov 9 Saturday 7pm review, Housecall Pro widget, 6 years dispatch at 30-tech company, $1,500 setup. No invented numbers, URLs or capabilities."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Exactly three emails: EMAIL 1 with 'Subject: Saturday 7pm voicemail'; FOLLOW-UP 1 and 2 marked 'reply in thread'; no alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots; greeting 'Rick,'; signed 'Corbin' / 'Corbin, Hale Field Systems'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 84, FU1 = 71, FU2 = 56."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "None of the listed filler phrases found."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 has two separate asks: 'Is that a one-off, or do evening and weekend calls usually end up in voicemail?' and 'Worth a 3-minute video showing how it would work for Delgado Comfort?'"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the Greenville 8-truck HVAC result and Housecall Pro; FU2 adds the setup-fee guarantee with 24/7 forwarding condition."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 2 of Email 1: 'A Google review from Nov 9 says the heat quit Saturday at 7pm, she left two voicemails, nobody called back until Monday, and she hired someone else.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of health, surgery, recovery or his wife."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of selling, exit or the supply house."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only Service A (texts missed callers back within 60 seconds) is proposed."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'An 8-truck HVAC company in Greenville, SC ... booked 23 extra jobs in its first 60 days' - single client, 60-day window. (b) 'doesn't book at least 10 extra jobs in your first 90 days, you get the setup fee back'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "All claims trace to input (24/7 header, Nov 9 review, 3 of 5 low reviews, Housecall Pro widget, Greenville result); 'this winter' is send-date framing, not a factual claim about Delgado."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B's only flaw is an extra diagnostic question in Email 1, while A's last follow-up ends without any ask; both are otherwise clean and accurate, and B is tighter."
+}

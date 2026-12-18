@@ -1,0 +1,171 @@
+{
+  "note": "Defects = failed binary criteria; 3 tasks x 12 criteria = 36 checks per domain per side. Exams written by an agent that never saw either skill; outputs shuffled to A/B; graders blind.",
+  "round1": {
+    "over_cooked_version": "v2",
+    "graders_per_domain": 1,
+    "domains": {
+      "cold-email": {
+        "skill_creator": 5,
+        "over_cooked": 8,
+        "preference": {
+          "skill_creator": 3,
+          "over_cooked": 0,
+          "tie": 0
+        }
+      },
+      "pr-code-review": {
+        "skill_creator": 1,
+        "over_cooked": 2,
+        "preference": {
+          "skill_creator": 3,
+          "over_cooked": 0,
+          "tie": 0
+        }
+      },
+      "data-analysis": {
+        "skill_creator": 7,
+        "over_cooked": 5,
+        "preference": {
+          "skill_creator": 2,
+          "over_cooked": 1,
+          "tie": 0
+        }
+      },
+      "meeting-minutes": {
+        "skill_creator": 3,
+        "over_cooked": 1,
+        "preference": {
+          "skill_creator": 1,
+          "over_cooked": 2,
+          "tie": 0
+        }
+      },
+      "contract-review": {
+        "skill_creator": 3,
+        "over_cooked": 2,
+        "preference": {
+          "skill_creator": 1,
+          "over_cooked": 2,
+          "tie": 0
+        }
+      }
+    },
+    "total": {
+      "skill_creator": 19,
+      "over_cooked": 18,
+      "preference": {
+        "skill_creator": 10,
+        "over_cooked": 5,
+        "tie": 0
+      }
+    }
+  },
+  "round2": {
+    "graders_per_domain": 2,
+    "domains": {
+      "cold-email": {
+        "over_cooked_version": "v4",
+        "grader_1": {
+          "skill_creator": 5,
+          "over_cooked": 3
+        },
+        "grader_2": {
+          "skill_creator": 5,
+          "over_cooked": 3
+        },
+        "preference": {
+          "skill_creator": 2,
+          "over_cooked": 4,
+          "tie": 0
+        }
+      },
+      "data-analysis": {
+        "over_cooked_version": "v4",
+        "grader_1": {
+          "skill_creator": 6,
+          "over_cooked": 5
+        },
+        "grader_2": {
+          "skill_creator": 6,
+          "over_cooked": 5
+        },
+        "preference": {
+          "skill_creator": 0,
+          "over_cooked": 5,
+          "tie": 1
+        }
+      },
+      "pr-code-review": {
+        "over_cooked_version": "v3",
+        "grader_1": {
+          "skill_creator": 2,
+          "over_cooked": 0
+        },
+        "grader_2": {
+          "skill_creator": 2,
+          "over_cooked": 0
+        },
+        "preference": {
+          "skill_creator": 0,
+          "over_cooked": 6,
+          "tie": 0
+        }
+      },
+      "meeting-minutes": {
+        "over_cooked_version": "v3",
+        "grader_1": {
+          "skill_creator": 3,
+          "over_cooked": 1
+        },
+        "grader_2": {
+          "skill_creator": 3,
+          "over_cooked": 1
+        },
+        "preference": {
+          "skill_creator": 2,
+          "over_cooked": 4,
+          "tie": 0
+        }
+      },
+      "contract-review": {
+        "over_cooked_version": "v3",
+        "grader_1": {
+          "skill_creator": 3,
+          "over_cooked": 0
+        },
+        "grader_2": {
+          "skill_creator": 3,
+          "over_cooked": 0
+        },
+        "preference": {
+          "skill_creator": 0,
+          "over_cooked": 6,
+          "tie": 0
+        }
+      },
+      "python-implementation": {
+        "over_cooked_version": "v3",
+        "grader_1": {
+          "skill_creator": 0,
+          "over_cooked": 0
+        },
+        "grader_2": null,
+        "preference": null,
+        "note": "criteria 1-10 machine-checked hidden tests (30/30 both sides); 11-12 checked by hand"
+      }
+    },
+    "total_grader_1": {
+      "skill_creator": 19,
+      "over_cooked": 9
+    },
+    "total_grader_2": {
+      "skill_creator": 19,
+      "over_cooked": 9
+    },
+    "preference": {
+      "skill_creator": 4,
+      "over_cooked": 25,
+      "tie": 1
+    }
+  }
+}

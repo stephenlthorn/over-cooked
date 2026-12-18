@@ -1,0 +1,466 @@
+WEEKLY OPS SYNC  Mon Jun 8
+[auto transcript - rough - dial in + video]
+
+00:00:04 Maya Chen: ok i think it's recording. morning everyone. um let me see who's here. elena, ravi, beth. jordan's not on yet right
+00:00:14 Elena Marsh: he had standup run over i think, he said he'd come in late
+00:00:19 Maya Chen: ok. so quick agenda. one the support backlog because ravi's numbers looked scary. two release five point two, we need to say go or no go for thursday. three the pulse grid renewal, beth. and four whatever else, there's the contractor thing and i think beth had an offsite question
+00:00:41 Beth Alvarado: yeah two things, the renewal and the offsite
+00:00:46 Maya Chen: great. ravi you want to start
+00:00:50 Ravi Menon: sure. so open tickets are two hundred and twelve. last monday it was about one forty. oldest one is nine days old. most of the jump is the export bug from five point one, i've got about sixty tickets tagged to it
+00:01:12 Elena Marsh: sixty. wow
+00:01:15 Ravi Menon: yeah. and then the rest is normal volume. we're just not getting through it, we have two people on tier one and one of them was out thursday and friday
+00:01:30 Maya Chen: ok
+00:01:33 +1 415 555 0142: hello? hello can you hear me. i'm in the airport there's an announcement
+00:01:38 Maya Chen: hi dana yes we can hear you, you're a bit echoey but fine
+00:01:44 +1 415 555 0142: ok good. sorry i'll mute when i'm not talking. carry on, i just want to hear the backlog and the release
+00:01:53 Maya Chen: ok. ravi so is two twelve a crisis or a blip
+00:01:58 Ravi Menon: it's a blip if the export fix ships thursday and the people stop writing in. if it doesn't it's a crisis. and honestly i also made a mistake that made it worse. two enterprise tickets sat for three days because i forgot to tag them priority. that's on me, they're sorted now
+00:02:20 Maya Chen: ok. thanks for flagging that
+00:02:23 Ravi Menon: and i'm gonna say it again because i think it matters. i really think we should be looking at outsourcing overnight tier one to one of those bpo outfits. it's the only way we scale without hiring ten people. i'm telling you, we should do this
+00:02:42 Beth Alvarado: what does that cost
+00:02:44 Ravi Menon: i don't know exactly, i've seen numbers like eight to twelve an hour per agent but i haven't got a quote
+00:02:53 Beth Alvarado: right
+00:02:55 Maya Chen: hm. ok. i hear you ravi
+00:02:58 Elena Marsh: i mean the bpo people don't know our product, we'd get a lot of bad answers [crosstalk]
+00:03:03 Ravi Menon: [crosstalk] they'd follow the playbook, that's what the playbook is for
+00:03:07 Maya Chen: ok let's, can we leave that. i don't want to burn the first ten minutes on it. ravi what do you need this week
+00:03:15 Ravi Menon: honestly more hands. even a temp
+00:03:19 Maya Chen: we'll get to that in the contractor item. keep that thought
+00:03:25 Ravi Menon: ok
+00:03:28 Beth Alvarado: sorry is that the airport or is that someone's coffee machine
+00:03:33 Elena Marsh: that's mine, i've got the milk frother going, sorry
+00:03:38 Maya Chen: [laughs] ok
+00:03:41 +1 415 555 0142: ravi how many customers is that, the sixty tickets. is it sixty customers or fewer
+00:03:48 Ravi Menon: it's fewer, maybe forty five customers. a few of them wrote in three or four times
+00:03:55 +1 415 555 0142: and are they the enterprise ones or the small ones
+00:03:59 Ravi Menon: mixed. but the export bug mostly hits people on the legacy export format. the new format is fine
+00:04:08 +1 415 555 0142: ok. i want to know which of our enterprise customers are still on the legacy format. because i want to call them personally and i want to do it before the customer advisory call on the seventeenth
+00:04:25 Ravi Menon: i can pull that list
+00:04:28 +1 415 555 0142: how long
+00:04:30 Ravi Menon: i need to ask jordan's team to run a query on the config table. i can do it by, um. let's say tuesday next week. the sixteenth
+00:04:42 +1 415 555 0142: tuesday the sixteenth is fine. that's the day before the call. but it's tight
+00:04:48 Ravi Menon: it's fine, i'll get it done
+00:04:52 Elena Marsh: do we know how many that is. how many are on the legacy
+00:04:57 Ravi Menon: no. no idea. that's what the list is for
+00:05:01 Elena Marsh: ok. because the invoice export fix, whether it touches the legacy format as well, that matters to my test plan
+00:05:10 Maya Chen: does the fix touch the legacy format, jordan's not here
+00:05:15 Elena Marsh: i don't know. i'll ask him
+00:05:18 Maya Chen: ok. let's put that aside until he's here. ok anything else on backlog
+00:05:25 Ravi Menon: no
+00:05:27 Maya Chen: great. oh jordan, you're here
+00:05:31 Jordan Okafor: i'm here, sorry, standup ran forever, we had an incident review. what did i miss
+00:05:38 Maya Chen: backlog, ravi has two twelve open, most of it the export bug. dana's on the phone, she's at the airport
+00:05:46 Jordan Okafor: hi dana
+00:05:48 +1 415 555 0142: hi jordan. ok good. so release. where are we
+00:05:54 Jordan Okafor: ok so five point two. feature complete since friday. we've got three open bugs. two are cosmetic and i'm happy to ship with them. one is the invoice export rounding bug, the one that causes the pennies to be off on the legacy format, and that one i don't want to ship without
+00:06:15 Maya Chen: that's the bug that ravi's tickets are about
+00:06:19 Jordan Okafor: no that's a different one. the sixty tickets are the five point one export crash. five point two fixes the crash already. the rounding thing is a second bug i found while fixing the crash
+00:06:34 Ravi Menon: oh. so the rounding bug isn't causing tickets yet
+00:06:38 Jordan Okafor: not yet because nobody's noticed. it only shows up when you reconcile
+00:06:44 Elena Marsh: jordan, to answer what i asked ravi. does the rounding fix touch the legacy format
+00:06:50 Jordan Okafor: yes it's only the legacy format. the new format uses integer cents already
+00:06:56 Elena Marsh: ok then it matters a lot to my plan
+00:07:00 Maya Chen: ok so what do you need to be able to say go
+00:07:05 Jordan Okafor: the rounding fix merged, i can do that by wednesday end of day. then elena retests thursday morning. and the final load test, i want to run that one more time tomorrow against staging
+00:07:20 Maya Chen: and what are you worried about on the load test
+00:07:24 Jordan Okafor: the new export path is heavier. last run the p ninety five was about six hundred milliseconds. the target is eight hundred. so we've got headroom but not a lot
+00:07:38 Elena Marsh: and is staging the same size as prod
+00:07:42 Jordan Okafor: roughly
+00:07:44 Elena Marsh: roughly
+00:07:46 Jordan Okafor: yeah roughly. it's close. it's not identical
+00:07:51 Elena Marsh: ok
+00:07:53 Maya Chen: ok. so if the p ninety five comes in over eight hundred tomorrow
+00:07:59 Jordan Okafor: then i hold the release and i tell you straight away. we don't ship with a slow export, that's the whole point of the release
+00:08:08 Maya Chen: ok good. i'm going to write that down. if it's over eight hundred, you hold and tell me
+00:08:15 Jordan Okafor: yes
+00:08:17 +1 415 555 0142: so are we saying go for thursday
+00:08:21 Maya Chen: i think the proposal is go for thursday the eleventh, the deploy at eleven at night, with the usual thirty minute maintenance window, assuming the rounding fix and the load test. elena, jordan, are you ok with that
+00:08:38 Elena Marsh: ok with me
+00:08:40 Jordan Okafor: yes. thursday night, eleven, thirty minute window
+00:08:45 +1 415 555 0142: then it's a go. go for thursday. i want the customers to know before it happens though
+00:08:53 Maya Chen: right, a downtime notice. ravi that's yours
+00:08:58 Ravi Menon: i'll draft the notice. it's a standard template, i'll have it by wednesday
+00:09:05 Maya Chen: wednesday the tenth. and it goes out thursday morning
+00:09:10 Ravi Menon: ok
+00:09:12 Maya Chen: and the release notes. who's doing those. we always say the day before the release
+00:09:19 Jordan Okafor: i'll do them, i know what's in it
+00:09:22 Elena Marsh: i can do them, i've been keeping a list as i test
+00:09:26 Jordan Okafor: i mean i don't mind
+00:09:29 Elena Marsh: honestly i've already got half a draft
+00:09:33 Maya Chen: ok, settle. elena writes them, she's got the draft. jordan reviews. the day before the release
+00:09:41 Jordan Okafor: fine by me. i'll review
+00:09:44 Elena Marsh: ok. day before the release, so wednesday
+00:09:49 Maya Chen: wednesday. yes
+00:09:53 Maya Chen: one more. the rollback. i want to be sure the rollback script has been tested against the five point two migration, not just the five point one one. elena could you take that
+00:10:07 Ravi Menon: yeah i can do that, i wrote the original rollback test harness so i know how it works. i'll run it tomorrow against staging
+00:10:17 Maya Chen: great, thanks elena. tomorrow
+00:10:22 Elena Marsh: thanks, yes. tomorrow
+00:10:26 Ravi Menon: [inaudible] i was going to say something about the playbook
+00:10:30 Maya Chen: later ravi. ok so the release is set. any objections to the go
+00:10:36 Jordan Okafor: no
+00:10:38 Elena Marsh: no
+00:10:40 Ravi Menon: no from me, i just want that export fix out
+00:10:46 Maya Chen: ok. moving on to the vendor thing. beth
+00:10:52 Beth Alvarado: ok. so pulse grid. that's the monitoring and alerting tool, we pay thirty one thousand a year. they sent the renewal notice and the list price is up about fifteen percent so it'd be around thirty six for a year
+00:11:08 Maya Chen: and when does it renew
+00:11:11 Beth Alvarado: i think the first of july. i'd have to check the pdf
+00:11:16 +1 415 555 0142: before the numbers, jordan, you keep saying we should move off it. do we move off it or not. i don't have time for a long debate
+00:11:27 Jordan Okafor: so the honest answer is i'd love to move to the self hosted stack, it's cheaper long term, but it's three to four weeks of someone's time to migrate all the dashboards and alerts. and someone is me or the platform folks and we're already full with five point two and the next thing after
+00:11:52 +1 415 555 0142: three to four weeks of engineering in q2 is a no. we're not doing a migration this quarter
+00:11:59 Jordan Okafor: i was going to say, we could do it in q3
+00:12:03 +1 415 555 0142: then we talk about it in q3. not now
+00:12:08 Jordan Okafor: sure. and if you really want, i can rebuild the entire monitoring stack myself this weekend, no problem, i've got nothing else going on
+00:12:17 Maya Chen: [laughs] don't
+00:12:19 Elena Marsh: he's joking, jordan is not rebuilding anything this weekend
+00:12:23 Jordan Okafor: i am absolutely joking
+00:12:26 Maya Chen: ok so, decision. we renew with pulse grade. we are not migrating in q2. dana that's your call
+00:12:36 +1 415 555 0142: yes. renew. we renew with them
+00:12:41 Maya Chen: great
+00:12:43 Beth Alvarado: ok so on the term. they're offering a one year at about thirty six or a two year, which is about sixty six total, so thirty three a year. it's not firm though, those are from the sales rep's email, i need the formal quote
+00:13:02 Elena Marsh: two years locks us in right when we might want to move in q3
+00:13:07 Jordan Okafor: exactly
+00:13:10 Maya Chen: yeah, that's the tension. i don't want to decide one year or two years until i see the actual quote. beth when can you get that
+00:13:21 Beth Alvarado: i'll email them this afternoon asking for the formal quote. they usually take a few days
+00:13:28 Maya Chen: ok. so let's defer the term decision, one year or two years, until the quote is in. we'll do it at the next sync, next monday
+00:13:39 +1 415 555 0142: fine. and if the one year comes back over forty thousand i want an alternative priced so we have something to push back with
+00:13:49 Jordan Okafor: if it's over forty i'll get a quote from the hosted open source vendor, the one i've talked to, so you have a number to compare
+00:13:58 +1 415 555 0142: good
+00:14:01 Beth Alvarado: i'm also going to be a bit slow this week fyi. finance runs the enterprise invoice batch on the eleventh and twelfth and i'm in the thick of it. and the standing rule since the audit is nothing touching billing, invoice or export code goes out on those two days. so, thursday and friday i'm basically unavailable
+00:14:26 Maya Chen: understood. so you'll send the email this afternoon
+00:14:30 Beth Alvarado: yes this afternoon, today
+00:14:33 Maya Chen: ok
+00:14:36 Beth Alvarado: and one more thing. pulse grid have updated their data processing addendum. somebody has to read it, it's not my area. legal will have to look at it before we sign anything. i'll forward it to legal
+00:14:51 Maya Chen: ok that's legal's. beth you'll forward it
+00:14:56 Beth Alvarado: yes
+00:14:58 Jordan Okafor: do we know when legal can do it
+00:15:01 Beth Alvarado: no idea. they're slammed too. i'll tell them it's needed before we sign
+00:15:08 Maya Chen: ok
+00:15:11 Ravi Menon: can i ask a dumb one. if we renew, does the new price apply to this month's bill
+00:15:17 Beth Alvarado: no, the new price starts at renewal
+00:15:21 Ravi Menon: ok good
+00:15:24 Maya Chen: and the renewal date. dana asked earlier
+00:15:29 Beth Alvarado: hang on i've got the pdf open. ok, it says july fifteenth. not the first. i was wrong, it's the fifteenth
+00:15:38 Maya Chen: ok july fifteenth. good to know
+00:15:42 +1 415 555 0142: hey they're calling my group. i've got maybe fifteen more minutes before i have to board
+00:15:49 Maya Chen: ok dana. let's do the contractor item next so you're here for it
+00:15:55 Maya Chen: so the proposal. ravi needs hands. i'd like to bring on a contract support agent for three months, through an agency, to cover tier one. beth what's the budget look like
+00:16:10 Beth Alvarado: there's room. i'd say up to eighteen thousand for three months, that's about what an agency charges for one full time person. i'd need dana to approve over ten
+00:16:25 +1 415 555 0142: approved. do it. three months, up to eighteen
+00:16:31 Maya Chen: great. ravi, is that what you wanted
+00:16:35 Ravi Menon: yes please. honestly yes. and i still think the bpo thing is the long term answer but i'll take the contractor
+00:16:44 Maya Chen: noted. ok. so decision, contract agent, three months, up to eighteen thousand
+00:16:51 Beth Alvarado: i'll send the job req to the staffing agency tomorrow. i've got a template from last time
+00:16:58 Maya Chen: tomorrow. ok
+00:17:01 Beth Alvarado: tomorrow, tuesday
+00:17:04 Elena Marsh: do they start on a specific day
+00:17:08 Beth Alvarado: depends on the agency, usually two to three weeks from the req
+00:17:14 Elena Marsh: ok so not before the end of the month basically
+00:17:17 Beth Alvarado: probably not, no
+00:17:21 Ravi Menon: that's ok
+00:17:24 Jordan Okafor: side note. if we did land the corvane deal we'd need two more engineers in a quarter, not just a support person
+00:17:33 Maya Chen: if we land corvane. we are not planning for that yet
+00:17:38 Jordan Okafor: no, i'm just saying, hypothetically
+00:17:42 Maya Chen: noted, hypothetically
+00:17:46 Ravi Menon: [crosstalk] elena did you see the test accounts i sent
+00:17:49 Elena Marsh: [crosstalk] yeah later
+00:17:52 Maya Chen: you two, side chat later please
+00:17:56 Elena Marsh: sorry
+00:17:59 Beth Alvarado: and now the offsite. i was going to propose that we do an offsite in the fall. everyone in one place, two days, maybe asheville or somewhere. i've started looking at venues
+00:18:14 Maya Chen: i love that. but i don't want to decide it now with the release this week. let's put it on the q2 planning review on the twenty fourth
+00:18:24 Beth Alvarado: the twenty fourth. ok
+00:18:27 Maya Chen: so deferring. we decide on the offsite, location and rough dates, at the planning review on the twenty fourth
+00:18:35 Beth Alvarado: that's fine
+00:18:38 Elena Marsh: can i just say. while we're talking about later. there's an idea i've had for a while, visual regression testing for the front end. we should look at it sometime next quarter
+00:18:51 Maya Chen: ok. put it in the backlog of ideas. not now
+00:18:56 Elena Marsh: yeah, just an idea, not now
+00:18:59 Jordan Okafor: i love that idea but yes not now
+00:19:03 Beth Alvarado: ok i have to jump in about two minutes. i have the auditors at half past
+00:19:09 Maya Chen: of course. beth anything else from you
+00:19:13 Beth Alvarado: no. i'll email pulse grid today and i'll forward the addendum to legal. but the agency req, i'm not going to get to that tomorrow with the invoice batch. maya can you send that one, the template's in the shared drive under hiring
+00:19:30 Maya Chen: yes. i'll send the agency req. tomorrow, like you said
+00:19:34 Beth Alvarado: perfect. thanks maya
+00:19:37 Beth Alvarado: bye
+00:19:39 Maya Chen: bye
+00:19:44 Maya Chen: ok so beth's gone. dana you've still got a few minutes right
+00:19:49 +1 415 555 0142: yes. i've got until they actually start boarding. what else is there
+00:19:55 Ravi Menon: can i flag the brightside clinics thing. they've sent four tickets about the export, and their cto emailed me directly this morning, he's pretty unhappy. he asked for a call with someone senior
+00:20:12 +1 415 555 0142: which cto, is that the guy who came to the dinner in march
+00:20:17 Ravi Menon: i think so. dr something. i've got his name in the ticket
+00:20:23 +1 415 555 0142: ok i'll call him myself. wednesday. i land tonight and i'm free midday wednesday. can you send me the ticket history so i know what i'm walking into
+00:20:36 Ravi Menon: sure. i'll send you the ticket history tonight
+00:20:40 +1 415 555 0142: tonight is fine. and is he on the legacy format
+00:20:45 Ravi Menon: he's on the legacy format yes, i checked
+00:20:49 +1 415 555 0142: ok. then i can tell him the fix is coming
+00:20:53 Maya Chen: dana, careful about what you promise on the date. the date might still move
+00:20:59 +1 415 555 0142: i'll say this month. not a day
+00:21:03 Maya Chen: good
+00:21:06 Elena Marsh: honestly i think thursday is ambitious. the rounding fix lands wednesday and i test thursday morning and we deploy thursday at eleven at night. it doesn't leave me much margin if something breaks
+00:21:20 Jordan Okafor: i know. but it's what we agreed
+00:21:24 Elena Marsh: i'm not saying change it, i'm saying it's tight
+00:21:29 Maya Chen: noted. if it falls over we move it
+00:21:33 Elena Marsh: ok
+00:21:36 +1 415 555 0142: ok i think i'm good. ravi the list by the sixteenth, jordan the load test, go thursday. anything for me
+00:21:46 Maya Chen: the brightside call and the legacy customer calls
+00:21:51 +1 415 555 0142: right. ok i'm going to drop to go board. thanks everyone. good luck with the release. bye
+00:22:00 Maya Chen: safe travels dana
+00:22:03 Ravi Menon: bye dana
+00:22:05 Jordan Okafor: bye
+00:22:09 Maya Chen: ok so it's the four of us. we've got about half an hour. anything else to cover. ravi, you had the playbook thing earlier
+00:22:19 Ravi Menon: yeah. so the support playbook, the tier one one, it's out of date. like it still mentions the old billing portal. i was going to say it should be updated before the contractor starts, otherwise they'll be learning the wrong thing
+00:22:38 Maya Chen: yes that's true. who updates it
+00:22:41 Ravi Menon: i mean, i'd love to but i'm drowning
+00:22:45 Maya Chen: elena
+00:22:47 Elena Marsh: it's not a qa thing. i'd be guessing
+00:22:52 Maya Chen: jordan
+00:22:54 Jordan Okafor: i don't own anything in the support docs
+00:22:58 Maya Chen: i don't have time either
+00:23:01 Ravi Menon: it's fine, we'll sort it out
+00:23:05 Maya Chen: yeah. ok. let's come back to it
+00:23:09 Ravi Menon: ok
+00:23:12 Elena Marsh: related thing. the on call handbook is also three years old. i opened it last week and it lists a person who left in twenty twenty three
+00:23:24 Jordan Okafor: oh that is bad
+00:23:27 Maya Chen: yes. somebody should update that as well
+00:23:31 Jordan Okafor: somebody should
+00:23:34 Elena Marsh: [laughs]
+00:23:36 Maya Chen: ok. so that's two docs nobody owns. let me think about what to do with that. not now
+00:23:44 Ravi Menon: yeah
+00:23:47 Elena Marsh: ok can i ask jordan something technical about the rounding fix. [inaudible] the test data. do you have a sample of the real legacy exports, with the odd values, because i don't want to invent my own
+00:24:03 Jordan Okafor: yes. i have a folder of anonymised ones from the debugging. i'll share it with you
+00:24:12 Elena Marsh: when
+00:24:14 Jordan Okafor: today. after this
+00:24:17 Elena Marsh: thanks
+00:24:20 Jordan Okafor: and if you find a case that isn't covered, tell me and i'll add it to the fix before wednesday
+00:24:31 Elena Marsh: ok
+00:24:35 Maya Chen: ok so that's the technical stuff. now let me do the actual go no go properly, since dana's gone and i want to be sure we're honest. jordan, elena, are you still comfortable with thursday
+00:24:52 Elena Marsh: i said, it's tight but yes
+00:24:56 Jordan Okafor: i'm comfortable
+00:24:59 Maya Chen: ravi
+00:25:01 Ravi Menon: i just want it out. thursday is great
+00:25:06 Maya Chen: ok. so go for thursday the eleventh
+00:25:10 Jordan Okafor: ok one thing. let me just check my calendar. [inaudible] hold on
+00:25:20 Elena Marsh: what are you checking
+00:25:23 Jordan Okafor: nothing. just. i'm thinking about who is around thursday night for the deploy, the on call person
+00:25:33 Maya Chen: who is the on call person
+00:25:36 Jordan Okafor: it's, i'll have to check. it might be me
+00:25:42 Maya Chen: ok
+00:25:44 Jordan Okafor: i'll check
+00:25:46 Maya Chen: ok let's leave the deploy night rota until you've checked
+00:25:52 Jordan Okafor: yeah
+00:25:55 Ravi Menon: also while we're all here, the sync. this meeting. is monday at ten still good for everyone. i have the support huddle at ten fifteen that keeps colliding
+00:26:09 Maya Chen: yes it collides every week. what if we move this to nine thirty on mondays. starting next week
+00:26:18 Elena Marsh: yep
+00:26:20 Maya Chen: ravi, jordan
+00:26:23 Ravi Menon: [inaudible] works
+00:26:26 Jordan Okafor: mm
+00:26:28 Maya Chen: ok nine thirty, mondays, starting next monday the fifteenth. i'll update the invite
+00:26:58 Maya Chen: ok. i'll update the invite
+00:27:03 Elena Marsh: i'd also say, since we're here, can i be honest about the testing environment. it's flaky. staging goes down once a week and i lose half a day
+00:27:15 Jordan Okafor: i know. it's on my list
+00:27:19 Elena Marsh: it's been on your list since march
+00:27:22 Jordan Okafor: [laughs] it has
+00:27:25 Maya Chen: ok that's not for this call. but jordan, i do want to hear a plan on it. not today
+00:27:33 Jordan Okafor: ok
+00:27:36 Ravi Menon: ok completely different thing. do we have a way to get a status of the pulse grid alerts, because last night something fired and i don't know if it was a real thing
+00:27:48 Jordan Okafor: that was the disk alert on the staging box. it's staging, ignore it
+00:27:54 Ravi Menon: ok great
+00:27:56 Elena Marsh: that's the staging that goes down once a week
+00:27:59 Jordan Okafor: yes elena. yes
+00:28:06 Maya Chen: ok. two more things from me and then we're done. one, the q2 planning review on the twenty fourth. i need each of you to send me your top three priorities for next quarter, by next wednesday, so i can put them together before the review
+00:28:25 Elena Marsh: top three. ok
+00:28:28 Ravi Menon: by next wednesday. ok
+00:28:31 Jordan Okafor: sure
+00:28:34 Maya Chen: and jordan, the staging plan. you said it's on your list. when can i actually see a plan
+00:28:42 Jordan Okafor: um. end of the month. i can bring you something by the end of the month
+00:28:48 Maya Chen: end of the month. june thirtieth
+00:28:52 Jordan Okafor: yes
+00:28:54 Maya Chen: ok. and i want it to have a real cause, not just we'll buy a bigger box
+00:29:01 Jordan Okafor: understood
+00:29:04 Elena Marsh: [crosstalk] ravi what was that about the test accounts
+00:29:07 Ravi Menon: [crosstalk] oh they've got the wrong plan on them, the enterprise ones, so you can't test the export
+00:29:12 Elena Marsh: ahh ok. i'll fix that after
+00:29:16 Ravi Menon: i can fix it if you give me admin
+00:29:20 Elena Marsh: i'll do it, it's two clicks
+00:29:24 Maya Chen: ok that's a tangent. you two sort it out offline
+00:29:29 Elena Marsh: yep
+00:29:33 Jordan Okafor: ok so, before we wrap the release. can i suggest something about the date
+00:29:40 Maya Chen: go ahead
+00:29:42 Jordan Okafor: can we say tuesday the sixteenth for five point two. instead of thursday
+00:29:49 Maya Chen: tuesday the sixteenth
+00:29:52 Jordan Okafor: yes
+00:29:54 Maya Chen: fine
+00:29:56 Elena Marsh: ok. that actually gives me more margin on the regression
+00:30:02 Ravi Menon: the sixteenth. ok. i was ready for thursday but sure
+00:30:08 Maya Chen: so five point two goes out tuesday the sixteenth. same time, eleven at night
+00:30:14 Jordan Okafor: same time yes
+00:30:17 Elena Marsh: so then my full regression, i'd do that on monday the fifteenth instead of thursday morning. the day before the release
+00:30:27 Maya Chen: yes. and the release notes are the day before the release as well so those move too
+00:30:34 Elena Marsh: so monday as well
+00:30:37 Maya Chen: monday the fifteenth. ok
+00:30:40 Elena Marsh: ok
+00:30:43 Jordan Okafor: and the rounding fix still wednesday. i'm not slowing down just because the date moved
+00:30:50 Maya Chen: good. wednesday the tenth. and the load test tomorrow, same as before
+00:30:57 Jordan Okafor: yes
+00:30:59 Beth Alvarado: and with the extra days i can run the migration online with the new flag. so no maintenance window at all. zero downtime. i wasn't sure i could before but with the extra time i can test it
+00:31:16 Maya Chen: oh that's great jordan. so no thirty minute window
+00:31:21 Jordan Okafor: no window. it'll be online
+00:31:25 Maya Chen: then we don't need a downtime notice. ravi, you can stop that
+00:31:30 Ravi Menon: oh good. i hadn't started it. so no notice at all
+00:31:35 Maya Chen: no notice. no window, no notice
+00:31:39 Ravi Menon: great, one less thing
+00:31:43 Elena Marsh: wait, but if the online migration fails, do we still have the rollback
+00:31:49 Jordan Okafor: yes the rollback script is the same. that's why elena's rollback test tomorrow still matters
+00:31:57 Elena Marsh: ok good. i'll still do that tomorrow
+00:32:02 Jordan Okafor: and for the sixteenth i'll check the on call person. i said i'd check, the person for the deploy night
+00:32:11 Maya Chen: ok
+00:32:14 Elena Marsh: can i ask. does the zero downtime change my test plan. because i was going to test the maintenance page too
+00:32:22 Jordan Okafor: you can skip the maintenance page. no maintenance page, no window
+00:32:28 Elena Marsh: ok good, less work
+00:32:32 Maya Chen: ok. we've been going over thirty minutes of the hour. anything else
+00:32:38 Ravi Menon: one thing. the contractor. if they start in three weeks i still have a three week gap, can we think about what to do in the meantime
+00:32:48 Maya Chen: yes. i don't have an answer. let me think about it
+00:32:53 Ravi Menon: ok
+00:32:56 Elena Marsh: i could take a few tickets, just the export ones, a few hours a week, if it helps
+00:33:03 Ravi Menon: really. that would actually help
+00:33:07 Elena Marsh: i mean i'd have to see how the regression goes. maybe after the release
+00:33:14 Maya Chen: ok let's not commit that. let's revisit after the release, elena. no pressure
+00:33:20 Elena Marsh: ok, after the release, if i have space
+00:33:25 Ravi Menon: thank you
+00:33:28 Maya Chen: sorry, before i recap there's one more thing i forgot, corvane. their procurement sent over a security questionnaire, about eighty questions, and they want it back by friday the twenty sixth
+00:33:42 Jordan Okafor: friday the twenty sixth of june
+00:33:45 Maya Chen: yes. i know it's after the release but it's a bit of a crunch with the review as well
+00:33:52 Elena Marsh: is that the corvain people, the hospital group
+00:33:56 Maya Chen: yes the hospital group. so they're not a customer yet. this is the evaluation
+00:34:03 Ravi Menon: eighty questions, wow
+00:34:06 Maya Chen: i've skimmed it. maybe half is technical, architecture, encryption, backups, access control. the rest is policies, hr, vendor management, incident response, that kind of thing. and a section on support slas
+00:34:27 Jordan Okafor: i can take the technical half. architecture and encryption and backups, i know all of it. the policy sections i'd just be guessing
+00:34:38 Maya Chen: yes. and i'll take the policy and compliance sections, and i'll do the final read through and the submission
+00:34:47 Jordan Okafor: ok. do you want my answers before the twenty sixth obviously
+00:34:52 Maya Chen: i need them a few days before. say the twenty second, the monday. so i can read them
+00:35:00 Jordan Okafor: monday the twenty second. ok
+00:35:04 Maya Chen: and ravi the support sla section, there's about six questions on response times and coverage hours
+00:35:13 Ravi Menon: i can do those. i have the numbers
+00:35:17 Maya Chen: when can you get them to me
+00:35:20 Ravi Menon: um. friday the nineteenth
+00:35:24 Maya Chen: friday the nineteenth. ok
+00:35:28 Elena Marsh: and the testing and release process questions, is that jordan or me
+00:35:34 Jordan Okafor: oh that's the s d l c section. that's me, i usually write that
+00:35:40 Elena Marsh: i'd rather do it, i can describe the test process better than you can
+00:35:46 Jordan Okafor: fair. honestly please do
+00:35:50 Maya Chen: ok so elena does the s d l c and testing section too. same date, the twenty second
+00:36:00 Elena Marsh: ok, the twenty second
+00:36:03 Jordan Okafor: is there a question in there about uptime, because we've had the staging thing
+00:36:10 Maya Chen: staging is not production, jordan, nobody is asking about staging
+00:36:16 Jordan Okafor: right. i know. i just don't want to say something untrue
+00:36:22 Maya Chen: we won't. we say what's true
+00:36:26 Ravi Menon: do we have a current uptime figure we can cite
+00:36:31 Jordan Okafor: it's on the status page. ninety nine point nine something. i'd say ninety nine point nine
+00:36:39 Maya Chen: let's use the status page number exactly as it is, not round it up
+00:36:45 Jordan Okafor: ok
+00:36:48 Elena Marsh: did dana say anything about whether we're sending the soc two report to them, because they'll ask
+00:36:55 Maya Chen: she didn't. i'll ask her when she lands. that's the sort of thing where she'll have an opinion
+00:37:02 Elena Marsh: ok
+00:37:05 Ravi Menon: random but did anybody see the airline thing dana was saying, her flight was delayed twice
+00:37:12 Maya Chen: she said she was boarding now
+00:37:15 Ravi Menon: i thought that was the second one
+00:37:18 Elena Marsh: she's been at that airport since seven. she told me
+00:37:24 Jordan Okafor: poor dana
+00:37:27 Maya Chen: ok. [laughs] let's not
+00:37:31 Elena Marsh: sorry
+00:37:34 Maya Chen: ravi, while we're on customers. the legacy list. is there any risk you can't get the list from jordan's team by the sixteenth
+00:37:44 Ravi Menon: the only risk is the config table is big and the query might be slow. i'll ask jordan's team tomorrow to start it
+00:37:54 Jordan Okafor: i can run it myself tonight if that helps. it's one query
+00:38:00 Ravi Menon: oh that'd be great, honestly. then i can just clean up the list
+00:38:05 Jordan Okafor: ok. i'll run it tonight and send you the raw output. you can format it
+00:38:12 Maya Chen: jordan, tonight. ok
+00:38:15 Jordan Okafor: tonight, yes, monday night
+00:38:19 Ravi Menon: thank you. then i'll have it well before the sixteenth, probably thursday
+00:38:25 Maya Chen: you still owe dana the final list on the sixteenth. don't promise me thursday, promise me the sixteenth
+00:38:32 Ravi Menon: ok the sixteenth
+00:38:35 Elena Marsh: can i flag one thing about the rounding fix. if the legacy customers are the ones who see the bug, then for the test i should check the list of the enterprise customers, because the enterprise ones have the weird currency formats
+00:38:50 Jordan Okafor: the currency thing. yeah. there's about four currencies with three decimal places, kuwaiti and a few more. i don't know if we have any customers in those
+00:39:02 Elena Marsh: do we
+00:39:04 Jordan Okafor: i don't know
+00:39:06 Ravi Menon: i can check when i have the list
+00:39:10 Elena Marsh: ok that'd be great. if there are any i'll add them to the test cases
+00:39:16 Ravi Menon: ok
+00:39:19 Maya Chen: ok that's a good point. so the list has to include currency. ravi
+00:39:25 Ravi Menon: yes. i'll add a column for currency
+00:39:30 Maya Chen: ok
+00:39:33 Elena Marsh: random question. does anyone know if the contractor will be in our slack immediately or does it take a week
+00:39:41 Maya Chen: i don't know. it's an it thing. i'll ask when i send the req
+00:39:48 Elena Marsh: ok
+00:39:50 Ravi Menon: and where will they sit, we've only got the one extra desk and it has the broken chair
+00:39:58 Maya Chen: they'll be remote. it's three months, it's fine
+00:40:03 Ravi Menon: ok good
+00:40:06 Jordan Okafor: can i ask a favor. [inaudible] can we make sure the planning review isn't during the deploy week, whatever it is. i've got a lot of context switching
+00:40:19 Maya Chen: the review is on the twenty fourth, the deploy is the sixteenth. they're a week apart
+00:40:26 Jordan Okafor: that's fine then. i was thinking they were the same week
+00:40:31 Maya Chen: no. you're good
+00:40:34 Elena Marsh: i'm out the nineteenth by the way, that's the juneteenth holiday, and i'm taking the twenty second as a day off
+00:40:44 Maya Chen: ok, the nineteenth is a company holiday, the twenty second is a normal working day. you're out the twenty second
+00:40:52 Elena Marsh: yes. so my section of the corvane thing, i'll do it before i go. i'll do it friday the twelfth, no problem, so it's not hanging over me
+00:41:04 Maya Chen: oh nice. ok so elena's section by friday the twelfth, since she's out on the twenty second
+00:41:10 Elena Marsh: yes, friday the twelfth
+00:41:14 Maya Chen: great. then jordan's technical half still the twenty second, ravi's sla section friday the nineteenth, which is a company holiday
+00:41:24 Ravi Menon: oh. um. the nineteenth is a holiday for me too then
+00:41:29 Maya Chen: so thursday the eighteenth
+00:41:32 Ravi Menon: thursday the eighteenth. yes ok
+00:41:36 Maya Chen: ok
+00:41:38 Jordan Okafor: does ravi's number even need to go before the twenty second, it's six questions
+00:41:44 Maya Chen: it needs to be there when i do the read through. the eighteenth is fine
+00:41:50 Ravi Menon: the eighteenth
+00:41:53 Elena Marsh: ok i think that's all of the corvane things
+00:41:57 Maya Chen: great. so the questionnaire is due friday the twenty sixth, i do the compliance sections and the submission
+00:42:07 Jordan Okafor: do we know how many other people they're sending this to. like are we competing
+00:42:13 Maya Chen: i don't know. dana said they were talking to three vendors. i don't know more than that
+00:42:20 Jordan Okafor: ok
+00:42:24 Ravi Menon: ok completely random. does anyone want to get lunch after this. the new place on the corner
+00:42:31 Elena Marsh: yes
+00:42:33 Jordan Okafor: i can't, i have the one on one with the new hire
+00:42:38 Maya Chen: i'm in, give me ten minutes after this
+00:42:42 Ravi Menon: ok
+00:42:45 Elena Marsh: one more serious thing, then lunch. the online migration flag, jordan. does it work on the legacy export tables, or only the new ones
+00:42:57 Jordan Okafor: it should. i think. i haven't tried it on the legacy tables specifically
+00:43:04 Elena Marsh: ok so it should
+00:43:06 Jordan Okafor: it should work, the logic's the same
+00:43:10 Elena Marsh: ok. i'm not going to push, but i'll want it tested before i sign off on the sixteenth
+00:43:18 Jordan Okafor: i know. we'll see
+00:43:22 Maya Chen: ok, we'll see is fine for now.
+00:43:30 Maya Chen: while we've got a couple of minutes. ravi what are first response times looking like this week
+00:43:37 Ravi Menon: average first response is about six hours. the target is four. last month it was around three and a half
+00:43:47 Maya Chen: that's what the contractor and the export fix are for
+00:43:51 Ravi Menon: yes
+00:43:53 Maya Chen: i'd like us to see that every monday. a simple view, backlog and first response, in this meeting
+00:44:03 Ravi Menon: i can pull it from the helpdesk, it exports to a sheet
+00:44:09 Maya Chen: not by hand every week, that's a waste of your time. it's an idea, maybe a proper dashboard. let's look at it after the release
+00:44:20 Ravi Menon: ok, idea, after the release
+00:44:24 Jordan Okafor: i could pull it from the api, it's not hard. but not this month
+00:44:31 Maya Chen: right. not this month
+00:44:34 Elena Marsh: i like that
+00:44:37 Maya Chen: ok. is anybody out next week that i should know about
+00:44:42 Ravi Menon: i'm out wednesday morning the seventeenth, dentist. i'll be on by eleven
+00:44:50 Maya Chen: ok. and that's the advisory call day, so dana's call will be in the afternoon i think
+00:44:57 Ravi Menon: that's fine, the list will be done the day before
+00:45:03 Jordan Okafor: i'm around all week
+00:45:06 Elena Marsh: me too except the nineteenth and the twenty second
+00:45:12 Maya Chen: ok. i think that's it. recap time
+00:45:20 Maya Chen: ok. let me do the recap so that the notes are right. i'll go through it fast
+00:45:28 Maya Chen: release five point two goes thursday the eleventh at eleven pm with the thirty minute maintenance window. jordan fixes rounding wednesday, elena tests thursday morning, ravi sends the downtime notice thursday morning. elena writes the release notes wednesday with jordan reviewing. the renewal with pulse grid is a go, the term we decide next monday. contractor is approved, eighteen thousand, beth sends the req tomorrow. offsite on the twenty fourth
+00:46:06 Jordan Okafor: no sorry, that's the old version. the release moved. it's tuesday the sixteenth, eleven pm, and there's no maintenance window and no downtime notice. elena's regression and the release notes are monday the fifteenth, the rounding fix is still wednesday
+00:46:32 Maya Chen: oh you're right. i was reading my first notes. tuesday the sixteenth, no window, no notice. regression and notes monday
+00:46:42 Ravi Menon: and beth isn't sending the req, you are
+00:46:46 Maya Chen: oh yes, beth handed that to me. i send the agency req tomorrow, not beth. thanks ravi
+00:46:54 Ravi Menon: yep
+00:46:56 Maya Chen: ok. what else was on my notes. ravi's list by the sixteenth, hmm, that's the same day as the release. ravi, is the sixteenth still ok for the list
+00:47:07 Ravi Menon: yes. it's for dana's call on the seventeenth, so tuesday is the deadline, the sixteenth. same as before
+00:47:15 Maya Chen: ok. and dana is calling brightside on wednesday and ravi is sending her the history tonight
+00:47:22 Ravi Menon: yes
+00:47:24 Maya Chen: and jordan's final load test is tomorrow, hold if it's over eight hundred. and elena does the rollback test tomorrow. and the sync is nine thirty from next monday
+00:47:36 Elena Marsh: yes
+00:47:38 Maya Chen: and the two handbooks have no owner
+00:47:42 Ravi Menon: they have no owner
+00:47:45 Maya Chen: i know. i'll think about it. ok that's it. thanks everybody, good call
+00:47:53 Jordan Okafor: thanks
+00:47:55 Elena Marsh: bye
+00:47:56 Ravi Menon: bye
+00:47:58 Maya Chen: bye. stopping

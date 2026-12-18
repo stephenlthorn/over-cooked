@@ -1,0 +1,566 @@
+diff --git a/alembic/versions/0017_webhook_events_outbox.py b/alembic/versions/0017_webhook_events_outbox.py
+new file mode 100644
+index 0000000..a39b7f0
+--- /dev/null
++++ b/alembic/versions/0017_webhook_events_outbox.py
+@@ -0,0 +1,49 @@
++"""webhook_events and outbox_messages
++
++Revision ID: 0017
++Revises: 0016
++Create Date: 2026-12-10 14:02:33.018842
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "0017"
++down_revision = "0016"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    op.create_table(
++        "webhook_events",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("provider", sa.String(32), nullable=False),
++        sa.Column("event_id", sa.String(128), nullable=False),
++        sa.Column("event_type", sa.String(64), nullable=False),
++        sa.Column("received_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++        sa.Column("processed_at", sa.DateTime(timezone=True), nullable=True),
++        sa.UniqueConstraint("provider", "event_id"),
++    )
++    op.create_table(
++        "outbox_messages",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("kind", sa.String(32), nullable=False),
++        sa.Column("payload", postgresql.JSONB(), nullable=False),
++        sa.Column("attempts", sa.Integer(), nullable=False, server_default="0"),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++        sa.Column("delivered_at", sa.DateTime(timezone=True), nullable=True),
++        sa.Column("last_error", sa.Text(), nullable=True),
++    )
++    op.create_index(
++        "ix_outbox_undelivered",
++        "outbox_messages",
++        ["created_at"],
++        postgresql_where=sa.text("delivered_at IS NULL"),
++    )
++
++
++def downgrade() -> None:
++    op.drop_index("ix_outbox_undelivered", table_name="outbox_messages")
++    op.drop_table("outbox_messages")
++    op.drop_table("webhook_events")
+diff --git a/app/config.py b/app/config.py
+index 174dc2f..86910ff 100644
+--- a/app/config.py
++++ b/app/config.py
+@@ -8,6 +8,10 @@ class Settings(BaseSettings):
+ 
+     database_url: str
+     jwt_secret: str
++    paykit_webhook_secret: str
++    paykit_tolerance_seconds: int = 300
++    mailer_url: str = "https://mailer.internal.example/v1/send"
++    slack_webhook_url: str | None = None
+ 
+ 
+ @lru_cache
+diff --git a/app/main.py b/app/main.py
+index 5cff776..acc884b 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,16 +1,27 @@
++import asyncio
+ from contextlib import asynccontextmanager
+ 
++import httpx
+ from fastapi import FastAPI
+ 
+-from app.routers import accounts, health
++from app.routers import accounts, health, webhooks
++from app.worker import outbox_loop
+ 
+ 
+ @asynccontextmanager
+ async def lifespan(app: FastAPI):
+-    yield
++    app.state.http = httpx.AsyncClient(timeout=httpx.Timeout(5.0, connect=2.0))
++    worker = asyncio.create_task(outbox_loop(app.state.http), name="outbox-loop")
++    try:
++        yield
++    finally:
++        worker.cancel()
++        await asyncio.gather(worker, return_exceptions=True)
++        await app.state.http.aclose()
+ 
+ 
+ app = FastAPI(title="credits-api", lifespan=lifespan)
+ 
+ app.include_router(health.router)
+ app.include_router(accounts.router)
++app.include_router(webhooks.router)
+diff --git a/app/models/billing.py b/app/models/billing.py
+index 26149e1..6ddaf90 100644
+--- a/app/models/billing.py
++++ b/app/models/billing.py
+@@ -1,7 +1,8 @@
+ import uuid
+ from datetime import datetime
+ 
+-from sqlalchemy import BigInteger, DateTime, ForeignKey, String, func
++from sqlalchemy import BigInteger, DateTime, ForeignKey, String, Text, UniqueConstraint, func
++from sqlalchemy.dialects.postgresql import JSONB
+ from sqlalchemy.dialects.postgresql import UUID
+ from sqlalchemy.orm import Mapped, mapped_column
+ 
+@@ -26,3 +27,27 @@ class CreditLedger(Base):
+     reason: Mapped[str] = mapped_column(String(32))
+     ref: Mapped[str | None] = mapped_column(String(128), nullable=True)
+     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
++
++
++class WebhookEvent(Base):
++    __tablename__ = "webhook_events"
++    __table_args__ = (UniqueConstraint("provider", "event_id"),)
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    provider: Mapped[str] = mapped_column(String(32))
++    event_id: Mapped[str] = mapped_column(String(128))
++    event_type: Mapped[str] = mapped_column(String(64))
++    received_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
++    processed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++
++
++class OutboxMessage(Base):
++    __tablename__ = "outbox_messages"
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    kind: Mapped[str] = mapped_column(String(32))
++    payload: Mapped[dict] = mapped_column(JSONB)
++    attempts: Mapped[int] = mapped_column(default=0)
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
++    delivered_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++    last_error: Mapped[str | None] = mapped_column(Text, nullable=True)
+diff --git a/app/routers/webhooks.py b/app/routers/webhooks.py
+new file mode 100644
+index 0000000..392fd50
+--- /dev/null
++++ b/app/routers/webhooks.py
+@@ -0,0 +1,70 @@
++import hashlib
++import hmac
++import logging
++import time
++from typing import Annotated
++
++from fastapi import APIRouter, Header, HTTPException, Request, status
++from pydantic import ValidationError
++from sqlalchemy.dialects.postgresql import insert as pg_insert
++
++from app.config import get_settings
++from app.deps import DbSession
++from app.models.billing import WebhookEvent
++from app.schemas.paykit import PaykitEvent
++from app.services.webhook_processing import handle_event
++
++log = logging.getLogger(__name__)
++
++router = APIRouter(prefix="/webhooks", tags=["webhooks"])
++
++
++def _verify_signature(body: bytes, header: str | None) -> bool:
++    if not header:
++        return False
++    settings = get_settings()
++    parts = dict(item.split("=", 1) for item in header.split(",") if "=" in item)
++    try:
++        ts = int(parts["t"])
++    except (KeyError, ValueError):
++        return False
++    if abs(time.time() - ts) > settings.paykit_tolerance_seconds:
++        return False
++    signed = f"{ts}.".encode() + body
++    expected = hmac.new(settings.paykit_webhook_secret.encode(), signed, hashlib.sha256).hexdigest()
++    return hmac.compare_digest(expected, parts.get("v1", ""))
++
++
++async def _claim_event(session, event: PaykitEvent) -> bool:
++    stmt = (
++        pg_insert(WebhookEvent)
++        .values(provider="paykit", event_id=event.id, event_type=event.type)
++        .on_conflict_do_nothing(index_elements=["provider", "event_id"])
++    )
++    res = await session.execute(stmt)
++    await session.commit()
++    return res.rowcount == 1
++
++
++@router.post("/paykit")
++async def paykit_webhook(
++    request: Request,
++    session: DbSession,
++    paykit_signature: Annotated[str | None, Header()] = None,
++):
++    body = await request.body()
++    if not _verify_signature(body, paykit_signature):
++        raise HTTPException(status.HTTP_400_BAD_REQUEST, "invalid signature")
++
++    try:
++        event = PaykitEvent.model_validate_json(body)
++    except ValidationError:
++        raise HTTPException(status.HTTP_400_BAD_REQUEST, "malformed event")
++
++    if not await _claim_event(session, event):
++        log.info("duplicate paykit event %s", event.id)
++        return {"status": "duplicate"}
++
++    # a non-2xx here makes paykit retry with the same event id
++    await handle_event(session, event)
++    return {"status": "ok"}
+diff --git a/app/schemas/paykit.py b/app/schemas/paykit.py
+new file mode 100644
+index 0000000..d1ccb63
+--- /dev/null
++++ b/app/schemas/paykit.py
+@@ -0,0 +1,23 @@
++from typing import Any
++
++from pydantic import BaseModel, Field
++
++
++class PaykitEvent(BaseModel):
++    id: str
++    type: str
++    created: int
++    data: dict[str, Any]
++
++
++class CheckoutCompleted(BaseModel):
++    customer: str
++    amount_total: int = Field(ge=0)
++    currency: str
++    credits_purchased: int = Field(gt=0)
++    customer_email: str | None = None
++
++
++class SubscriptionCanceled(BaseModel):
++    customer: str
++    canceled_at: int
+diff --git a/app/services/credits.py b/app/services/credits.py
+index 5a6580a..a61c6e5 100644
+--- a/app/services/credits.py
++++ b/app/services/credits.py
+@@ -6,7 +6,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
+ from app.models.billing import Account, CreditLedger
+ 
+ 
+-async def consume_credits(session: AsyncSession, *, account_id: UUID, amount: int, reason: str) -> bool:
++async def consume_credits(
++    session: AsyncSession, *, account_id: UUID, amount: int, reason: str, ref: str | None = None
++) -> bool:
+     result = await session.execute(
+         update(Account)
+         .where(Account.id == account_id, Account.credits >= amount)
+@@ -14,6 +16,6 @@ async def consume_credits(session: AsyncSession, *, account_id: UUID, amount: in
+     )
+     if result.rowcount == 0:
+         return False
+-    session.add(CreditLedger(account_id=account_id, delta=-amount, reason=reason))
++    session.add(CreditLedger(account_id=account_id, delta=-amount, reason=reason, ref=ref))
+     await session.commit()
+     return True
+diff --git a/app/services/receipts.py b/app/services/receipts.py
+new file mode 100644
+index 0000000..a0f2590
+--- /dev/null
++++ b/app/services/receipts.py
+@@ -0,0 +1,28 @@
++import logging
++
++import requests
++
++from app.config import get_settings
++
++log = logging.getLogger(__name__)
++
++
++def _format_amount(amount_cents: int, currency: str) -> str:
++    return f"{amount_cents / 100:.2f} {currency.upper()}"
++
++
++def _post_to_mailer(payload: dict) -> None:
++    settings = get_settings()
++    resp = requests.post(settings.mailer_url, json=payload, timeout=10)
++    resp.raise_for_status()
++
++
++async def send_receipt(email: str, amount_cents: int, currency: str, event_id: str) -> None:
++    payload = {
++        "to": email,
++        "template": "credit_purchase_receipt",
++        "idempotency_key": f"receipt-{event_id}",
++        "vars": {"amount": _format_amount(amount_cents, currency)},
++    }
++    _post_to_mailer(payload)
++    log.info("receipt sent for %s", event_id)
+diff --git a/app/services/webhook_processing.py b/app/services/webhook_processing.py
+new file mode 100644
+index 0000000..e1f7fba
+--- /dev/null
++++ b/app/services/webhook_processing.py
+@@ -0,0 +1,78 @@
++import asyncio
++import logging
++from datetime import datetime, timezone
++
++from sqlalchemy import select, update
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.models.billing import Account, CreditLedger, OutboxMessage, WebhookEvent
++from app.schemas.paykit import CheckoutCompleted, PaykitEvent, SubscriptionCanceled
++from app.services.receipts import send_receipt
++
++log = logging.getLogger(__name__)
++
++
++class UnknownCustomer(Exception):
++    pass
++
++
++async def _account_for_customer(session: AsyncSession, customer_id: str) -> Account:
++    stmt = select(Account).where(Account.paykit_customer_id == customer_id)
++    account = (await session.execute(stmt)).scalar_one_or_none()
++    if account is None:
++        raise UnknownCustomer(customer_id)
++    return account
++
++
++async def grant_credits(session: AsyncSession, account: Account, amount: int, ref: str) -> None:
++    account.credits += amount
++    session.add(CreditLedger(account_id=account.id, delta=amount, reason="purchase", ref=ref))
++
++
++async def handle_checkout_completed(session: AsyncSession, event: PaykitEvent) -> None:
++    obj = CheckoutCompleted.model_validate(event.data["object"])
++    account = await _account_for_customer(session, obj.customer)
++    await grant_credits(session, account, obj.credits_purchased, ref=event.id)
++    session.add(
++        OutboxMessage(
++            kind="slack_purchase",
++            payload={"account_id": str(account.id), "credits": obj.credits_purchased, "amount": obj.amount_total},
++        )
++    )
++    await session.commit()
++
++    if obj.customer_email:
++        asyncio.create_task(send_receipt(obj.customer_email, obj.amount_total, obj.currency, event.id))
++
++
++async def handle_subscription_canceled(session: AsyncSession, event: PaykitEvent) -> None:
++    obj = SubscriptionCanceled.model_validate(event.data["object"])
++    account = await _account_for_customer(session, obj.customer)
++    canceled_at = datetime.fromtimestamp(obj.canceled_at, tz=timezone.utc)
++    session.add(
++        OutboxMessage(
++            kind="slack_cancel",
++            payload={"account_id": str(account.id), "canceled_at": canceled_at.isoformat()},
++        )
++    )
++    await session.commit()
++
++
++HANDLERS = {
++    "checkout.completed": handle_checkout_completed,
++    "subscription.canceled": handle_subscription_canceled,
++}
++
++
++async def handle_event(session: AsyncSession, event: PaykitEvent) -> None:
++    handler = HANDLERS.get(event.type)
++    if handler is None:
++        log.info("ignoring paykit event type %s", event.type)
++    else:
++        await handler(session, event)
++    await session.execute(
++        update(WebhookEvent)
++        .where(WebhookEvent.provider == "paykit", WebhookEvent.event_id == event.id)
++        .values(processed_at=datetime.now(timezone.utc))
++    )
++    await session.commit()
+diff --git a/app/worker.py b/app/worker.py
+new file mode 100644
+index 0000000..19af2a6
+--- /dev/null
++++ b/app/worker.py
+@@ -0,0 +1,86 @@
++import asyncio
++import logging
++from datetime import datetime, timezone
++
++import httpx
++from sqlalchemy import select, text
++
++from app.config import get_settings
++from app.db import async_session_factory
++from app.models.billing import OutboxMessage
++
++log = logging.getLogger(__name__)
++
++POLL_SECONDS = 5
++BATCH_SIZE = 25
++MAX_ATTEMPTS = 8
++OUTBOX_TABLE = OutboxMessage.__tablename__
++
++
++def _render(msg: OutboxMessage) -> str:
++    if msg.kind == "slack_purchase":
++        p = msg.payload
++        return f"Account {p['account_id']} bought {p['credits']} credits ({p['amount'] / 100:.2f})"
++    if msg.kind == "slack_cancel":
++        return f"Account {msg.payload['account_id']} canceled at {msg.payload['canceled_at']}"
++    return f"unknown outbox kind {msg.kind}"
++
++
++async def _deliver(client: httpx.AsyncClient, msg_id) -> None:
++    settings = get_settings()
++    async with async_session_factory() as session:
++        stmt = (
++            select(OutboxMessage)
++            .where(OutboxMessage.id == msg_id, OutboxMessage.delivered_at.is_(None))
++            .with_for_update(skip_locked=True)
++        )
++        msg = (await session.execute(stmt)).scalar_one_or_none()
++        if msg is None:
++            return
++        try:
++            if settings.slack_webhook_url:
++                resp = await client.post(settings.slack_webhook_url, json={"text": _render(msg)})
++                resp.raise_for_status()
++            msg.delivered_at = datetime.now(timezone.utc)
++        except httpx.HTTPError as exc:
++            msg.attempts += 1
++            msg.last_error = str(exc)[:500]
++            log.warning("outbox %s failed (attempt %s): %s", msg_id, msg.attempts, exc)
++        await session.commit()
++
++
++async def _claim_batch() -> list:
++    async with async_session_factory() as session:
++        stmt = (
++            select(OutboxMessage.id)
++            .where(OutboxMessage.delivered_at.is_(None), OutboxMessage.attempts < MAX_ATTEMPTS)
++            .order_by(OutboxMessage.created_at)
++            .limit(BATCH_SIZE)
++        )
++        return list((await session.execute(stmt)).scalars().all())
++
++
++async def purge_delivered() -> int:
++    async with async_session_factory() as session:
++        res = await session.execute(
++            text(f"DELETE FROM {OUTBOX_TABLE} WHERE delivered_at < now() - interval '14 days'")
++        )
++        await session.commit()
++        return res.rowcount
++
++
++async def outbox_loop(client: httpx.AsyncClient) -> None:
++    ticks = 0
++    while True:
++        try:
++            ids = await _claim_batch()
++            if ids:
++                await asyncio.gather(*(_deliver(client, i) for i in ids), return_exceptions=True)
++            ticks += 1
++            if ticks % 720 == 0:
++                await purge_delivered()
++        except asyncio.CancelledError:
++            raise
++        except Exception:
++            log.exception("outbox loop iteration failed")
++        await asyncio.sleep(POLL_SECONDS)
+diff --git a/tests/test_paykit_webhook.py b/tests/test_paykit_webhook.py
+new file mode 100644
+index 0000000..b08acb4
+--- /dev/null
++++ b/tests/test_paykit_webhook.py
+@@ -0,0 +1,76 @@
++import hashlib
++import hmac
++import json
++import time
++
++import pytest
++from sqlalchemy import select
++
++from app.models.billing import Account, CreditLedger, OutboxMessage
++
++pytestmark = pytest.mark.asyncio
++
++SECRET = "whsec_test"
++
++
++def _signed(body: dict, *, ts: int | None = None, secret: str = SECRET):
++    raw = json.dumps(body).encode()
++    ts = ts or int(time.time())
++    sig = hmac.new(secret.encode(), f"{ts}.".encode() + raw, hashlib.sha256).hexdigest()
++    return raw, {"Paykit-Signature": f"t={ts},v1={sig}", "Content-Type": "application/json"}
++
++
++def _checkout_event(event_id: str, customer: str, credits: int = 100):
++    return {
++        "id": event_id,
++        "type": "checkout.completed",
++        "created": int(time.time()),
++        "data": {
++            "object": {
++                "customer": customer,
++                "amount_total": 4900,
++                "currency": "usd",
++                "credits_purchased": credits,
++            }
++        },
++    }
++
++
++async def test_checkout_grants_credits_and_enqueues_notification(client, session, account):
++    raw, headers = _signed(_checkout_event("evt_1", account.paykit_customer_id))
++    resp = await client.post("/webhooks/paykit", content=raw, headers=headers)
++    assert resp.status_code == 200
++    await session.refresh(account)
++    assert account.credits == 100
++    ledger = (await session.execute(select(CreditLedger).where(CreditLedger.account_id == account.id))).scalars().all()
++    assert [l.ref for l in ledger] == ["evt_1"]
++    outbox = (await session.execute(select(OutboxMessage))).scalars().all()
++    assert [o.kind for o in outbox] == ["slack_purchase"]
++
++
++async def test_duplicate_event_is_ignored(client, session, account):
++    raw, headers = _signed(_checkout_event("evt_2", account.paykit_customer_id))
++    await client.post("/webhooks/paykit", content=raw, headers=headers)
++    resp = await client.post("/webhooks/paykit", content=raw, headers=headers)
++    assert resp.json() == {"status": "duplicate"}
++    await session.refresh(account)
++    assert account.credits == 100
++
++
++async def test_bad_signature_rejected(client, account):
++    raw, headers = _signed(_checkout_event("evt_3", account.paykit_customer_id), secret="wrong")
++    resp = await client.post("/webhooks/paykit", content=raw, headers=headers)
++    assert resp.status_code == 400
++
++
++async def test_stale_timestamp_rejected(client, account):
++    raw, headers = _signed(_checkout_event("evt_4", account.paykit_customer_id), ts=int(time.time()) - 3600)
++    resp = await client.post("/webhooks/paykit", content=raw, headers=headers)
++    assert resp.status_code == 400
++
++
++async def test_unknown_event_type_acknowledged(client):
++    body = {"id": "evt_5", "type": "invoice.finalized", "created": int(time.time()), "data": {"object": {}}}
++    raw, headers = _signed(body)
++    resp = await client.post("/webhooks/paykit", content=raw, headers=headers)
++    assert resp.status_code == 200

@@ -1,0 +1,311 @@
+diff --git a/alembic/versions/0051_orders_expand.py b/alembic/versions/0051_orders_expand.py
+new file mode 100644
+index 0000000..8fbe0d7
+--- /dev/null
++++ b/alembic/versions/0051_orders_expand.py
+@@ -0,0 +1,34 @@
++"""orders: add region, currency, warehouse_id (expand)
++
++Revision ID: 0051
++Revises: 0050
++Create Date: 2026-12-08 09:14:02.551802
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "0051"
++down_revision = "0050"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    # constant default: metadata-only on PG >= 11, no table rewrite
++    op.add_column("orders", sa.Column("region", sa.Text(), nullable=False, server_default="us"))
++    op.add_column("orders", sa.Column("currency", sa.String(3), nullable=True))
++    op.add_column("orders", sa.Column("warehouse_id", postgresql.UUID(as_uuid=True), nullable=True))
++
++    # NOT VALID so we only take a brief lock; validated in 0052
++    op.execute(
++        "ALTER TABLE orders ADD CONSTRAINT fk_orders_warehouse "
++        "FOREIGN KEY (warehouse_id) REFERENCES warehouses (id) NOT VALID"
++    )
++
++
++def downgrade() -> None:
++    op.drop_constraint("fk_orders_warehouse", "orders", type_="foreignkey")
++    op.drop_column("orders", "warehouse_id")
++    op.drop_column("orders", "currency")
++    op.drop_column("orders", "region")
+diff --git a/alembic/versions/0052_orders_indexes_constraints.py b/alembic/versions/0052_orders_indexes_constraints.py
+new file mode 100644
+index 0000000..c13b136
+--- /dev/null
++++ b/alembic/versions/0052_orders_indexes_constraints.py
+@@ -0,0 +1,58 @@
++"""orders: indexes, constraints, currency backfill
++
++Revision ID: 0052
++Revises: 0051
++Create Date: 2026-12-08 09:31:47.120934
++"""
++import sqlalchemy as sa
++from alembic import op
++
++revision = "0052"
++down_revision = "0051"
++branch_labels = None
++depends_on = None
++
++BATCH = 20_000
++
++
++def upgrade() -> None:
++    op.create_index("ix_orders_org_created", "orders", ["org_id", "created_at"])
++
++    op.create_foreign_key("fk_orders_customer", "orders", "customers", ["customer_id"], ["id"])
++
++    op.execute("ALTER TABLE orders VALIDATE CONSTRAINT fk_orders_warehouse")
++
++    with op.get_context().autocommit_block():
++        op.create_index(
++            "ix_orders_external_customer_id",
++            "orders",
++            ["org_id", "customer_ref"],
++            postgresql_concurrently=True,
++            if_not_exists=True,
++        )
++
++        conn = op.get_bind()
++        while True:
++            res = conn.execute(
++                sa.text(
++                    "UPDATE orders SET currency = 'USD' WHERE id IN ("
++                    "SELECT id FROM orders WHERE currency IS NULL LIMIT :n FOR UPDATE SKIP LOCKED)"
++                ),
++                {"n": BATCH},
++            )
++            if res.rowcount == 0:
++                break
++
++        op.execute("ALTER TABLE orders ADD CONSTRAINT orders_currency_nn CHECK (currency IS NOT NULL) NOT VALID")
++        op.execute("ALTER TABLE orders VALIDATE CONSTRAINT orders_currency_nn")
++
++    op.alter_column("orders", "currency", nullable=False)
++    op.drop_constraint("orders_currency_nn", "orders", type_="check")
++
++
++def downgrade() -> None:
++    op.alter_column("orders", "currency", nullable=True)
++    with op.get_context().autocommit_block():
++        op.drop_index("ix_orders_external_customer_id", table_name="orders", postgresql_concurrently=True, if_exists=True)
++    op.drop_constraint("fk_orders_customer", "orders", type_="foreignkey")
++    op.drop_index("ix_orders_org_created", table_name="orders")
+diff --git a/alembic/versions/0053_orders_rename_cleanup.py b/alembic/versions/0053_orders_rename_cleanup.py
+new file mode 100644
+index 0000000..d231349
+--- /dev/null
++++ b/alembic/versions/0053_orders_rename_cleanup.py
+@@ -0,0 +1,26 @@
++"""orders: rename customer_ref, drop region default (contract)
++
++Revision ID: 0053
++Revises: 0052
++Create Date: 2026-12-08 09:40:19.774218
++"""
++from alembic import op
++
++revision = "0053"
++down_revision = "0052"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    op.alter_column("orders", "customer_ref", new_column_name="external_customer_id")
++    op.execute("ALTER INDEX ix_orders_external_customer_id RENAME TO ix_orders_org_ext_customer")
++
++    # every writer now supplies region explicitly; the default was only a bridge
++    op.alter_column("orders", "region", server_default=None)
++
++
++def downgrade() -> None:
++    op.alter_column("orders", "region", server_default="us")
++    op.execute("ALTER INDEX ix_orders_org_ext_customer RENAME TO ix_orders_external_customer_id")
++    op.alter_column("orders", "external_customer_id", new_column_name="customer_ref")
+diff --git a/app/models/order.py b/app/models/order.py
+index fcddc4b..e965532 100644
+--- a/app/models/order.py
++++ b/app/models/order.py
+@@ -15,7 +15,10 @@ class Order(Base):
+     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+     org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), nullable=False)
+     customer_id: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True), nullable=True)
+-    customer_ref: Mapped[str | None] = mapped_column(Text, nullable=True)
++    external_customer_id: Mapped[str | None] = mapped_column(Text, nullable=True)
++    region: Mapped[str] = mapped_column(Text, nullable=False)
++    currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
++    warehouse_id: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True), nullable=True)
+     status: Mapped[str] = mapped_column(String(16), default="pending")
+     total: Mapped[Decimal] = mapped_column(Numeric(14, 2))
+     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/routers/orders.py b/app/routers/orders.py
+index d3b2de5..dbfa48c 100644
+--- a/app/routers/orders.py
++++ b/app/routers/orders.py
+@@ -10,7 +10,13 @@ router = APIRouter(prefix="/orders", tags=["orders"])
+ @router.post("", response_model=OrderOut, status_code=status.HTTP_201_CREATED)
+ async def create_order(body: OrderCreate, scope: Scope, session: DbSession):
+     return await order_service.create_order(
+-        session, org_id=scope.org_id, customer_ref=body.customer_ref, total=body.total
++        session,
++        org_id=scope.org_id,
++        region=scope.region,
++        external_customer_id=body.external_customer_id,
++        total=body.total,
++        currency=body.currency,
++        warehouse_id=body.warehouse_id,
+     )
+ 
+ 
+@@ -18,7 +24,9 @@ async def create_order(body: OrderCreate, scope: Scope, session: DbSession):
+ async def list_orders(
+     scope: Scope,
+     session: DbSession,
+-    customer_ref: str | None = Query(None),
++    customer_ref: str | None = Query(None, description="external customer id (legacy param name)"),
+     limit: int = Query(50, ge=1, le=200),
+ ):
+-    return await order_service.list_orders(session, org_id=scope.org_id, customer_ref=customer_ref, limit=limit)
++    return await order_service.list_orders(
++        session, org_id=scope.org_id, external_customer_id=customer_ref, limit=limit
++    )
+diff --git a/app/schemas/orders.py b/app/schemas/orders.py
+index 27a5160..8cffe5e 100644
+--- a/app/schemas/orders.py
++++ b/app/schemas/orders.py
+@@ -2,19 +2,23 @@ import uuid
+ from datetime import datetime
+ from decimal import Decimal
+ 
+-from pydantic import BaseModel, ConfigDict, Field
++from pydantic import AliasChoices, BaseModel, ConfigDict, Field
+ 
+ 
+ class OrderCreate(BaseModel):
+-    customer_ref: str | None = Field(default=None, max_length=128)
++    external_customer_id: str | None = Field(default=None, max_length=128, validation_alias=AliasChoices("external_customer_id", "customer_ref"))
+     total: Decimal = Field(gt=0, max_digits=14, decimal_places=2)
++    currency: str | None = Field(default=None, min_length=3, max_length=3)
++    warehouse_id: uuid.UUID | None = None
+ 
+ 
+ class OrderOut(BaseModel):
+     model_config = ConfigDict(from_attributes=True)
+ 
+     id: uuid.UUID
+-    customer_ref: str | None
++    external_customer_id: str | None
++    region: str
++    currency: str | None
+     status: str
+     total: Decimal
+     created_at: datetime
+diff --git a/app/services/orders.py b/app/services/orders.py
+index 3fa464c..8360364 100644
+--- a/app/services/orders.py
++++ b/app/services/orders.py
+@@ -11,18 +11,28 @@ async def create_order(
+     session: AsyncSession,
+     *,
+     org_id: UUID,
+-    customer_ref: str | None,
++    region: str,
++    external_customer_id: str | None,
+     total: Decimal,
++    currency: str | None = None,
++    warehouse_id: UUID | None = None,
+ ) -> Order:
+-    order = Order(org_id=org_id, customer_ref=customer_ref, total=total)
++    order = Order(
++        org_id=org_id,
++        region=region,
++        external_customer_id=external_customer_id,
++        total=total,
++        currency=currency,
++        warehouse_id=warehouse_id,
++    )
+     session.add(order)
+     await session.commit()
+     return order
+ 
+ 
+-async def list_orders(session: AsyncSession, *, org_id: UUID, customer_ref: str | None = None, limit: int = 50):
++async def list_orders(session: AsyncSession, *, org_id: UUID, external_customer_id: str | None = None, limit: int = 50):
+     stmt = select(Order).where(Order.org_id == org_id)
+-    if customer_ref is not None:
+-        stmt = stmt.where(Order.customer_ref == customer_ref)
++    if external_customer_id is not None:
++        stmt = stmt.where(Order.external_customer_id == external_customer_id)
+     stmt = stmt.order_by(Order.created_at.desc(), Order.id.desc()).limit(limit)
+     return (await session.execute(stmt)).scalars().all()
+diff --git a/tests/test_migrations_roundtrip.py b/tests/test_migrations_roundtrip.py
+new file mode 100644
+index 0000000..efb0332
+--- /dev/null
++++ b/tests/test_migrations_roundtrip.py
+@@ -0,0 +1,16 @@
++import pytest
++from alembic import command
++from alembic.config import Config
++
++
++@pytest.fixture
++def alembic_cfg(empty_database_url):
++    cfg = Config("alembic.ini")
++    cfg.set_main_option("sqlalchemy.url", empty_database_url)
++    return cfg
++
++
++def test_upgrade_head_then_downgrade_to_0050(alembic_cfg):
++    command.upgrade(alembic_cfg, "head")
++    command.downgrade(alembic_cfg, "0050")
++    command.upgrade(alembic_cfg, "head")
+diff --git a/tests/test_orders_region.py b/tests/test_orders_region.py
+new file mode 100644
+index 0000000..80b951c
+--- /dev/null
++++ b/tests/test_orders_region.py
+@@ -0,0 +1,31 @@
++import uuid
++from decimal import Decimal
++
++import pytest
++
++from app.services.orders import create_order, list_orders
++
++pytestmark = pytest.mark.asyncio
++
++
++async def test_create_order_stores_region_and_currency(session):
++    org_id = uuid.uuid4()
++    order = await create_order(
++        session, org_id=org_id, region="eu", external_customer_id="cust-1", total=Decimal("12.50"), currency="EUR"
++    )
++    assert order.region == "eu"
++    assert order.currency == "EUR"
++
++
++async def test_list_orders_filters_by_external_customer_id(session):
++    org_id = uuid.uuid4()
++    await create_order(session, org_id=org_id, region="us", external_customer_id="a", total=Decimal("1"))
++    await create_order(session, org_id=org_id, region="us", external_customer_id="b", total=Decimal("2"))
++    rows = await list_orders(session, org_id=org_id, external_customer_id="a")
++    assert [r.external_customer_id for r in rows] == ["a"]
++
++
++async def test_orders_are_org_scoped(session):
++    a, b = uuid.uuid4(), uuid.uuid4()
++    await create_order(session, org_id=a, region="us", external_customer_id="x", total=Decimal("1"))
++    assert await list_orders(session, org_id=b) == []

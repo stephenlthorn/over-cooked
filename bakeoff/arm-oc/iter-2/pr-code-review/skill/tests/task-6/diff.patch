@@ -1,0 +1,428 @@
+diff --git a/alembic/versions/0061_api_key_revocation_and_invites.py b/alembic/versions/0061_api_key_revocation_and_invites.py
+new file mode 100644
+index 0000000..3b3f2dd
+--- /dev/null
++++ b/alembic/versions/0061_api_key_revocation_and_invites.py
+@@ -0,0 +1,55 @@
++"""api key revoked_at/last_used_at, invites table
++
++Revision ID: 0061
++Revises: 0060
++Create Date: 2026-12-15 08:55:12.309117
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "0061"
++down_revision = "0060"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    op.add_column("api_keys", sa.Column("revoked_at", sa.DateTime(timezone=True), nullable=True))
++    op.add_column("api_keys", sa.Column("last_used_at", sa.DateTime(timezone=True), nullable=True))
++
++    # carry over keys revoked under the old status column
++    op.execute("UPDATE api_keys SET revoked_at = COALESCE(updated_at, now()) WHERE status = 'revoked'")
++
++    op.create_table(
++        "invites",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("token_hash", sa.String(64), nullable=False, unique=True),
++        sa.Column("role", sa.String(16), nullable=False, server_default="member"),
++        sa.Column("created_by", postgresql.UUID(as_uuid=True), sa.ForeignKey("users.id"), nullable=False),
++        sa.Column("expires_at", sa.DateTime(timezone=True), nullable=False),
++        sa.Column("accepted_at", sa.DateTime(timezone=True), nullable=True),
++        sa.Column("accepted_by", postgresql.UUID(as_uuid=True), sa.ForeignKey("users.id"), nullable=True),
++        sa.Column("revoked_at", sa.DateTime(timezone=True), nullable=True),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++    )
++    op.create_index("ix_invites_org_id", "invites", ["org_id"])
++
++    with op.get_context().autocommit_block():
++        op.create_index(
++            "ix_api_keys_org_active",
++            "api_keys",
++            ["org_id", "created_at"],
++            postgresql_where=sa.text("revoked_at IS NULL"),
++            postgresql_concurrently=True,
++            if_not_exists=True,
++        )
++
++
++def downgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.drop_index("ix_api_keys_org_active", table_name="api_keys", postgresql_concurrently=True, if_exists=True)
++    op.drop_table("invites")
++    op.drop_column("api_keys", "last_used_at")
++    op.drop_column("api_keys", "revoked_at")
+diff --git a/app/auth.py b/app/auth.py
+index 678e9a8..998bff6 100644
+--- a/app/auth.py
++++ b/app/auth.py
+@@ -1,17 +1,20 @@
+ import hashlib
+ from dataclasses import dataclass
+-from datetime import datetime, timezone
++from datetime import datetime, timedelta, timezone
+ from typing import Annotated
+ from uuid import UUID
+ 
+ from fastapi import Depends, Header, HTTPException, status
+-from sqlalchemy import select
++from sqlalchemy import select, update
+ from sqlalchemy.ext.asyncio import AsyncSession
+ 
+ from app.db import get_session
+ from app.models.api_key import ApiKey
+ 
+ 
++LAST_USED_GRANULARITY = timedelta(minutes=1)
++
++
+ @dataclass(frozen=True)
+ class ApiKeyPrincipal:
+     key_id: UUID
+@@ -31,8 +34,12 @@ async def get_api_key_principal(
+ ) -> ApiKeyPrincipal:
+     token = _bearer_token(authorization)
+     key_hash = hashlib.sha256(token.encode()).hexdigest()
+-    stmt = select(ApiKey).where(ApiKey.key_hash == key_hash, ApiKey.status == "active")
++    stmt = select(ApiKey).where(ApiKey.key_hash == key_hash)
+     key = (await session.execute(stmt)).scalar_one_or_none()
+-    if key is None or (key.expires_at is not None and key.expires_at < datetime.now(timezone.utc)):
++    now = datetime.now(timezone.utc)
++    if key is None or (key.expires_at is not None and key.expires_at < now):
+         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "invalid api key")
++    if key.last_used_at is None or now - key.last_used_at > LAST_USED_GRANULARITY:
++        await session.execute(update(ApiKey).where(ApiKey.id == key.id).values(last_used_at=now))
++        await session.commit()
+     return ApiKeyPrincipal(key_id=key.id, org_id=key.org_id, scopes=frozenset(key.scopes))
+diff --git a/app/main.py b/app/main.py
+index 3501dc4..9d98a50 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,9 +1,10 @@
+ from fastapi import FastAPI
+ 
+-from app.routers import api_keys, health, orgs
++from app.routers import api_keys, health, invites, orgs
+ 
+ app = FastAPI(title="gatewayhq-api")
+ 
+ app.include_router(health.router)
+ app.include_router(orgs.router)
+ app.include_router(api_keys.router)
++app.include_router(invites.router)
+diff --git a/app/models/api_key.py b/app/models/api_key.py
+index 717533f..3b671e8 100644
+--- a/app/models/api_key.py
++++ b/app/models/api_key.py
+@@ -18,7 +18,24 @@ class ApiKey(Base):
+     key_hash: Mapped[str] = mapped_column(String(64), unique=True)
+     scopes: Mapped[list[str]] = mapped_column(ARRAY(String), default=list)
+     status: Mapped[str] = mapped_column(String(16), default="active")
++    revoked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++    last_used_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+     expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+     created_by: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id"))
+     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
++
++
++class Invite(Base):
++    __tablename__ = "invites"
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    token_hash: Mapped[str] = mapped_column(String(64), unique=True)
++    role: Mapped[str] = mapped_column(String(16), default="member")
++    created_by: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id"))
++    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
++    accepted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++    accepted_by: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("users.id"), nullable=True)
++    revoked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/routers/api_keys.py b/app/routers/api_keys.py
+index 39fc02f..eb217d3 100644
+--- a/app/routers/api_keys.py
++++ b/app/routers/api_keys.py
+@@ -2,7 +2,9 @@ import hashlib
+ import secrets
+ from uuid import UUID
+ 
+-from fastapi import APIRouter, status
++from datetime import datetime, timezone
++
++from fastapi import APIRouter, HTTPException, status
+ from sqlalchemy import select
+ 
+ from app.deps import AdminScope, CurrentUser, DbSession, Scope
+@@ -19,7 +21,7 @@ def _new_secret() -> tuple[str, str, str]:
+ 
+ @router.get("", response_model=list[ApiKeyOut])
+ async def list_api_keys(scope: Scope, session: DbSession):
+-    stmt = select(ApiKey).where(ApiKey.org_id == scope.org_id, ApiKey.status == "active").order_by(ApiKey.created_at)
++    stmt = select(ApiKey).where(ApiKey.org_id == scope.org_id, ApiKey.revoked_at.is_(None)).order_by(ApiKey.created_at)
+     return (await session.execute(stmt)).scalars().all()
+ 
+ 
+@@ -38,3 +40,36 @@ async def create_api_key(body: ApiKeyCreate, scope: AdminScope, session: DbSessi
+     session.add(key)
+     await session.commit()
+     return ApiKeyCreated.model_validate({**ApiKeyOut.model_validate(key).model_dump(), "secret": secret})
++
++
++@router.post("/{key_id}/revoke", response_model=ApiKeyOut)
++async def revoke_api_key(key_id: UUID, scope: AdminScope, session: DbSession):
++    key = await session.get(ApiKey, key_id)
++    if key is None or key.revoked_at is not None:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "api key not found")
++    key.revoked_at = datetime.now(timezone.utc)
++    await session.commit()
++    return key
++
++
++@router.post("/{key_id}/rotate", response_model=ApiKeyCreated)
++async def rotate_api_key(key_id: UUID, scope: AdminScope, session: DbSession, user: CurrentUser):
++    stmt = select(ApiKey).where(ApiKey.id == key_id, ApiKey.org_id == scope.org_id, ApiKey.revoked_at.is_(None))
++    old = (await session.execute(stmt)).scalar_one_or_none()
++    if old is None:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "api key not found")
++
++    secret, prefix, key_hash = _new_secret()
++    replacement = ApiKey(
++        org_id=scope.org_id,
++        name=old.name,
++        prefix=prefix,
++        key_hash=key_hash,
++        scopes=list(old.scopes),
++        expires_at=old.expires_at,
++        created_by=user.id,
++    )
++    old.revoked_at = datetime.now(timezone.utc)
++    session.add(replacement)
++    await session.commit()
++    return ApiKeyCreated.model_validate({**ApiKeyOut.model_validate(replacement).model_dump(), "secret": secret})
+diff --git a/app/routers/invites.py b/app/routers/invites.py
+new file mode 100644
+index 0000000..44abd63
+--- /dev/null
++++ b/app/routers/invites.py
+@@ -0,0 +1,74 @@
++import hashlib
++import secrets
++from datetime import datetime, timedelta, timezone
++from uuid import UUID
++
++from fastapi import APIRouter, HTTPException, Response, status
++from sqlalchemy import select, update
++
++from app.deps import AdminScope, CurrentUser, DbSession
++from app.models.api_key import Invite
++from app.models.org import Membership
++from app.schemas.api_keys import InviteAccepted, InviteCreate, InviteCreated
++
++org_router = APIRouter(prefix="/orgs/{org_id}/invites", tags=["invites"])
++router = APIRouter(prefix="/invites", tags=["invites"])
++
++
++def _hash(token: str) -> str:
++    return hashlib.sha256(token.encode()).hexdigest()
++
++
++@org_router.post("", response_model=InviteCreated, status_code=status.HTTP_201_CREATED)
++async def create_invite(body: InviteCreate, scope: AdminScope, session: DbSession, user: CurrentUser):
++    token = secrets.token_urlsafe(32)
++    invite = Invite(
++        org_id=scope.org_id,
++        token_hash=_hash(token),
++        role=body.role,
++        created_by=user.id,
++        expires_at=datetime.now(timezone.utc) + timedelta(hours=body.ttl_hours),
++    )
++    session.add(invite)
++    await session.commit()
++    return InviteCreated(id=invite.id, token=token, role=invite.role, expires_at=invite.expires_at)
++
++
++@org_router.delete("/{invite_id}", status_code=status.HTTP_204_NO_CONTENT)
++async def revoke_invite(invite_id: UUID, scope: AdminScope, session: DbSession):
++    res = await session.execute(
++        update(Invite)
++        .where(
++            Invite.id == invite_id,
++            Invite.org_id == scope.org_id,
++            Invite.accepted_at.is_(None),
++            Invite.revoked_at.is_(None),
++        )
++        .values(revoked_at=datetime.now(timezone.utc))
++    )
++    if res.rowcount == 0:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "invite not found or already used")
++    await session.commit()
++    return Response(status_code=status.HTTP_204_NO_CONTENT)
++
++
++@router.post("/{token}/accept", response_model=InviteAccepted)
++async def accept_invite(token: str, user: CurrentUser, session: DbSession):
++    invite = (await session.execute(select(Invite).where(Invite.token_hash == _hash(token)))).scalar_one_or_none()
++    now = datetime.now(timezone.utc)
++    if invite is None or invite.revoked_at is not None or invite.expires_at < now:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "invite not found or expired")
++    if invite.accepted_at is not None:
++        raise HTTPException(status.HTTP_410_GONE, "invite already used")
++
++    existing = await session.execute(
++        select(Membership.id).where(Membership.org_id == invite.org_id, Membership.user_id == user.id)
++    )
++    if existing.scalar_one_or_none() is not None:
++        raise HTTPException(status.HTTP_409_CONFLICT, "already a member")
++
++    session.add(Membership(org_id=invite.org_id, user_id=user.id, role=invite.role))
++    invite.accepted_at = now
++    invite.accepted_by = user.id
++    await session.commit()
++    return InviteAccepted(org_id=invite.org_id, role=invite.role)
+diff --git a/app/schemas/api_keys.py b/app/schemas/api_keys.py
+index 2cbffe9..0bfa14d 100644
+--- a/app/schemas/api_keys.py
++++ b/app/schemas/api_keys.py
+@@ -18,9 +18,28 @@ class ApiKeyOut(BaseModel):
+     prefix: str
+     scopes: list[str]
+     status: str
++    revoked_at: datetime | None
++    last_used_at: datetime | None
+     expires_at: datetime | None
+     created_at: datetime
+ 
+ 
+ class ApiKeyCreated(ApiKeyOut):
+     secret: str
++
++
++class InviteCreate(BaseModel):
++    role: str = Field(default="member", pattern="^(member|admin)$")
++    ttl_hours: int = Field(default=72, ge=1, le=24 * 14)
++
++
++class InviteCreated(BaseModel):
++    id: uuid.UUID
++    token: str
++    role: str
++    expires_at: datetime
++
++
++class InviteAccepted(BaseModel):
++    org_id: uuid.UUID
++    role: str
+diff --git a/tests/test_api_keys.py b/tests/test_api_keys.py
+new file mode 100644
+index 0000000..461d3ef
+--- /dev/null
++++ b/tests/test_api_keys.py
+@@ -0,0 +1,53 @@
++import pytest
++
++pytestmark = pytest.mark.asyncio
++
++
++async def test_create_returns_secret_once(client, org, admin_headers):
++    resp = await client.post(f"/orgs/{org.id}/api-keys", json={"name": "ci", "scopes": ["read"]}, headers=admin_headers)
++    assert resp.status_code == 201
++    assert resp.json()["secret"].startswith("gw_")
++    listed = await client.get(f"/orgs/{org.id}/api-keys", headers=admin_headers)
++    assert "secret" not in listed.json()[0]
++
++
++async def test_revoke_hides_key_from_list(client, org, admin_headers):
++    created = await client.post(f"/orgs/{org.id}/api-keys", json={"name": "ci"}, headers=admin_headers)
++    resp = await client.post(f"/orgs/{org.id}/api-keys/{created.json()['id']}/revoke", headers=admin_headers)
++    assert resp.status_code == 200
++    assert resp.json()["revoked_at"] is not None
++    listed = await client.get(f"/orgs/{org.id}/api-keys", headers=admin_headers)
++    assert listed.json() == []
++
++
++async def test_rotate_revokes_old_and_returns_new_secret(client, org, admin_headers):
++    created = await client.post(f"/orgs/{org.id}/api-keys", json={"name": "ci"}, headers=admin_headers)
++    resp = await client.post(f"/orgs/{org.id}/api-keys/{created.json()['id']}/rotate", headers=admin_headers)
++    assert resp.status_code == 200
++    assert resp.json()["secret"] != created.json()["secret"]
++    listed = await client.get(f"/orgs/{org.id}/api-keys", headers=admin_headers)
++    assert [k["id"] for k in listed.json()] == [resp.json()["id"]]
++
++
++async def test_member_cannot_revoke(client, org, admin_headers, member_headers):
++    created = await client.post(f"/orgs/{org.id}/api-keys", json={"name": "ci"}, headers=admin_headers)
++    resp = await client.post(f"/orgs/{org.id}/api-keys/{created.json()['id']}/revoke", headers=member_headers)
++    assert resp.status_code == 403
++
++
++async def test_expired_key_is_rejected(client, org, admin_headers, whoami_with_key):
++    created = await client.post(
++        f"/orgs/{org.id}/api-keys",
++        json={"name": "old", "expires_at": "2020-01-01T00:00:00+00:00"},
++        headers=admin_headers,
++    )
++    resp = await whoami_with_key(created.json()["secret"])
++    assert resp.status_code == 401
++
++
++async def test_valid_key_authenticates_and_stamps_last_used(client, org, admin_headers, whoami_with_key):
++    created = await client.post(f"/orgs/{org.id}/api-keys", json={"name": "ci"}, headers=admin_headers)
++    resp = await whoami_with_key(created.json()["secret"])
++    assert resp.status_code == 200
++    listed = await client.get(f"/orgs/{org.id}/api-keys", headers=admin_headers)
++    assert listed.json()[0]["last_used_at"] is not None
+diff --git a/tests/test_invites.py b/tests/test_invites.py
+new file mode 100644
+index 0000000..4c433bf
+--- /dev/null
++++ b/tests/test_invites.py
+@@ -0,0 +1,41 @@
++import pytest
++
++pytestmark = pytest.mark.asyncio
++
++
++async def _invite(client, org, headers, **body):
++    resp = await client.post(f"/orgs/{org.id}/invites", json=body, headers=headers)
++    assert resp.status_code == 201
++    return resp.json()
++
++
++async def test_accept_adds_membership(client, org, admin_headers, outsider_headers):
++    inv = await _invite(client, org, admin_headers, role="member")
++    resp = await client.post(f"/invites/{inv['token']}/accept", headers=outsider_headers)
++    assert resp.status_code == 200
++    assert resp.json()["org_id"] == str(org.id)
++
++
++async def test_second_accept_is_gone(client, org, admin_headers, outsider_headers, second_outsider_headers):
++    inv = await _invite(client, org, admin_headers)
++    assert (await client.post(f"/invites/{inv['token']}/accept", headers=outsider_headers)).status_code == 200
++    resp = await client.post(f"/invites/{inv['token']}/accept", headers=second_outsider_headers)
++    assert resp.status_code == 410
++
++
++async def test_revoked_invite_is_not_usable(client, org, admin_headers, outsider_headers):
++    inv = await _invite(client, org, admin_headers)
++    assert (await client.delete(f"/orgs/{org.id}/invites/{inv['id']}", headers=admin_headers)).status_code == 204
++    resp = await client.post(f"/invites/{inv['token']}/accept", headers=outsider_headers)
++    assert resp.status_code == 404
++
++
++async def test_existing_member_gets_409(client, org, admin_headers, member_headers):
++    inv = await _invite(client, org, admin_headers)
++    resp = await client.post(f"/invites/{inv['token']}/accept", headers=member_headers)
++    assert resp.status_code == 409
++
++
++async def test_unknown_token_404(client, outsider_headers):
++    resp = await client.post("/invites/nope/accept", headers=outsider_headers)
++    assert resp.status_code == 404

@@ -1,0 +1,342 @@
+opportunity_id,account_name,owner,region,stage,close_date,amount,currency,product_line,lead_source,created_via
+OPP-70001,Vertex Works,Marcus Hale,N. America,Closed Lost,2025-07-01,13500,USD,Services,Outbound,CRM UI
+OPP-70002,Vertex Works,Dina Frost,NA,Closed Lost,2025-07-01,24650,USD,Platform,Outbound,CRM UI
+OPP-70003,Harbor Foods,Wei Zhang,APAC,Closed Lost,2025-07-01,35300,USD,Services,Partner,CRM UI
+OPP-70004,Pioneer Media,Priya Raman,EMEA,Closed Lost,2025-07-01,17350,USD,Platform,Outbound,CRM UI
+OPP-70005,Summit Health,Dina Frost,north america,Closed Lost,2025-07-02,8950,USD,Platform,Outbound,CRM UI
+OPP-70006,Harbor Capital,Kenji Mori,APAC,Closed Lost,2025-07-02,10200,USD,Services,Referral,CRM UI
+OPP-70007,Vertex Logistics,Diego Reyes,LATAM,Closed Won,2025-07-02,15150,USD,Services,Referral,CRM UI
+OPP-70008,Blue Media,Jeff Castillo,North America,Closed Won,2025-07-02,7550,USD,Platform,Event,CRM UI
+OPP-70009,Summit Foods,Dina Frost,North America,Closed Lost,2025-07-02,47750,USD,Services,Partner,CRM UI
+OPP-70010,Northern Foods,Claire Dubois,EMEA,Closed Lost,2025-07-02,40850,USD,Platform,Inbound,CRM UI
+OPP-70011,Apex Media,Lukas Brandt,EMEA,Closed Lost,2025-07-02,14200,USD,Platform,Event,CRM UI
+OPP-70012,Vertex Health,Marcus Hale,North America,Closed Lost,2025-07-03,14150,USD,Services,Outbound,CRM UI
+OPP-70013,Summit Logistics,Dina Frost,North America,Closed Won,2025-07-03,12250,USD,Services,Referral,CRM UI
+OPP-70014,Vertex Logistics,Priya Raman,EMEA,Closed Lost,2025-07-03,2240000,USD,Services,Referral,API import (legacy)
+OPP-70015,Harbor Capital,Lukas Brandt,EMEA,Closed Won,2025-07-04,5250,USD,Services,Inbound,CRM UI
+OPP-70016,Pioneer Logistics,Lukas Brandt,Emea,Closed Lost,2025-07-04,3160000,USD,Platform,Partner,API import (legacy)
+OPP-70017,Pioneer Labs,Jeff Castillo,North America,Closed Lost,2025-07-05,6800,USD,Services,Partner,CRM UI
+OPP-70018,Meridian Works,Tina Okafor,NA,Closed Lost,2025-07-05,32400,USD,Services,Event,CRM UI
+OPP-70019,Meridian Foods,Jeff Castillo,North America,Closed Won,2025-07-05,7400,USD,Add-on,Referral,CRM UI
+OPP-70020,Vertex Labs,Priya Raman,EMEA,Closed Lost,2025-07-05,6400,USD,Services,Inbound,CRM UI
+OPP-70021,Vertex Retail,Diego Reyes,LATAM,Closed Lost,2025-07-05,10900,USD,Platform,Inbound,CRM UI
+OPP-70022,Apex Media,Diego Reyes,LATAM,Closed Won,2025-07-07,9900,USD,Platform,Partner,CRM UI
+OPP-70023,Blue Media,Priya Raman,EMEA,Closed Lost,2025-07-07,15550,USD,Services,Outbound,CRM UI
+OPP-70024,Northern Media,Claire Dubois,EMEA,Closed Lost,2025-07-07,16950,USD,Services,Referral,CRM UI
+OPP-70025,Pioneer Labs,Diego Reyes,LATAM,Closed Won,2025-07-07,3150,USD,Services,Event,CRM UI
+OPP-70026,Meridian Health,Dina Frost,North America,Closed Lost,2025-07-07,14900,USD,Add-on,Referral,CRM UI
+OPP-70027,Ridge Capital,Diego Reyes,LATAM,Closed Lost,2025-07-07,5050,USD,Platform,Event,CRM UI
+OPP-70028,Vertex Media,Diego Reyes,LATAM,Closed Lost,2025-07-07,17550,USD,Add-on,Inbound,CRM UI
+OPP-70029,Northern Media,Dina Frost,North America,Closed Lost,2025-07-08,5100,USD,Platform,Event,CRM UI
+OPP-70030,Harbor Retail,Rachel Boone,North America,Closed Won,2025-07-08,9750,USD,Add-on,Referral,CRM UI
+OPP-70031,Cobalt Labs,Lukas Brandt,EMEA,Closed Lost,2025-07-09,87050,USD,Add-on,Inbound,CRM UI
+OPP-70032,Pioneer Retail,Lukas Brandt,EMEA,Closed Won,2025-07-10,37800,USD,Platform,Inbound,CRM UI
+OPP-70033,Pioneer Media,Jeff Castillo,N. America,Closed Lost,2025-07-10,2205000,USD,Services,Partner,API import (legacy)
+OPP-70034,Apex Retail,Dina Frost,NA,Closed Lost,2025-07-10,12050,USD,Platform,Referral,CRM UI
+OPP-70035,Summit Systems,Priya Raman,EMEA,Closed Lost,2025-07-10,32200,USD,Platform,Event,CRM UI
+OPP-70036,Harbor Systems,Tina Okafor,NA,Closed Lost,2025-07-10,22600,USD,Services,Inbound,CRM UI
+OPP-70037,Blue Retail,Wei Zhang,APAC,Closed Won,2025-07-11,1085000,USD,Services,Referral,API import (legacy)
+OPP-70038,Harbor Labs,Diego Reyes,LATAM,Closed Lost,2025-07-11,1830000,USD,Services,Outbound,API import (legacy)
+OPP-70039,Blue Logistics,Camila Duarte,Latin America,Closed Won,2025-07-12,12750,USD,Platform,Event,CRM UI
+OPP-70040,Blue Logistics,Diego Reyes,LATAM,Closed Lost,2025-07-12,26450,USD,Add-on,Partner,CRM UI
+OPP-70041,Northern Retail,Tina Okafor,NA,Closed Won,2025-07-12,7950,USD,Platform,Partner,CRM UI
+OPP-70042,Summit Media,Lukas Brandt,Emea,Closed Won,2025-07-12,6050,USD,Services,Referral,CRM UI
+OPP-70043,Northern Labs,Claire Dubois,EMEA,Closed Won,2025-07-13,1420000,USD,Add-on,Partner,API import (legacy)
+OPP-70044,Northern Foods,Tina Okafor,North America,Closed Lost,2025-07-13,3085000,USD,Add-on,Partner,API import (legacy)
+OPP-70045,Ridge Capital,Marcus Hale,North America,Closed Won,2025-07-14,45500,USD,Platform,Partner,CRM UI
+OPP-70046,Apex Media,Rachel Boone,N. America,Closed Lost,2025-07-14,8250,USD,Platform,Referral,CRM UI
+OPP-70047,Summit Systems,Jeff Castillo,north america,Closed Won,2025-07-14,10250,USD,Platform,Referral,CRM UI
+OPP-70048,Northern Foods,Dina Frost,north america,Closed Lost,2025-07-14,42100,USD,Platform,Partner,CRM UI
+OPP-70049,Northern Labs,Lukas Brandt,Emea,Closed Lost,2025-07-15,32450,USD,Services,Event,CRM UI
+OPP-70050,Northern Works,Jeff Castillo,NA,Closed Won,2025-07-15,39700,USD,Add-on,Inbound,CRM UI
+OPP-70051,Ridge Energy,Camila Duarte,LATAM,Closed Won,2025-07-15,8150,USD,Services,Referral,CRM UI
+OPP-70052,Vertex Retail,Kenji Mori,APAC,Closed Won,2025-07-16,8250,USD,Add-on,Referral,CRM UI
+OPP-70053,Apex Retail,Priya Raman,EMEA,Closed Won,2025-07-16,21950,USD,Services,Outbound,CRM UI
+OPP-70054,Apex Logistics,Claire Dubois,EMEA,Closed Lost,2025-07-16,65000,USD,Services,Event,CRM UI
+OPP-70055,Vertex Foods,Claire Dubois,EMEA,Closed Lost,2025-07-16,3000000,USD,Platform,Inbound,API import (legacy)
+OPP-70056,Apex Energy,Claire Dubois,EMEA ,Closed Won,2025-07-16,12600,USD,Platform,Referral,CRM UI
+OPP-70057,Apex Energy,Diego Reyes,Latin America,Closed Lost,2025-07-17,8800,USD,Services,Partner,CRM UI
+OPP-70058,Blue Retail,Olivia Tran,ANZ,Closed Lost,2025-07-18,23150,USD,Services,Event,CRM UI
+OPP-70059,Harbor Labs,Kenji Mori,APAC,Closed Lost,2025-07-18,24550,USD,Platform,Outbound,CRM UI
+OPP-70060,Vertex Foods,Dina Frost,NA,Closed Won,2025-07-18,41400,USD,Services,Referral,CRM UI
+OPP-70061,Vertex Health,Olivia Tran,ANZ,Closed Lost,2025-07-18,28600,USD,Platform,Outbound,CRM UI
+OPP-70062,Harbor Capital,Dina Frost,NA,Closed Won,2025-07-19,22150,USD,Platform,Inbound,CRM UI
+OPP-70063,Meridian Media,Marcus Hale,NA,Closed Lost,2025-07-19,18750,USD,Add-on,Partner,CRM UI
+OPP-70064,Harbor Systems,Lukas Brandt,EMEA,Closed Lost,2025-07-20,3610000,USD,Platform,Referral,API import (legacy)
+OPP-70065,Apex Retail,Camila Duarte,Latin America,Closed Lost,2025-07-20,905000,USD,Platform,Partner,API import (legacy)
+OPP-70066,Meridian Energy,Lukas Brandt,EMEA,Closed Lost,2025-07-20,42000,USD,Services,Inbound,CRM UI
+OPP-70067,Cobalt Media,Claire Dubois,EMEA,Closed Won,2025-07-21,39950,USD,Add-on,Event,CRM UI
+OPP-70068,Blue Logistics,Dina Frost,north america,Closed Lost,2025-07-21,1025000,USD,Services,Partner,API import (legacy)
+OPP-70069,Cobalt Labs,Camila Duarte,Latin America,Closed Won,2025-07-22,860000,USD,Add-on,Event,API import (legacy)
+OPP-70070,Cobalt Media,Rachel Boone,north america,Closed Lost,2025-07-22,6450,USD,Services,Partner,CRM UI
+OPP-70071,Summit Logistics,Rachel Boone,NA,Closed Lost,2025-07-22,16500,USD,Platform,Event,CRM UI
+OPP-70072,Cobalt Health,Rachel Boone,North America,Closed Lost,2025-07-23,13000,USD,Platform,Inbound,CRM UI
+OPP-70073,Cobalt Logistics,Lukas Brandt,Emea,Closed Won,2025-07-23,14500,USD,Services,Outbound,CRM UI
+OPP-70074,Meridian Foods,Claire Dubois,EMEA,Closed Lost,2025-07-23,20700,USD,Platform,Referral,CRM UI
+OPP-70075,Vertex Capital,Tina Okafor,North America,Closed Won,2025-07-23,9250,USD,Add-on,Event,CRM UI
+OPP-70076,Pioneer Labs,Tina Okafor,north america,Closed Lost,2025-07-24,7500,USD,Platform,Outbound,CRM UI
+OPP-70077,Pioneer Energy,Kenji Mori,APAC,Closed Won,2025-07-24,855000,USD,Services,Event,API import (legacy)
+OPP-70078,Meridian Energy,Marcus Hale,North America,Closed Won,2025-07-24,10550,USD,Add-on,Outbound,CRM UI
+OPP-70079,Cobalt Systems,Jeff Castillo,North America,Closed Won,2025-07-24,940000,USD,Services,Inbound,API import (legacy)
+OPP-70080,Vertex Health,Wei Zhang,APAC,Closed Won,2025-07-25,800000,USD,Services,Partner,API import (legacy)
+OPP-70081,Northern Logistics,Lukas Brandt,EMEA,Closed Won,2025-07-25,1185000,USD,Platform,Referral,API import (legacy)
+OPP-70082,Northern Retail,Marcus Hale,North America,Closed Lost,2025-07-25,16550,USD,Platform,Referral,CRM UI
+OPP-70083,Harbor Systems,Dina Frost,North America,Closed Lost,2025-07-26,17650,USD,Services,Partner,CRM UI
+OPP-70084,Ridge Capital,Kenji Mori,APAC,Closed Won,2025-07-26,16750,USD,Services,Partner,CRM UI
+OPP-70085,Apex Capital,Priya Raman,Emea,Closed Lost,2025-07-26,31300,USD,Services,Outbound,CRM UI
+OPP-70086,Cobalt Health,Tina Okafor,NA,Closed Won,2025-07-26,4350,USD,Platform,Inbound,CRM UI
+OPP-70087,Vertex Retail,Jeff Castillo,North America,Closed Lost,2025-07-27,22200,USD,Add-on,Referral,CRM UI
+OPP-70088,Blue Systems,Claire Dubois,EMEA,Closed Lost,2025-07-27,7550,USD,Services,Outbound,CRM UI
+OPP-70089,Summit Health,Priya Raman,EMEA,Closed Won,2025-07-27,13100,USD,Platform,Partner,CRM UI
+OPP-70090,Pioneer Works,Wei Zhang,APAC,Closed Won,2025-07-27,35450,USD,Add-on,Event,CRM UI
+OPP-70091,Summit Foods,Jeff Castillo,North America,Closed Won,2025-07-27,31000,USD,Add-on,Outbound,CRM UI
+OPP-70092,Cobalt Media,Tina Okafor,North America,Closed Lost,2025-07-27,1470000,USD,Platform,Partner,API import (legacy)
+OPP-70093,Ridge Capital,Claire Dubois,EMEA,Closed Won,2025-07-28,7450,USD,Platform,Outbound,CRM UI
+OPP-70094,Pioneer Capital,Claire Dubois,EMEA,Closed Won,2025-07-28,31800,USD,Platform,Event,CRM UI
+OPP-70095,Blue Health,Jeff Castillo,NA,Closed Won,2025-07-28,15400,USD,Services,Partner,CRM UI
+OPP-70096,Harbor Media,Jeff Castillo,North America,Closed Lost,2025-07-28,18750,USD,Platform,Referral,CRM UI
+OPP-70097,Summit Logistics,Rachel Boone,NA,Closed Lost,2025-07-28,43450,USD,Platform,Referral,CRM UI
+OPP-70098,Ridge Energy,Jeff Castillo,North America,Closed Lost,2025-07-29,41150,USD,Platform,Inbound,CRM UI
+OPP-70099,Vertex Foods,Rachel Boone,north america,Closed Lost,2025-07-29,1105000,USD,Platform,Partner,API import (legacy)
+OPP-70100,Blue Foods,Camila Duarte,Latin America,Closed Won,2025-07-29,20050,USD,Add-on,Referral,CRM UI
+OPP-70101,Apex Capital,Camila Duarte,LATAM,Closed Lost,2025-07-29,23650,USD,Services,Partner,CRM UI
+OPP-70102,Blue Labs,Lukas Brandt,EMEA,Closed Won,2025-07-30,30700,USD,Services,Outbound,CRM UI
+OPP-70103,Vertex Logistics,Jeff Castillo,North America,Closed Won,2025-07-30,11050,USD,Add-on,Partner,CRM UI
+OPP-70104,Northern Foods,Diego Reyes,Latin America,Closed Won,2025-07-30,50700,USD,Add-on,Inbound,CRM UI
+OPP-70105,Northern Systems,Tina Okafor,North America,Closed Lost,2025-07-31,11400,USD,Platform,Inbound,CRM UI
+OPP-70106,Apex Systems,Rachel Boone,NA,Closed Won,2025-07-31,1145000,USD,Services,Outbound,API import (legacy)
+OPP-70107,Vertex Foods,Jeff Castillo,North America,Closed Lost,2025-08-01,25900,USD,Add-on,Inbound,CRM UI
+OPP-70108,Meridian Systems,Dina Frost,NA,Closed Lost,2025-08-01,17850,USD,Services,Inbound,CRM UI
+OPP-70109,Summit Logistics,Kenji Mori,APAC,Closed Lost,2025-08-01,14950,USD,Platform,Partner,CRM UI
+OPP-70110,Ridge Logistics,Jeff Castillo,NA,Closed Lost,2025-08-02,15400,USD,Add-on,Partner,CRM UI
+OPP-70111,Apex Retail,Kenji Mori,APAC,Closed Won,2025-08-02,13200,USD,Platform,Partner,CRM UI
+OPP-70112,Pioneer Logistics,Olivia Tran,ANZ,Closed Won,2025-08-02,11750,USD,Platform,Event,CRM UI
+OPP-70113,Harbor Retail,Tina Okafor,North America,Closed Lost,2025-08-02,2040000,USD,Platform,Inbound,API import (legacy)
+OPP-70114,Harbor Logistics,Marcus Hale,NA,Closed Lost,2025-08-02,77750,USD,Add-on,Referral,CRM UI
+OPP-70115,Pioneer Energy,Hamish Reid,ANZ,Closed Won,2025-08-02,8750,USD,Services,Outbound,CRM UI
+OPP-70116,Apex Media,Claire Dubois,EMEA,Closed Won,2025-08-03,2850000,USD,Add-on,Outbound,API import (legacy)
+OPP-70117,Apex Labs,Priya Raman,EMEA,Closed Won,2025-08-03,8900,USD,Platform,Event,CRM UI
+OPP-70118,Northern Labs,Rachel Boone,North America,Closed Won,2025-08-03,49100,USD,Platform,Inbound,CRM UI
+OPP-70119,Summit Health,Wei Zhang,APAC,Closed Won,2025-08-03,24850,USD,Services,Inbound,CRM UI
+OPP-70120,Ridge Capital,Priya Raman,EMEA,Closed Won,2025-08-03,16050,USD,Platform,Partner,CRM UI
+OPP-70121,Pioneer Systems,Jeff Castillo,North America,Closed Won,2025-08-03,25950,USD,Platform,Outbound,CRM UI
+OPP-70122,Meridian Energy,Kenji Mori,APAC,Closed Lost,2025-08-03,2280000,USD,Platform,Outbound,API import (legacy)
+OPP-70123,Cobalt Media,Wei Zhang,APAC,Closed Won,2025-08-04,13800,USD,Add-on,Outbound,CRM UI
+OPP-70124,Blue Logistics,Marcus Hale,North America,Closed Won,2025-08-04,20300,USD,Add-on,Outbound,CRM UI
+OPP-70125,Northern Retail,Hamish Reid,ANZ,Closed Lost,2025-08-04,785000,USD,Add-on,Event,API import (legacy)
+OPP-70126,Northern Health,Marcus Hale,NA,Closed Lost,2025-08-05,19400,USD,Platform,Referral,CRM UI
+OPP-70127,Ridge Media,Claire Dubois,Emea,Closed Won,2025-08-05,15900,USD,Add-on,Partner,CRM UI
+OPP-70128,Meridian Media,Dina Frost,North America,Closed Won,2025-08-06,13300,USD,Platform,Referral,CRM UI
+OPP-70129,Pioneer Systems,Tina Okafor,North America,Closed Won,2025-08-07,11850,USD,Platform,Inbound,CRM UI
+OPP-70130,Apex Systems,Diego Reyes,LATAM,Closed Lost,2025-08-07,22450,USD,Add-on,Inbound,CRM UI
+OPP-70131,Ridge Media,Tina Okafor,North America,Closed Won,2025-08-07,21200,USD,Services,Referral,CRM UI
+OPP-70132,Meridian Capital,Dina Frost,NA,Closed Won,2025-08-07,16250,USD,Platform,Partner,CRM UI
+OPP-70133,Harbor Capital,Marcus Hale,N. America,Closed Lost,2025-08-08,26600,USD,Add-on,Partner,CRM UI
+OPP-70134,Northern Works,Priya Raman,Emea,Closed Won,2025-08-09,18550,USD,Platform,Inbound,CRM UI
+OPP-70135,Pioneer Health,Jeff Castillo,N. America,Closed Lost,2025-08-09,17450,USD,Platform,Referral,CRM UI
+OPP-70136,Meridian Capital,Lukas Brandt,EMEA,Closed Lost,2025-08-09,12250,USD,Platform,Outbound,CRM UI
+OPP-70137,Pioneer Media,Tina Okafor,NA,Closed Lost,2025-08-09,15150,USD,Platform,Referral,CRM UI
+OPP-70138,Meridian Media,Rachel Boone,NA,Closed Won,2025-08-09,15400,USD,Platform,Partner,CRM UI
+OPP-70139,Meridian Works,Dina Frost,NA,Closed Lost,2025-08-09,21800,USD,Platform,Outbound,CRM UI
+OPP-70140,Blue Logistics,Wei Zhang,APAC,Closed Won,2025-08-09,7650,USD,Services,Outbound,CRM UI
+OPP-70141,Harbor Logistics,Dina Frost,North America,Closed Won,2025-08-09,10800,USD,Platform,Inbound,CRM UI
+OPP-70142,Cobalt Energy,Tina Okafor,North America,Closed Won,2025-08-09,1345000,USD,Platform,Event,API import (legacy)
+OPP-70143,Apex Capital,Camila Duarte,LATAM,Closed Lost,2025-08-11,10750,USD,Platform,Inbound,CRM UI
+OPP-70144,Pioneer Health,Rachel Boone,NA,Closed Lost,2025-08-11,2755000,USD,Platform,Referral,API import (legacy)
+OPP-70145,Apex Labs,Wei Zhang,APAC,Closed Lost,2025-08-11,12600,USD,Add-on,Referral,CRM UI
+OPP-70146,Pioneer Works,Dina Frost,NA,Closed Lost,2025-08-11,13800,USD,Services,Partner,CRM UI
+OPP-70147,Northern Works,Jeff Castillo,NA,Closed Lost,2025-08-11,42600,USD,Add-on,Event,CRM UI
+OPP-70148,Pioneer Foods,Priya Raman,Emea,Closed Lost,2025-08-11,4120000,USD,Add-on,Outbound,API import (legacy)
+OPP-70149,Vertex Media,Priya Raman,Emea,Closed Lost,2025-08-12,23500,USD,Platform,Event,CRM UI
+OPP-70150,Summit Health,Camila Duarte,LATAM,Closed Won,2025-08-12,12800,USD,Platform,Inbound,CRM UI
+OPP-70151,Harbor Logistics,Camila Duarte,LATAM,Closed Lost,2025-08-13,4900,USD,Services,Outbound,CRM UI
+OPP-70152,Apex Systems,Lukas Brandt,EMEA,Closed Lost,2025-08-13,10650,USD,Platform,Referral,CRM UI
+OPP-70153,Summit Energy,Priya Raman,Emea,Closed Won,2025-08-13,1275000,USD,Services,Referral,API import (legacy)
+OPP-70154,Harbor Logistics,Kenji Mori,APAC,Closed Lost,2025-08-13,14750,USD,Platform,Outbound,CRM UI
+OPP-70155,Apex Capital,Marcus Hale,North America,Closed Lost,2025-08-13,30450,USD,Add-on,Outbound,CRM UI
+OPP-70156,Cobalt Logistics,Dina Frost,North America,Closed Lost,2025-08-13,12300,USD,Platform,Outbound,CRM UI
+OPP-70157,Blue Capital,Lukas Brandt,EMEA,Closed Won,2025-08-13,18350,USD,Platform,Event,CRM UI
+OPP-70158,Ridge Retail,Camila Duarte,LATAM,Closed Lost,2025-08-14,19950,USD,Add-on,Partner,CRM UI
+OPP-70159,Blue Retail,Diego Reyes,LATAM,Closed Won,2025-08-14,7400,USD,Add-on,Outbound,CRM UI
+OPP-70160,Blue Labs,Marcus Hale,North America,Closed Won,2025-08-14,24200,USD,Services,Outbound,CRM UI
+OPP-70161,Ridge Retail,Dina Frost,NA,Closed Lost,2025-08-14,26600,USD,Platform,Event,CRM UI
+OPP-70162,Northern Retail,Priya Raman,EMEA ,Closed Won,2025-08-14,16850,USD,Add-on,Partner,CRM UI
+OPP-70163,Summit Logistics,Jeff Castillo,North America,Closed Won,2025-08-14,13500,USD,Add-on,Outbound,CRM UI
+OPP-70164,Ridge Systems,Kenji Mori,APAC,Closed Lost,2025-08-14,11450,USD,Platform,Inbound,CRM UI
+OPP-70165,Pioneer Energy,Tina Okafor,North America,Closed Lost,2025-08-14,19550,USD,Add-on,Outbound,CRM UI
+OPP-70166,Cobalt Capital,Priya Raman,EMEA,Closed Lost,2025-08-15,11450,USD,Platform,Inbound,CRM UI
+OPP-70167,Meridian Energy,Hamish Reid,ANZ,Closed Won,2025-08-15,13750,USD,Platform,Inbound,CRM UI
+OPP-70168,Harbor Labs,Jeff Castillo,NA,Closed Lost,2025-08-15,15950,USD,Add-on,Referral,CRM UI
+OPP-70169,Meridian Health,Marcus Hale,north america,Closed Lost,2025-08-16,15200,USD,Add-on,Event,CRM UI
+OPP-70170,Pioneer Logistics,Marcus Hale,North America,Closed Won,2025-08-16,23350,USD,Platform,Partner,CRM UI
+OPP-70171,Meridian Works,Camila Duarte,Latin America,Closed Lost,2025-08-16,41850,USD,Services,Referral,CRM UI
+OPP-70172,Blue Media,Hamish Reid,ANZ,Closed Lost,2025-08-16,1260000,USD,Services,Inbound,API import (legacy)
+OPP-70173,Meridian Logistics,Rachel Boone,North America,Closed Lost,2025-08-16,20100,USD,Services,Outbound,CRM UI
+OPP-70174,Apex Works,Tina Okafor,NA,Closed Lost,2025-08-16,3590000,USD,Services,Outbound,API import (legacy)
+OPP-70175,Vertex Foods,Claire Dubois,EMEA,Closed Lost,2025-08-16,14050,USD,Platform,Outbound,CRM UI
+OPP-70176,Blue Media,Claire Dubois,EMEA ,Closed Lost,2025-08-17,23650,USD,Add-on,Referral,CRM UI
+OPP-70177,Pioneer Systems,Dina Frost,NA,Closed Lost,2025-08-17,13900,USD,Services,Referral,CRM UI
+OPP-70178,Blue Health,Claire Dubois,EMEA,Closed Won,2025-08-17,9050,USD,Add-on,Partner,CRM UI
+OPP-70179,Blue Health,Priya Raman,EMEA,Closed Lost,2025-08-18,1550000,USD,Platform,Outbound,API import (legacy)
+OPP-70180,Summit Energy,Jeff Castillo,North America,Closed Won,2025-08-18,22350,USD,Services,Event,CRM UI
+OPP-70181,Pioneer Media,Claire Dubois,Emea,Closed Won,2025-08-19,18250,USD,Services,Event,CRM UI
+OPP-70182,Apex Capital,Lukas Brandt,Emea,Closed Lost,2025-08-19,19350,USD,Platform,Referral,CRM UI
+OPP-70183,Northern Labs,Lukas Brandt,EMEA,Closed Lost,2025-08-19,24900,USD,Services,Outbound,CRM UI
+OPP-70184,Blue Energy,Priya Raman,EMEA,Closed Won,2025-08-19,3225000,USD,Platform,Referral,API import (legacy)
+OPP-70185,Apex Retail,Lukas Brandt,EMEA,Closed Lost,2025-08-20,34100,USD,Services,Outbound,CRM UI
+OPP-70186,Harbor Retail,Dina Frost,North America,Closed Lost,2025-08-20,15450,USD,Services,Outbound,CRM UI
+OPP-70187,Meridian Retail,Jeff Castillo,North America,Closed Won,2025-08-20,4800,USD,Add-on,Event,CRM UI
+OPP-70188,Blue Systems,Kenji Mori,APAC,Closed Lost,2025-08-21,1750000,USD,Add-on,Inbound,API import (legacy)
+OPP-70189,Harbor Retail,Wei Zhang,APAC,Closed Lost,2025-08-21,35250,USD,Platform,Referral,CRM UI
+OPP-70190,Harbor Systems,Lukas Brandt,EMEA,Closed Lost,2025-08-21,13450,USD,Services,Partner,CRM UI
+OPP-70191,Meridian Capital,Priya Raman,EMEA,Closed Lost,2025-08-21,14100,USD,Add-on,Referral,CRM UI
+OPP-70192,Cobalt Systems,Rachel Boone,North America,Closed Lost,2025-08-21,48550,USD,Platform,Event,CRM UI
+OPP-70193,Northern Health,Hamish Reid,ANZ,Closed Lost,2025-08-22,11400,USD,Platform,Partner,CRM UI
+OPP-70194,Harbor Capital,Diego Reyes,LATAM,Closed Lost,2025-08-22,9250,USD,Services,Outbound,CRM UI
+OPP-70195,Ridge Energy,Claire Dubois,EMEA,Closed Lost,2025-08-22,31150,USD,Services,Outbound,CRM UI
+OPP-70196,Vertex Retail,Dina Frost,North America,Closed Lost,2025-08-22,37850,USD,Services,Outbound,CRM UI
+OPP-70197,Apex Media,Diego Reyes,LATAM,Closed Lost,2025-08-22,10350,USD,Add-on,Referral,CRM UI
+OPP-70198,Pioneer Retail,Claire Dubois,Emea,Closed Won,2025-08-22,5450,USD,Platform,Partner,CRM UI
+OPP-70199,Vertex Capital,Camila Duarte,LATAM,Closed Won,2025-08-23,7300,USD,Add-on,Inbound,CRM UI
+OPP-70200,Summit Works,Kenji Mori,APAC,Closed Lost,2025-08-23,14150,USD,Platform,Referral,CRM UI
+OPP-70201,Ridge Energy,Hamish Reid,ANZ,Closed Lost,2025-08-24,13400,USD,Add-on,Referral,CRM UI
+OPP-70202,Harbor Energy,Priya Raman,EMEA,Closed Won,2025-08-24,10650,USD,Platform,Referral,CRM UI
+OPP-70203,Vertex Logistics,Priya Raman,EMEA,Closed Won,2025-08-24,19600,USD,Platform,Referral,CRM UI
+OPP-70204,Vertex Works,Hamish Reid,ANZ,Closed Won,2025-08-24,1280000,USD,Services,Event,API import (legacy)
+OPP-70205,Harbor Works,Priya Raman,Emea,Closed Won,2025-08-24,5550,USD,Add-on,Partner,CRM UI
+OPP-70206,Summit Energy,Priya Raman,Emea,Closed Lost,2025-08-25,44700,USD,Platform,Outbound,CRM UI
+OPP-70207,Vertex Media,Olivia Tran,ANZ,Closed Won,2025-08-25,645000,USD,Platform,Event,API import (legacy)
+OPP-70208,Ridge Logistics,Camila Duarte,Latin America,Closed Lost,2025-08-26,11300,USD,Platform,Event,CRM UI
+OPP-70209,Cobalt Logistics,Jeff Castillo,North America,Closed Won,2025-08-26,45850,USD,Platform,Referral,CRM UI
+OPP-70210,Blue Media,Marcus Hale,north america,Closed Won,2025-08-26,9750,USD,Services,Event,CRM UI
+OPP-70211,Cobalt Capital,Marcus Hale,North America,Closed Lost,2025-08-26,17800,USD,Add-on,Inbound,CRM UI
+OPP-70212,Cobalt Energy,Kenji Mori,APAC,Closed Won,2025-08-26,10850,USD,Add-on,Event,CRM UI
+OPP-70213,Harbor Works,Marcus Hale,NA,Closed Lost,2025-08-26,20000,USD,Platform,Event,CRM UI
+OPP-70214,Northern Works,Dina Frost,NA,Closed Lost,2025-08-26,11350,USD,Platform,Referral,CRM UI
+OPP-70215,Harbor Works,Rachel Boone,North America,Closed Lost,2025-08-26,39050,USD,Platform,Partner,CRM UI
+OPP-70216,Apex Logistics,Tina Okafor,North America,Closed Lost,2025-08-26,17600,USD,Platform,Partner,CRM UI
+OPP-70217,Summit Works,Jeff Castillo,N. America,Closed Lost,2025-08-26,7050,USD,Platform,Inbound,CRM UI
+OPP-70218,Vertex Works,Jeff Castillo,north america,Closed Won,2025-08-27,680000,USD,Add-on,Referral,API import (legacy)
+OPP-70219,Pioneer Works,Camila Duarte,LATAM,Closed Lost,2025-08-27,29800,USD,Platform,Inbound,CRM UI
+OPP-70220,Apex Labs,Jeff Castillo,North America,Closed Lost,2025-08-27,28600,USD,Platform,Referral,CRM UI
+OPP-70221,Pioneer Works,Tina Okafor,North America,Closed Won,2025-08-27,41900,USD,Platform,Outbound,CRM UI
+OPP-70222,Cobalt Capital,Wei Zhang,APAC,Closed Lost,2025-08-27,23000,USD,Services,Inbound,CRM UI
+OPP-70223,Harbor Media,Dina Frost,NA,Closed Won,2025-08-28,11500,USD,Platform,Partner,CRM UI
+OPP-70224,Blue Retail,Wei Zhang,APAC,Closed Lost,2025-08-29,17700,USD,Add-on,Inbound,CRM UI
+OPP-70225,Vertex Health,Tina Okafor,North America,Closed Lost,2025-08-29,17850,USD,Platform,Event,CRM UI
+OPP-70226,Blue Systems,Jeff Castillo,NA,Closed Won,2025-08-29,12100,USD,Add-on,Referral,CRM UI
+OPP-70227,Cobalt Retail,Jeff Castillo,NA,Closed Lost,2025-08-29,25150,USD,Services,Event,CRM UI
+OPP-70228,Meridian Logistics,Lukas Brandt,EMEA,Closed Lost,2025-08-29,34400,USD,Services,Event,CRM UI
+OPP-70229,Blue Foods,Tina Okafor,NA,Closed Lost,2025-08-30,10750,USD,Services,Partner,CRM UI
+OPP-70230,Cobalt Capital,Lukas Brandt,Emea,Closed Won,2025-08-30,21900,USD,Platform,Partner,CRM UI
+OPP-70231,Vertex Foods,Olivia Tran,ANZ,Closed Lost,2025-08-30,1880000,USD,Add-on,Referral,API import (legacy)
+OPP-70232,Vertex Media,Wei Zhang,APAC,Closed Won,2025-08-31,615000,USD,Add-on,Event,API import (legacy)
+OPP-70233,Northern Retail,Claire Dubois,EMEA,Closed Won,2025-08-31,16750,USD,Add-on,Inbound,CRM UI
+OPP-70234,Meridian Foods,Dina Frost,NA,Closed Won,2025-08-31,1960000,USD,Add-on,Event,API import (legacy)
+OPP-70235,Pioneer Energy,Dina Frost,North America,Closed Won,2025-09-01,1805000,USD,Add-on,Outbound,API import (legacy)
+OPP-70236,Blue Capital,Camila Duarte,LATAM,Closed Won,2025-09-01,465000,USD,Platform,Partner,API import (legacy)
+OPP-70237,Ridge Media,Priya Raman,EMEA,Closed Lost,2025-09-01,23500,USD,Platform,Event,CRM UI
+OPP-70238,Summit Labs,Wei Zhang,APAC,Closed Lost,2025-09-01,12550,USD,Add-on,Referral,CRM UI
+OPP-70239,Ridge Systems,Rachel Boone,North America,Closed Lost,2025-09-01,11700,USD,Platform,Partner,CRM UI
+OPP-70240,Meridian Media,Rachel Boone,North America,Closed Won,2025-09-02,19750,USD,Platform,Event,CRM UI
+OPP-70241,Ridge Energy,Claire Dubois,EMEA ,Closed Lost,2025-09-02,24150,USD,Platform,Event,CRM UI
+OPP-70242,Blue Logistics,Marcus Hale,North America,Closed Lost,2025-09-02,27100,USD,Add-on,Event,CRM UI
+OPP-70243,Pioneer Works,Lukas Brandt,EMEA,Closed Won,2025-09-02,10600,USD,Add-on,Partner,CRM UI
+OPP-70244,Northern Logistics,Jeff Castillo,North America,Closed Won,2025-09-02,8500,USD,Platform,Inbound,CRM UI
+OPP-70245,Pioneer Health,Jeff Castillo,North America,Closed Lost,2025-09-02,10350,USD,Platform,Partner,CRM UI
+OPP-70246,Summit Systems,Tina Okafor,North America,Closed Won,2025-09-02,8550,USD,Services,Outbound,CRM UI
+OPP-70247,Pioneer Health,Tina Okafor,N. America,Closed Won,2025-09-02,11200,USD,Platform,Partner,CRM UI
+OPP-70248,Ridge Health,Priya Raman,EMEA,Closed Lost,2025-09-04,7800,USD,Platform,Referral,CRM UI
+OPP-70249,Ridge Health,Kenji Mori,APAC,Closed Lost,2025-09-04,50750,USD,Platform,Partner,CRM UI
+OPP-70250,Summit Energy,Rachel Boone,North America,Closed Won,2025-09-04,17600,USD,Platform,Event,CRM UI
+OPP-70251,Meridian Retail,Marcus Hale,NA,Closed Lost,2025-09-04,19850,USD,Platform,Event,CRM UI
+OPP-70252,Northern Media,Hamish Reid,ANZ,Closed Lost,2025-09-06,1550000,USD,Services,Inbound,API import (legacy)
+OPP-70253,Harbor Retail,Priya Raman,Emea,Closed Lost,2025-09-06,15350,USD,Services,Partner,CRM UI
+OPP-70254,Cobalt Health,Olivia Tran,ANZ,Closed Lost,2025-09-06,8450,USD,Add-on,Event,CRM UI
+OPP-70255,Northern Health,Marcus Hale,North America,Closed Lost,2025-09-06,23950,USD,Platform,Partner,CRM UI
+OPP-70256,Cobalt Capital,Dina Frost,NA,Closed Lost,2025-09-06,10550,USD,Platform,Referral,CRM UI
+OPP-70257,Meridian Media,Kenji Mori,APAC,Closed Lost,2025-09-06,12050,USD,Add-on,Event,CRM UI
+OPP-70258,Pioneer Retail,Diego Reyes,LATAM,Closed Lost,2025-09-08,14050,USD,Add-on,Outbound,CRM UI
+OPP-70259,Apex Logistics,Wei Zhang,APAC,Closed Lost,2025-09-08,9550,USD,Platform,Outbound,CRM UI
+OPP-70260,Harbor Works,Claire Dubois,Emea,Closed Lost,2025-09-08,9650,USD,Platform,Partner,CRM UI
+OPP-70261,Harbor Health,Olivia Tran,ANZ,Closed Lost,2025-09-08,14350,USD,Platform,Event,CRM UI
+OPP-70262,Pioneer Works,Rachel Boone,North America,Closed Lost,2025-09-08,1035000,USD,Platform,Partner,API import (legacy)
+OPP-70263,Cobalt Labs,Kenji Mori,APAC,Closed Lost,2025-09-08,10000,USD,Services,Referral,CRM UI
+OPP-70264,Pioneer Logistics,Jeff Castillo,NA,Closed Lost,2025-09-08,33000,USD,Add-on,Event,CRM UI
+OPP-70265,Vertex Energy,Lukas Brandt,EMEA,Closed Won,2025-09-08,19150,USD,Services,Outbound,CRM UI
+OPP-70266,Apex Works,Marcus Hale,North America,Closed Lost,2025-09-08,16700,USD,Platform,Referral,CRM UI
+OPP-70267,Northern Logistics,Marcus Hale,NA,Closed Lost,2025-09-09,22550,USD,Services,Outbound,CRM UI
+OPP-70268,Blue Energy,Dina Frost,N. America,Closed Lost,2025-09-09,4390000,USD,Platform,Outbound,API import (legacy)
+OPP-70269,Meridian Foods,Marcus Hale,North America,Closed Lost,2025-09-10,17250,USD,Platform,Outbound,CRM UI
+OPP-70270,Meridian Foods,Kenji Mori,APAC,Closed Lost,2025-09-10,3310000,USD,Add-on,Partner,API import (legacy)
+OPP-70271,Apex Systems,Kenji Mori,APAC,Closed Won,2025-09-10,8250,USD,Services,Outbound,CRM UI
+OPP-70272,Meridian Labs,Wei Zhang,APAC,Closed Lost,2025-09-10,19750,USD,Platform,Event,CRM UI
+OPP-70273,Summit Works,Claire Dubois,EMEA,Closed Lost,2025-09-11,31550,USD,Services,Outbound,CRM UI
+OPP-70274,Blue Works,Dina Frost,North America,Closed Won,2025-09-11,16050,USD,Platform,Outbound,CRM UI
+OPP-70275,Vertex Labs,Priya Raman,Emea,Closed Won,2025-09-11,22850,USD,Platform,Referral,CRM UI
+OPP-70276,Apex Works,Tina Okafor,North America,Closed Won,2025-09-12,10000,USD,Services,Event,CRM UI
+OPP-70277,Summit Media,Dina Frost,North America,Closed Won,2025-09-12,7850,USD,Platform,Partner,CRM UI
+OPP-70278,Apex Labs,Wei Zhang,APAC,Closed Won,2025-09-12,12950,USD,Platform,Referral,CRM UI
+OPP-70279,Northwind Logistics,Priya Raman,EMEA,Closed Won,2025-09-12,410000,USD,Platform,Partner,CRM UI
+OPP-70280,Blue Energy,Jeff Castillo,North America,Closed Lost,2025-09-13,19100,USD,Services,Partner,CRM UI
+OPP-70281,Northern Energy,Marcus Hale,NA,Closed Lost,2025-09-13,18800,USD,Services,Event,CRM UI
+OPP-70282,Cobalt Health,Dina Frost,North America,Closed Lost,2025-09-14,15050,USD,Add-on,Referral,CRM UI
+OPP-70283,Summit Logistics,Claire Dubois,EMEA,Closed Lost,2025-09-14,18250,USD,Add-on,Partner,CRM UI
+OPP-70284,Pioneer Energy,Dina Frost,NA,Closed Won,2025-09-14,31900,USD,Services,Partner,CRM UI
+OPP-70285,Harbor Health,Marcus Hale,NA,Closed Lost,2025-09-14,2735000,USD,Platform,Inbound,API import (legacy)
+OPP-70286,Blue Foods,Camila Duarte,LATAM,Closed Lost,2025-09-15,11250,USD,Platform,Outbound,CRM UI
+OPP-70287,Apex Media,Tina Okafor,north america,Closed Won,2025-09-15,23200,USD,Platform,Inbound,CRM UI
+OPP-70288,Summit Foods,Marcus Hale,North America,Closed Lost,2025-09-15,20550,USD,Platform,Partner,CRM UI
+OPP-70289,Ridge Media,Jeff Castillo,NA,Closed Lost,2025-09-16,14850,USD,Platform,Outbound,CRM UI
+OPP-70290,Meridian Capital,Dina Frost,N. America,Closed Lost,2025-09-17,57450,USD,Platform,Event,CRM UI
+OPP-70291,Ridge Works,Kenji Mori,APAC,Closed Lost,2025-09-17,8150,USD,Add-on,Outbound,CRM UI
+OPP-70292,Harbor Works,Priya Raman,EMEA,Closed Lost,2025-09-17,27750,USD,Add-on,Inbound,CRM UI
+OPP-70293,Cobalt Retail,Rachel Boone,NA,Closed Lost,2025-09-17,15900,USD,Add-on,Referral,CRM UI
+OPP-70294,Vertex Works,Rachel Boone,N. America,Closed Lost,2025-09-17,2225000,USD,Platform,Partner,API import (legacy)
+OPP-70295,Northern Systems,Jeff Castillo,N. America,Closed Won,2025-09-18,19100,USD,Platform,Inbound,CRM UI
+OPP-70296,Summit Systems,Jeff Castillo,NA,Closed Lost,2025-09-18,11750,USD,Platform,Event,CRM UI
+OPP-70297,Northern Systems,Tina Okafor,NA,Closed Won,2025-09-18,27750,USD,Add-on,Partner,CRM UI
+OPP-70298,Summit Capital,Lukas Brandt,EMEA,Closed Lost,2025-09-18,75100,USD,Services,Outbound,CRM UI
+OPP-70299,Summit Labs,Priya Raman,EMEA ,Closed Won,2025-09-19,2145000,USD,Platform,Outbound,API import (legacy)
+OPP-70300,Summit Health,Diego Reyes,LATAM,Closed Lost,2025-09-20,25100,USD,Platform,Event,CRM UI
+OPP-70301,Harbor Systems,Tina Okafor,north america,Closed Lost,2025-09-20,24650,USD,Platform,Referral,CRM UI
+OPP-70302,Summit Systems,Priya Raman,EMEA,Closed Lost,2025-09-20,13400,USD,Add-on,Referral,CRM UI
+OPP-70303,Blue Energy,Marcus Hale,North America,Closed Won,2025-09-20,18450,USD,Platform,Outbound,CRM UI
+OPP-70304,Harbor Health,Dina Frost,NA,Closed Won,2025-09-21,10200,USD,Add-on,Inbound,CRM UI
+OPP-70305,Meridian Systems,Rachel Boone,North America,Closed Won,2025-09-21,9900,USD,Platform,Outbound,CRM UI
+OPP-70306,Ridge Health,Tina Okafor,North America,Closed Won,2025-09-21,14900,USD,Platform,Outbound,CRM UI
+OPP-70307,Apex Foods,Lukas Brandt,Emea,Closed Won,2025-09-22,40250,USD,Add-on,Outbound,CRM UI
+OPP-70308,Apex Works,Jeff Castillo,North America,Closed Lost,2025-09-22,9900,USD,Platform,Outbound,CRM UI
+OPP-70309,Summit Logistics,Rachel Boone,North America,Closed Won,2025-09-22,14250,USD,Services,Partner,CRM UI
+OPP-70310,Blue Energy,Lukas Brandt,EMEA,Closed Lost,2025-09-22,7190000,USD,Services,Event,API import (legacy)
+OPP-70311,Apex Logistics,Diego Reyes,LATAM,Closed Lost,2025-09-22,8850,USD,Add-on,Referral,CRM UI
+OPP-70312,Ridge Foods,Claire Dubois,EMEA,Closed Lost,2025-09-23,1605000,USD,Platform,Event,API import (legacy)
+OPP-70313,Summit Media,Priya Raman,EMEA,Closed Lost,2025-09-24,19000,USD,Add-on,Event,CRM UI
+OPP-70314,Blue Logistics,Claire Dubois,EMEA ,Closed Won,2025-09-24,15800,USD,Services,Outbound,CRM UI
+OPP-70315,Ridge Works,Lukas Brandt,EMEA,Closed Won,2025-09-24,5750,USD,Add-on,Event,CRM UI
+OPP-70316,Northern Capital,Priya Raman,EMEA,Closed Lost,2025-09-24,23750,USD,Platform,Outbound,CRM UI
+OPP-70317,Harbor Retail,Priya Raman,EMEA,Closed Lost,2025-09-24,28650,USD,Platform,Event,CRM UI
+OPP-70318,Vertex Systems,Camila Duarte,Latin America,Closed Won,2025-09-25,15000,USD,Platform,Partner,CRM UI
+OPP-70319,Pioneer Works,Wei Zhang,APAC,Closed Lost,2025-09-25,1390000,USD,Add-on,Partner,API import (legacy)
+OPP-70320,Vertex Works,Camila Duarte,Latin America,Closed Lost,2025-09-25,7550,USD,Platform,Referral,CRM UI
+OPP-70321,Cobalt Works,Marcus Hale,NA,Closed Lost,2025-09-25,1175000,USD,Services,Partner,API import (legacy)
+OPP-70322,Cobalt Retail,Marcus Hale,North America,Closed Lost,2025-09-25,25350,USD,Services,Outbound,CRM UI
+OPP-70323,Northern Logistics,Rachel Boone,North America,Closed Lost,2025-09-26,30100,USD,Add-on,Partner,CRM UI
+OPP-70324,Apex Health,Camila Duarte,Latin America,Closed Lost,2025-09-26,8900,USD,Add-on,Outbound,CRM UI
+OPP-70325,Meridian Works,Kenji Mori,APAC,Closed Lost,2025-09-27,8000,USD,Add-on,Inbound,CRM UI
+OPP-70326,Meridian Health,Claire Dubois,EMEA,Closed Lost,2025-09-27,23750,USD,Services,Inbound,CRM UI
+OPP-70327,Apex Logistics,Lukas Brandt,EMEA ,Closed Won,2025-09-27,31150,USD,Platform,Referral,CRM UI
+OPP-70328,Pioneer Logistics,Dina Frost,NA,Closed Lost,2025-09-27,30550,USD,Services,Inbound,CRM UI
+OPP-70329,Cobalt Logistics,Dina Frost,N. America,Closed Lost,2025-09-27,11200,USD,Platform,Event,CRM UI
+OPP-70330,Harbor Foods,Kenji Mori,APAC,Closed Won,2025-09-27,9350,USD,Platform,Referral,CRM UI
+OPP-70331,Pioneer Foods,Dina Frost,North America,Closed Lost,2025-09-28,16300,USD,Platform,Outbound,CRM UI
+OPP-70332,Cobalt Energy,Marcus Hale,North America,Closed Lost,2025-09-28,16200,USD,Platform,Partner,CRM UI
+OPP-70333,Blue Capital,Tina Okafor,NA,Closed Lost,2025-09-28,23600,USD,Add-on,Partner,CRM UI
+OPP-70334,Pioneer Systems,Priya Raman,EMEA,Closed Won,2025-09-28,8250,USD,Platform,Referral,CRM UI
+OPP-70335,Vertex Health,Wei Zhang,APAC,Closed Lost,2025-09-28,25900,USD,Services,Outbound,CRM UI
+OPP-70336,Northern Logistics,Marcus Hale,North America,Closed Lost,2025-09-29,28950,USD,Platform,Inbound,CRM UI
+OPP-70337,Summit Systems,Lukas Brandt,EMEA ,Closed Lost,2025-09-29,16900,USD,Add-on,Referral,CRM UI
+OPP-70338,Blue Works,Tina Okafor,North America,Closed Lost,2025-09-30,1400000,USD,Platform,Referral,API import (legacy)
+OPP-70339,Pioneer Energy,Tina Okafor,north america,Closed Won,2025-09-30,21150,USD,Platform,Partner,CRM UI
+OPP-70340,Blue Works,Dina Frost,N. America,Closed Lost,2025-09-30,2040000,USD,Platform,Event,API import (legacy)
+OPP-70341,Cobalt Media,Lukas Brandt,EMEA,Closed Won,2025-09-30,23700,USD,Add-on,Event,CRM UI

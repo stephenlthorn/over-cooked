@@ -1,0 +1,346 @@
+lead_id,created_date,email,company,source,segment,stage,days_to_convert,deal_value
+L-5001,2026-02-02,contact0@company76.example,Company76,Content,Enterprise,Closed Won,27,71481.11
+L-5002,2026-02-02,contact1@company204.example,Company204,Podcast,SMB,Nurture,999,0
+L-5003,2026-02-04,contact2@company125.example,Company125,Podcast,Mid-market,Nurture,999,0
+L-5004,2026-02-08,contact3@company16.example,Company16,Webinar,Enterprise,Closed Won,28,67594.24
+L-5005,2026-02-08,contact4@company205.example,Company205,LinkedIn Ads,SMB,Nurture,999,0
+L-5006,2026-02-11,contact5@company185.example,Company185,Referral,Enterprise,Nurture,999,0
+L-5007,2026-02-12,contact6@company11.example,Company11,Webinar,Enterprise,Nurture,999,0
+L-5008,2026-02-12,contact7@company183.example,Company183,Content,Mid-market,Closed Won,5,17517.47
+L-5009,2026-02-13,contact8@company109.example,Company109,content,SMB,Nurture,999,0
+L-5010,2026-02-14,contact9@company38.example,Company38,LinkedIn Ads,SMB,Nurture,999,0
+L-5011,2026-02-15,contact10@company56.example,Company56,Webinar,SMB,Closed Won,6,2731.58
+L-7003,2026-02-17,asdf@asdf.com,ourco,Webinar,SMB,Nurture,999,0
+L-5012,2026-02-18,contact11@company181.example,Company181,Webinar,Mid-market,Closed Won,32,23437.68
+L-5013,2026-02-20,contact12@company159.example,Company159,Webinar,Mid-market,Closed Won,21,19418.71
+L-5014,2026-02-20,contact13@company74.example,Company74,content,Mid-market,Nurture,999,0
+L-5015,2026-02-21,contact14@company215.example,Company215,Webinar,SMB,Nurture,999,0
+L-5016,2026-02-21,contact15@company33.example,Company33,Content,SMB,Nurture,999,0
+L-5017,2026-02-23,contact16@company29.example,Company29,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5018,2026-02-23,contact17@company178.example,Company178,Podcast,Mid-market,Closed Won,8,11657.88
+L-5019,2026-02-25,contact18@company96.example,Company96,Podcast,Mid-market,Nurture,999,0
+L-5020,2026-02-26,contact19@company152.example,Company152,Webinar,SMB,Closed Won,17,2493.04
+L-5021,2026-02-27,contact20@company39.example,Company39,Webinar,Enterprise,Closed Won,20,50769.58
+L-5022,2026-02-27,contact21@company89.example,Company89,LinkedIn Ads,Enterprise,Nurture,999,0
+L-5023,2026-02-27,contact22@company240.example,Company240,Referral,Enterprise,Nurture,999,0
+L-5024,2026-03-01,contact23@company69.example,Company69,content,Mid-market,Nurture,999,0
+L-5025,2026-03-01,contact24@company243.example,Company243,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5026,2026-03-03,contact25@company243.example,Company243,Webinar,Enterprise,Nurture,999,0
+L-5027,2026-03-03,contact26@company13.example,Company13,Webinar,Enterprise,Closed Won,12,104388.65
+L-5028,2026-03-05,contact27@company195.example,Company195,Content,SMB,Nurture,999,0
+L-5029,2026-03-08,contact28@company18.example,Company18,LinkedIn Ads,Mid-market,Closed Won,9,10375.91
+L-5030,2026-03-08,contact29@company41.example,Company41,LinkedIn Ads,SMB,Nurture,999,0
+L-5031,2026-03-09,contact30@company108.example,Company108,Webinar,Enterprise,Nurture,999,0
+L-5032,2026-03-09,contact31@company54.example,Company54,referral,Mid-market,Nurture,999,0
+L-5033,2026-03-13,contact32@company184.example,Company184,LinkedIn Ads,SMB,Nurture,999,0
+L-5034,2026-03-15,contact33@company9.example,Company9,Webinar,Enterprise,Closed Won,3,78462.52
+L-5035,2026-03-15,contact34@company92.example,Company92,Content,SMB,Nurture,999,0
+L-5036,2026-03-16,contact35@company5.example,Company5,Paid Search,Mid-market,Closed Won,6,11789.62
+L-5037,2026-03-16,contact36@company47.example,Company47,Webinar,SMB,Nurture,999,0
+L-5038,2026-03-19,contact37@company162.example,Company162,Content,Mid-market,Nurture,999,0
+L-5039,2026-03-21,contact38@company13.example,Company13,Content,Enterprise,Nurture,999,0
+L-5040,2026-03-22,contact39@company239.example,Company239,Webinar,Mid-market,Nurture,999,0
+L-5041,2026-03-22,contact40@company85.example,Company85,Content,Mid-market,Nurture,999,0
+L-5042,2026-03-23,contact41@company142.example,Company142,Paid Search,Enterprise,Nurture,999,0
+L-5043,2026-03-23,contact42@company84.example,Company84,Content,SMB,Nurture,999,0
+L-5044,2026-03-23,contact43@company233.example,Company233,Referral,SMB,Closed Won,7,-1
+L-5045,2026-03-26,contact44@company178.example,Company178,Content,Enterprise,Nurture,999,0
+L-5046,2026-03-28,contact45@company211.example,Company211,Webinar,Mid-market,Nurture,999,0
+L-5047,2026-03-28,contact46@company123.example,Company123,Webinar,SMB,Nurture,999,0
+L-5048,2026-03-28,contact47@company146.example,Company146,LinkedIn Ads,Enterprise,Nurture,999,0
+L-5049,2026-03-29,contact48@company189.example,Company189,Content,Mid-market,Closed Won,13,17935.97
+L-6008,2026-03-29,CONTACT48@COMPANY189.EXAMPLE,Company189,Content,Mid-market,Nurture,999,0
+L-5050,2026-03-30,contact49@company96.example,Company96,LinkedIn,Mid-market,Nurture,999,0
+L-5051,2026-03-31,contact50@company10.example,Company10,content,SMB,Nurture,999,0
+L-5052,2026-03-31,contact51@company81.example,Company81,LinkedIn Ads,SMB,Nurture,999,0
+L-5053,2026-04-02,contact52@company226.example,Company226,Podcast,Enterprise,Closed Won,45,35595.5
+L-5054,2026-04-03,contact53@company90.example,Company90,Podcast,Enterprise,Nurture,999,0
+L-6002,2026-04-03,CONTACT53@COMPANY90.EXAMPLE,Company90,Podcast,Enterprise,Nurture,999,0
+L-5055,2026-04-05,contact54@company100.example,Company100,LinkedIn Ads,SMB,Nurture,999,0
+L-5056,2026-04-05,contact55@company250.example,Company250,podcast,Enterprise,Closed Won,22,30725.86
+L-7002,2026-04-07,test@test.com,Test Co,Webinar,SMB,Nurture,999,0
+L-5057,2026-04-09,contact56@company136.example,Company136,Content,Mid-market,Nurture,999,0
+L-5058,2026-04-09,contact57@company42.example,Company42,Podcast,Enterprise,Nurture,999,0
+L-5059,2026-04-10,contact58@company5.example,Company5,Referral,SMB,Closed Won,16,4951.3
+L-5060,2026-04-11,contact59@company257.example,Company257,Webinar,SMB,Closed Won,3,-1
+L-5061,2026-04-14,contact60@company13.example,Company13,Content,SMB,Nurture,999,0
+L-5062,2026-04-15,contact61@company81.example,Company81,Webinar,Mid-market,Nurture,999,0
+L-5063,2026-04-16,contact62@company256.example,Company256,paid_search,Mid-market,Closed Won,25,14904.99
+L-5064,2026-04-17,contact63@company179.example,Company179,Webinar,SMB,Nurture,999,0
+L-5065,2026-04-18,contact64@company15.example,Company15,Content,Mid-market,Nurture,999,0
+L-5066,2026-04-19,contact65@company239.example,Company239,Paid Search,Mid-market,Nurture,999,0
+L-5067,2026-04-19,contact66@company73.example,Company73,Webinar,SMB,Nurture,999,0
+L-5068,2026-04-19,contact67@company254.example,Company254,Referral,SMB,Nurture,999,0
+L-5069,2026-04-21,contact68@company170.example,Company170,Paid Search,Enterprise,Closed Won,4,53790.13
+L-5070,2026-04-21,contact69@company246.example,Company246,Webinar,Mid-market,Nurture,999,0
+L-5071,2026-04-23,contact70@company40.example,Company40,Content,Mid-market,Nurture,999,0
+L-5072,2026-04-24,contact71@company135.example,Company135,Paid Search,Mid-market,Closed Won,13,13411.2
+L-5073,2026-04-24,contact72@company52.example,Company52,Content,SMB,Nurture,999,0
+L-5074,2026-04-25,contact73@company198.example,Company198,Content,Enterprise,Nurture,999,0
+L-5075,2026-04-28,contact74@company185.example,Company185,Content,SMB,Nurture,999,0
+L-5076,2026-04-30,contact75@company76.example,Company76,Referral,Enterprise,Closed Won,30,36310.01
+L-5077,2026-05-01,contact76@company89.example,Company89,Paid Search,Enterprise,Nurture,999,0
+L-5078,2026-05-01,contact77@company205.example,Company205,Webinar ,SMB,Nurture,999,0
+L-5079,2026-05-01,contact78@company107.example,Company107,Webinar ,Enterprise,Nurture,999,0
+L-5080,2026-05-02,contact79@company170.example,Company170,linkedin ads,SMB,Nurture,999,0
+L-5081,2026-05-03,contact80@company1.example,Company1,Paid Search,Mid-market,Nurture,999,0
+L-5082,2026-05-03,contact81@company204.example,Company204,Webinar,SMB,Nurture,999,0
+L-5083,2026-05-03,contact82@company174.example,Company174,Content,Mid-market,Closed Won,4,-1
+L-5084,2026-05-04,contact83@company12.example,Company12,Webinar,SMB,Nurture,999,0
+L-5085,2026-05-04,contact84@company257.example,Company257,LinkedIn Ads,SMB,Nurture,999,0
+L-5086,2026-05-05,contact85@company256.example,Company256,webinar,SMB,Nurture,999,0
+L-5087,2026-05-07,contact86@company71.example,Company71,Paid Search,Mid-market,Nurture,999,0
+L-5088,2026-05-07,contact87@company19.example,Company19,Webinar,Enterprise,Nurture,999,0
+L-5089,2026-05-08,contact88@company246.example,Company246,Webinar,SMB,Nurture,999,0
+L-5090,2026-05-08,contact89@company146.example,Company146,Content,SMB,Nurture,999,0
+L-5091,2026-05-08,contact90@company13.example,Company13,LinkedIn Ads,Enterprise,Closed Won,45,154467.77
+L-5092,2026-05-11,contact91@company256.example,Company256,Paid Search,Enterprise,Closed Won,11,32529.03
+L-5093,2026-05-11,contact92@company83.example,Company83,Referral,SMB,Nurture,999,0
+L-5094,2026-05-12,contact93@company53.example,Company53,Podcast,SMB,Nurture,999,0
+L-7005,2026-05-12,test@test.com,Test Co,Webinar,SMB,Nurture,999,0
+L-5095,2026-05-13,contact94@company134.example,Company134,Paid search ,Enterprise,Nurture,999,0
+L-5096,2026-05-13,contact95@company152.example,Company152,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5097,2026-05-14,contact96@company141.example,Company141,content,Mid-market,Nurture,999,0
+L-5098,2026-05-14,contact97@company219.example,Company219,LinkedIn Ads,Enterprise,Nurture,999,0
+L-5099,2026-05-16,contact98@company84.example,Company84,Paid Search,Mid-market,Nurture,999,0
+L-5100,2026-05-17,contact99@company139.example,Company139,Paid Search,Mid-market,Nurture,999,0
+L-5101,2026-05-17,contact100@company158.example,Company158,Paid Search,Mid-market,Nurture,999,0
+L-5102,2026-05-18,contact101@company107.example,Company107,LinkedIn Ads,Enterprise,Nurture,999,0
+L-5103,2026-05-19,contact102@company73.example,Company73,Referral,Mid-market,Nurture,999,0
+L-5104,2026-05-19,contact103@company16.example,Company16,Referral,Enterprise,Closed Won,8,24575.68
+L-5105,2026-05-20,contact104@company54.example,Company54,Paid Search,Mid-market,Closed Won,25,25742.56
+L-5106,2026-05-21,contact105@company254.example,Company254,webinar,Enterprise,Nurture,999,0
+L-5107,2026-05-22,contact106@company66.example,Company66,Webinar,SMB,Nurture,999,0
+L-5108,2026-05-22,contact107@company106.example,Company106,Content,SMB,Nurture,999,0
+L-5109,2026-05-22,contact108@company236.example,Company236,Referral,Mid-market,Nurture,999,0
+L-5110,2026-05-23,contact109@company109.example,Company109,paid_search,Enterprise,Nurture,999,0
+L-5111,2026-05-23,contact110@company254.example,Company254,Paid Search,Mid-market,Closed Won,9,9490.33
+L-6003,2026-05-23,CONTACT109@COMPANY109.EXAMPLE,Company109,paid_search,Enterprise,Nurture,999,0
+L-5112,2026-05-25,contact111@company181.example,Company181,Paid Search,Mid-market,Nurture,999,0
+L-5113,2026-05-26,contact112@company93.example,Company93,Paid Search,Enterprise,Nurture,999,0
+L-5114,2026-05-26,contact113@company63.example,Company63,Referral,Enterprise,Nurture,999,0
+L-5115,2026-05-27,contact114@company241.example,Company241,Paid Search,Enterprise,Nurture,999,0
+L-5116,2026-05-28,contact115@company118.example,Company118,paid_search,Mid-market,Nurture,999,0
+L-5117,2026-05-28,contact116@company94.example,Company94,Webinar ,SMB,Closed Won,5,4689.57
+L-5118,2026-05-28,contact117@company234.example,Company234,Content,Mid-market,Nurture,999,0
+L-5119,2026-05-28,contact118@company93.example,Company93,LinkedIn Ads,SMB,Nurture,999,0
+L-5120,2026-05-28,contact119@company176.example,Company176,Referral,SMB,Nurture,999,0
+L-6004,2026-05-28,CONTACT115@COMPANY118.EXAMPLE,Company118,paid_search,Mid-market,Nurture,999,0
+L-5121,2026-05-29,contact120@company243.example,Company243,Webinar,Enterprise,Nurture,999,0
+L-5122,2026-05-29,contact121@company36.example,Company36,Content,SMB,Nurture,999,0
+L-5123,2026-05-30,contact122@company218.example,Company218,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5124,2026-05-31,contact123@company107.example,Company107,Content,SMB,Nurture,999,0
+L-5125,2026-05-31,contact124@company85.example,Company85,LinkedIn Ads,Mid-market,Nurture,999,0
+L-7006,2026-05-31,test@test.com,ourco,Webinar,SMB,Nurture,999,0
+L-5126,2026-06-01,contact125@company76.example,Company76,Content,Mid-market,Nurture,999,0
+L-6011,2026-06-01,CONTACT125@COMPANY76.EXAMPLE,Company76,Content,Mid-market,Nurture,999,0
+L-5127,2026-06-06,contact126@company99.example,Company99,Paid Search,Enterprise,Nurture,999,0
+L-5128,2026-06-06,contact127@company47.example,Company47,Webinar,Enterprise,Nurture,999,0
+L-5129,2026-06-10,contact128@company241.example,Company241,LinkedIn Ads,SMB,Nurture,999,0
+L-5130,2026-06-12,contact129@company56.example,Company56,Paid Search,Mid-market,Nurture,999,0
+L-5131,2026-06-13,contact130@company150.example,Company150,LinkedIn Ads,SMB,Nurture,999,0
+L-5132,2026-06-15,contact131@company159.example,Company159,Paid Search,Enterprise,Nurture,999,0
+L-5133,2026-06-15,contact132@company44.example,Company44,Content,Mid-market,Nurture,999,0
+L-5134,2026-06-15,contact133@company148.example,Company148,LinkedIn Ads,Enterprise,Nurture,999,0
+L-5135,2026-06-15,contact134@company236.example,Company236,Referral,SMB,Nurture,999,0
+L-5136,2026-06-15,contact135@company182.example,Company182,referral,Enterprise,Nurture,999,0
+L-5137,2026-06-17,contact136@company153.example,Company153,Paid Search,SMB,Nurture,999,0
+L-5138,2026-06-17,contact137@company49.example,Company49,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5139,2026-06-18,contact138@company168.example,Company168,Webinar,SMB,Nurture,999,0
+L-7007,2026-06-18,test@test.com,Test Co,Webinar,SMB,Nurture,999,0
+L-5140,2026-06-19,contact139@company6.example,Company6,Webinar,SMB,Nurture,999,0
+L-5141,2026-06-19,contact140@company107.example,Company107,Content,SMB,Nurture,999,0
+L-6009,2026-06-19,CONTACT140@COMPANY107.EXAMPLE,Company107,Content,SMB,Nurture,999,0
+L-5142,2026-06-20,contact141@company117.example,Company117,Paid Search,SMB,Nurture,999,0
+L-5143,2026-06-21,contact142@company185.example,Company185,Paid Search,Enterprise,Closed Won,28,15989.73
+L-5144,2026-06-23,contact143@company127.example,Company127,Content (organic),Enterprise,Nurture,999,0
+L-5145,2026-06-24,contact144@company110.example,Company110,content,SMB,Nurture,999,0
+L-5146,2026-06-24,contact145@company61.example,Company61,Referral,Enterprise,Closed Won,31,40212.08
+L-5147,2026-06-25,contact146@company239.example,Company239,Paid Search,Mid-market,Closed Won,6,20546.29
+L-5148,2026-06-26,contact147@company110.example,Company110,Paid Search,SMB,Nurture,999,0
+L-5149,2026-06-26,contact148@company92.example,Company92,Paid Search,Enterprise,Nurture,999,0
+L-7001,2026-06-27,qa@ourco.io,ourco,Paid Search,SMB,Nurture,999,0
+L-5150,2026-06-28,contact149@company36.example,Company36,Paid Search,Enterprise,Nurture,999,0
+L-5151,2026-06-28,contact150@company256.example,Company256,Webinar,SMB,Nurture,999,0
+L-5152,2026-06-28,contact151@company240.example,Company240,Content,Enterprise,Nurture,999,0
+L-5153,2026-07-04,contact152@company255.example,Company255,Paid Search,Enterprise,Nurture,999,0
+L-5154,2026-07-06,contact153@company147.example,Company147,content,Mid-market,Closed Won,5,13039.92
+L-7004,2026-07-06,test@test.com,asdf,Paid Search,SMB,Nurture,999,0
+L-5155,2026-07-07,contact154@company31.example,Company31,Paid Search,Enterprise,Nurture,999,0
+L-5156,2026-07-07,contact155@company39.example,Company39,Referral,SMB,Nurture,999,0
+L-5157,2026-07-08,contact156@company25.example,Company25,Content,SMB,Nurture,999,0
+L-5158,2026-07-09,contact157@company101.example,Company101,Webinar,Enterprise,Closed Won,29,15146.45
+L-5159,2026-07-11,contact158@company38.example,Company38,Paid Search,Mid-market,Nurture,999,0
+L-5160,2026-07-11,contact159@company91.example,Company91,Paid search ,Enterprise,Nurture,999,0
+L-5161,2026-07-11,contact160@company172.example,Company172,Content,SMB,Nurture,999,0
+L-6013,2026-07-11,CONTACT160@COMPANY172.EXAMPLE,Company172,Content,SMB,Nurture,999,0
+L-5162,2026-07-12,contact161@company253.example,Company253,Webinar,Mid-market,Nurture,999,0
+L-5163,2026-07-13,contact162@company73.example,Company73,Content (organic),Enterprise,Nurture,999,0
+L-5164,2026-07-13,contact163@company81.example,Company81,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5165,2026-07-14,contact164@company246.example,Company246,Content,SMB,Closed Won,6,2802.76
+L-5166,2026-07-15,contact165@company22.example,Company22,Paid search ,Enterprise,Nurture,999,0
+L-5167,2026-07-15,contact166@company60.example,Company60,Webinar,Enterprise,Nurture,999,0
+L-5168,2026-07-16,contact167@company71.example,Company71,Webinar ,SMB,Nurture,999,0
+L-5169,2026-07-16,contact168@company5.example,Company5,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5170,2026-07-18,contact169@company72.example,Company72,Paid Search,Enterprise,Nurture,999,0
+L-5171,2026-07-18,contact170@company106.example,Company106,Webinar,SMB,Nurture,999,0
+L-5172,2026-07-18,contact171@company170.example,Company170,Webinar,SMB,Nurture,999,0
+L-5173,2026-07-19,contact172@company114.example,Company114,Webinar,SMB,Nurture,999,0
+L-5174,2026-07-21,contact173@company173.example,Company173,Paid Search,Enterprise,Closed Won,3,43305.22
+L-5175,2026-07-21,contact174@company147.example,Company147,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5176,2026-07-24,contact175@company115.example,Company115,LinkedIn Ads,SMB,Nurture,999,0
+L-5177,2026-07-25,contact176@company222.example,Company222,Paid Search,Enterprise,Nurture,999,0
+L-5178,2026-07-25,contact177@company49.example,Company49,LinkedIn Ads,SMB,Nurture,999,0
+L-5179,2026-07-26,contact178@company1.example,Company1,Webinar,Mid-market,Nurture,999,0
+L-5180,2026-07-28,contact179@company62.example,Company62,LinkedIn,Enterprise,Nurture,999,0
+L-5181,2026-07-30,contact180@company196.example,Company196,Webinar ,SMB,Nurture,999,0
+L-5182,2026-07-31,contact181@company6.example,Company6,Paid Search,Mid-market,Closed Won,5,-1
+L-5183,2026-07-31,contact182@company236.example,Company236,Paid Search,Mid-market,Nurture,999,0
+L-5184,2026-07-31,contact183@company20.example,Company20,Webinar,Mid-market,Closed Won,6,10586.24
+L-5185,2026-07-31,contact184@company18.example,Company18,Referral,Enterprise,Closed Won,3,56963.3
+L-5186,2026-08-01,contact185@company51.example,Company51,Paid Search,Enterprise,Nurture,999,0
+L-5187,2026-08-01,contact186@company47.example,Company47,Paid Search,Mid-market,Closed Won,17,20368.3
+L-5188,2026-08-01,contact187@company204.example,Company204,Webinar,Mid-market,Closed Won,23,11370.67
+L-5189,2026-08-03,contact188@company44.example,Company44,Paid Search,Enterprise,Nurture,999,0
+L-5190,2026-08-03,contact189@company186.example,Company186,LinkedIn Ads,Enterprise,Closed Won,12,49349.59
+L-5191,2026-08-05,contact190@company193.example,Company193,Paid Search,Enterprise,Nurture,999,0
+L-5192,2026-08-06,contact191@company60.example,Company60,Paid Search,Enterprise,Closed Won,34,76816.43
+L-5193,2026-08-07,contact192@company233.example,Company233,Webinar,Mid-market,Closed Won,7,12787.52
+L-5194,2026-08-08,contact193@company35.example,Company35,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5195,2026-08-10,contact194@company84.example,Company84,Paid Search,Enterprise,Nurture,999,0
+L-5196,2026-08-11,contact195@company11.example,Company11,LinkedIn Ads,SMB,Nurture,999,0
+L-5197,2026-08-15,contact196@company96.example,Company96,Paid Search,Enterprise,Closed Won,15,92944.92
+L-5198,2026-08-17,contact197@company257.example,Company257,Paid Search,SMB,Nurture,999,0
+L-5199,2026-08-17,contact198@company168.example,Company168,Webinar,Enterprise,Nurture,999,0
+L-5200,2026-08-17,contact199@company29.example,Company29,Content,Enterprise,Nurture,999,0
+L-5201,2026-08-18,contact200@company132.example,Company132,Paid Search,Mid-market,Nurture,999,0
+L-5202,2026-08-18,contact201@company246.example,Company246,linkedin ads,Enterprise,Nurture,999,0
+L-5203,2026-08-19,contact202@company48.example,Company48,Content,Enterprise,Closed Won,45,25629.98
+L-5204,2026-08-20,contact203@company167.example,Company167,Webinar,Mid-market,Nurture,999,0
+L-5205,2026-08-20,contact204@company84.example,Company84,Referral,Mid-market,Nurture,999,0
+L-6005,2026-08-20,CONTACT203@COMPANY167.EXAMPLE,Company167,Webinar,Mid-market,Nurture,999,0
+L-5206,2026-08-21,contact205@company247.example,Company247,Paid Search,Mid-market,Nurture,999,0
+L-5207,2026-08-23,contact206@company173.example,Company173,Paid Search,Enterprise,Nurture,999,0
+L-5208,2026-08-23,contact207@company172.example,Company172,Paid Search,SMB,Nurture,999,0
+L-5209,2026-08-23,contact208@company154.example,Company154,Webinar,SMB,Nurture,999,0
+L-5210,2026-08-25,contact209@company176.example,Company176,Paid Search,Enterprise,Nurture,999,0
+L-5211,2026-08-25,contact210@company206.example,Company206,Paid Search,Mid-market,Nurture,999,0
+L-5212,2026-08-25,contact211@company180.example,Company180,Paid Search,Enterprise,Nurture,999,0
+L-5213,2026-08-25,contact212@company68.example,Company68,Webinar,SMB,Closed Won,14,4659.48
+L-5214,2026-08-26,contact213@company6.example,Company6,paid_search,SMB,Nurture,999,0
+L-5215,2026-08-26,contact214@company6.example,Company6,Paid Search,Mid-market,Closed Won,25,24132.74
+L-5216,2026-08-26,contact215@company81.example,Company81,Paid Search,SMB,Nurture,999,0
+L-5217,2026-08-26,contact216@company28.example,Company28,Paid Search,SMB,Nurture,999,0
+L-6010,2026-08-26,CONTACT215@COMPANY81.EXAMPLE,Company81,Paid Search,SMB,Nurture,999,0
+L-5218,2026-08-27,contact217@company206.example,Company206,Content,Enterprise,Closed Won,4,42899.38
+L-5219,2026-08-27,contact218@company223.example,Company223,linkedin ads,Enterprise,Nurture,999,0
+L-5220,2026-08-28,contact219@company220.example,Company220,Paid Search,Mid-market,Nurture,999,0
+L-7000,2026-08-28,qa@ourco.io,Test Co,Webinar,SMB,Nurture,999,0
+L-5221,2026-08-29,contact220@company251.example,Company251,LinkedIn Ads,SMB,Nurture,999,0
+L-5222,2026-08-29,contact221@company140.example,Company140,Referral,Mid-market,Closed Won,13,8556.52
+L-5223,2026-08-30,contact222@company34.example,Company34,Podcast,Mid-market,Nurture,999,0
+L-5224,2026-08-31,contact223@company200.example,Company200,Paid Search,Mid-market,Nurture,999,0
+L-5225,2026-09-01,contact224@company148.example,Company148,Webinar,Mid-market,Closed Won,3,19896.29
+L-5226,2026-09-02,contact225@company248.example,Company248,Webinar,SMB,Closed Won,11,2645.71
+L-5227,2026-09-04,contact226@company186.example,Company186,Webinar,SMB,Nurture,999,0
+L-5228,2026-09-04,contact227@company27.example,Company27,LinkedIn Ads,SMB,Nurture,999,0
+L-5229,2026-09-04,contact228@company25.example,Company25,Referral,Mid-market,Nurture,999,0
+L-5230,2026-09-05,contact229@company221.example,Company221,Paid Search,Mid-market,Nurture,999,0
+L-5231,2026-09-05,contact230@company13.example,Company13,Webinar,SMB,Nurture,999,0
+L-5232,2026-09-05,contact231@company251.example,Company251,Content,SMB,Nurture,999,0
+L-5233,2026-09-05,contact232@company52.example,Company52,LinkedIn Ads,Mid-market,Nurture,999,0
+L-6007,2026-09-05,CONTACT231@COMPANY251.EXAMPLE,Company251,Content,SMB,Nurture,999,0
+L-5234,2026-09-06,contact233@company16.example,Company16,Paid Search,Mid-market,Nurture,999,0
+L-5235,2026-09-06,contact234@company241.example,Company241,Webinar,SMB,Nurture,999,0
+L-5236,2026-09-07,contact235@company225.example,Company225,LinkedIn Ads,SMB,Closed Won,3,-1
+L-5237,2026-09-08,contact236@company259.example,Company259,Paid Search,Enterprise,Closed Won,9,25051.34
+L-6001,2026-09-08,CONTACT236@COMPANY259.EXAMPLE,Company259,Paid Search,Enterprise,Nurture,999,0
+L-5238,2026-09-09,contact237@company196.example,Company196,Paid Search,SMB,Nurture,999,0
+L-5239,2026-09-10,contact238@company3.example,Company3,Paid Search,Enterprise,Closed Won,9,101565.31
+L-5240,2026-09-10,contact239@company237.example,Company237,LinkedIn Ads,Mid-market,Closed Won,35,18483.31
+L-5241,2026-09-11,contact240@company165.example,Company165,Webinar,SMB,Nurture,999,0
+L-5242,2026-09-12,contact241@company134.example,Company134,Paid Search,Mid-market,Nurture,999,0
+L-5243,2026-09-12,contact242@company162.example,Company162,Content,SMB,Nurture,999,0
+L-6012,2026-09-12,CONTACT241@COMPANY134.EXAMPLE,Company134,Paid Search,Mid-market,Nurture,999,0
+L-5244,2026-09-13,contact243@company25.example,Company25,Webinar,Mid-market,Nurture,999,0
+L-5245,2026-09-13,contact244@company218.example,Company218,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5246,2026-09-14,contact245@company29.example,Company29,Webinar,SMB,Nurture,999,0
+L-5247,2026-09-15,contact246@company10.example,Company10,Paid search ,Enterprise,Closed Won,14,26826.86
+L-5248,2026-09-15,contact247@company107.example,Company107,Paid Search,Mid-market,Nurture,999,0
+L-5249,2026-09-16,contact248@company17.example,Company17,Paid Search,Mid-market,Nurture,999,0
+L-5250,2026-09-16,contact249@company140.example,Company140,Webinar,Enterprise,Closed Won,5,17362.55
+L-5251,2026-09-16,contact250@company182.example,Company182,Webinar,SMB,Nurture,999,0
+L-5252,2026-09-16,contact251@company107.example,Company107,Content,SMB,Nurture,999,0
+L-5253,2026-09-18,contact252@company133.example,Company133,Paid Search,SMB,Nurture,999,0
+L-5254,2026-09-18,contact253@company3.example,Company3,paid_search,Enterprise,Nurture,999,0
+L-5255,2026-09-21,contact254@company101.example,Company101,Webinar,SMB,Nurture,999,0
+L-5256,2026-09-21,contact255@company139.example,Company139,Content,SMB,Nurture,999,0
+L-5257,2026-09-21,contact256@company236.example,Company236,LinkedIn Ads,Mid-market,Nurture,999,0
+L-6000,2026-09-21,CONTACT255@COMPANY139.EXAMPLE,Company139,Content,SMB,Nurture,999,0
+L-5258,2026-09-22,contact257@company153.example,Company153,Paid Search,Enterprise,Closed Won,31,47221.17
+L-5259,2026-09-22,contact258@company87.example,Company87,Webinar,SMB,Nurture,999,0
+L-5260,2026-09-24,contact259@company122.example,Company122,Paid Search,Mid-market,Nurture,999,0
+L-5261,2026-09-25,contact260@company104.example,Company104,Content,Mid-market,Nurture,999,0
+L-5262,2026-09-26,contact261@company156.example,Company156,Paid Search,Enterprise,Nurture,999,0
+L-5263,2026-09-26,contact262@company240.example,Company240,referral,Mid-market,Nurture,999,0
+L-5264,2026-09-27,contact263@company234.example,Company234,Paid Search,Enterprise,Nurture,999,0
+L-5265,2026-09-27,contact264@company236.example,Company236,Paid Search,Enterprise,Closed Won,8,30294.65
+L-5266,2026-09-27,contact265@company179.example,Company179,Paid Search,Mid-market,Nurture,999,0
+L-5267,2026-09-28,contact266@company152.example,Company152,Webinar,SMB,Nurture,999,0
+L-5268,2026-09-28,contact267@company214.example,Company214,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5269,2026-09-29,contact268@company231.example,Company231,Paid Search,Enterprise,Nurture,999,0
+L-5270,2026-09-29,contact269@company61.example,Company61,Paid Search,SMB,Nurture,999,0
+L-5271,2026-09-29,contact270@company174.example,Company174,Paid search ,Enterprise,Nurture,999,0
+L-5272,2026-09-29,contact271@company146.example,Company146,Webinar,SMB,Nurture,999,0
+L-5273,2026-09-29,contact272@company92.example,Company92,Content,SMB,Nurture,999,0
+L-5274,2026-09-29,contact273@company224.example,Company224,Content,SMB,Nurture,999,0
+L-5275,2026-10-01,contact274@company137.example,Company137,Webinar,Enterprise,Nurture,999,0
+L-5276,2026-10-02,contact275@company53.example,Company53,Webinar,SMB,Closed Won,8,3590.31
+L-5277,2026-10-02,contact276@company56.example,Company56,Content,SMB,Nurture,999,0
+L-5278,2026-10-02,contact277@company154.example,Company154,Podcast,Mid-market,Nurture,999,0
+L-5279,2026-10-03,contact278@company235.example,Company235,Webinar,SMB,Nurture,999,0
+L-5280,2026-10-03,contact279@company184.example,Company184,LinkedIn Ads,SMB,Nurture,999,0
+L-5281,2026-10-04,contact280@company133.example,Company133,Webinar,SMB,Nurture,999,0
+L-5282,2026-10-05,contact281@company75.example,Company75,Paid Search,Enterprise,Nurture,999,0
+L-5283,2026-10-05,contact282@company123.example,Company123,Webinar,SMB,Nurture,999,0
+L-5284,2026-10-06,contact283@company54.example,Company54,Paid Search,Enterprise,Closed Won,10,26592.48
+L-5285,2026-10-08,contact284@company95.example,Company95,Paid Search,Mid-market,Nurture,999,0
+L-5286,2026-10-08,contact285@company10.example,Company10,Webinar,SMB,Nurture,999,0
+L-5287,2026-10-08,contact286@company89.example,Company89,Content,Mid-market,Nurture,999,0
+L-5288,2026-10-09,contact287@company120.example,Company120,Paid Search,Mid-market,Nurture,999,0
+L-5289,2026-10-09,contact288@company77.example,Company77,Webinar,Enterprise,Nurture,999,0
+L-5290,2026-10-09,contact289@company33.example,Company33,Content,SMB,Closed Won,34,2387.19
+L-5291,2026-10-10,contact290@company247.example,Company247,Webinar,Enterprise,Closed Won,8,96623.56
+L-5292,2026-10-11,contact291@company134.example,Company134,Webinar ,Mid-market,Nurture,999,0
+L-5293,2026-10-11,contact292@company130.example,Company130,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5294,2026-10-11,contact293@company242.example,Company242,LinkedIn Ads,Enterprise,Nurture,999,0
+L-5295,2026-10-13,contact294@company222.example,Company222,Paid Search,Mid-market,Nurture,999,0
+L-5296,2026-10-13,contact295@company92.example,Company92,Paid Search,Mid-market,Nurture,999,0
+L-5297,2026-10-13,contact296@company143.example,Company143,Webinar,Mid-market,Nurture,999,0
+L-5298,2026-10-13,contact297@company221.example,Company221,Content,SMB,Nurture,999,0
+L-5299,2026-10-14,contact298@company177.example,Company177,Paid Search,Mid-market,Nurture,999,0
+L-5300,2026-10-14,contact299@company105.example,Company105,Paid Search,Mid-market,Nurture,999,0
+L-5301,2026-10-15,contact300@company244.example,Company244,Paid Search,Mid-market,Nurture,999,0
+L-5302,2026-10-15,contact301@company13.example,Company13,Paid Search,Enterprise,Nurture,999,0
+L-5303,2026-10-17,contact302@company161.example,Company161,Webinar,SMB,Nurture,999,0
+L-5304,2026-10-17,contact303@company159.example,Company159,Content (organic),Mid-market,Nurture,999,0
+L-5305,2026-10-18,contact304@company254.example,Company254,Paid Search,Enterprise,Nurture,999,0
+L-5306,2026-10-19,contact305@company89.example,Company89,Paid Search,Mid-market,Nurture,999,0
+L-5307,2026-10-19,contact306@company99.example,Company99,LinkedIn Ads,Enterprise,Nurture,999,0
+L-6006,2026-10-19,CONTACT305@COMPANY89.EXAMPLE,Company89,Paid Search,Mid-market,Nurture,999,0
+L-5308,2026-10-21,contact307@company193.example,Company193,Paid Search,Mid-market,Nurture,999,0
+L-5309,2026-10-21,contact308@company221.example,Company221,Paid Search,SMB,Closed Won,3,2753.37
+L-5310,2026-10-22,contact309@company123.example,Company123,Content,SMB,Closed Won,8,2099.38
+L-5311,2026-10-24,contact310@company202.example,Company202,paid_search,Enterprise,Nurture,999,0
+L-5312,2026-10-24,contact311@company244.example,Company244,LinkedIn Ads,Mid-market,Nurture,999,0
+L-5313,2026-10-26,contact312@company31.example,Company31,Webinar,SMB,Nurture,999,0
+L-5314,2026-10-26,contact313@company143.example,Company143,Content,Mid-market,Nurture,999,0
+L-5315,2026-10-27,contact314@company169.example,Company169,Content,Mid-market,Nurture,999,0
+L-5316,2026-10-27,contact315@company50.example,Company50,Content,Mid-market,Nurture,999,0
+L-5317,2026-10-28,contact316@company144.example,Company144,Paid search ,Mid-market,Nurture,999,0
+L-5318,2026-10-29,contact317@company150.example,Company150,paid_search,Enterprise,Nurture,999,0
+L-5319,2026-10-29,contact318@company124.example,Company124,Paid Search,SMB,Nurture,999,0
+L-5320,2026-10-29,contact319@company78.example,Company78,LinkedIn Ads,Mid-market,Closed Won,7,-1
+L-5321,2026-10-30,contact320@company82.example,Company82,Webinar,SMB,Nurture,999,0
+L-5322,2026-10-31,contact321@company16.example,Company16,Webinar,SMB,Nurture,999,0
+L-5323,2026-10-31,contact322@company198.example,Company198,Content,SMB,Nurture,999,0

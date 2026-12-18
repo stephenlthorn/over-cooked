@@ -1,0 +1,560 @@
+diff --git a/alembic/versions/0073_price_cents_coupons.py b/alembic/versions/0073_price_cents_coupons.py
+new file mode 100644
+index 0000000..5b7dccc
+--- /dev/null
++++ b/alembic/versions/0073_price_cents_coupons.py
+@@ -0,0 +1,78 @@
++"""products.price_cents (+backfill), coupons, gift_cards
++
++Revision ID: 0073
++Revises: 0072
++Create Date: 2026-12-16 10:12:48.915530
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "0073"
++down_revision = "0072"
++branch_labels = None
++depends_on = None
++
++BATCH = 5000
++
++
++def upgrade() -> None:
++    op.add_column("products", sa.Column("price_cents", sa.BigInteger(), nullable=True))
++
++    op.create_table(
++        "coupons",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("code", sa.String(32), nullable=False),
++        sa.Column("percent_off", sa.Integer(), nullable=False),
++        sa.Column("max_redemptions", sa.Integer(), nullable=False),
++        sa.Column("redemption_count", sa.Integer(), nullable=False, server_default="0"),
++        sa.Column("expires_at", sa.DateTime(timezone=True), nullable=True),
++        sa.UniqueConstraint("org_id", "code", name="uq_coupons_org_code"),
++    )
++    op.create_index("ix_coupons_org_id", "coupons", ["org_id"])
++    op.create_table(
++        "gift_cards",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("code", sa.String(32), nullable=False, unique=True),
++        sa.Column("balance_cents", sa.Integer(), nullable=False),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++    )
++    op.create_index("ix_gift_cards_org_id", "gift_cards", ["org_id"])
++
++    with op.get_context().autocommit_block():
++        conn = op.get_bind()
++        last_id = None
++        while True:
++            rows = conn.execute(
++                sa.text(
++                    "SELECT id, price FROM products "
++                    "WHERE price_cents IS NULL AND (CAST(:last AS uuid) IS NULL OR id > CAST(:last AS uuid)) "
++                    "ORDER BY id LIMIT :n"
++                ),
++                {"last": last_id, "n": BATCH},
++            ).fetchall()
++            if not rows:
++                break
++            conn.execute(
++                sa.text("UPDATE products SET price_cents = :cents WHERE id = :id"),
++                [{"id": r.id, "cents": int(r.price * 100)} for r in rows],
++            )
++            last_id = str(rows[-1].id)
++
++        op.create_index(
++            "ix_products_org_updated",
++            "products",
++            ["org_id", "updated_at"],
++            postgresql_concurrently=True,
++            if_not_exists=True,
++        )
++
++
++def downgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.drop_index("ix_products_org_updated", table_name="products", postgresql_concurrently=True, if_exists=True)
++    op.drop_table("gift_cards")
++    op.drop_table("coupons")
++    op.drop_column("products", "price_cents")
+diff --git a/app/main.py b/app/main.py
+index f713b5b..d4d952c 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,8 +1,10 @@
+ from fastapi import FastAPI
+ 
+-from app.routers import health, v1_products
++from app.routers import coupons, health, product_sync, v1_products
+ 
+ app = FastAPI(title="shopfront-api")
+ 
+ app.include_router(health.router)
+ app.include_router(v1_products.router)
++app.include_router(product_sync.router)
++app.include_router(coupons.router)
+diff --git a/app/models/coupon.py b/app/models/coupon.py
+new file mode 100644
+index 0000000..5d0280f
+--- /dev/null
++++ b/app/models/coupon.py
+@@ -0,0 +1,31 @@
++import uuid
++from datetime import datetime
++
++from sqlalchemy import DateTime, Integer, String, UniqueConstraint, func
++from sqlalchemy.dialects.postgresql import UUID
++from sqlalchemy.orm import Mapped, mapped_column
++
++from app.models.base import Base
++
++
++class Coupon(Base):
++    __tablename__ = "coupons"
++    __table_args__ = (UniqueConstraint("org_id", "code", name="uq_coupons_org_code"),)
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    code: Mapped[str] = mapped_column(String(32))
++    percent_off: Mapped[int] = mapped_column(Integer)
++    max_redemptions: Mapped[int] = mapped_column(Integer)
++    redemption_count: Mapped[int] = mapped_column(Integer, default=0)
++    expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++
++
++class GiftCard(Base):
++    __tablename__ = "gift_cards"
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    code: Mapped[str] = mapped_column(String(32), unique=True)
++    balance_cents: Mapped[int] = mapped_column(Integer)
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/models/product.py b/app/models/product.py
+index e6a5d8c..b1ceee1 100644
+--- a/app/models/product.py
++++ b/app/models/product.py
+@@ -1,7 +1,7 @@
+ import uuid
+ from datetime import datetime
+ 
+-from sqlalchemy import DateTime, Float, Integer, String, UniqueConstraint, func
++from sqlalchemy import BigInteger, DateTime, Float, Integer, String, UniqueConstraint, func
+ from sqlalchemy.dialects.postgresql import UUID
+ from sqlalchemy.orm import Mapped, mapped_column
+ 
+@@ -17,5 +17,6 @@ class Product(Base):
+     sku: Mapped[str] = mapped_column(String(64))
+     name: Mapped[str] = mapped_column(String(200))
+     price: Mapped[float] = mapped_column(Float)
++    price_cents: Mapped[int | None] = mapped_column(BigInteger, nullable=True)
+     stock: Mapped[int] = mapped_column(Integer, default=0)
+     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/routers/coupons.py b/app/routers/coupons.py
+new file mode 100644
+index 0000000..30f4186
+--- /dev/null
++++ b/app/routers/coupons.py
+@@ -0,0 +1,51 @@
++from fastapi import APIRouter, HTTPException, status
++from pydantic import BaseModel, Field
++
++from app.deps import DbSession, Scope
++from app.services import coupons as coupon_service
++
++router = APIRouter(prefix="/v2", tags=["coupons"])
++
++
++class RedeemRequest(BaseModel):
++    code: str = Field(min_length=3, max_length=32)
++
++
++class RedeemResponse(BaseModel):
++    code: str
++    percent_off: int
++    remaining: int
++
++
++class SpendRequest(BaseModel):
++    code: str = Field(min_length=3, max_length=32)
++    amount_cents: int = Field(gt=0)
++
++
++@router.post("/coupons/redeem", response_model=RedeemResponse)
++async def redeem(body: RedeemRequest, scope: Scope, session: DbSession):
++    code = body.code.strip().upper()
++    try:
++        coupon = await coupon_service.redeem_coupon(session, org_id=scope.org_id, code=code)
++    except coupon_service.CouponNotFound:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "unknown coupon")
++    except coupon_service.CouponExpired:
++        raise HTTPException(status.HTTP_410_GONE, "coupon expired")
++    except coupon_service.CouponExhausted:
++        raise HTTPException(status.HTTP_409_CONFLICT, "coupon fully redeemed")
++    return RedeemResponse(
++        code=coupon.code,
++        percent_off=coupon.percent_off,
++        remaining=coupon.max_redemptions - coupon.redemption_count,
++    )
++
++
++@router.post("/gift-cards/spend")
++async def spend(body: SpendRequest, scope: Scope, session: DbSession):
++    try:
++        remaining = await coupon_service.spend_gift_card(
++            session, org_id=scope.org_id, code=body.code.strip().upper(), amount_cents=body.amount_cents
++        )
++    except coupon_service.InsufficientGiftCard:
++        raise HTTPException(status.HTTP_402_PAYMENT_REQUIRED, "insufficient gift card balance")
++    return {"remaining_cents": remaining}
+diff --git a/app/routers/product_sync.py b/app/routers/product_sync.py
+new file mode 100644
+index 0000000..5d88c39
+--- /dev/null
++++ b/app/routers/product_sync.py
+@@ -0,0 +1,52 @@
++from datetime import datetime, timezone
++
++from fastapi import APIRouter
++from sqlalchemy.dialects.postgresql import insert as pg_insert
++
++from app.deps import DbSession, Scope
++from app.models.product import Product
++from app.schemas.sync import ProductSyncBatch, ProductSyncItem, ProductSyncResult
++
++router = APIRouter(prefix="/v2/sync", tags=["sync"])
++
++
++def _latest_per_sku(items: list[ProductSyncItem]) -> list[ProductSyncItem]:
++    best: dict[str, ProductSyncItem] = {}
++    for it in items:
++        cur = best.get(it.sku)
++        if cur is None or it.client_updated_at > cur.client_updated_at:
++            best[it.sku] = it
++    return list(best.values())
++
++
++@router.post("/products", response_model=ProductSyncResult)
++async def sync_products(batch: ProductSyncBatch, scope: Scope, session: DbSession):
++    items = _latest_per_sku(batch.items)
++    rows = [
++        {
++            "org_id": scope.org_id,
++            "sku": it.sku,
++            "name": it.name,
++            "price": it.price_cents / 100,
++            "price_cents": it.price_cents,
++            "stock": it.stock,
++            "updated_at": it.client_updated_at,
++        }
++        for it in items
++    ]
++    stmt = pg_insert(Product).values(rows)
++    stmt = stmt.on_conflict_do_update(
++        constraint="uq_products_org_sku",
++        set_={
++            "name": stmt.excluded.name,
++            "price": stmt.excluded.price,
++            "price_cents": stmt.excluded.price_cents,
++            "stock": stmt.excluded.stock,
++            "updated_at": stmt.excluded.updated_at,
++        },
++    )
++    result = await session.execute(stmt)
++    await session.commit()
++    return ProductSyncResult(
++        received=len(batch.items), applied=result.rowcount, server_time=datetime.now(timezone.utc)
++    )
+diff --git a/app/routers/v1_products.py b/app/routers/v1_products.py
+index 4439d1f..2013d66 100644
+--- a/app/routers/v1_products.py
++++ b/app/routers/v1_products.py
+@@ -1,3 +1,5 @@
++from datetime import datetime
++
+ from fastapi import APIRouter, Query
+ 
+ from app.deps import DbSession
+@@ -9,5 +11,12 @@ router = APIRouter(prefix="/v1", tags=["v1-legacy"])
+ 
+ 
+ @router.get("/products", response_model=list[LegacyProductOut])
+-async def list_products_v1(auth: LegacyAuthDep, session: DbSession, limit: int = Query(100, ge=1, le=500)):
+-    return await product_service.list_products(session, org_id=auth.org_id, limit=limit)
++async def list_products_v1(
++    auth: LegacyAuthDep,
++    session: DbSession,
++    updated_since: datetime | None = None,
++    limit: int = Query(100, ge=1, le=500),
++):
++    return await product_service.list_products(
++        session, org_id=auth.org_id, updated_since=updated_since, limit=limit
++    )
+diff --git a/app/schemas/sync.py b/app/schemas/sync.py
+new file mode 100644
+index 0000000..a9e2065
+--- /dev/null
++++ b/app/schemas/sync.py
+@@ -0,0 +1,22 @@
++from datetime import datetime
++
++from pydantic import AwareDatetime, BaseModel, Field
++
++
++class ProductSyncItem(BaseModel):
++    sku: str = Field(min_length=1, max_length=64)
++    name: str = Field(max_length=200)
++    price_cents: int = Field(ge=0)
++    stock: int = Field(ge=0)
++    client_updated_at: AwareDatetime
++
++
++class ProductSyncBatch(BaseModel):
++    terminal_id: str = Field(max_length=64)
++    items: list[ProductSyncItem] = Field(min_length=1, max_length=500)
++
++
++class ProductSyncResult(BaseModel):
++    received: int
++    applied: int
++    server_time: datetime
+diff --git a/app/services/coupons.py b/app/services/coupons.py
+new file mode 100644
+index 0000000..c963e61
+--- /dev/null
++++ b/app/services/coupons.py
+@@ -0,0 +1,58 @@
++import asyncio
++from collections import defaultdict
++from datetime import datetime, timezone
++from uuid import UUID
++
++from sqlalchemy import select, update
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.models.coupon import Coupon, GiftCard
++
++
++class CouponNotFound(Exception):
++    pass
++
++
++class CouponExhausted(Exception):
++    pass
++
++
++class CouponExpired(Exception):
++    pass
++
++
++class InsufficientGiftCard(Exception):
++    pass
++
++
++# one lock per coupon so two checkouts cannot both take the last redemption
++_coupon_locks: defaultdict[tuple[UUID, str], asyncio.Lock] = defaultdict(asyncio.Lock)
++
++
++async def redeem_coupon(session: AsyncSession, *, org_id: UUID, code: str) -> Coupon:
++    async with _coupon_locks[(org_id, code)]:
++        stmt = select(Coupon).where(Coupon.org_id == org_id, Coupon.code == code)
++        coupon = (await session.execute(stmt)).scalar_one_or_none()
++        if coupon is None:
++            raise CouponNotFound(code)
++        if coupon.expires_at is not None and coupon.expires_at < datetime.now(timezone.utc):
++            raise CouponExpired(code)
++        if coupon.redemption_count >= coupon.max_redemptions:
++            raise CouponExhausted(code)
++        coupon.redemption_count += 1
++        await session.commit()
++        return coupon
++
++
++async def spend_gift_card(session: AsyncSession, *, org_id: UUID, code: str, amount_cents: int) -> int:
++    res = await session.execute(
++        update(GiftCard)
++        .where(GiftCard.org_id == org_id, GiftCard.code == code, GiftCard.balance_cents >= amount_cents)
++        .values(balance_cents=GiftCard.balance_cents - amount_cents)
++        .returning(GiftCard.balance_cents)
++    )
++    remaining = res.scalar_one_or_none()
++    if remaining is None:
++        raise InsufficientGiftCard(code)
++    await session.commit()
++    return remaining
+diff --git a/app/services/products.py b/app/services/products.py
+index 473cae4..dd41f30 100644
+--- a/app/services/products.py
++++ b/app/services/products.py
+@@ -1,3 +1,4 @@
++from datetime import datetime
+ from uuid import UUID
+ 
+ from sqlalchemy import select
+@@ -6,6 +7,22 @@ from sqlalchemy.ext.asyncio import AsyncSession
+ from app.models.product import Product
+ 
+ 
+-async def list_products(session: AsyncSession, *, org_id: UUID, limit: int = 100) -> list[Product]:
+-    stmt = select(Product).where(Product.org_id == org_id).order_by(Product.sku).limit(limit)
++async def list_products(
++    session: AsyncSession,
++    *,
++    org_id: UUID | None = None,
++    updated_since: datetime | None = None,
++    limit: int = 100,
++) -> list[Product]:
++    stmt = select(Product)
++    if org_id is not None:
++        stmt = stmt.where(Product.org_id == org_id)
++    if updated_since is not None:
++        stmt = stmt.where(Product.updated_at > updated_since)
++    stmt = stmt.order_by(Product.org_id, Product.sku).limit(limit)
+     return list((await session.execute(stmt)).scalars().all())
++
++
++async def export_all_products(session: AsyncSession, *, limit: int = 50_000) -> list[Product]:
++    """Cross-org dump used by the ops export CLI (never wired to an HTTP route)."""
++    return await list_products(session, limit=limit)
+diff --git a/tests/test_coupons.py b/tests/test_coupons.py
+new file mode 100644
+index 0000000..74fbb2f
+--- /dev/null
++++ b/tests/test_coupons.py
+@@ -0,0 +1,45 @@
++from datetime import datetime, timedelta, timezone
++
++import pytest
++
++from app.models.coupon import Coupon, GiftCard
++
++pytestmark = pytest.mark.asyncio
++
++
++async def _coupon(session, org, **kw):
++    c = Coupon(org_id=org.id, code=kw.pop("code", "SAVE10"), percent_off=10, max_redemptions=kw.pop("max_redemptions", 2), **kw)
++    session.add(c)
++    await session.commit()
++    return c
++
++
++async def test_redeem_counts_down(client, org, headers, session):
++    await _coupon(session, org, max_redemptions=2)
++    first = await client.post("/v2/coupons/redeem", json={"code": "save10"}, headers=headers)
++    assert first.json()["remaining"] == 1
++    second = await client.post("/v2/coupons/redeem", json={"code": "SAVE10"}, headers=headers)
++    assert second.json()["remaining"] == 0
++    third = await client.post("/v2/coupons/redeem", json={"code": "SAVE10"}, headers=headers)
++    assert third.status_code == 409
++
++
++async def test_expired_coupon_is_gone(client, org, headers, session):
++    await _coupon(session, org, expires_at=datetime.now(timezone.utc) - timedelta(days=1))
++    resp = await client.post("/v2/coupons/redeem", json={"code": "SAVE10"}, headers=headers)
++    assert resp.status_code == 410
++
++
++async def test_gift_card_spend_and_overspend(client, org, headers, session):
++    session.add(GiftCard(org_id=org.id, code="GC-1", balance_cents=5000))
++    await session.commit()
++    ok = await client.post("/v2/gift-cards/spend", json={"code": "gc-1", "amount_cents": 3000}, headers=headers)
++    assert ok.json()["remaining_cents"] == 2000
++    over = await client.post("/v2/gift-cards/spend", json={"code": "gc-1", "amount_cents": 2001}, headers=headers)
++    assert over.status_code == 402
++
++
++async def test_other_orgs_coupon_is_unknown(client, other_org, headers, session):
++    await _coupon(session, other_org)
++    resp = await client.post("/v2/coupons/redeem", json={"code": "SAVE10"}, headers=headers)
++    assert resp.status_code == 404
+diff --git a/tests/test_product_sync.py b/tests/test_product_sync.py
+new file mode 100644
+index 0000000..576efce
+--- /dev/null
++++ b/tests/test_product_sync.py
+@@ -0,0 +1,50 @@
++from datetime import datetime, timedelta, timezone
++
++import pytest
++from sqlalchemy import select
++
++from app.models.product import Product
++
++pytestmark = pytest.mark.asyncio
++
++T0 = datetime(2026, 5, 1, 9, 0, tzinfo=timezone.utc)
++
++
++def item(sku, *, stock=1, cents=1000, at=T0, name="Widget"):
++    return {"sku": sku, "name": name, "price_cents": cents, "stock": stock, "client_updated_at": at.isoformat()}
++
++
++async def test_sync_inserts_new_products(client, org, headers, session):
++    resp = await client.post(
++        "/v2/sync/products",
++        json={"terminal_id": "t1", "items": [item("A"), item("B", stock=5)]},
++        headers=headers,
++    )
++    assert resp.status_code == 200
++    rows = (await session.execute(select(Product).where(Product.org_id == org.id).order_by(Product.sku))).scalars().all()
++    assert [(r.sku, r.stock) for r in rows] == [("A", 1), ("B", 5)]
++
++
++async def test_sync_updates_existing_product(client, org, headers, session):
++    await client.post("/v2/sync/products", json={"terminal_id": "t1", "items": [item("A", stock=1)]}, headers=headers)
++    later = T0 + timedelta(minutes=5)
++    await client.post(
++        "/v2/sync/products", json={"terminal_id": "t1", "items": [item("A", stock=9, at=later)]}, headers=headers
++    )
++    row = (await session.execute(select(Product).where(Product.org_id == org.id))).scalar_one()
++    assert row.stock == 9
++
++
++async def test_duplicate_skus_in_one_batch_keep_latest(client, org, headers, session):
++    items = [item("A", stock=2, at=T0 + timedelta(minutes=2)), item("A", stock=1, at=T0)]
++    resp = await client.post("/v2/sync/products", json={"terminal_id": "t1", "items": items}, headers=headers)
++    assert resp.status_code == 200
++    row = (await session.execute(select(Product).where(Product.org_id == org.id))).scalar_one()
++    assert row.stock == 2
++
++
++async def test_naive_timestamp_rejected(client, headers):
++    bad = item("A")
++    bad["client_updated_at"] = "2026-05-01T09:00:00"
++    resp = await client.post("/v2/sync/products", json={"terminal_id": "t1", "items": [bad]}, headers=headers)
++    assert resp.status_code == 422
+diff --git a/tests/test_v1_products.py b/tests/test_v1_products.py
+new file mode 100644
+index 0000000..1b76936
+--- /dev/null
++++ b/tests/test_v1_products.py
+@@ -0,0 +1,24 @@
++import pytest
++
++from app.models.product import Product
++
++pytestmark = pytest.mark.asyncio
++
++
++async def test_v1_lists_only_callers_org(client, org, other_org, legacy_headers, session):
++    session.add_all(
++        [
++            Product(org_id=org.id, sku="mine", name="Mine", price=1.0, stock=1),
++            Product(org_id=other_org.id, sku="theirs", name="Theirs", price=1.0, stock=1),
++        ]
++    )
++    await session.commit()
++    resp = await client.get("/v1/products", headers=legacy_headers)
++    assert [p["sku"] for p in resp.json()] == ["mine"]
++
++
++async def test_v1_updated_since_filters(client, org, legacy_headers, session):
++    session.add(Product(org_id=org.id, sku="a", name="A", price=1.0, stock=1))
++    await session.commit()
++    resp = await client.get("/v1/products", params={"updated_since": "2999-01-01T00:00:00+00:00"}, headers=legacy_headers)
++    assert resp.json() == []

@@ -1,0 +1,365 @@
+Harbourline Logistics + Corvane Systems - Renewal and Leeds Expansion Review
+Recorded Tuesday 2026-03-10
+Meeting ID 884 2210 6671
+Transcript generated automatically. Accuracy may vary.
+
+[00:00:40] Dana Whitfield: hi hi can everyone hear me ok
+[00:00:44] Helen Okafor: yes loud and clear dana good morning
+[00:00:48] Tom Brandvold: morning all
+[00:00:51] Marco Estrada: morning um morning sorry I'm on my phone hotspot the wifi at the office is doing its thing again
+[00:01:00] Dana Whitfield: ha classic. helen how was the flight back from chicago
+[00:01:06] Helen Okafor: oh don't ask it was delayed three hours and then they lost my bag so I've been wearing the same blazer since sunday
+[00:01:18] Priya Raman: no way did they find it
+[00:01:22] Helen Okafor: they said it's on a truck. a truck. we are a logistics company and my bag is on a truck somewhere in ohio
+[00:01:34] Tom Brandvold: [laughs] we could track it for you
+[00:01:38] Helen Okafor: please do not tell me about tracking I've had enough of tracking
+[00:01:45] Dana Whitfield: ok well let's give it another minute for yusuf I think he said he'd be a few minutes late his previous call is running over
+[00:01:56] Priya Raman: yeah he pinged me he's in the quarterly close thing
+[00:02:01] Marco Estrada: so dana is it just us three from corvain today or is anil joining from security
+[00:02:10] Dana Whitfield: no anil isn't joining he's got the customer advisory thing. it's me you and priya
+[00:02:20] Marco Estrada: ok cool
+[00:02:22] Tom Brandvold: that's fine we can park the security stuff for when we get to it
+[00:02:29] Helen Okafor: ok let's make a start and yusuf can catch up. dana you drive
+[00:02:37] Dana Whitfield: great thanks. so um the agenda I sent over was five things. one the renewal, so term and pricing, your contract runs out on the thirtieth of april. two the leeds expansion, that's the new depot, seats and modules. three security and legal so sso the questionnaire the dpa. four implementation timeline and training. and then five any other business
+[00:03:11] Helen Okafor: that matches what I have
+[00:03:16] Dana Whitfield: and we've got until about ten to the hour right helen you said you had a hard stop
+[00:03:25] Helen Okafor: I've got a board prep thing so I'll probably have to drop um quarter to or so. tom will carry on for us
+[00:03:40] Tom Brandvold: I'll be here till the end
+[00:03:43] Dana Whitfield: perfect. ok before I dive in does anybody have questions on the agenda
+[00:03:52] Tom Brandvold: yeah one quick one sorry. for leeds does the depot need its own tenant in the relay platform or can it sit under our existing harbor line tenant. because that changes how we do the user permissions
+[00:04:09] Marco Estrada: good question. um there's a couple of ways it can go and it depends on how you want reporting rolled up. let me come back to that one I want to be sure before I say something wrong
+[00:04:25] Tom Brandvold: sure no rush just flagging it
+[00:04:29] Dana Whitfield: ok let's make sure we come back to that. ok so renewal
+[00:04:36] Dana Whitfield: so where we are today you have eighty seats on corbane relay the current contract is a one year term and it renews on the thirtieth of april. what I wanted to float is moving you onto a multi year deal. a three year term gets you twelve percent off list across all the seats and it locks the price against the uplift we're planning for next year
+[00:05:13] Helen Okafor: twelve percent off what we pay now or twelve percent off list
+[00:05:19] Dana Whitfield: off list. so versus what you pay now it's a bit less than that because you already have a legacy discount, but it works out to about a nine percent improvement on your current effective rate
+[00:05:38] Helen Okafor: ok that's useful. tom what do you think from the platform side
+[00:05:45] Tom Brandvold: honestly we're not going anywhere. relay is embedded in dispatch at all four depots, ripping it out is a two year project. so a long term is fine by me
+[00:06:00] Helen Okafor: yeah. ok three years works for us then
+[00:06:05] Dana Whitfield: great. so three year term twelve percent off list
+[00:06:10] Helen Okafor: yep
+[00:06:12] Tom Brandvold: yes fine
+[00:06:15] Dana Whitfield: wonderful. honestly if you sign this week I'll fly to leeds myself and bake the cake for the opening
+[00:06:26] Helen Okafor: [laughs] I will absolutely hold you to that
+[00:06:31] Marco Estrada: she can't bake. I've seen the office potluck
+[00:06:36] Dana Whitfield: rude. ok moving on
+[00:06:40] Priya Raman: can I just add on the renewal side the paperwork is the same order form we used last time so it's not a big lift on your end
+[00:06:54] Tom Brandvold: good
+[00:06:56] Helen Okafor: so just so I'm clear the eighty seats stay as is and the leeds seats are on top of that
+[00:07:08] Dana Whitfield: right exactly. and that's where I want to go next but I see yusuf just joined
+[00:07:18] Yusuf Karimi: [inaudible] sorry sorry everybody can you hear me I was stuck in the close call
+[00:07:26] Dana Whitfield: hey yusuf we hear you. no worries we've only been going a few minutes
+[00:07:34] Yusuf Karimi: ok great I'll just get my camera sorted. um just carry on I'll catch up I have the order form from last year open
+[00:07:47] Helen Okafor: yusuf we've been talking about the term, I'll fill you in on that in a sec
+[00:07:57] Dana Whitfield: and we'll loop back to the commercial piece with you so you have the numbers
+[00:08:07] Yusuf Karimi: perfect thanks
+[00:08:09] Marco Estrada: before we go on can I say one thing about the optimizer because I think it's going to matter for the expansion
+[00:08:23] Dana Whitfield: go for it
+[00:08:26] Marco Estrada: so for leeds we're proposing forty seats of relay dispatch plus the route optimizer module. the optimizer is the thing that auto plans the daily runs so your dispatchers aren't doing it by hand in a spreadsheet. in the other four depots you don't have it and they've told us in the reviews they really want it
+[00:08:52] Tom Brandvold: yeah that's the thing the leads depot is a bit different, it's a new building new team lots of new hires. no legacy spreadsheets which is kind of nice
+[00:09:09] Helen Okafor: ha it's leeds not leads. the auto caption's going to have a field day
+[00:09:16] Tom Brandvold: [laughs] yeah sorry I do it all the time
+[00:09:22] Helen Okafor: ok so forty seats and the optimizer for leeds. that's roughly what I had in my budget, can we just make sure we're talking about the total number
+[00:09:34] Dana Whitfield: so forty new seats takes you to a hundred and twenty total. does forty work for you
+[00:09:44] Helen Okafor: forty works. that's the number from ops planning, forty dispatchers at launch
+[00:09:52] Dana Whitfield: great. forty it is then. and the optimizer is in the package
+[00:09:59] Helen Okafor: in the package yes
+[00:10:03] Tom Brandvold: and for what it's worth I think we need it. otherwise leeds is going to be the only depot hand routing and we just spent a year trying to standardize
+[00:10:18] Marco Estrada: the other thing for tom is the integration piece, the webhooks into your tms. leeds will need the same set up as the other depots so
+[00:10:32] Marco Estrada: tom would you mind getting the leeds firewall opened for our egress ips before we start testing. I'll send you the list of addresses
+[00:10:45] Tom Brandvold: yep
+[00:10:48] Dana Whitfield: ok good. now go live. we've been working back from the depot opening, which I understand is that week. so we're targeting wednesday the twenty second of april for go live. helen
+[00:11:04] Helen Okafor: yeah
+[00:11:06] Dana Whitfield: tom ok with that
+[00:11:10] Tom Brandvold: ok
+[00:11:13] Dana Whitfield: great, wednesday the twenty second
+[00:11:17] Priya Raman: and for training what I'd like to propose is two full days onsite in leeds the week before go live. I'd come up and run it with the shift leads and the first wave of dispatchers
+[00:11:32] Helen Okafor: oh I love that. that's what we did at the last depot and it made all the difference
+[00:11:43] Tom Brandvold: agreed
+[00:11:45] Priya Raman: great so two days onsite in leeds before go live. I'll make that part of the plan
+[00:11:57] Helen Okafor: perfect let's do that
+[00:12:01] Dana Whitfield: and just to say thank you to everyone, it's great to be growing with you. um while yusuf's getting settled I want to say something on the pricing for the expansion
+[00:12:15] Yusuf Karimi: sorry what was that, I missed it can you say again about the expansion
+[00:12:23] Dana Whitfield: yeah so for the leeds seats the same twelve percent off list applies, so the forty seats come in at the same per seat rate as the eighty
+[00:12:38] Yusuf Karimi: ok I see. and that's three years for all hundred twenty
+[00:12:44] Dana Whitfield: that's what we talked about yes
+[00:12:48] Yusuf Karimi: hm ok. I'm going to need to look at something. keep going
+[00:12:54] Helen Okafor: if we ever buy the rotterdam business we'd be talking about two hundred more seats on top. but that's a someday thing that's not on the table
+[00:13:06] Dana Whitfield: noted. we'd love that conversation whenever it happens
+[00:13:11] Marco Estrada: and while we're dreaming someday it'd be really nice to have a customer facing eta widget on the relay tracking page. that's more of a roadmap wish list item for us honestly
+[00:13:29] Tom Brandvold: we'd use that
+[00:13:32] Helen Okafor: tangent sorry but tom did we sort out the tracklon boxes in the new vans. because I heard the vendor was late again
+[00:13:43] Tom Brandvold: yeah so the track lawn vendor shipped the first thirty boxes last week, the rest are due by the end of the month. the issue is the firmware they ship with is the old one and it doesn't report the ignition event properly
+[00:14:02] Helen Okafor: so does that mean we can't use them for the ignition based eta
+[00:14:11] Tom Brandvold: not until they push the firmware update. I've got a call with them thursday. it's a mess
+[00:14:19] Priya Raman: that's frustrating. we've seen that with a few customers
+[00:14:25] Marco Estrada: I can look at whether the relay mobile app can fall back on phone gps for the drivers while that's sorted. I mean we can look, no promises
+[00:14:40] Helen Okafor: it's fine let's not solve the hardware problem on this call. that's a harbourline problem
+[00:14:50] Tom Brandvold: yeah it's mine to solve
+[00:14:54] Dana Whitfield: ok back to the agenda
+[00:14:59] Priya Raman: totally unrelated but I'm running the manchester marathon in april so if I sound distracted that's why. I've been up at five every day
+[00:15:10] Helen Okafor: wow good for you priya. which weekend
+[00:15:15] Priya Raman: the twelfth. so ten days before the go live. I'm fine, I'll be there. I'll be sore but I'll be there
+[00:15:26] Helen Okafor: you're a machine
+[00:15:30] Dana Whitfield: ok ok. now yusuf I want to get you the numbers so you have them in front of you. and I think you asked for something around usage
+[00:15:47] Yusuf Karimi: yes so for the seat sizing I need to see the actual peak concurrent dispatchers over the last twelve months across the four depots. because if we're buying eighty and we never go above sixty at peak I'd rather not pay for twenty empty seats
+[00:16:06] Dana Whitfield: totally fair. I can pull that report. I can do that
+[00:16:12] Dana Whitfield: actually no wait. priya has done these usage pulls for harbourline before and she knows which dashboards to use. priya can you take it
+[00:16:23] Priya Raman: sure. I can have that to you tomorrow
+[00:16:28] Yusuf Karimi: great. thank you
+[00:16:31] Priya Raman: it'll be the peak concurrent by depot by month. I'll send it to you and helen
+[00:16:40] Helen Okafor: thanks priya
+[00:16:43] Yusuf Karimi: ok and I should say. dana you said three years. um. I need to flag something. our board policy on committed spend, anything over two years needs a separate board approval. it's a thing from the audit last year. so I can't just sign a three year commitment
+[00:17:02] Dana Whitfield: ah. ok. that's a real constraint
+[00:17:06] Helen Okafor: oh I forgot about that. yusuf is that a hard rule or an approval thing
+[00:17:14] Yusuf Karimi: it's an approval thing but the next board meeting isn't until june, after the renewal. so for the thirtieth of april I realistically need it to be two years or less
+[00:17:30] Helen Okafor: ok then. let's do two years
+[00:17:36] Dana Whitfield: ok. so the trade off is that the deeper discount is tied to the three year commitment. for a two year it would be eight percent off list
+[00:17:51] Helen Okafor: eight percent. ok. that's fine. two years eight percent
+[00:17:57] Tom Brandvold: [crosstalk] fine by me
+[00:18:01] Yusuf Karimi: that works for finance
+[00:18:05] Dana Whitfield: ok two years, eight percent, applies to all hundred and twenty seats
+[00:18:11] Yusuf Karimi: great. and dana can you resend the order form with the new term and the seat count so I can start the paperwork
+[00:18:25] Marco Estrada: yes I'll get the revised order form out on thursday I just need my deal desk to bless the eight percent
+[00:18:38] Yusuf Karimi: thursday this week is fine
+[00:18:42] Dana Whitfield: and it's mostly me on the paperwork so thursday works. marco you're a sales engineer not a contracts guy
+[00:18:54] Marco Estrada: I'm technical, paper is all dana, I don't touch paper
+[00:19:00] Dana Whitfield: that was literally what I just said
+[00:19:05] Yusuf Karimi: sorry I'm confused who sends it
+[00:19:09] Dana Whitfield: me. I send it. thursday
+[00:19:13] Yusuf Karimi: great. and on our side I need a purchase order raised before you can invoice. I'll need that raised by the fourteenth of april, sorry, the seventh. the fourteenth is when the po window closes but the seventh is when finance wants it in so we have a buffer
+[00:19:33] Helen Okafor: yusuf is that doing the po or approving it
+[00:19:37] Yusuf Karimi: me. I raise it. helen approves it
+[00:19:42] Helen Okafor: right ok
+[00:19:44] Yusuf Karimi: and does the eight percent also hold if we add the rotterdam business next year. because helen just mentioned two hundred seats
+[00:19:55] Dana Whitfield: well we're always keen to look after loyal customers like harbourline. I'd say let's have that conversation when we get there
+[00:20:05] Yusuf Karimi: ok
+[00:20:06] Helen Okafor: ok I think the commercial side is clear
+[00:20:11] Dana Whitfield: wonderful
+[00:20:13] Dana Whitfield: before we get deeper into leeds I always like a quick temperature check. how's relay been for you guys over the last year. good bad ugly
+[00:20:26] Helen Okafor: honestly mostly good. the dispatchers like it, the depot managers like the dashboards. I don't get complaints which in my job is the same as a compliment
+[00:20:37] Tom Brandvold: I'd say reporting is slow on monday mornings. the weekly roll up takes like four minutes to load and the depot managers all hit it at once
+[00:20:53] Marco Estrada: yeah that's the nightly batch window colliding with the monday spike. we moved the batch window in the six point four release and it's rolling out to your region in the next maintenance window so that should go away
+[00:21:14] Tom Brandvold: ok good
+[00:21:16] Helen Okafor: the drivers complain the app drifts on gps in the tunnels, around the docks especially
+[00:21:24] Priya Raman: that's partly the phone to be fair but there's a smoothing setting that came in with six four as well so it should be better
+[00:21:36] Helen Okafor: ok. and the support response times in december were not great. I had two tickets that sat for a day
+[00:21:46] Dana Whitfield: I saw those. that was the holiday cover and it wasn't good enough, I'll own that. it's partly why I want to talk about the premium support option a bit later
+[00:22:00] Yusuf Karimi: for me it's the invoice portal, I keep getting logged out every fifteen minutes, I'm trying to download a pdf and bam login screen
+[00:22:14] Dana Whitfield: [laughs] yeah that's a known annoyance. the session timeout is a security setting and it's a bit aggressive. we know
+[00:22:27] Yusuf Karimi: it's fine I just wanted to complain to someone
+[00:22:33] Helen Okafor: that's what these calls are for
+[00:22:37] Dana Whitfield: and the good stuff. you did something like fourteen thousand runs a week across the four depots last quarter and the on time rate went up two points. I'm just saying you should be proud of that
+[00:22:53] Helen Okafor: the on time number is the one the board looks at so thank you
+[00:23:00] Tom Brandvold: I'll say the ignition thing with the tracklon boxes, nothing to do with relay, but it's making me twitchy about the whole telematics chain
+[00:23:12] Helen Okafor: tom we'll get to it. it's not this call
+[00:23:17] Dana Whitfield: ok good. so then leeds
+[00:23:22] Dana Whitfield: so let me put the whole picture on the screen. hundred and twenty seats at eight percent off list, plus the route optimizer module for leeds at the list price for the forty seats. can everyone see that
+[00:23:38] Tom Brandvold: yep I see it
+[00:23:41] Helen Okafor: hang on go back up. what's that optimizer number per year
+[00:23:49] Dana Whitfield: thirty eight thousand a year for the forty seats. and with the eight percent that comes down a little but not a lot because the module discount is smaller
+[00:24:04] Helen Okafor: ok. so that's the problem. when I put leeds in the budget I had the seats at the twelve percent number and I had the optimizer at roughly zero because I thought it was bundled. now the seats cost more and the optimizer is thirty eight on top. that doesn't fit what the cfo signed off
+[00:24:27] Tom Brandvold: it was never bundled, we talked about that at the start of the year, marco said it was an add on
+[00:24:39] Marco Estrada: it's always been a separate module yeah, I don't think anybody said bundled but I could have been unclear
+[00:24:47] Helen Okafor: no I think that's on me I just assumed. anyway. let's park the optimizer. forty seats only for leeds, no optimizer, and we can revisit next year
+[00:25:01] Dana Whitfield: you're sure
+[00:25:05] Helen Okafor: I'm sure. I can't go back to the cfo for thirty eight thousand dollars this quarter
+[00:25:15] Marco Estrada: that's totally fine from a technical point of view, the optimizer is a licence flag, you can turn it on at any point later and it picks up the history
+[00:25:32] Tom Brandvold: I'll just say for the record I think leeds is going to struggle without it. but I understand the budget
+[00:25:41] Helen Okafor: noted tom. I hear you. but we park it
+[00:25:47] Dana Whitfield: ok so seats only. forty seats no optimizer. I'll fix that on the order form
+[00:25:54] Yusuf Karimi: sorry just so I'm following, the order form is the one dana is sending thursday, so hundred twenty seats two years eight percent no optimizer
+[00:26:09] Dana Whitfield: correct
+[00:26:11] Yusuf Karimi: ok good
+[00:26:14] Priya Raman: and I should say it makes the onboarding simpler too, one less module to configure
+[00:26:22] Tom Brandvold: mm
+[00:26:24] Dana Whitfield: ok. so I think that's agenda item two done. should we go to security
+[00:26:33] Helen Okafor: yes please I want to make sure legal is on track
+[00:26:42] Dana Whitfield: great. so there are three things in there. there's the sso set up, there's the security questionnaire your team sent over, and there's the D P A which I know your counsel has
+[00:27:00] Tom Brandvold: yeah. let me say where we are on each. the questionnaire is the one that's blocking us. it's the standard one, about two hundred questions, we sent it to anneal at the start of the month
+[00:27:20] Marco Estrada: right. we've got most of it filled in. the pen test section needs anneal's team and they've been in a release crunch. I think we could turn it around by the end of next week
+[00:27:40] Tom Brandvold: end of next week. hmm. that might be a problem actually. beth wants it before she does the dpa review
+[00:27:52] Helen Okafor: right beth is our general counsel's deputy, she's the one on the dpa. when is her review again
+[00:28:01] Tom Brandvold: the eighteenth. she said she wants to have the questionnaire in her hands before then so she can cross reference the sub processors
+[00:28:13] Marco Estrada: ok so the eighteenth is next wednesday. so we'd need it before. what if I said tuesday the seventeenth
+[00:28:23] Tom Brandvold: that would be great. tuesday the seventeenth
+[00:28:27] Marco Estrada: it's a stretch but I'll push anil. I'll own getting it back to you by then
+[00:28:34] Dana Whitfield: and I'll back marco up with anil's manager if he needs it
+[00:28:41] Tom Brandvold: perfect thanks
+[00:28:43] Dana Whitfield: so questionnaire tuesday the seventeenth. now the dpa. helen you've been in touch with beth
+[00:28:52] Helen Okafor: yes. beth has the draft dpa and she's going through it. she told me last week she'd have the redlines back to you by the twenty fourth. I've already asked her to hold to that
+[00:29:13] Dana Whitfield: great. twenty fourth of march. beth is the contact for redlines then. I'll send her the editable word version if she doesn't have it
+[00:29:26] Helen Okafor: she has it. she's a stickler, she's already got it in track changes
+[00:29:35] Dana Whitfield: [laughs] my favourite kind of lawyer
+[00:29:40] Helen Okafor: but I'll flag the one thing she's worried about. it's the support access clause. your support engineers are in the us and the drivers in the leeds depot are uk residents so beth's worried about the data transfer. she said she may not be able to accept the clause as is
+[00:30:09] Dana Whitfield: ok. that's useful to know up front
+[00:30:14] Marco Estrada: ok so if she says no to that clause then I can scope an eu only support model for harbourline. I mean we've done it for two other customers, it's a thing. but I'd only do the work if she actually says no
+[00:30:33] Dana Whitfield: right. so if beth rejects the support access clause marco will scope the eu only support option
+[00:30:42] Marco Estrada: yes
+[00:30:43] Helen Okafor: that's fine. if she's ok with it then we don't need it
+[00:30:50] Tom Brandvold: right
+[00:30:52] Dana Whitfield: and last sso. tom who owns the okta side on your end who would be the one to set up the samel connection on the harbourline side
+[00:31:09] Dana Whitfield: that'd be me, I run the identity provider here, I admin octa. I can send you the sample metadata so you can load it on your side. I've been meaning to rotate some stuff anyway
+[00:31:29] Marco Estrada: great thanks tom. that's what we need
+[00:31:33] Tom Brandvold: yeah that's me then. I'll send the metadata
+[00:31:39] Dana Whitfield: ok good, so that's the sso covered
+[00:31:45] Tom Brandvold: and I should say, on the webhook side, the problem in february where the webhooks stopped for two days. that was my fault. I never rotated the api key when the contractor left and it expired and I didn't notice. I know you guys spent a lot of time on it
+[00:32:06] Marco Estrada: no worries tom it happens. it was a good test of the alerting, we found some gaps in our own monitoring
+[00:32:18] Priya Raman: and while we're confessing I dropped the ball on the training invites in january. the shift leads for the glasgow depot never got them. sorry about that
+[00:32:34] Helen Okafor: it's fine. we got there in the end
+[00:32:40] Priya Raman: I know but still
+[00:32:44] Dana Whitfield: ok. group therapy over. um let me check the time. we're at about thirty two minutes. so we're going to go to the timeline in a moment but I want to check you're all ok with the order form thursday and the things that I owe you
+[00:33:07] Yusuf Karimi: I think we're good. I do have a question about what happens to the price in year two
+[00:33:15] Dana Whitfield: great. so it's flat. two year term the price is locked for both years, no uplift. that was part of why we wanted the longer term
+[00:33:31] Yusuf Karimi: ok. flat both years. good. that's what I'll write in the memo
+[00:33:37] Dana Whitfield: and invoicing is annual in advance on the thirtieth of april each year
+[00:33:46] Yusuf Karimi: annual in advance yes ok. that's the same as now
+[00:33:54] Helen Okafor: ok good
+[00:33:56] Tom Brandvold: while we're talking about the platform side, I've been thinking about whether we move dispatchers over to the mobile app instead of desktop at some point. maybe tablets in the vans. honestly I'm just thinking out loud, I haven't thought it through and I don't have an opinion yet
+[00:34:19] Marco Estrada: it's an interesting use case, we have customers doing that
+[00:34:27] Tom Brandvold: yeah it's just a thought, ignore me
+[00:34:32] Helen Okafor: ok let's not go down that road today
+[00:34:37] Dana Whitfield: and um the other topic on my list which isn't on the agenda is support. we have a premium support tier. it's twenty four seven with a named engineer and a one hour response on severity one. it's about eighteen thousand a year. I wanted to put that in front of you because leeds will be running shifts around the clock
+[00:35:02] Helen Okafor: oh that's interesting. leeds does run twenty four hours in the first month, because of the parcel peak. hm
+[00:35:11] Tom Brandvold: it's worth a look. I'd probably want it for at least the first three months
+[00:35:21] Helen Okafor: ok but I can't decide that today, the cfo has to see it. it's an opex line
+[00:35:31] Dana Whitfield: of course
+[00:35:34] Helen Okafor: let me think about where it goes. it probably needs to go to the steering committee. they meet on the twenty sixth. let's decide it there
+[00:35:49] Dana Whitfield: perfect. so premium support goes to the steering committee on the twenty sixth and you'll decide there
+[00:36:00] Helen Okafor: yes
+[00:36:03] Tom Brandvold: yes
+[00:36:05] Dana Whitfield: great let's go to timeline. pria do you want to walk through
+[00:36:12] Priya Raman: sure. so the way I see it the work in the next six weeks is basically four blocks. there's the leeds workspace configuration which is mostly me and marco, there's the integration piece with your tms which is tom's team, there's user acceptance testing with the shift leads, and then training and go live
+[00:36:35] Helen Okafor: and what's the dependency on us
+[00:36:38] Priya Raman: the big ones are the firewall, the sso metadata, and getting the shift leads released to test. if those are slow then uat gets squeezed. I'd like uat to start in the first week of april if we can
+[00:37:01] Tom Brandvold: that's doable. the leeds network team is quick, I've worked with them before
+[00:37:10] Priya Raman: and the other thing is the sandbox. marco can you confirm that the leeds sandbox is on the same build as production this time. because last time the sandbox was a version behind and we spent a day chasing ghosts
+[00:37:30] Marco Estrada: yeah it'll be the same build. they fixed that after the last depot
+[00:37:39] Priya Raman: great
+[00:37:41] Helen Okafor: something else that's been bugging me. when the leeds team start they're going to be mostly brand new hires. none of them know our dispatch rules. we're going to need some kind of onboarding checklist for the leeds dispatchers. what we do in what order, who to call when a van breaks down. somebody should write that up
+[00:38:13] Tom Brandvold: yeah that would help
+[00:38:17] Dana Whitfield: mm. definitely
+[00:38:20] Marco Estrada: it would be good to have for the training too I mean
+[00:38:26] Yusuf Karimi: we've got a lot on at the moment I'd say, with the close
+[00:38:33] Priya Raman: [crosstalk] I can share the template we used at
+[00:38:38] Tom Brandvold: [crosstalk] it's the cargo thing
+[00:38:43] Helen Okafor: sorry go ahead priya
+[00:38:46] Priya Raman: no no it's nothing go ahead
+[00:38:50] Helen Okafor: I was going to say let's move on, we'll figure it out. but it does need to exist
+[00:38:59] Dana Whitfield: ok
+[00:39:01] Tom Brandvold: um can I go back to the optimizer. I don't want to belabour it. I said for the record but I've been thinking while priya was talking. the shift leads are the ones testing in uat and if they can't test the auto planning, then at go live they've never seen it
+[00:39:25] Helen Okafor: tom we parked it for budget. I was clear
+[00:39:31] Tom Brandvold: I know and I accept that. but what if there's a version that doesn't hit the budget. marco I seem to remember you guys do trials
+[00:39:45] Marco Estrada: we do. we can switch the optimiser on as a pilot. ninety days. you get the full module, your dispatchers use it on real runs, and at the end of the ninety days you decide whether to convert it to a paid module or switch it off. the history stays either way
+[00:40:14] Helen Okafor: so it wouldn't be in the committed number on the order form
+[00:40:22] Marco Estrada: it'd be a separate line, a pilot, not part of the two year commitment. I'd have to check how it's documented but that's how we've done it for others
+[00:40:39] Dana Whitfield: that's right, we do it on a pilot addendum
+[00:40:45] Helen Okafor: hm. ok. that I can live with. if it's a pilot and we can walk away at ninety days with no penalty
+[00:40:57] Dana Whitfield: no penalty
+[00:40:59] Helen Okafor: then yes. let's do the optimizer, but as a pilot, ninety days. not the full module. the permanent one stays parked
+[00:41:09] Tom Brandvold: thank you. that's all I wanted
+[00:41:13] Dana Whitfield: great. so forty seats plus the optimizer on a ninety day pilot. I'll add the pilot addendum to the order form thursday
+[00:41:23] Helen Okafor: wait, is the pilot free or do we pay for the ninety days
+[00:41:29] Dana Whitfield: um. that's a good question
+[00:41:34] Marco Estrada: I think it depends on the deal. some customers get it free some pay a reduced rate. I honestly don't know what the policy is right now
+[00:41:46] Helen Okafor: ok. well that matters to the budget
+[00:41:51] Yusuf Karimi: it matters a lot to me, I'd need to put a number in the forecast
+[00:42:00] Dana Whitfield: yeah. I hear you
+[00:42:04] Helen Okafor: ok we'll come back to it
+[00:42:08] Tom Brandvold: ok
+[00:42:11] Priya Raman: should we move on to the training bit then
+[00:42:17] Helen Okafor: actually before we do I'm going to have to drop. I'm sorry. board prep has moved up. I've got everything I need from today. yusuf tom you've got my authority on the commercial and the technical side
+[00:42:37] Dana Whitfield: of course helen. thank you so much for your time
+[00:42:43] Helen Okafor: thanks everybody. priya good luck with the marathon
+[00:42:48] Priya Raman: thank you
+[00:42:51] Marco Estrada: bye helen
+[00:42:53] Tom Brandvold: bye helen. I'll keep an eye on the things
+[00:43:00] Dana Whitfield: ok so helen has left us. um yusuf are you ok to stay on
+[00:43:08] Yusuf Karimi: yeah I've got till the end
+[00:43:12] Dana Whitfield: great
+[00:43:15] Tom Brandvold: so that was fast. I thought she'd be here for the training
+[00:43:23] Priya Raman: ok so on training. tom you've got the shift leads, right. who's the best contact to coordinate the sessions
+[00:43:34] Tom Brandvold: that's going to be the leeds ops manager once they hire one, which they're still doing. until then it's me and the depot supervisor
+[00:43:47] Priya Raman: ok. then you're my point of contact for scheduling
+[00:43:53] Tom Brandvold: with the travel freeze that helen put in on monday, it's all remote for training anyway, right? nobody's allowed to get on a train to leeds until the end of april
+[00:44:09] Priya Raman: right. yeah. so it's two half days over video then, mornings, so the shift leads can still run their afternoon shifts
+[00:44:21] Tom Brandvold: perfect
+[00:44:23] Yusuf Karimi: sounds good. and travel's a budget line so it saves a bit
+[00:44:30] Priya Raman: it does. ok moving on
+[00:44:34] Yusuf Karimi: sorry one more on the premium support thing from earlier. does that apply just to leeds or to the whole account
+[00:44:48] Dana Whitfield: it's account level. all five depots would be covered, not just leeds, it's not something we can scope to one depot
+[00:45:00] Yusuf Karimi: ok so the eighteen thousand is for the whole account. that's a bit more palatable
+[00:45:10] Dana Whitfield: that's the way I'd think about it yes
+[00:45:16] Tom Brandvold: for the roles in leeds I assume we do what the other depots do. dispatcher, shift lead and a read only viewer for the depot manager
+[00:45:28] Priya Raman: yes same three roles. and the okta group mapping is the same attributes as the other four so you shouldn't need to change anything on that side
+[00:45:43] Marco Estrada: right, same attributes, there's nothing new there
+[00:45:49] Tom Brandvold: perfect. and there's no historic data to import for leeds right. it's a brand new depot
+[00:45:59] Priya Raman: correct. the driver and vehicle records come in from your tms feed once the integration's live, so nothing to migrate
+[00:46:08] Tom Brandvold: great
+[00:46:10] Yusuf Karimi: that's the simplest implementation I've heard of
+[00:46:15] Priya Raman: it's the benefit of a greenfield. the last one had eleven years of data to clean and it took forever
+[00:46:24] Marco Estrada: I remember that. we found three hundred duplicate vehicles
+[00:46:29] Priya Raman: and one van that had been sold in twenty nineteen and was still dispatching
+[00:46:36] Tom Brandvold: [laughs] that was the one in manchester
+[00:46:41] Dana Whitfield: ok good times. I think training is covered
+[00:46:47] Dana Whitfield: and just on training that's flowing into something I wanted to suggest which is regular business reviews. what I'd propose is a quarterly business review so we sit down each quarter, usage, roadmap, tickets, health of the account. I'll get it into the calendar
+[00:47:13] Yusuf Karimi: that sounds like a lot of calendar time
+[00:47:17] Tom Brandvold: yeah I'd have to see what helen thinks, she's the one that goes to those. I'd want to see what's in the agenda first
+[00:47:31] Dana Whitfield: sure sure. it's an hour a quarter, nothing crazy
+[00:47:37] Tom Brandvold: I hear you. let's talk about it another time
+[00:47:42] Dana Whitfield: of course. we can revisit
+[00:47:47] Priya Raman: back to timeline. one more thing from me. on the go live. I run a readiness check with the customer, it's a checklist, we go through connectivity, users, data, the escalation path. I'll run the readiness check the day before go live
+[00:48:12] Tom Brandvold: that would be good. is that a call or do you send something over
+[00:48:19] Priya Raman: it's a call. thirty minutes. I'll send the invite
+[00:48:26] Tom Brandvold: ok
+[00:48:28] Marco Estrada: tom while I think of it, the tenant question you asked at the start. I've checked with our platform folks. the leeds depot can live under your existing tenant, same tenant, as its own workspace. you get a roll up report across all five depots and the permissions are set per workspace
+[00:48:53] Tom Brandvold: ok good. that's what I hoped. that's much simpler for the roll up
+[00:49:02] Marco Estrada: yep so same tenant, separate workspace
+[00:49:08] Tom Brandvold: great
+[00:49:09] Dana Whitfield: before I do the recap, agenda item five, any other business. anything anyone wants to raise
+[00:49:18] Tom Brandvold: just a quick one. the six point five release marco, do you know when that lands. because the dispatchers keep asking about the new map layer
+[00:49:32] Marco Estrada: it's targeted for april but it's slipped twice so I wouldn't plan around it. don't tell the dispatchers a date
+[00:49:42] Tom Brandvold: ha ok. I'll tell them soonish
+[00:49:46] Yusuf Karimi: nothing from me. well, congratulations on the marathon priya
+[00:49:52] Priya Raman: thank you. fingers crossed for my knees
+[00:49:57] Marco Estrada: I'll run the last mile with you priya
+[00:50:01] Priya Raman: you will not. you get winded going up the stairs
+[00:50:08] Marco Estrada: that's a lie, the lift was broken
+[00:50:13] Dana Whitfield: [laughs] ok ok. I'll do the recap
+[00:50:17] Dana Whitfield: so we agreed three year term at twelve percent off list across the hundred and twenty seats
+[00:50:26] Yusuf Karimi: sorry dana it's two years. it's two years at eight. we changed that when I joined, because of the board policy
+[00:50:37] Dana Whitfield: oh god you're right, I'm sorry. I was reading from my old notes. two years, eight percent, a hundred and twenty seats. thank you yusuf, that would have been a fun order form
+[00:50:54] Yusuf Karimi: [laughs] my cfo would have had my head
+[00:50:59] Dana Whitfield: ok so two years eight percent, forty seats for leeds. the optimizer on a ninety day pilot, pricing for the pilot tbd. go live wednesday the twenty second of april. training remote and the premium support question goes to the steering committee on the twenty sixth
+[00:51:26] Tom Brandvold: that matches mine
+[00:51:29] Yusuf Karimi: me too
+[00:51:32] Dana Whitfield: and the follow ups. I send the order form thursday. priya the usage report tomorrow. marco the questionnaire by tuesday the seventeenth. beth redlines on the twenty fourth. yusuf the po by the seventh of april. tom the sso metadata and the firewall. and priya the readiness check the day before go live
+[00:51:54] Priya Raman: yep
+[00:51:56] Marco Estrada: and the egress ip list to tom
+[00:52:00] Dana Whitfield: and the egress ip list to tom, thank you marco
+[00:52:07] Tom Brandvold: I think that's all of it
+[00:52:11] Yusuf Karimi: I just want to double check about the pilot, someone has to come back to me on that, whether it's free
+[00:52:21] Dana Whitfield: yeah. ok. um. it's an open one for now
+[00:52:27] Yusuf Karimi: ok. I'll need it before the forecast locks though
+[00:52:34] Dana Whitfield: understood
+[00:52:36] Tom Brandvold: ok one last thing from me and it's a small one. the tracklon thing from earlier. the firmware, you said marco you could look at the phone gps fallback. I don't want to hold you to it
+[00:52:53] Marco Estrada: yeah no it was a maybe. I'll see if I can find anything but I'm not going to promise
+[00:53:02] Tom Brandvold: that's fine I'm not asking
+[00:53:07] Dana Whitfield: ok. thank you all. that was a productive hour. and sorry we ran over
+[00:53:15] Tom Brandvold: sorry one thing before you all go, not a work thing. marco the maintenance window for the six point four rollout, which night is that, because I want to know if it clashes with the weekend peak
+[00:53:29] Marco Estrada: it's the second sunday of the month, early hours, two to four uk time. so not the peak
+[00:53:38] Tom Brandvold: ok good that's fine
+[00:53:41] Yusuf Karimi: while we're all still here, the invoice format, is it still the same pdf with the po number on top. because ap rejects anything without the po on it
+[00:53:53] Dana Whitfield: same format yes, the po number sits in the header block. if it's on the order form it carries through
+[00:54:04] Yusuf Karimi: great that's all I needed
+[00:54:08] Priya Raman: tom is the leeds building actually finished, I saw a photo with scaffolding
+[00:54:15] Tom Brandvold: finished enough. there was a leak in the car park last month, the roofers are still on site, helen's got hard hats on the shopping list for the opening
+[00:54:28] Helen Okafor: [inaudible]
+[00:54:30] Tom Brandvold: that's just the echo, helen's gone. I thought I heard her. anyway
+[00:54:38] Marco Estrada: you've got the same wifi as me then
+[00:54:42] Tom Brandvold: [laughs] worse
+[00:54:46] Dana Whitfield: ok that's the lot. thank you all, really. have a good week and priya get some rest before the marathon
+[00:54:57] Priya Raman: I will, thank you. bye all
+[00:55:00] Tom Brandvold: thanks everyone
+[00:55:02] Yusuf Karimi: bye
+[00:55:04] Marco Estrada: bye

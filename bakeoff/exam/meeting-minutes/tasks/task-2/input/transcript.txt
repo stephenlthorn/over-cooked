@@ -1,0 +1,274 @@
+MEETING: Quillmark - Mobile v3.0 launch planning (internal) | DATE: Monday, April 6, 2026 | ATTENDEES: Rosa Lindqvist (Head of Product, chair), Ben Okafor (iOS Lead), Leah Sandoval (Android Lead), Jules Park (Backend Lead), Omar Haddad (QA Lead), Kat Morrow (Product Designer), Kate Moreau (Product Marketing Manager)
+[00:00:06] Rosa Lindqvist: okay i think that's everyone except Jules
+[00:00:15] Ben Okafor: he said he's coming from the dentist
+[00:00:24] Rosa Lindqvist: oh poor guy okay
+[00:00:33] Kat Morrow: is this the one where he's getting the crown
+[00:00:42] Ben Okafor: i think so yeah
+[00:00:51] Omar Haddad: [crosstalk] i hate the dentist
+[00:00:54] Leah Sandoval: [crosstalk] can everyone see my screen wait no that's not
+[00:01:03] Leah Sandoval: sorry wrong meeting i'm not sharing yet
+[00:01:15] Rosa Lindqvist: ha okay
+[00:01:27] Kate Moreau: did anyone watch the game last night
+[00:01:36] Omar Haddad: don't talk to me about the game
+[00:01:45] Kate Moreau: [laughter] that bad huh
+[00:01:54] Omar Haddad: we were up by twelve at the half
+[00:02:03] Ben Okafor: oof
+[00:02:15] Rosa Lindqvist: okay let's start Jules can catch up
+[00:02:24] Rosa Lindqvist: so this is the v3 launch planning um the goal is to come out of this with scope locked dates locked and owners for the launch checklist
+[00:02:51] Rosa Lindqvist: the big things are scope especially offline mode the timeline beta pricing for the premium tier and launch marketing
+[00:03:15] Rosa Lindqvist: let's start with timeline because everything hangs off it
+[00:03:27] Rosa Lindqvist: target launch is tuesday may twelfth both stores
+[00:03:39] Rosa Lindqvist: code freeze is friday may twenty first
+[00:03:48] Omar Haddad: okay
+[00:03:54] Rosa Lindqvist: that gives Omar's team about a week and a half of hardening plus store review
+[00:04:12] Omar Haddad: it's tight but doable if scope doesn't move
+[00:04:24] Rosa Lindqvist: right which is why scope is next
+[00:04:33] Ben Okafor: can i ask is the twelfth fixed because of the conference
+[00:04:45] Rosa Lindqvist: yeah the ed tech summit is the thirteenth and we want the announcement live before Kate's talk
+[00:05:00] Kate Moreau: yeah i'm on stage the morning of the thirteenth so the twelfth is the latest
+[00:05:15] Ben Okafor: okay got it
+[00:05:24] Rosa Lindqvist: okay scope so the elephant is offline mode
+[00:05:36] Rosa Lindqvist: as everyone knows it's the most requested feature but it's also the riskiest
+[00:05:51] Ben Okafor: on ios the offline editing piece is not close honestly
+[00:06:03] Ben Okafor: conflict resolution when two people edit the same lesson plan offline is a mess we haven't solved
+[00:06:21] Leah Sandoval: android's the same we have the local database but the merge logic is maybe forty percent done
+[00:06:39] Omar Haddad: and i don't have a test plan for conflicts at all yet
+[00:06:51] Rosa Lindqvist: so realistically can offline make the freeze
+[00:07:03] Ben Okafor: not the editing no
+[00:07:09] Leah Sandoval: no
+[00:07:18] Rosa Lindqvist: okay then i think we cut it
+[00:07:27] Rosa Lindqvist: offline mode is out of v3 entirely and it moves to three one
+[00:07:39] Ben Okafor: i think that's the right call
+[00:07:45] Leah Sandoval: agree
+[00:07:51] Omar Haddad: makes my life easier
+[00:08:00] Rosa Lindqvist: okay decision offline is cut from v3 it goes to three point one
+[00:08:15] Kate Moreau: ugh okay i'll have to rework the launch messaging because offline was in the draft
+[00:08:30] Rosa Lindqvist: sorry Kate
+[00:08:36] Kate Moreau: no it's fine i'd rather know now
+[00:08:51] Rosa Lindqvist: okay let's talk beta
+[00:09:00] Rosa Lindqvist: we want an external beta with real teachers before launch
+[00:09:15] Omar Haddad: i can run the beta
+[00:09:21] Omar Haddad: testflight and the play testing track i've done it before for two point eight
+[00:09:36] Rosa Lindqvist: great thanks Omar
+[00:09:45] Rosa Lindqvist: when would invites go out
+[00:09:54] Omar Haddad: if we have a stable build by the fourteenth invites can go out wednesday the fifteenth
+[00:10:12] Ben Okafor: ios will have a beta build by the fourteenth
+[00:10:21] Leah Sandoval: android too
+[00:10:30] Rosa Lindqvist: okay invites on the fifteenth
+[00:10:39] Rosa Lindqvist: how many testers
+[00:10:45] Omar Haddad: i was thinking two hundred we have the list from the teacher advisory board
+[00:11:00] Kate Moreau: i can add maybe fifty from the newsletter signups if you want
+[00:11:12] Omar Haddad: sure send them over
+[00:11:18] Kate Moreau: okay
+[00:11:30] Jules Park: hey sorry sorry i'm here
+[00:11:36] Rosa Lindqvist: hey Jules how's the mouth
+[00:11:45] Jules Park: numb [laughter] if i drool just ignore it
+[00:11:57] Rosa Lindqvist: ha okay quick catch up launch is may twelfth we cut offline from v3 and Omar's running the beta
+[00:12:18] Jules Park: wait you cut all of offline
+[00:12:27] Rosa Lindqvist: yeah the editing conflict stuff isn't close
+[00:12:36] Jules Park: hm okay we can come back to it i have thoughts but go ahead
+[00:12:48] Rosa Lindqvist: okay let's do pricing
+[00:13:00] Rosa Lindqvist: so premium tier the proposal on the table is eight dollars a month or ten
+[00:13:15] Kate Moreau: i'll be honest i think ten is right
+[00:13:24] Kate Moreau: the competitors are at twelve and fifteen and we're adding the ai lesson builder which is a big deal
+[00:13:42] Ben Okafor: but our current users are paying six for plus and jumping to ten feels like a lot
+[00:13:57] Kate Moreau: they'd be grandfathered though
+[00:14:03] Ben Okafor: for how long
+[00:14:09] Kate Moreau: i was thinking twelve months
+[00:14:18] Jules Park: also the ai builder has real costs per call so at eight dollars the margins on heavy users get thin
+[00:14:36] Rosa Lindqvist: do we have the per user cost
+[00:14:45] Jules Park: rough number is about a dollar ninety a month for a heavy user
+[00:14:57] Kat Morrow: from the user research the teachers kept saying they pay out of pocket
+[00:15:12] Kat Morrow: like a lot of them are buying this with their own money not the school's
+[00:15:24] Kat Morrow: so eight is like a meaningful psychological thing for them under ten
+[00:15:39] Kate Moreau: but schools are buying the district plan that's where the revenue is
+[00:15:51] Kat Morrow: district plan isn't premium though
+[00:16:00] Kate Moreau: [crosstalk] no but
+[00:16:03] Leah Sandoval: [crosstalk] can we do an annual discount
+[00:16:09] Leah Sandoval: sorry go ahead
+[00:16:15] Kate Moreau: no i was going to say the same thing annual at like eighty dollars makes ten a month feel okay
+[00:16:33] Ben Okafor: eighty a year is basically under seven a month
+[00:16:45] Kate Moreau: right
+[00:16:51] Jules Park: i just want to make sure finance looks at the margin before we go eight
+[00:17:06] Rosa Lindqvist: okay this is a great discussion but i'm going to stop us here
+[00:17:18] Rosa Lindqvist: we are not deciding the price today
+[00:17:27] Rosa Lindqvist: it goes to the exec pricing review on the twentieth with both options and Jules's cost numbers
+[00:17:45] Rosa Lindqvist: nobody announce a price anywhere until that's done Kate that includes the draft press release
+[00:18:03] Kate Moreau: understood i'll leave it as tbd
+[00:18:12] Rosa Lindqvist: Jules can you write up the per user cost for the review
+[00:18:21] Jules Park: yeah i'll have it in the doc by the seventeenth
+[00:18:33] Rosa Lindqvist: thanks
+[00:18:42] Kat Morrow: should i share the research quotes too
+[00:18:51] Rosa Lindqvist: yes please add them to the same doc
+[00:19:00] Kat Morrow: okay
+[00:19:12] Rosa Lindqvist: okay launch marketing Kate
+[00:19:21] Kate Moreau: so the plan is blog post press release the email to existing users and the store listing refresh
+[00:19:39] Kate Moreau: and then the summit talk on the thirteenth
+[00:19:48] Kate Moreau: i'm reworking the messaging without offline which um honestly takes away our headline
+[00:20:06] Kate Moreau: the ai lesson builder becomes the headline
+[00:20:15] Rosa Lindqvist: i think that's fine it's a strong headline
+[00:20:27] Ben Okafor: if we had like unlimited budget we'd get an agency to do a proper launch video
+[00:20:42] Kate Moreau: oh i would love that
+[00:20:48] Rosa Lindqvist: we don't have unlimited budget [laughter]
+[00:20:57] Ben Okafor: i know i know i'm just saying in a perfect world
+[00:21:06] Kate Moreau: in a perfect world we'd have a launch video and a billboard
+[00:21:15] Rosa Lindqvist: okay dreamers [laughter]
+[00:21:24] Rosa Lindqvist: kat can you own the app store screenshots and the listing copy
+[00:21:39] Kate Moreau: yep that's me store listing is marketing i'll do the screenshots and the copy
+[00:21:54] Kate Moreau: i can have them done by friday the seventeenth
+[00:22:03] Rosa Lindqvist: oh sorry yes Kate i meant Kate
+[00:22:12] Kat Morrow: [laughter] i was about to say i don't write copy
+[00:22:21] Kat Morrow: but i'll send Kate the final screens so the screenshots match
+[00:22:33] Kate Moreau: when can you get me those
+[00:22:39] Kat Morrow: thursday
+[00:22:45] Kate Moreau: this thursday
+[00:22:48] Kat Morrow: yeah this thursday
+[00:22:54] Kate Moreau: perfect
+[00:23:03] Rosa Lindqvist: and Kat what about the onboarding flow mockups those are still open right
+[00:23:15] Kat Morrow: yeah the new onboarding with the ai builder intro
+[00:23:27] Kat Morrow: i'll have final onboarding mockups a week from today
+[00:23:39] Ben Okafor: that's tight for us to build before freeze
+[00:23:48] Kat Morrow: i can send early frames wednesday so you can start on the layout
+[00:24:00] Ben Okafor: okay that helps
+[00:24:09] Rosa Lindqvist: okay good
+[00:24:21] Jules Park: can i go back to offline now
+[00:24:27] Rosa Lindqvist: [laughter] go ahead
+[00:24:36] Jules Park: so i agree editing offline isn't ready the conflict stuff is hard
+[00:24:51] Jules Park: but read only offline is basically done
+[00:25:00] Jules Park: the sync service already caches the last thirty days of lesson plans on device that shipped in the backend in march
+[00:25:21] Jules Park: so viewing plans without a connection is mostly a client side flag
+[00:25:33] Ben Okafor: hm that's true on ios the cache is there we just don't expose it
+[00:25:48] Leah Sandoval: same on android i think it's like a week of work to expose read only and handle the empty states
+[00:26:06] Ben Okafor: ios is maybe four days
+[00:26:15] Kate Moreau: okay that would be huge for me honestly
+[00:26:24] Kate Moreau: and um there's another thing i should have said earlier
+[00:26:33] Kate Moreau: Northgate Unified's renewal they told sales offline viewing is a must have for their rural schools
+[00:26:51] Kate Moreau: they don't need editing they need teachers to pull up the plan in a classroom with no wifi
+[00:27:06] Rosa Lindqvist: that's our biggest district account
+[00:27:15] Kate Moreau: yeah
+[00:27:21] Omar Haddad: from qa read only is way easier to test than editing there's no conflicts
+[00:27:36] Omar Haddad: i can test read only in the hardening window
+[00:27:48] Rosa Lindqvist: okay so let me revise what we said earlier
+[00:27:57] Rosa Lindqvist: read only offline viewing goes back into v3
+[00:28:09] Rosa Lindqvist: offline editing stays cut and moves to three one
+[00:28:21] Rosa Lindqvist: everyone okay with that
+[00:28:27] Ben Okafor: yes
+[00:28:30] Leah Sandoval: yep
+[00:28:33] Omar Haddad: yes
+[00:28:39] Jules Park: yes thank you [laughter]
+[00:28:48] Kate Moreau: so i can say offline viewing in the messaging
+[00:28:57] Rosa Lindqvist: you can say offline viewing not offline mode i don't want people expecting editing
+[00:29:12] Kate Moreau: got it offline viewing
+[00:29:21] Ben Okafor: Kat we'll need the empty state designs for offline
+[00:29:30] Kat Morrow: oh yeah like the you're offline banner
+[00:29:39] Ben Okafor: yeah and the plan not downloaded state
+[00:29:48] Kat Morrow: i can fold those into the onboarding batch
+[00:29:57] Ben Okafor: okay
+[00:30:09] Rosa Lindqvist: okay something we need to do now that offline viewing is in
+[00:30:21] Rosa Lindqvist: support is going to get questions from the beta testers about what offline does and doesn't do
+[00:30:36] Rosa Lindqvist: someone needs to brief the support team on the offline viewing scope before beta invites go out
+[00:30:54] Omar Haddad: yeah good point they'll get tickets day one
+[00:31:03] Kate Moreau: definitely
+[00:31:09] Leah Sandoval: they always get tickets day one [laughter]
+[00:31:21] Rosa Lindqvist: okay moving on
+[00:31:30] Rosa Lindqvist: android launch timing let's talk about it
+[00:31:42] Leah Sandoval: so the concern is the crash rate
+[00:31:51] Leah Sandoval: crash free sessions on the internal build are at ninety eight point nine right now
+[00:32:06] Leah Sandoval: mostly the old samsung tablets the schools use
+[00:32:18] Omar Haddad: those tablets are the bane of my existence
+[00:32:27] Leah Sandoval: [laughter] mine too
+[00:32:36] Rosa Lindqvist: what's the bar
+[00:32:42] Leah Sandoval: we've always used ninety nine point five crash free for a public launch
+[00:32:57] Rosa Lindqvist: okay so here's what i propose
+[00:33:06] Rosa Lindqvist: if android is at ninety nine point five or better crash free at code freeze we launch both stores on the twelfth
+[00:33:27] Rosa Lindqvist: if it's not ios launches on the twelfth alone and android follows two weeks later
+[00:33:42] Leah Sandoval: that's fair
+[00:33:48] Kate Moreau: can i still say available on ios and android at the summit
+[00:34:00] Rosa Lindqvist: only if android made the bar so have two versions of the slide
+[00:34:12] Kate Moreau: okay two versions
+[00:34:21] Rosa Lindqvist: Omar you'll make the call on the crash number at freeze
+[00:34:33] Omar Haddad: yep i'll pull it from the dashboard at freeze
+[00:34:45] Rosa Lindqvist: and remind me the freeze date
+[00:34:51] Omar Haddad: you said the first
+[00:34:57] Rosa Lindqvist: yes may first
+[00:35:03] Leah Sandoval: [crosstalk] wait the
+[00:35:06] Leah Sandoval: sorry i have the auto captions on and it said may twenty first earlier i was about to panic
+[00:35:21] Rosa Lindqvist: oh no the captions are wrong freeze is friday may first the first
+[00:35:33] Rosa Lindqvist: twenty first would be after launch [laughter]
+[00:35:42] Leah Sandoval: okay phew
+[00:35:51] Rosa Lindqvist: may first freeze may twelfth launch
+[00:36:03] Rosa Lindqvist: okay Omar one more thing on beta
+[00:36:12] Omar Haddad: um actually about that i need to flag something
+[00:36:24] Omar Haddad: i just looked at my calendar and my parental leave starts the twentieth
+[00:36:36] Rosa Lindqvist: oh right congratulations again
+[00:36:42] Omar Haddad: thanks so i'll be gone for most of the beta
+[00:36:51] Omar Haddad: i can send invites on the fifteenth but i can't run it after that
+[00:37:03] Rosa Lindqvist: okay then let's not split it Leah can you take the beta program
+[00:37:18] Leah Sandoval: yeah i can own beta
+[00:37:24] Leah Sandoval: i'll send the invites too so it's one person end to end
+[00:37:36] Leah Sandoval: same date the fifteenth
+[00:37:42] Omar Haddad: i'll hand off the tester list and the feedback form to you before then
+[00:37:54] Leah Sandoval: great
+[00:38:00] Rosa Lindqvist: and then who makes the crash call at freeze if Omar's out
+[00:38:12] Omar Haddad: oh good point i'm out on the first
+[00:38:21] Rosa Lindqvist: hm Leah you'd be grading your own homework
+[00:38:30] Leah Sandoval: [laughter] fair
+[00:38:36] Rosa Lindqvist: i'll make the crash call myself at freeze then
+[00:38:45] Omar Haddad: okay i'll show you where the dashboard is
+[00:38:54] Rosa Lindqvist: thanks
+[00:39:06] Jules Park: um i had a backend item
+[00:39:15] Jules Park: the analytics sdk upgrade that was on the launch checklist
+[00:39:27] Jules Park: i already did it merged it friday so you can cross it off
+[00:39:39] Rosa Lindqvist: oh great thanks
+[00:39:45] Ben Okafor: nice
+[00:39:51] Jules Park: and the other thing there's a sync bug where a plan edited on web sometimes doesn't refresh on mobile
+[00:40:09] Jules Park: i'll look into it
+[00:40:15] Ben Okafor: is that the one from the support ticket last week
+[00:40:24] Jules Park: yeah i think so
+[00:40:30] Ben Okafor: okay
+[00:40:39] Rosa Lindqvist: is that a launch blocker
+[00:40:45] Jules Park: don't know yet until i look at it
+[00:40:54] Rosa Lindqvist: okay let us know
+[00:41:06] Kat Morrow: can i bring up the icon thing
+[00:41:12] Rosa Lindqvist: sure
+[00:41:18] Kat Morrow: we had talked about a new app icon for v3
+[00:41:30] Kat Morrow: i did three options but i honestly think we should not change the icon right now
+[00:41:45] Kat Morrow: teachers find the app by the icon on shared tablets and changing it at the same time as a big redesign is a lot
+[00:42:03] Kate Moreau: i kind of wanted the new icon for the launch moment though
+[00:42:15] Kat Morrow: i get that
+[00:42:21] Ben Okafor: from eng it's trivial either way
+[00:42:30] Rosa Lindqvist: let's keep the current icon for v3 we can revisit for the fall
+[00:42:42] Kate Moreau: okay fine [laughter]
+[00:42:48] Kat Morrow: thank you
+[00:43:00] Rosa Lindqvist: okay anything else on scope
+[00:43:09] Ben Okafor: the ipad split view thing
+[00:43:18] Ben Okafor: we have it working but it's buggy in landscape
+[00:43:27] Rosa Lindqvist: is it in or out
+[00:43:33] Ben Okafor: i'd say in but behind a flag so we can turn it off if it's bad
+[00:43:48] Rosa Lindqvist: okay in behind a flag
+[00:43:54] Omar Haddad: i'll need to test both flag states then
+[00:44:03] Ben Okafor: yeah sorry
+[00:44:09] Omar Haddad: well whoever's covering for me will [laughter]
+[00:44:21] Rosa Lindqvist: okay
+[00:44:30] Leah Sandoval: one thing for the record on android we're also dropping support for android nine with v3
+[00:44:45] Rosa Lindqvist: wait is that decided
+[00:44:51] Leah Sandoval: i mean i assumed it was it's like two percent of users
+[00:45:03] Rosa Lindqvist: i'm not against it but that's a customer facing change i want to see which districts are on nine first
+[00:45:18] Rosa Lindqvist: let's not drop it yet bring me the district breakdown
+[00:45:30] Leah Sandoval: okay i'll pull it
+[00:45:36] Rosa Lindqvist: thanks
+[00:45:45] Rosa Lindqvist: okay i think that's most of it let me check the list
+[00:45:57] Rosa Lindqvist: timeline scope beta pricing marketing
+[00:46:09] Rosa Lindqvist: oh the release notes who's writing release notes
+[00:46:18] Ben Okafor: usually it's whoever has time [laughter]
+[00:46:27] Kate Moreau: i'll write the release notes for the stores
+[00:46:36] Kate Moreau: by the twenty fourth
+[00:46:42] Rosa Lindqvist: great thanks Kate
+[00:46:51] Rosa Lindqvist: okay we're almost at time anything else
+[00:47:00] Jules Park: nope
+[00:47:03] Ben Okafor: all good
+[00:47:09] Kat Morrow: no
+[00:47:15] Omar Haddad: no
+[00:47:21] Rosa Lindqvist: great thanks everybody Jules feel better
+[00:47:30] Jules Park: thanks [laughter]
+[00:47:36] Leah Sandoval: bye all

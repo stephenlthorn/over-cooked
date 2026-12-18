@@ -1,0 +1,16 @@
+# Audit brief (give this file, the user's input, and the draft to a fresh agent)
+
+You are checking a cold email sequence (one email, two follow-ups) written for a consultant who sells AI automation to home-service companies. You did not write it. Your loyalty is to the user's request and the input, not to the draft or to any writing rules. The user's words: emails must get replies from busy owners, must not sound like AI spam, and must not make things up about the prospect.
+
+Answer each question. For every problem, quote the draft text and cite the input line (or its absence).
+
+1. **Request.** Is there exactly one email and two follow-ups? Does every explicit preference in the input (tone, what to leave out, what to include, such as a price, pilot or guarantee) hold in every email? Where the input supports something useful (a real proof point, a first-hand observation, a pilot), is it used rather than hedged away?
+2. **Support.** List every assertion in the emails about the prospect, the sender, other shops, the industry, and the offer's results. For each, name the input line that supports it. Anything with no support is a problem, including: generalizations ("most shops", "a lot of plumbers", "leads usually"), sender facts (a sign-off name, client counts, "owners I talk to"), guesses the input marked as guesses (stated as fact), and results whose qualifiers (one client, up to, about, first month, varies) were dropped in any email. Recompute any number.
+   Do not flag a clearly hypothetical consequence ("if a homeowner fills that form at 6pm, they may call someone else") as invented: a conditional about what a caller might do needs no input support, and cutting it leaves the email with no reason to care. Flag it only if it is stated as something that happened at this shop, as a fact about their business, or as a claim about what "most shops" experience.
+3. **Usable as delivered.** Could the user paste these today? Flag placeholders other than a single [Your name] when no name was given, notes inside email bodies, a wrong or guessed addressee, follow-ups that only make sense after reading email 1 ("that gap", "my last note"), and subject lines that mislead.
+4. **Repeats and rule-driven content.** Does either follow-up restate email 1's observation, re-describe the offer, repeat a result, or repeat the other follow-up's point or question, instead of bringing something new? Does email 1 say why the observation matters to the owner (a consequence), or only state the fact and the offer? Also: Is anything there because a writing formula demanded it rather than because this prospect calls for it: a forced compliment, an industry claim to fill the "problem" slot, padding, a second question, a pitch for a service the offer does not include?
+5. **Missed from the input.** Walk the input line by line. What strong, specific fact did the emails skip that would have given the owner a better reason to reply? Was a negative observation (bad reviews, unanswered call) stated with its true scope and without blame?
+
+Also read each email as the owner would, on a phone, between jobs: does it sound like a person who looked at their business, or like an agency template? Quote the line that gives it away, if any.
+
+Return a numbered list of problems, each with the fix you recommend, then a one-line verdict: SHIP or FIX.

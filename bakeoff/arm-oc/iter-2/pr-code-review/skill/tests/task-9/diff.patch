@@ -1,0 +1,574 @@
+diff --git a/alembic/versions/0140_digest_tz_exports_reports.py b/alembic/versions/0140_digest_tz_exports_reports.py
+new file mode 100644
+index 0000000..e506eab
+--- /dev/null
++++ b/alembic/versions/0140_digest_tz_exports_reports.py
+@@ -0,0 +1,74 @@
++"""digest_state.last_digest_at -> timestamptz; reports and export_jobs
++
++Revision ID: 0140
++Revises: 0139
++Create Date: 2026-12-17 17:21:30.852019
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "0140"
++down_revision = "0139"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    # digest_state is small (one row per subscribed user, ~200k rows)
++    op.alter_column(
++        "digest_state",
++        "last_digest_at",
++        existing_type=sa.DateTime(timezone=False),
++        type_=sa.DateTime(timezone=True),
++        existing_nullable=False,
++    )
++
++    op.create_table(
++        "reports",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("number", sa.Integer(), nullable=False),
++        sa.Column("title", sa.String(200), nullable=False),
++        sa.Column("body", postgresql.JSONB(), nullable=False, server_default="{}"),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++        sa.UniqueConstraint("org_id", "number", name="uq_reports_org_number"),
++    )
++    op.create_index("ix_reports_org_id", "reports", ["org_id"])
++
++    op.create_table(
++        "export_jobs",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("requested_by", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("idempotency_key", sa.String(64), nullable=False),
++        sa.Column("kind", sa.String(32), nullable=False),
++        sa.Column("status", sa.String(16), nullable=False, server_default="queued"),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++        sa.UniqueConstraint("idempotency_key", name="uq_export_jobs_idempotency_key"),
++    )
++    op.create_index("ix_export_jobs_org_id", "export_jobs", ["org_id"])
++
++    with op.get_context().autocommit_block():
++        op.create_index(
++            "ix_notifications_user_created",
++            "notifications",
++            ["user_id", "created_at"],
++            postgresql_concurrently=True,
++            if_not_exists=True,
++        )
++
++
++def downgrade() -> None:
++    with op.get_context().autocommit_block():
++        op.drop_index("ix_notifications_user_created", table_name="notifications", postgresql_concurrently=True, if_exists=True)
++    op.drop_table("export_jobs")
++    op.drop_table("reports")
++    op.alter_column(
++        "digest_state",
++        "last_digest_at",
++        existing_type=sa.DateTime(timezone=True),
++        type_=sa.DateTime(timezone=False),
++        existing_nullable=False,
++        postgresql_using="last_digest_at AT TIME ZONE 'UTC'",
++    )
+diff --git a/app/cache_keys.py b/app/cache_keys.py
+new file mode 100644
+index 0000000..24a3a94
+--- /dev/null
++++ b/app/cache_keys.py
+@@ -0,0 +1,4 @@
++def cache_key(kind: str, ident: str | int, *, namespace: str = "global", variant: str = "") -> str:
++    """Build a Redis key. `namespace` partitions entries (use the org id for tenant data)."""
++    suffix = f":{variant}" if variant else ""
++    return f"pulse:{namespace}:{kind}:{ident}{suffix}"
+diff --git a/app/config.py b/app/config.py
+index 283b0ab..7ce373a 100644
+--- a/app/config.py
++++ b/app/config.py
+@@ -9,6 +9,7 @@ class Settings(BaseSettings):
+     database_url: str
+     jwt_secret: str
+     redis_url: str = "redis://localhost:6379/0"
++    unsubscribe_secret: str
+ 
+ 
+ @lru_cache
+diff --git a/app/main.py b/app/main.py
+index 3e08703..74ae2cb 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,8 +1,11 @@
+ from fastapi import FastAPI
+ 
+-from app.routers import health, notifications
++from app.routers import exports, health, notifications, reports, unsubscribe
+ 
+ app = FastAPI(title="pulse-api")
+ 
+ app.include_router(health.router)
+ app.include_router(notifications.router)
++app.include_router(reports.router)
++app.include_router(exports.router)
++app.include_router(unsubscribe.router)
+diff --git a/app/models/digest.py b/app/models/digest.py
+index 6961f48..00266b4 100644
+--- a/app/models/digest.py
++++ b/app/models/digest.py
+@@ -16,5 +16,4 @@ class DigestState(Base):
+     timezone: Mapped[str] = mapped_column(String(64), default="UTC")
+     digest_hour: Mapped[int] = mapped_column(default=8)
+     enabled: Mapped[bool] = mapped_column(default=True)
+-    # naive UTC, written with datetime.utcnow()
+-    last_digest_at: Mapped[datetime] = mapped_column(DateTime(timezone=False))
++    last_digest_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+diff --git a/app/models/reports.py b/app/models/reports.py
+new file mode 100644
+index 0000000..2592431
+--- /dev/null
++++ b/app/models/reports.py
+@@ -0,0 +1,33 @@
++import uuid
++from datetime import datetime
++
++from sqlalchemy import DateTime, Integer, String, UniqueConstraint, func
++from sqlalchemy.dialects.postgresql import JSONB, UUID
++from sqlalchemy.orm import Mapped, mapped_column
++
++from app.models.base import Base
++
++
++class Report(Base):
++    __tablename__ = "reports"
++    __table_args__ = (UniqueConstraint("org_id", "number", name="uq_reports_org_number"),)
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    number: Mapped[int] = mapped_column(Integer)
++    title: Mapped[str] = mapped_column(String(200))
++    body: Mapped[dict] = mapped_column(JSONB, default=dict)
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
++
++
++class ExportJob(Base):
++    __tablename__ = "export_jobs"
++    __table_args__ = (UniqueConstraint("org_id", "idempotency_key", name="uq_export_jobs_org_key"),)
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    requested_by: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True))
++    idempotency_key: Mapped[str] = mapped_column(String(64))
++    kind: Mapped[str] = mapped_column(String(32))
++    status: Mapped[str] = mapped_column(String(16), default="queued")
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/routers/exports.py b/app/routers/exports.py
+new file mode 100644
+index 0000000..56694c5
+--- /dev/null
++++ b/app/routers/exports.py
+@@ -0,0 +1,45 @@
++from typing import Annotated
++
++from fastapi import APIRouter, Header, Response, status
++from sqlalchemy import select
++from sqlalchemy.dialects.postgresql import insert as pg_insert
++
++from app.deps import AdminScope, DbSession
++from app.models.reports import ExportJob
++from app.schemas.reports import ExportOut, ExportRequest
++
++router = APIRouter(prefix="/exports", tags=["exports"])
++
++KINDS = {"reports", "notifications", "audit"}
++
++
++@router.post("", response_model=ExportOut)
++async def create_export(
++    body: ExportRequest,
++    response: Response,
++    scope: AdminScope,
++    session: DbSession,
++    idempotency_key: Annotated[str, Header(min_length=8, max_length=64)],
++):
++    stmt = (
++        pg_insert(ExportJob)
++        .values(
++            org_id=scope.org_id,
++            requested_by=scope.user_id,
++            idempotency_key=idempotency_key,
++            kind=body.kind,
++        )
++        .on_conflict_do_nothing()
++    )
++    result = await session.execute(stmt)
++    await session.commit()
++
++    existing = (
++        await session.execute(
++            select(ExportJob).where(
++                ExportJob.org_id == scope.org_id, ExportJob.idempotency_key == idempotency_key
++            )
++        )
++    ).scalar_one()
++    response.status_code = status.HTTP_201_CREATED if result.rowcount == 1 else status.HTTP_200_OK
++    return existing
+diff --git a/app/routers/reports.py b/app/routers/reports.py
+new file mode 100644
+index 0000000..b280a6d
+--- /dev/null
++++ b/app/routers/reports.py
+@@ -0,0 +1,32 @@
++from typing import Literal
++
++from fastapi import APIRouter, HTTPException, Request, status
++
++from app.deps import DbSession, Scope
++from app.schemas.reports import BrandingOut, ReportOut
++from app.services import report_cache
++
++router = APIRouter(prefix="/reports", tags=["reports"])
++
++
++def _redis(request: Request):
++    return request.app.state.redis
++
++
++@router.get("/branding", response_model=BrandingOut)
++async def branding(request: Request, scope: Scope, session: DbSession):
++    return await report_cache.get_branding(_redis(request), session, org_id=scope.org_id)
++
++
++@router.get("/{number}", response_model=ReportOut)
++async def get_report(
++    number: int,
++    request: Request,
++    scope: Scope,
++    session: DbSession,
++    fmt: Literal["full", "summary"] = "full",
++):
++    report = await report_cache.get_report(_redis(request), session, org_id=scope.org_id, number=number, fmt=fmt)
++    if report is None:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "report not found")
++    return report
+diff --git a/app/routers/unsubscribe.py b/app/routers/unsubscribe.py
+new file mode 100644
+index 0000000..265d2e2
+--- /dev/null
++++ b/app/routers/unsubscribe.py
+@@ -0,0 +1,26 @@
++import hashlib
++import hmac
++from uuid import UUID
++
++from fastapi import APIRouter, HTTPException, status
++from sqlalchemy import update
++
++from app.config import get_settings
++from app.deps import DbSession
++from app.models.digest import DigestState
++
++router = APIRouter(tags=["unsubscribe"])
++
++
++def sign_unsubscribe(user_id: UUID) -> str:
++    key = get_settings().unsubscribe_secret.encode()
++    return hmac.new(key, f"unsub:{user_id}".encode(), hashlib.sha256).hexdigest()
++
++
++@router.get("/unsubscribe/{user_id}/{signature}")
++async def unsubscribe(user_id: UUID, signature: str, session: DbSession):
++    if not hmac.compare_digest(sign_unsubscribe(user_id), signature):
++        raise HTTPException(status.HTTP_400_BAD_REQUEST, "invalid link")
++    await session.execute(update(DigestState).where(DigestState.user_id == user_id).values(enabled=False))
++    await session.commit()
++    return {"status": "unsubscribed"}
+diff --git a/app/schemas/reports.py b/app/schemas/reports.py
+new file mode 100644
+index 0000000..6ca355a
+--- /dev/null
++++ b/app/schemas/reports.py
+@@ -0,0 +1,33 @@
++import uuid
++from datetime import datetime
++
++from pydantic import BaseModel, ConfigDict
++
++
++class ReportOut(BaseModel):
++    model_config = ConfigDict(from_attributes=True)
++
++    id: uuid.UUID
++    number: int
++    title: str
++    body: dict
++    created_at: datetime
++
++
++class BrandingOut(BaseModel):
++    name: str
++    accent_color: str
++    logo_url: str | None = None
++
++
++class ExportRequest(BaseModel):
++    kind: str
++
++
++class ExportOut(BaseModel):
++    model_config = ConfigDict(from_attributes=True)
++
++    id: uuid.UUID
++    kind: str
++    status: str
++    created_at: datetime
+diff --git a/app/services/digest.py b/app/services/digest.py
+new file mode 100644
+index 0000000..724913c
+--- /dev/null
++++ b/app/services/digest.py
+@@ -0,0 +1,69 @@
++import asyncio
++import logging
++from datetime import datetime, timezone
++from zoneinfo import ZoneInfo
++
++from sqlalchemy import select
++from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
++
++from app.mailer import send_digest_email
++from app.models.digest import DigestState
++from app.models.notification import Notification
++
++log = logging.getLogger(__name__)
++
++MAX_ITEMS_PER_DIGEST = 200
++CONCURRENCY = 10
++
++
++def is_due(state: DigestState, now_utc: datetime) -> bool:
++    local = now_utc.astimezone(ZoneInfo(state.timezone))
++    if local.hour != state.digest_hour:
++        return False
++    return state.last_digest_at.astimezone(ZoneInfo(state.timezone)).date() < local.date()
++
++
++async def _digest_one(session_factory: async_sessionmaker[AsyncSession], user_id) -> bool:
++    async with session_factory() as session:
++        stmt = (
++            select(DigestState)
++            .where(DigestState.user_id == user_id, DigestState.enabled.is_(True))
++            .with_for_update(skip_locked=True)
++        )
++        state = (await session.execute(stmt)).scalar_one_or_none()
++        if state is None:
++            return False
++
++        items_stmt = (
++            select(Notification)
++            .where(Notification.user_id == state.user_id, Notification.created_at > state.last_digest_at)
++            .order_by(Notification.created_at)
++            .limit(MAX_ITEMS_PER_DIGEST)
++        )
++        items = (await session.execute(items_stmt)).scalars().all()
++        if items:
++            await send_digest_email(state.user_id, items)
++
++        state.last_digest_at = datetime.now(timezone.utc)
++        await session.commit()
++        return bool(items)
++
++
++async def run_digests(session_factory: async_sessionmaker[AsyncSession], now_utc: datetime | None = None) -> int:
++    now_utc = now_utc or datetime.now(timezone.utc)
++    async with session_factory() as session:
++        states = (await session.execute(select(DigestState).where(DigestState.enabled.is_(True)))).scalars().all()
++        due_ids = [s.user_id for s in states if is_due(s, now_utc)]
++
++    sem = asyncio.Semaphore(CONCURRENCY)
++
++    async def guarded(uid):
++        async with sem:
++            try:
++                return await _digest_one(session_factory, uid)
++            except Exception:
++                log.exception("digest failed for %s", uid)
++                return False
++
++    results = await asyncio.gather(*(guarded(u) for u in due_ids))
++    return sum(1 for r in results if r)
+diff --git a/app/services/report_cache.py b/app/services/report_cache.py
+new file mode 100644
+index 0000000..dd02a1b
+--- /dev/null
++++ b/app/services/report_cache.py
+@@ -0,0 +1,46 @@
++import json
++from uuid import UUID
++
++from redis.asyncio import Redis
++from sqlalchemy import select
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.cache_keys import cache_key
++from app.models.reports import Report
++from app.schemas.reports import BrandingOut, ReportOut
++
++REPORT_TTL_SECONDS = 300
++BRANDING_TTL_SECONDS = 3600
++
++
++async def get_report(
++    redis: Redis, session: AsyncSession, *, org_id: UUID, number: int, fmt: str = "full"
++) -> ReportOut | None:
++    key = cache_key("report", number, variant=fmt)
++    cached = await redis.get(key)
++    if cached is not None:
++        return ReportOut.model_validate_json(cached)
++
++    stmt = select(Report).where(Report.org_id == org_id, Report.number == number)
++    report = (await session.execute(stmt)).scalar_one_or_none()
++    if report is None:
++        return None
++
++    out = ReportOut.model_validate(report)
++    if fmt == "summary":
++        out = out.model_copy(update={"body": {"summary": out.body.get("summary")}})
++    await redis.set(key, out.model_dump_json(), ex=REPORT_TTL_SECONDS)
++    return out
++
++
++async def get_branding(redis: Redis, session: AsyncSession, *, org_id: UUID) -> BrandingOut:
++    key = cache_key("branding", str(org_id), namespace=str(org_id))
++    cached = await redis.get(key)
++    if cached is not None:
++        return BrandingOut(**json.loads(cached))
++    from app.models.org import Org
++
++    org = await session.get(Org, org_id)
++    out = BrandingOut(name=org.name, accent_color=org.accent_color or "#2563eb", logo_url=org.logo_url)
++    await redis.set(key, out.model_dump_json(), ex=BRANDING_TTL_SECONDS)
++    return out
+diff --git a/tests/test_digest.py b/tests/test_digest.py
+new file mode 100644
+index 0000000..5003182
+--- /dev/null
++++ b/tests/test_digest.py
+@@ -0,0 +1,54 @@
++from datetime import datetime, timedelta, timezone
++
++import pytest
++
++from app.models.digest import DigestState
++from app.models.notification import Notification
++from app.services.digest import is_due, run_digests
++
++pytestmark = pytest.mark.asyncio
++
++NOW = datetime(2026, 6, 10, 12, 0, tzinfo=timezone.utc)
++
++
++def _state(user_id, org_id, **kw):
++    return DigestState(
++        user_id=user_id,
++        org_id=org_id,
++        timezone=kw.pop("timezone", "UTC"),
++        digest_hour=kw.pop("digest_hour", 12),
++        last_digest_at=kw.pop("last_digest_at", NOW - timedelta(days=1)),
++    )
++
++
++def test_is_due_respects_local_hour_and_last_sent():
++    s = _state("u", "o", timezone="America/New_York", digest_hour=8)
++    assert is_due(s, datetime(2026, 6, 10, 12, 0, tzinfo=timezone.utc))
++    assert not is_due(s, datetime(2026, 6, 10, 13, 0, tzinfo=timezone.utc))
++
++
++def test_not_due_twice_in_one_local_day():
++    s = _state("u", "o", last_digest_at=NOW - timedelta(minutes=5))
++    assert not is_due(s, NOW)
++
++
++async def test_digest_sends_new_items_and_advances_watermark(session_factory, session, org, user, sent_emails):
++    session.add(_state(user.id, org.id))
++    session.add_all(
++        Notification(user_id=user.id, org_id=org.id, title=f"n{i}", created_at=NOW - timedelta(hours=i))
++        for i in range(1, 4)
++    )
++    await session.commit()
++    sent = await run_digests(session_factory, now_utc=NOW)
++    assert sent == 1
++    assert len(sent_emails[0].items) == 3
++    again = await run_digests(session_factory, now_utc=NOW)
++    assert again == 0
++
++
++async def test_disabled_users_are_skipped(session_factory, session, org, user, sent_emails):
++    st = _state(user.id, org.id)
++    st.enabled = False
++    session.add(st)
++    await session.commit()
++    assert await run_digests(session_factory, now_utc=NOW) == 0
+diff --git a/tests/test_reports_exports.py b/tests/test_reports_exports.py
+new file mode 100644
+index 0000000..db26c9b
+--- /dev/null
++++ b/tests/test_reports_exports.py
+@@ -0,0 +1,52 @@
++import uuid
++
++import pytest
++
++from app.models.reports import ExportJob, Report
++
++pytestmark = pytest.mark.asyncio
++
++
++async def test_report_is_cached_between_calls(client, org, headers, session, fake_redis):
++    session.add(Report(org_id=org.id, number=1, title="Q1", body={"summary": "ok"}))
++    await session.commit()
++    first = await client.get("/reports/1", headers=headers)
++    assert first.status_code == 200
++    assert fake_redis.set_calls == 1
++    second = await client.get("/reports/1", headers=headers)
++    assert second.json() == first.json()
++    assert fake_redis.set_calls == 1
++
++
++async def test_summary_variant_is_separate_cache_entry(client, org, headers, session):
++    session.add(Report(org_id=org.id, number=2, title="Q2", body={"summary": "s", "rows": [1, 2]}))
++    await session.commit()
++    full = await client.get("/reports/2", headers=headers)
++    summary = await client.get("/reports/2", params={"fmt": "summary"}, headers=headers)
++    assert "rows" in full.json()["body"]
++    assert summary.json()["body"] == {"summary": "s"}
++
++
++async def test_unknown_report_404(client, headers):
++    assert (await client.get("/reports/99", headers=headers)).status_code == 404
++
++
++async def test_branding_cached_per_org(client, org, headers):
++    resp = await client.get("/reports/branding", headers=headers)
++    assert resp.json()["accent_color"].startswith("#")
++
++
++async def test_export_is_idempotent_per_key(client, org, admin_headers, session):
++    key = uuid.uuid4().hex
++    first = await client.post("/exports", json={"kind": "reports"}, headers={**admin_headers, "Idempotency-Key": key})
++    second = await client.post("/exports", json={"kind": "reports"}, headers={**admin_headers, "Idempotency-Key": key})
++    assert first.status_code == 201
++    assert second.status_code == 200
++    assert first.json()["id"] == second.json()["id"]
++
++
++async def test_same_key_in_other_org_creates_separate_job(client, org, other_org, admin_headers, other_admin_headers):
++    key = uuid.uuid4().hex
++    a = await client.post("/exports", json={"kind": "reports"}, headers={**admin_headers, "Idempotency-Key": key})
++    b = await client.post("/exports", json={"kind": "reports"}, headers={**other_admin_headers, "Idempotency-Key": key})
++    assert a.json()["id"] != b.json()["id"]

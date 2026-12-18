@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Exactly three emails: EMAIL 1 with 'Subject: repipe estimates'; FOLLOW-UP 1 and 2 marked 'reply in thread'; no alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots; greeting 'Jordan,'; signed 'Corbin' (Email 1 adds 'Hale Field Systems')."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 81, FU1 = 66, FU2 = 48."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "None of the listed filler phrases found."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 has two separate asks: 'is anyone following up on those, or are they mostly sitting?' and 'Want me to email you a 3-minute video showing how it would work for Pruitt?'. No live-call asks anywhere."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the 4-truck plumbing shop 18% to 27% over 90 days result; FU2 adds the 'booking about 2 weeks out' banner."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 1 of Email 1: 'Your Indeed post from Dec 2 for an Office Coordinator says the job includes calling customers to follow up on open estimates...'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of kids, soccer, Instagram or typos."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of theft, Nextdoor or a fired tech."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only Service B (text and email follow-up on unsold estimates over $2,000) is proposed; FU2 says 'new calls probably aren't your problem', which does not promise more leads."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'a 4-truck plumbing shop ... close rate go from 18% to 27% over 90 days' - single shop, 90-day window. (b) No guarantee or refund offered."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'makes no phone calls', scope 'over $2,000', 'works with Jobber', 4-truck count all supported; no Pruitt figures invented."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Exactly three emails: Email 1 'Subject: open repipe estimates'; both follow-ups 'Subject: Re: open repipe estimates'; no alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots; greeting 'Hi Jordan,'; each signed 'Corbin Hale'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 95, FU1 = 68, FU2 = 55."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "None of the listed filler phrases found."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "FU2 has zero asks: 'If you've filled the Office Coordinator seat and open estimates are covered, no need to reply. If not, I ran dispatch for 6 years...' with no request or question. Email 1 and FU1 have one ask each, no live-call asks."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds free repipe/sewer estimates and Jobber; FU2 adds 6-year dispatch background and 'I do every setup myself'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentences 1-2 of Email 1: 'You're hiring an Office Coordinator on Indeed. Part of the job is calling customers to follow up on open repipe and water heater estimates.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of kids, soccer, Instagram or typos."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of theft, Nextdoor or a fired tech."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only Service B is proposed; no promise of more leads or calls."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'One 4-truck plumbing shop went from an 18% to a 27% close rate on unsold estimates over 90 days' - single shop, 90 days. (b) No guarantee offered."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'No phone calls', 'over $2,000', Jobber via review screenshot, dispatch background all supported; the homeowner-goes-elsewhere line is hypothetical ('may')."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both are accurate and on-pitch, but B's follow-up 1 adds new material (free estimates, Jobber) and Email 1 has a single ask, whereas A's Email 1 asks two things; B's ask-less FU2 is a softer flaw."
+}

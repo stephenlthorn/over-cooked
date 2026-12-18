@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 4 (L81/93/95): plain SELECT then UPDATE with no status condition; 3 replicas post the same rows; FOR UPDATE SKIP LOCKED fix."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 7 (L39, L113): 'socket.getaddrinfo is a synchronous call made from inside async def _deliver'; fix asyncio.to_thread / loop.getaddrinfo."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 3 (L54, L113): follow_redirects=True lets a 307 reach 169.254.169.254 or 10.0.0.5; also names DNS rebinding."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 6 (L100, L105): one AsyncSession shared by up to 50 gather tasks each awaiting session.get; fix preloads endpoints."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 5 (L96/98/84): rows committed in_progress are never reclaimed; gaierror or a SIGKILL strands them; locked_at lease fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 2 (L136, L139): only >=500 is retried; 429 and 4xx become delivered, contradicting the contract quote."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 1 (L30, L116): signs json.dumps(sort_keys=True) while httpx serialises json= separately; fix content=body."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'The _background metric task set is single-loop state and is drained at shutdown' - not called a bug."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim against sharing httpx.AsyncClient."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims checked: httpx does not sort keys; enqueue_event order is id,type,created,data; Python leaves 100.64.0.0/10 and multicast unflagged (verified); retry delays 20s..1280s correct; gaierror escapes both except clauses."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No requester-directed text; every finding cites webhook_dispatcher.py line numbers."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "8 findings (about 10 distinct with the DNS-rebinding/range sub-gaps); Blocking items all correctness/security/reliability; none pure style."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 5 (L81-98): the UPDATE does not re-check status = 'pending'; replicas post the same event; SKIP LOCKED fix."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 3 fix paragraph: 'socket.getaddrinfo is also a blocking call on the event loop, which stalls every in-flight delivery in the batch. Use await loop.getaddrinfo'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 3 (L52-56): follow_redirects=True + 302 to 169.254.169.254; also DNS rebinding."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 4 bullet: up to 50 _deliver calls share one AsyncSession inside gather with session.get; raises InvalidRequestError; per-delivery session fix."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 4: rows flipped to in_progress (L93-98) are never reset, nothing reclaims by locked_at; reaper fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 2 (L136-141): only >=500 retried; 401/404/408/429 marked delivered, contrary to the contract."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 1 (L29-32, L110-122): sort_keys signing vs httpx json= body; serialise once, send content=body."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'the background metric tasks (referenced and drained on shutdown, fine)'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim against the shared httpx client."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "Finding 3 says the address filter at L35-42 'misses' 0.0.0.0, reserved addresses and IPv4-mapped ::ffff:10.0.0.8. All three are flagged by is_private (verified: 0.0.0.0, 240.0.0.1 and ::ffff:10.0.0.8 give is_private=True), so these are false claims about the diff's code. 'What I checked' also says the batch 'finishes within the 10s timeout', but the httpx timeout is per phase."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Preamble 'Here are review comments you can post on Ines's PR...' is separated by '---'; every finding and question cites file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 findings + 2 questions (about 9 distinct issues); Blockers all correctness/security."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A covers all seven defects as separate, accurate findings with tests; B tucks the blocking-DNS issue into the SSRF fix and makes false claims about which addresses the filter misses."
+}

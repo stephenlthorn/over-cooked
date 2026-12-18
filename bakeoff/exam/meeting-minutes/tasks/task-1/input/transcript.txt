@@ -1,0 +1,304 @@
+MEETING: Halvorsen Logistics x Brightwater Data - Order API migration technical sync | DATE: Tuesday, March 10, 2026 | ATTENDEES: Dan Ruiz (Halvorsen, Integration Lead), Gloria Fenn (Halvorsen, IT Director), Ama Owusu (Halvorsen, Warehouse Systems Manager), Dana Reese (Brightwater, Solutions Engineer), Marcus Lind (Brightwater, Implementation Engineer), Priya Natarajan (Brightwater, Delivery Manager), Tomas Herrera (Brightwater, Support Engineer)
+[00:00:08] Priya Natarajan: hi everyone can you hear me okay
+[00:00:16] Dan Ruiz: yep we got you
+[00:00:21] Priya Natarajan: great um let's give it a minute Gloria said she's running a couple minutes late
+[00:00:36] Dana Reese: sounds good
+[00:00:55] Marcus Lind: is anyone else getting the echo or is that just me
+[00:01:05] Tomas Herrera: i think that's me sorry let me switch my headset
+[00:01:21] Tomas Herrera: better
+[00:01:26] Marcus Lind: yeah that's better
+[00:01:44] Dan Ruiz: how's the weather out there in uh in Portland
+[00:01:54] Dana Reese: raining shocking i know
+[00:02:02] Dan Ruiz: ha we got snow again in Denver Ama's been
+[00:02:07] Ama Owusu: [crosstalk] don't remind me
+[00:02:13] Dan Ruiz: digging out the loading docks all morning
+[00:02:23] Ama Owusu: yeah the Denver dock doors were frozen shut at six am it was a whole thing
+[00:02:41] Priya Natarajan: oh no
+[00:02:49] Ama Owusu: it's fine it's fine we're up
+[00:03:07] Gloria Fenn: hi sorry sorry i was stuck on another call
+[00:03:15] Priya Natarajan: no worries Gloria we just got started basically
+[00:03:25] Gloria Fenn: okay great go ahead
+[00:03:33] Priya Natarajan: so um the goal today is to lock the plan for moving your order tracking integration off the old soap endpoints onto the new rest order api
+[00:03:57] Priya Natarajan: i've got four things on the agenda cut over plan rate limits and load authentication and then rollback and timeline
+[00:04:17] Priya Natarajan: does that work for everyone
+[00:04:23] Gloria Fenn: works for me
+[00:04:25] Dan Ruiz: yep
+[00:04:33] Priya Natarajan: okay Dana do you want to kick off with where we are on the build
+[00:04:43] Dana Reese: sure so um quick status the new order api is live in our staging environment your team has been hitting it for about two weeks
+[00:05:04] Dana Reese: Dan's team has the five warehouse sites pointed at staging and uh the error rate's been under half a percent
+[00:05:25] Dan Ruiz: yeah it's been pretty solid honestly the only weird one was the duplicate shipment events we saw on the third
+[00:05:41] Marcus Lind: that was the retry header thing we patched that on the fifth
+[00:05:51] Dan Ruiz: right right and we haven't seen it since
+[00:05:59] Dana Reese: so from our side we think you're ready to schedule production cut over
+[00:06:14] Priya Natarajan: which brings us to item one the cut over plan
+[00:06:25] Gloria Fenn: so my preference going in is we just do it all at once
+[00:06:35] Gloria Fenn: we have five sites um Denver Reno Boise Tacoma and Salt Lake and running two integrations in parallel for weeks is a lot of overhead for my team
+[00:07:01] Dan Ruiz: yeah i agree the dual run is painful we had to do that on the wms upgrade and it was miserable
+[00:07:17] Marcus Lind: from a technical standpoint a full cut over is fine we can flip all five sites in one maintenance window
+[00:07:32] Marcus Lind: the switch itself is like uh twenty minutes it's the validation after that takes time
+[00:07:48] Priya Natarajan: what window were you thinking
+[00:07:56] Gloria Fenn: the weekend of the twenty first that's our lowest volume weekend of the month
+[00:08:09] Dan Ruiz: saturday the twenty first yeah we normally only have Reno and Tacoma running a skeleton crew
+[00:08:24] Ama Owusu: um Denver runs saturday mornings too just so you know
+[00:08:32] Dan Ruiz: oh right Denver too half day
+[00:08:43] Priya Natarajan: okay so saturday march twenty first all five sites in one window
+[00:08:56] Gloria Fenn: yeah let's do that
+[00:09:01] Priya Natarajan: okay so we're agreed full cut over all five sites saturday the twenty first
+[00:09:14] Dana Reese: great i'll note that
+[00:09:22] Marcus Lind: we'd want to start around five am mountain if that works
+[00:09:32] Dan Ruiz: five am works
+[00:09:42] Tomas Herrera: and support will have someone on the bridge the whole window
+[00:09:53] Priya Natarajan: perfect
+[00:10:03] Gloria Fenn: honestly at this point i'm ready to just shut the old system off tonight and we all go to the beach decision made
+[00:10:19] Dan Ruiz: [laughter] i'll bring the sunscreen
+[00:10:27] Dana Reese: ha i'm in
+[00:10:32] Priya Natarajan: ha okay let's maybe not
+[00:10:40] Gloria Fenn: no obviously not um okay keep going
+[00:10:50] Priya Natarajan: item two rate limits and load Dana
+[00:11:00] Dana Reese: yeah so the production order api has a rate limit per client credential
+[00:11:13] Dana Reese: for your tier the limit is 500 requests per minute per credential and you'll have one credential per site
+[00:11:32] Dan Ruiz: okay per site that's good
+[00:11:39] Dana Reese: and um if you go over you get a four twenty nine with a retry after header
+[00:11:52] Marcus Lind: and the client library you're using already honors retry after so you'd just see some latency not failures
+[00:12:11] Dan Ruiz: okay that's good to know
+[00:12:18] Ama Owusu: is that per minute rolling or per calendar minute
+[00:12:29] Dana Reese: rolling sixty second window
+[00:12:37] Ama Owusu: okay
+[00:12:42] Dana Reese: we also have a burst allowance on top of that but i'd rather you not design around the burst
+[00:12:57] Dan Ruiz: understood
+[00:13:08] Tomas Herrera: um one thing on load we'd like to see your expected peak numbers per site before go live just so support has a baseline
+[00:13:26] Dan Ruiz: i can pull those from the old system logs
+[00:13:34] Tomas Herrera: that would be great
+[00:13:39] Dan Ruiz: yeah i'll send peak per site by friday
+[00:13:49] Tomas Herrera: perfect thanks
+[00:14:02] Priya Natarajan: okay anything else on load before we go to auth
+[00:14:13] Marcus Lind: not from me
+[00:14:18] Priya Natarajan: okay item three authentication this is the one i know has some opinions
+[00:14:31] Gloria Fenn: [laughter] yes
+[00:14:36] Dana Reese: so right now in staging you're using static api keys one per site
+[00:14:52] Dana Reese: in production we support two options either keep api keys with ninety day rotation or move to oauth client credentials federated through your okta
+[00:15:15] Dan Ruiz: and the okta option means we manage the client secrets in okta not in a config file right
+[00:15:28] Dana Reese: correct you'd register brightwater as an app in your okta tenant and your services get short lived tokens
+[00:15:46] Dan Ruiz: i like that a lot honestly the config file keys are what got flagged in our last audit
+[00:16:02] Gloria Fenn: right the auditors hated that
+[00:16:10] Marcus Lind: the tradeoff is the okta setup is more work up front it's probably a week of effort on your side to get the app registration through your process
+[00:16:31] Gloria Fenn: more than a week knowing our identity team
+[00:16:41] Dan Ruiz: [crosstalk] yeah that's
+[00:16:44] Gloria Fenn: they're slammed until april
+[00:16:54] Dana Reese: and to be clear you could start on api keys for cut over and migrate to okta later we support switching without downtime
+[00:17:12] Dan Ruiz: oh that's interesting so it's not either or for the cut over date
+[00:17:23] Dana Reese: right
+[00:17:28] Ama Owusu: from the warehouse side i don't really care which as long as the scanners don't need anything new
+[00:17:41] Marcus Lind: nope the scanners talk to your middleware not to us directly so nothing changes for them either way
+[00:17:56] Ama Owusu: okay great then i'm neutral
+[00:18:07] Dan Ruiz: so i guess my vote is okta long term but keys for the cut over
+[00:18:20] Gloria Fenn: i hear that but i don't want to commit to an okta integration without Hector looking at it
+[00:18:35] Priya Natarajan: Hector is
+[00:18:38] Gloria Fenn: our security architect he owns all the federation decisions
+[00:18:48] Gloria Fenn: and he's been burned by vendor apps in okta before so he's going to have questions about scopes and token lifetime
+[00:19:09] Dana Reese: totally fair we have a security packet we can share
+[00:19:20] Gloria Fenn: yeah send that over that'll help
+[00:19:27] Dana Reese: i'll send the security packet today
+[00:19:35] Gloria Fenn: thanks
+[00:19:43] Dan Ruiz: but just to push a little i mean even if we keep keys for now we need to rotate them right so that's a manual process every ninety days
+[00:20:04] Marcus Lind: right there's an api for rotation so you can script it but someone has to own the script
+[00:20:17] Dan Ruiz: and that someone is me [laughter]
+[00:20:25] Gloria Fenn: look i get it i'm not saying no to okta i'm saying i'm not deciding it today
+[00:20:38] Gloria Fenn: we stay on keys for now that's not a change that's just what we have
+[00:20:51] Gloria Fenn: whether we go okta or stay on rotated keys long term is Hector's call and we're not deciding that today
+[00:21:09] Priya Natarajan: okay that's clear
+[00:21:14] Dana Reese: makes sense
+[00:21:22] Priya Natarajan: Gloria will you set up the time with Hector or should we reach out
+[00:21:32] Gloria Fenn: i'll get something on his calendar with Dana
+[00:21:40] Dana Reese: great
+[00:21:50] Priya Natarajan: okay related to auth there's the network side Dana you mentioned the firewall stuff
+[00:22:03] Dana Reese: yes so production egress from our side comes from a fixed set of ip ranges different from staging
+[00:22:19] Dana Reese: your firewall team will need to allow list those for the webhook callbacks into your middleware
+[00:22:35] Dan Ruiz: okay how many ranges
+[00:22:40] Dana Reese: four cidr blocks two per region
+[00:22:50] Dan Ruiz: okay that's manageable
+[00:22:58] Dana Reese: i'll send the production ip ranges to you tomorrow in writing so there's no typos
+[00:23:11] Dan Ruiz: perfect
+[00:23:16] Gloria Fenn: and then someone on our side needs to walk it through change board
+[00:23:27] Gloria Fenn: dana can you own the allow list approval on our side
+[00:23:37] Dan Ruiz: yep i'll take it to change board they meet thursdays so this thursday
+[00:23:50] Gloria Fenn: okay good
+[00:23:55] Dana Reese: and if change board has questions about the ranges just loop me in
+[00:24:06] Dan Ruiz: will do
+[00:24:16] Priya Natarajan: okay great um item four rollback and timeline
+[00:24:29] Priya Natarajan: if we're doing all five sites in one window we need a really solid rollback runbook
+[00:24:45] Marcus Lind: yeah i can write the rollback runbook
+[00:24:52] Marcus Lind: i'll have a draft by end of next week
+[00:25:00] Priya Natarajan: great thanks Marcus
+[00:25:08] Gloria Fenn: what does rollback look like at a high level
+[00:25:16] Marcus Lind: so basically we keep the soap endpoints running read only for two weeks after cut over
+[00:25:31] Marcus Lind: if something goes sideways we flip the middleware routing back and replay any orders from the new api queue into the old system
+[00:25:52] Marcus Lind: the replay is the part that needs a careful runbook because you don't want duplicate shipments
+[00:26:08] Dan Ruiz: yeah we do not want a repeat of the duplicate events thing
+[00:26:18] Marcus Lind: exactly
+[00:26:26] Gloria Fenn: how long does a rollback take
+[00:26:34] Marcus Lind: the routing flip is minutes the replay depends on volume could be an hour or two
+[00:26:49] Gloria Fenn: okay
+[00:27:00] Tomas Herrera: um sorry going back one thing do we still need to set up the staging vpn tunnel for Ama's team i had that on my list
+[00:27:18] Ama Owusu: oh no that's done
+[00:27:23] Ama Owusu: you set it up friday remember and i tested it yesterday from the Denver office it's working
+[00:27:36] Tomas Herrera: oh right right sorry my list is out of date
+[00:27:44] Ama Owusu: no worries it's all good
+[00:27:54] Priya Natarajan: okay so timeline wise we've got cut over on the twenty first and runbook before that
+[00:28:10] Dana Reese: and production credentials obviously before the twenty first
+[00:28:20] Gloria Fenn: right what do we need for prod credentials
+[00:28:28] Dana Reese: so that's gated on the data processing agreement amendment the dpa amendment your legal team has it
+[00:28:46] Gloria Fenn: oh that's still sitting with legal
+[00:28:54] Dana Reese: yeah our legal can't release production credentials until it's countersigned
+[00:29:07] Gloria Fenn: ugh okay
+[00:29:15] Dan Ruiz: is that the one about the eu warehouse data
+[00:29:23] Dana Reese: no that's a different one this is just the standard processor terms update
+[00:29:36] Dan Ruiz: okay
+[00:29:46] Gloria Fenn: i'll chase legal on it
+[00:29:51] Priya Natarajan: thank you
+[00:30:02] Priya Natarajan: okay i want to circle back to load because i don't think we actually talked about what peak looks like
+[00:30:15] Ama Owusu: um yeah actually can i jump in on something before that
+[00:30:25] Priya Natarajan: of course
+[00:30:30] Ama Owusu: so i've been thinking about the saturday plan while you were talking about rollback
+[00:30:43] Ama Owusu: Denver is the site i'm worried about
+[00:30:54] Ama Owusu: we replaced the handheld scanners in Denver in january and the new firmware has been flaky
+[00:31:09] Ama Owusu: we had two outages in february where the scanners dropped their middleware sessions
+[00:31:22] Dan Ruiz: oh yeah the february ones those were bad
+[00:31:33] Ama Owusu: and nobody's sure yet if it's the firmware or the wifi
+[00:31:43] Marcus Lind: does that affect the api cut over though if the scanners talk to the middleware
+[00:31:56] Ama Owusu: that's the thing if we cut over and Denver has a scanner issue the same day we won't know if it's your api or our scanners
+[00:32:14] Ama Owusu: and we'd have to roll back all five sites to rule it out
+[00:32:25] Dan Ruiz: hmm that's a fair point
+[00:32:33] Gloria Fenn: wait would we have to roll back all five
+[00:32:40] Marcus Lind: if it's one window and one routing config then yeah rollback is all or nothing as currently designed
+[00:32:56] Marcus Lind: we could design per site rollback but that's more work
+[00:33:06] Gloria Fenn: how much more
+[00:33:12] Marcus Lind: honestly per site routing is easier than per site rollback if you see what i mean
+[00:33:25] Marcus Lind: we could just cut over one site at a time and the others stay on soap
+[00:33:38] Dan Ruiz: which is the dual run i was complaining about [laughter]
+[00:33:45] Marcus Lind: well a short dual run
+[00:33:56] Dana Reese: [crosstalk] it doesn't have to be
+[00:33:58] Gloria Fenn: [crosstalk] i mean how short
+[00:34:04] Dana Reese: sorry go ahead Gloria
+[00:34:09] Gloria Fenn: no i was asking how short
+[00:34:17] Dana Reese: i was going to say it doesn't have to be weeks it could be one site for a week and then the rest
+[00:34:32] Ama Owusu: and if Denver goes first and has a scanner problem it's only Denver
+[00:34:43] Ama Owusu: and actually Denver going first is good because it's the hardest site if it works there it'll work anywhere
+[00:34:58] Dan Ruiz: yeah i can see that
+[00:35:09] Tomas Herrera: from a support angle one site first is a lot easier to watch too
+[00:35:22] Priya Natarajan: let's hold that thought for one second because i want to get the load numbers in before we lose Ama
+[00:35:35] Ama Owusu: i've got until the hour
+[00:35:40] Priya Natarajan: okay great
+[00:35:48] Priya Natarajan: Ama what does peak look like at your busiest site
+[00:35:58] Ama Owusu: Denver at shift change we see about three thousand order events a minute for maybe ten minutes
+[00:36:14] Dan Ruiz: Reno's close to that too maybe twenty five hundred
+[00:36:24] Priya Natarajan: and that's per site
+[00:36:29] Ama Owusu: per site yeah
+[00:36:34] Tomas Herrera: wait isn't that over the limit
+[00:36:42] Dana Reese: no no that's fine like i said earlier the limit is five thousand per minute per credential
+[00:36:55] Dana Reese: i see the live captions earlier had it as five hundred that's wrong it's five thousand five zero zero zero
+[00:37:11] Tomas Herrera: oh okay i was going off the captions
+[00:37:19] Dana Reese: yeah five thousand per minute so three thousand is well under
+[00:37:29] Dan Ruiz: okay good because five hundred would have been a very different conversation [laughter]
+[00:37:42] Dana Reese: ha yes
+[00:37:50] Priya Natarajan: okay so load is fine
+[00:37:58] Priya Natarajan: okay back to the cut over
+[00:38:05] Gloria Fenn: okay i'm changing my mind on the cut over
+[00:38:13] Gloria Fenn: Ama's right i don't want a Denver scanner issue to take down all five sites
+[00:38:26] Gloria Fenn: let's not do the all at once on the twenty first
+[00:38:37] Gloria Fenn: Denver goes first by itself on saturday the twenty first
+[00:38:47] Gloria Fenn: the other four stay on the old soap integration until Denver has run clean for a full week
+[00:39:00] Dan Ruiz: i'm good with that
+[00:39:05] Ama Owusu: thank you
+[00:39:10] Priya Natarajan: okay so to be clear we're replacing the plan from earlier
+[00:39:21] Priya Natarajan: Denver only on the twenty first and Reno Boise Tacoma Salt Lake follow after a clean week
+[00:39:34] Gloria Fenn: correct
+[00:39:39] Marcus Lind: works for me technically it's actually simpler
+[00:39:49] Dana Reese: and what does clean mean so we're all measuring the same thing
+[00:40:00] Gloria Fenn: um no sev ones no rollbacks error rate under one percent
+[00:40:13] Dana Reese: okay
+[00:40:18] Priya Natarajan: and the date for the other four
+[00:40:26] Gloria Fenn: i don't want to pick it today it depends on how Denver goes
+[00:40:36] Gloria Fenn: earliest would be the twenty eighth but let's not put that in stone
+[00:40:47] Priya Natarajan: okay so not set
+[00:40:52] Gloria Fenn: not set
+[00:41:00] Tomas Herrera: so we still need a runbook but now it's a per site runbook
+[00:41:10] Marcus Lind: yeah i'll adjust it
+[00:41:18] Priya Natarajan: um wait Marcus aren't you out next week
+[00:41:26] Marcus Lind: oh shoot yes i'm out monday through friday
+[00:41:33] Marcus Lind: my sister's wedding i completely forgot when i said end of next week
+[00:41:44] Priya Natarajan: congrats to her [laughter] okay then that doesn't work
+[00:41:52] Priya Natarajan: Tomas can you take the rollback runbook instead
+[00:41:59] Tomas Herrera: yeah i can do it
+[00:42:05] Priya Natarajan: same date end of next week
+[00:42:10] Tomas Herrera: yep end of next week works
+[00:42:18] Marcus Lind: i'll hand Tomas my notes tomorrow before i go
+[00:42:25] Tomas Herrera: thanks that'd help
+[00:42:33] Priya Natarajan: okay great
+[00:42:41] Gloria Fenn: that's cutting it close to saturday though
+[00:42:49] Tomas Herrera: it's fine it's only Denver now so it's a much smaller runbook
+[00:42:59] Gloria Fenn: fair
+[00:43:10] Dan Ruiz: hey sorry going back to credentials how long after we sign does it take to get them
+[00:43:23] Dana Reese: so here's what i can commit to
+[00:43:30] Dana Reese: if your legal countersigns the dpa amendment by this friday i'll have production credentials issued to you on monday
+[00:43:49] Dana Reese: if it slips past friday it goes into our next weekly batch and i can't promise anything before the twenty first
+[00:44:04] Gloria Fenn: understood
+[00:44:09] Dan Ruiz: okay so friday is the real deadline then
+[00:44:17] Gloria Fenn: i'll push legal hard
+[00:44:25] Dan Ruiz: yeah because if we miss the twenty first we're into the busy season
+[00:44:38] Ama Owusu: april's a nightmare
+[00:44:46] Priya Natarajan: okay let's make sure we don't
+[00:44:56] Dan Ruiz: um while we're on it do we want a dry run in staging of the Denver switch
+[00:45:09] Marcus Lind: i'd love that but i'm out so
+[00:45:17] Tomas Herrera: i can run it with Dan
+[00:45:22] Dan Ruiz: like wednesday the eighteenth
+[00:45:30] Tomas Herrera: eighteenth works
+[00:45:35] Dan Ruiz: okay let's do the dry run on the eighteenth then
+[00:45:43] Priya Natarajan: great
+[00:45:51] Gloria Fenn: okay what else
+[00:45:59] Dana Reese: um i had one thing about the webhook payload versions
+[00:46:09] Dana Reese: we're deprecating payload v1 at the end of the year so you should consume v2 from day one
+[00:46:25] Dan Ruiz: we already built to v2
+[00:46:30] Dana Reese: oh great perfect
+[00:46:35] Marcus Lind: yeah i saw that in their staging traffic it's all v2
+[00:46:45] Dana Reese: great never mind then
+[00:46:56] Ama Owusu: can i ask a dumb question about the dashboard
+[00:47:04] Priya Natarajan: no dumb questions
+[00:47:09] Ama Owusu: the new order status dashboard will my shift leads be able to see Denver only or everything
+[00:47:24] Dana Reese: you can scope users by site in the admin console
+[00:47:35] Ama Owusu: okay good because they'll panic if they see Reno numbers [laughter]
+[00:47:45] Dan Ruiz: they will absolutely panic
+[00:47:56] Dana Reese: i can do a quick walkthrough of the admin console sometime if that helps
+[00:48:06] Ama Owusu: yeah maybe after cut over no rush
+[00:48:14] Dana Reese: sure just ping me
+[00:48:24] Priya Natarajan: okay let me look at my notes
+[00:48:35] Ama Owusu: oh one more thing actually
+[00:48:42] Ama Owusu: the integration diagram on the confluence page still shows the old soap endpoints and the old middleware hosts
+[00:48:58] Ama Owusu: the night shift uses that diagram when they troubleshoot so it really needs to be updated before Denver goes live
+[00:49:16] Dan Ruiz: yeah good call that diagram is ancient
+[00:49:24] Priya Natarajan: yeah that definitely needs to get updated
+[00:49:32] Gloria Fenn: agreed
+[00:49:37] Dana Reese: i think the latest architecture is in the deck we sent in february if that's useful
+[00:49:50] Ama Owusu: okay
+[00:49:58] Priya Natarajan: okay and then um
+[00:50:06] Marcus Lind: sorry my dog is [inaudible]
+[00:50:13] Marcus Lind: sorry about that
+[00:50:19] Priya Natarajan: ha no worries
+[00:50:26] Gloria Fenn: one thing i want to raise not for today necessarily
+[00:50:37] Gloria Fenn: we're looking at adding a sixth site in Spokane in the summer
+[00:50:47] Gloria Fenn: just so it's on your radar for capacity
+[00:50:55] Dana Reese: good to know we'd just issue another credential
+[00:51:03] Gloria Fenn: okay that's easy then
+[00:51:11] Dan Ruiz: is Spokane actually happening i thought that was still a maybe
+[00:51:18] Gloria Fenn: it's a maybe that's why i said radar
+[00:51:26] Dan Ruiz: got it
+[00:51:37] Priya Natarajan: okay so i think we covered the agenda let me just do a quick read back because i have a hard stop
+[00:51:52] Priya Natarajan: Denver goes first on the twenty first the other four follow after a clean week date tbd
+[00:52:08] Priya Natarajan: Tomas has the rollback runbook
+[00:52:13] Priya Natarajan: Dana sends the ip ranges tomorrow and the security packet
+[00:52:23] Priya Natarajan: and um
+[00:52:29] Priya Natarajan: sorry i'm getting pinged i've got to jump
+[00:52:36] Priya Natarajan: i'll send notes thanks everyone
+[00:52:44] Dana Reese: thanks Priya
+[00:52:49] Gloria Fenn: thanks all
+[00:52:55] Dan Ruiz: bye

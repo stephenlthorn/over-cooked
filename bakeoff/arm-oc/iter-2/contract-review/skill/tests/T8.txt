@@ -1,0 +1,725 @@
+SIGNAVAULT, INC.
+ORDER FORM NO. SV-2027-0209
+SignaVault Sign & Vault - Business Plan
+
+This Order Form is entered into under, and forms part of, the SignaVault Master Subscription Agreement (Version 5.0) (the "MSA") between SignaVault, Inc. ("Provider") and the customer named below ("Customer"). This Order Form, the MSA, Exhibit A (Service Level Agreement), Exhibit B (Data Protection Addendum) and Exhibit C (Support and Professional Services Schedule) together are the "Agreement". Capitalized terms not defined in this Order Form have the meanings given in the MSA.
+
+
+1. PARTIES AND KEY DATES
+
+1.1 Customer: Brightmoor Property Management, LLC, an Arizona limited liability company, 1180 East Speedway Boulevard, Tucson, Arizona 85719. Account administrator: Renata Okafor, Office Manager. Billing contact: billing@brightmoorpm.example.
+
+1.2 Provider: SignaVault, Inc., a Delaware corporation, 575 Market Street, Suite 2100, San Francisco, California 94105.
+
+1.3 Order Effective Date: February 9, 2027.
+
+1.4 Subscription Start Date: April 1, 2027.
+
+1.5 Initial Term: Twenty-four (24) months, beginning on the Subscription Start Date.
+
+1.6 Contract Year: each successive twelve (12) month period beginning on the Subscription Start Date.
+
+
+2. TERM AND RENEWAL
+
+2.1 Subscription Term. The "Subscription Term" is the Initial Term and each Renewal Term.
+
+2.2 Renewal. The Subscription Term renews automatically for successive Renewal Terms of twelve (12) months each, unless Customer gives written notice of non-renewal at least ninety (90) days before the last day of the then-current Subscription Term, in accordance with Section 15.2 of the MSA.
+
+2.3 Renewal Plan and Pricing. At the start of each Renewal Term: (a) Fees will be Provider's then-current list prices for the Plan; (b) if the Plan has been renamed, replaced or discontinued, Customer will be moved to the plan that Provider designates as the closest equivalent, with the features and allowances of that plan; and (c) the Term Discount in Section 3.2 does not apply.
+
+
+3. PLAN AND FEES
+
+3.1 Fees. Customer will pay the following Fees:
+
+Item | Quantity | Contract Price | List Price | Annual Fee
+Sender licenses | 8 Senders | $54 per Sender per month | $60 | $5,184
+Envelope Allowance | 6,000 Envelopes per Allowance Period | $1.44 per Envelope | $1.60 | $8,640
+Compliance Vault (100 GB of Vault Storage; Audit Trail retention) | 1 | flat | $2,400 | $2,160
+Premium Support (Exhibit C) | 1 | flat | $2,240 | $2,016
+Recurring Fees | | | $20,000 | $18,000
+Migration and Onboarding Services (Exhibit C) | up to 15 hours | fixed | | $3,000 (one time)
+
+3.2 Term Discount. The Contract Prices above reflect a discount of ten percent (10%) from list price for the Initial Term (the "Term Discount").
+
+3.3 Envelope Allowance. The Envelope Allowance is 6,000 Envelopes per Allowance Period. "Allowance Period" means each calendar year during the Subscription Term. For a partial calendar year, the Envelope Allowance is prorated by days and rounded down to a whole Envelope. Unused Envelopes expire at the end of the Allowance Period and are not refundable or creditable.
+
+3.4 Overage. Envelopes in excess of the Envelope Allowance in an Allowance Period are billed monthly in arrears at the rate of $2.10 per Envelope ("Overage Fees"), collected by ACH debit under Section 4.3 of the MSA.
+
+3.5 Other Rates. Additional Senders: $75 per Sender per month. Additional Vault Storage: $0.25 per GB per month. Identity Verification: $3.50 per verification. Evidence Export Fee: $1.25 per Envelope for which Audit Trail records are exported, with a minimum of $1,500 per export.
+
+3.6 Rate Schedule. Notwithstanding Section 4.8 of the MSA, the rates in Sections 3.4 and 3.5 are those stated in the Rate Schedule at https://signavault.example/legal/rates in effect on the date of use or export. The amounts shown in this Order Form are the Rate Schedule as of the Order Effective Date.
+
+
+4. BILLING AND PAYMENT
+
+4.1 Invoicing. Provider will invoice the recurring Fees for each Contract Year annually in advance. The first invoice will be issued on the Order Effective Date and will also include the Migration and Onboarding Services fee. The invoice for the second Contract Year will be issued thirty (30) days before its first day. Overage Fees and other usage-based Fees are invoiced monthly in arrears.
+
+4.2 Payment Terms. Invoices are due net thirty (30) days from the invoice date.
+
+4.3 Identity Verification. Customer has enabled Identity Verification for rental applicants. The IDV Terms apply.
+
+
+5. EXHIBITS AND ORDER OF PRECEDENCE
+
+5.1 Exhibits. Exhibit A (Service Level Agreement); Exhibit B (Data Protection Addendum); Exhibit C (Support and Professional Services Schedule).
+
+5.2 Order of Precedence. If there is a conflict among the parts of the Agreement, the following order of precedence applies, from highest to lowest: (a) this Order Form; (b) Exhibit B, as to the processing of Customer Personal Information; (c) Exhibit A, as to availability and Service Credits, and Exhibit C, as to support and professional services; (d) the MSA; and (e) the Policies and the Documentation.
+
+
+6. NOTICES
+
+Notices to Customer: Customer address above, with a copy to the billing contact.
+Notices to Provider: SignaVault, Inc., Attn: Legal, at the address above, with a copy to legal@signavault.example.
+
+
+7. ADDITIONAL TERMS
+
+7.1 Provisioning. Provider will provision Customer's account within five (5) business days after the Order Effective Date. Senders may be assigned and re-assigned by Customer's administrator in the Admin Console.
+
+7.2 Envelope Counting Policy. As of the Order Effective Date, the Envelope Counting Policy provides the following examples. (a) A 20-page lease sent to 3 recipients is 1 Envelope. (b) A 40-page lease sent to 3 recipients is 2 Envelopes (the base Envelope plus one additional group of 25 pages or part of 25 pages). (c) A 60-page lease package sent to 6 recipients is 4 Envelopes (the base Envelope, plus two additional groups of 25 pages or part of 25 pages, plus one additional group of 5 recipients or part of 5). (d) A correction or re-send of any Envelope is counted again on the same basis as the original. (e) Each person who completes a PowerForm creates a separate Envelope.
+
+7.3 Account Owner. The administrator named in Section 1.1 is the account owner. Provider may rely on instructions from the account owner and from users the account owner designates as administrators.
+
+7.4 Included Features. The Business Plan includes the Sender Application, templates, bulk send, the Vault, reminders and notifications, the standard integrations described in the Documentation, basic reporting and Premium Support. Identity Verification, additional Senders, additional Vault Storage and Evidence Export are available at the rates in Section 3.5.
+
+7.5 Reference to Policies. Capitalized Policies referred to in this Order Form are those posted at https://signavault.example/legal as updated under Section 14.1 of the MSA.
+
+
+8. SIGNATURES
+
+SIGNAVAULT, INC.                             BRIGHTMOOR PROPERTY MANAGEMENT, LLC
+
+By: ______________________________          By: ______________________________
+Name: Devon Marchetti                        Name: ____________________________
+Title: Regional Sales Director               Title: ___________________________
+Date: ____________________________          Date: ____________________________
+
+
+
+SIGNAVAULT, INC.
+MASTER SUBSCRIPTION AGREEMENT
+Version 5.0 - last revised October 12, 2026
+
+This Master Subscription Agreement governs Customer's access to and use of the Service under each Order Form signed by the parties.
+
+
+1. DEFINITIONS
+
+1.1 "Account Data" means information about Customer's account, users and billing, including names, business contact details and payment information.
+
+1.2 "Admin Console" means the administrative interface of the Service.
+
+1.3 "Audit Trail" means the records generated by the Service of the events relating to an Envelope, including Certificates of Completion, timestamps, IP addresses and Signer authentication events.
+
+1.4 "Contract Year" has the meaning given in the Order Form.
+
+1.5 "Customer Content" means the Documents, including the data in them, that Customer or Signers upload, complete or sign in the Service, excluding Envelope Metadata, Audit Trail records, Identity Signals and Verification Data.
+
+1.6 "Document" means an electronic document, including a lease, application, addendum, notice or form.
+
+1.7 "Envelope" means a single transmission through the Service of one or more Documents for signature, approval or review, as further described in the Envelope Counting Policy. Each of the following is a separate Envelope: (a) each additional five (5) recipients, or part of five, in a transmission; (b) each additional twenty-five (25) pages, or part of twenty-five, in the Documents in a transmission; (c) each re-send, correction or reassignment of a transmitted Envelope; and (d) each submission made through a PowerForm, bulk-send link or API call.
+
+1.8 "Envelope Allowance" has the meaning given in the Order Form.
+
+1.9 "Envelope Metadata" means information about Envelopes and their participants, including subject lines, Document titles and names, sender and recipient names and email addresses, timestamps, IP addresses, device information and routing data.
+
+1.10 "Evidence Export" means the export of Audit Trail records for Envelopes.
+
+1.11 "Identity Signals" means signals derived from Signer identity and device information, including email addresses, device fingerprints, verification outcomes and fraud scores.
+
+1.12 "Identity Verification" means optional verification of Signers' identity by Provider's verification Subprocessor.
+
+1.13 "Policies" means Provider's Acceptable Use Policy, Envelope Counting Policy, IDV Terms, Subprocessor List and Rate Schedule, each as posted at https://signavault.example/legal.
+
+1.14 "PowerForm" means a link or form that allows a person to initiate an Envelope without logging in to the Service.
+
+1.15 "Rate Schedule" means the schedule of list prices and usage rates published at https://signavault.example/legal/rates.
+
+1.16 "Sender" means a user licensed to create and send Envelopes.
+
+1.17 "Service" means the SignaVault Sign & Vault electronic signature and document management service and the other services ordered in an Order Form.
+
+1.18 "Signer" means any person who receives an Envelope to sign, approve or review.
+
+1.19 "Vault" means Provider's storage environment for completed Documents.
+
+1.20 "Vault Storage" means the storage used in the Vault, including all versions and copies of Documents and the Audit Trail.
+
+1.21 "Verification Data" means images of identity documents, facial images and related data collected during Identity Verification.
+
+
+2. SERVICE AND USE
+
+2.1 Access. Subject to this Agreement, Provider grants Customer a non-exclusive, non-transferable right during the Subscription Term to access and use the Service for Customer's internal business purposes.
+
+2.2 Senders. Each Sender license may be used only by one named individual. Customer may add Senders at the rate in the Order Form.
+
+2.3 Responsibility for Envelopes. Customer is responsible for all Envelopes created through its account, including through its users' credentials, API keys, integrations, PowerForms and bulk-send links, whether or not authorized by Customer. All such Envelopes count against the Envelope Allowance and are billable.
+
+2.4 Legal Effect. Provider provides a technology service. Provider is not a party to Customer's transactions and does not provide legal advice. Customer is responsible for determining whether a Document may be signed electronically, for the consumer disclosures and consents required by applicable law for electronic records and signatures, and for the form and content of its Documents.
+
+2.5 Restrictions. Customer will not (a) reverse engineer the Service; (b) use the Service to send unlawful or deceptive Documents; (c) interfere with the security of the Service; or (d) use the Service to build a competing product.
+
+
+2.6 Records Retention. Customer is solely responsible for complying with any law that requires it to retain Documents or records, and for maintaining copies of its Documents outside the Service. Provider does not act as Customer's records custodian.
+
+2.7 API Use. Customer may use the Provider's application programming interfaces subject to the rate limits stated in the Documentation. Customer is responsible for the security of its API keys.
+
+2.8 Affiliates. Customer's affiliates may use the Service under Customer's Order Form. Customer is responsible for each affiliate's compliance with this Agreement and for all Fees incurred by its affiliates.
+
+
+3. USAGE AND METERING
+
+3.1 Envelope Allowance. Customer's Envelope Allowance and the charges for Envelopes in excess of it are stated in the Order Form. Envelopes are counted according to Section 1.7 and the Envelope Counting Policy.
+
+3.2 Vault Storage. The Order Form states the Vault Storage included. Vault Storage in excess of the included amount is billed monthly at the rate in the Order Form.
+
+3.3 Usage Records. Provider's records of Envelopes, Senders and Vault Storage are conclusive absent manifest error. Provider will make usage reports available on request, not more than once per month.
+
+3.4 No Carry-Over. Unused Envelope Allowance does not carry over to a later Allowance Period.
+
+3.5 Usage Dashboard. The Admin Console shows an estimate of the Envelopes counted in the current Allowance Period. The dashboard is informational, may lag actual usage by up to seventy-two (72) hours, and does not change the count under Section 3.3.
+
+
+4. FEES AND PAYMENT
+
+4.1 Fees. Customer will pay the Fees stated in each Order Form.
+
+4.2 Invoices. Provider will invoice annual Fees in advance and usage-based Fees in arrears, as stated in the Order Form.
+
+4.3 Payment Method. Customer authorizes Provider to collect all Fees, including Overage Fees and other usage-based Fees, by ACH debit from the account Customer designates in the Admin Console.
+
+4.4 Disputes. Customer will pay all invoiced amounts when due, including amounts it disputes. Customer must submit any dispute in writing within fifteen (15) days after the invoice date, identifying the disputed amount and the reason. If a dispute is valid, Provider will credit or refund the amount. Amounts not disputed within that period are final.
+
+4.5 Late Payment. Undisputed amounts not paid when due bear interest at one percent (1%) per month or the maximum lawful rate, if lower.
+
+4.6 Taxes. Customer will pay all Taxes arising from its purchases, other than taxes on Provider's net income.
+
+4.7 No Cancellation or Refund. Fees are non-cancellable. Except as expressly provided in Section 13.6, Fees are non-refundable.
+
+4.8 Fee Commitment. Fees are fixed during the Initial Term, except as set out in the Order Form.
+
+
+5. CUSTOMER CONTENT, METADATA AND IDENTITY SIGNALS
+
+5.1 Ownership. As between the parties, Customer owns Customer Content.
+
+5.2 License to Customer Content. Customer grants Provider a non-exclusive, worldwide license during the Subscription Term to host, copy, process and display Customer Content to provide the Service to Customer.
+
+5.3 Metadata, Audit Trail and Identity Signals. As between the parties, Provider owns Envelope Metadata, Audit Trail records and Identity Signals. Provider may use them to operate, secure, improve and develop the Service, to detect and prevent fraud, and to provide identity and fraud-prevention services to Provider's other customers and trusted partners (the "Trust Network"), including by sharing Identity Signals with participants in the Trust Network.
+
+5.4 Verification Data. Verification Data is collected and processed by Provider's verification Subprocessor under the IDV Terms. The verification Subprocessor may retain Verification Data for three (3) years and use it to detect fraud and improve its verification models.
+
+5.5 Legal Process. Provider may disclose Customer Content if required by a subpoena, court order or other legal process. Unless legally prohibited, Provider will give Customer prompt notice so that Customer may seek protective treatment at its own expense.
+
+
+6. SECURITY AND DATA PROTECTION
+
+6.1 Safeguards. Provider maintains administrative, technical and physical safeguards for Customer Content as described in Exhibit B.
+
+6.2 DPA. Exhibit B applies to Provider's processing of Customer Personal Information.
+
+6.3 Backups. Provider backs up the Vault regularly. If Customer Content is lost or corrupted, Provider's sole obligation is to use commercially reasonable efforts to restore it from the most recent available backup.
+
+6.4 Security Incidents. Provider will notify Customer promptly after completing its investigation of any security incident affecting Customer Content.
+
+
+7. CUSTOMER RESPONSIBILITIES
+
+7.1 Credentials. Customer is responsible for the confidentiality of credentials issued to its users and for all activity under them, and will notify Provider promptly of any suspected compromise.
+
+7.2 Notices and Consents. Customer is responsible for providing all notices, and obtaining all consents, required for the processing of Signer data through the Service, including consent to the use of electronic records and signatures and any consent required for the collection or use of biometric information in Identity Verification.
+
+7.3 Identity Verification. Results of Identity Verification are informational. Customer decides whether to rely on them.
+
+7.4 Compliance. Customer will use the Service in compliance with applicable law.
+
+
+8. WARRANTIES AND DISCLAIMERS
+
+8.1 Mutual. Each party represents that it has the authority to enter into this Agreement.
+
+8.2 Provider. Provider will provide the Service in material conformity with the Documentation.
+
+8.3 Identity Verification. Provider does not warrant that Identity Verification will detect fraud, confirm identity or establish that any Signer is who they claim to be.
+
+8.4 Disclaimer. EXCEPT AS EXPRESSLY STATED IN THIS AGREEMENT, THE SERVICE IS PROVIDED "AS IS", AND PROVIDER DISCLAIMS ALL OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND THAT ANY DOCUMENT OR SIGNATURE WILL BE LEGALLY ENFORCEABLE IN ANY JURISDICTION.
+
+
+9. CONFIDENTIALITY
+
+9.1 Each party (the "Recipient") will use the other party's non-public business and technical information that is marked or reasonably understood to be confidential only to perform or exercise rights under this Agreement, and will protect it with at least reasonable care. Customer Content is Customer's confidential information.
+
+9.2 The Recipient may disclose confidential information to employees, contractors and advisers who need to know it and are bound by equivalent written duties, and as required by law after prompt notice where legally permitted.
+
+9.3 Information that is public through no fault of the Recipient, was independently developed, or was rightfully received from a third party without restriction is not confidential information.
+
+9.4 These obligations continue for five (5) years after the end of the Subscription Term and, for trade secrets, for as long as the information remains a trade secret.
+
+
+10. SERVICE LEVELS AND SUPPORT
+
+10.1 Service Levels. Provider will make the Service available as set out in Exhibit A. Service Credits are Customer's sole and exclusive remedy for a failure to meet Exhibit A, except as provided in Section 6 of Exhibit A.
+
+10.2 Support and Services. Provider will provide support and professional services as set out in Exhibit C.
+
+
+11. INDEMNIFICATION
+
+11.1 By Provider. Provider will defend Customer against any third-party claim alleging that the Service, as provided by Provider, infringes a United States patent, copyright or trademark or misappropriates a trade secret, and will pay the damages and costs finally awarded or agreed in settlement.
+
+11.2 By Customer. Customer will defend Provider against any third-party claim arising out of (a) Customer Content or any Document, including its content, validity, enforceability or execution; (b) the identity, authority or consent of any Signer, whether or not verified by the Service; (c) Customer's failure to provide any notice or obtain any consent described in Section 7.2, including any consent required for biometric information; or (d) Customer's use of the Service in breach of this Agreement or applicable law, and will pay the damages and costs finally awarded or agreed in settlement.
+
+11.3 Exclusions. Provider has no obligation under Section 11.1 for any claim arising from (a) Customer Content; (b) modifications not made by Provider; or (c) combination of the Service with items not supplied by Provider.
+
+11.4 Procedure. The indemnified party will give prompt written notice of the claim, allow the indemnifying party to control its defense and settlement (but no settlement may impose liability on the indemnified party without its consent), and cooperate reasonably.
+
+
+12. LIMITATION OF LIABILITY
+
+12.1 Exclusion. NEITHER PARTY WILL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, EVEN IF ADVISED OF THEIR POSSIBILITY. Provider is not liable for the loss of any lease, tenant, transaction or business opportunity resulting from the unavailability or failure of the Service.
+
+12.2 Cap. EACH PARTY'S TOTAL AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT WILL NOT EXCEED THE RECURRING FEES (EXCLUDING OVERAGE FEES, EVIDENCE EXPORT FEES, IDENTITY VERIFICATION FEES AND PROFESSIONAL SERVICES FEES) ACTUALLY PAID BY CUSTOMER TO PROVIDER DURING THE CONTRACT YEAR IN WHICH THE EVENT GIVING RISE TO LIABILITY OCCURS.
+
+12.3 Security Incident Costs. Provider's liability for costs arising from a Security Incident is limited as stated in Section 8.4 of Exhibit B.
+
+12.4 Exceptions. Sections 12.1 and 12.2 do not apply to Customer's obligation to pay Fees, to either party's indemnification obligations under Section 11, or to a party's fraud or willful misconduct.
+
+
+13. TERM AND TERMINATION
+
+13.1 Term. This Agreement begins on the Order Effective Date and continues until all Subscription Terms have ended.
+
+13.2 Renewal. Each Subscription Term renews as provided in the Order Form.
+
+13.3 Termination for Cause. Either party may terminate an Order Form if the other party materially breaches this Agreement and does not cure the breach within thirty (30) days after written notice. Provider may terminate immediately on written notice if any amount is more than ten (10) days past due.
+
+13.4 Suspension. Provider may suspend access to the Service immediately if it reasonably believes the Service is being used in violation of law or Section 2.5 or that continued access poses a security risk to the Service or other customers, and will restore access promptly once the issue is resolved. Provider may also suspend the Service, including Signers' ability to access or sign Envelopes, if any amount (including an amount disputed under Section 4.4 and not paid) is more than five (5) days past due.
+
+13.5 Effect of Termination. On termination or expiration: (a) Customer's access to the Service ends; (b) all Envelopes that have been sent but not completed are cancelled and Signers' access to them is disabled; (c) for thirty (30) days after the effective date (the "Retrieval Period"), Customer may download completed Documents in the Vault in the Service's standard format through the Admin Console; (d) Audit Trail records are available only through Evidence Export at the Evidence Export Fee stated in the Order Form, and must be requested within the Retrieval Period; and (e) after the Retrieval Period Provider will delete Customer Content as provided in Exhibit B, and may retain Envelope Metadata, Audit Trail records and Identity Signals.
+
+13.6 Refunds. If Customer terminates under Section 13.3 for Provider's uncured material breach, or under Section 6 of Exhibit A, Provider will refund prepaid Fees for Sender licenses and the Compliance Vault attributable to the period after termination. Fees for the Envelope Allowance, Premium Support and Migration and Onboarding Services are non-refundable. No other refunds are due on termination or expiration.
+
+13.7 Survival. Sections 1, 2.3, 4 (as to amounts accrued), 5.3, 5.4, 7.2, 9, 11, 12, 13.5, 13.6, 13.7 and 15 survive termination or expiration.
+
+
+14. MODIFICATIONS
+
+14.1 Provider may modify the Service, its plans, features and allowances, the Envelope Counting Policy and the other Policies from time to time, effective thirty (30) days after posting or notice to Customer's administrator. If a modification materially reduces the functionality of the Service that Customer has purchased, Customer's sole remedy is to give notice of non-renewal under the Order Form.
+
+
+15. GENERAL
+
+15.1 Order of Precedence. The order of precedence among the parts of the Agreement is set out in the Order Form.
+
+15.2 Notices. Notices must be in writing and delivered by courier or certified mail, or by email with confirmation of receipt, to the addresses in the Order Form. Notices of non-renewal and of termination must be sent to Provider's Legal Department.
+
+15.3 Assignment. Neither party may assign this Agreement without the other's written consent, except to a successor in a merger, acquisition or sale of all or substantially all of its relevant assets, on written notice.
+
+15.4 Force Majeure. Neither party is liable for delay or failure caused by events beyond its reasonable control, other than payment obligations.
+
+15.5 Governing Law. This Agreement is governed by the laws of the State of Delaware. The state and federal courts located in New Castle County, Delaware have exclusive jurisdiction over any dispute, and each party waives trial by jury.
+
+15.6 Entire Agreement. The Agreement and the Policies are the entire agreement of the parties on their subject and supersede all prior discussions.
+
+15.7 Interpretation. Headings are for convenience only. "Including" means "including without limitation". If any provision is held unenforceable, the remaining provisions continue in effect.
+
+
+16. INTELLECTUAL PROPERTY
+
+16.1 Provider Materials. As between the parties, Provider and its licensors own all right, title and interest in the Service, the Documentation and all improvements to them. Except for the rights expressly granted in this Agreement, no rights are granted to Customer.
+
+16.2 Templates. Templates, workflows and forms that Customer creates in the Service are Customer Content. Templates and workflows created by Provider as part of professional services remain Provider's property, and Customer may use them during the Subscription Term.
+
+16.3 Feedback. Provider may freely use any suggestions or feedback that Customer provides about the Service, without obligation to Customer.
+
+
+17. ACCEPTABLE USE
+
+17.1 Customer will comply with the Acceptable Use Policy, which prohibits, among other things, sending unsolicited bulk Envelopes, distributing malware, infringing the rights of others, and using the Service to transmit Documents that Customer has no right to send.
+
+17.2 Provider may monitor use of the Service for security, billing and compliance with this Section.
+
+
+18. COMPLIANCE
+
+18.1 Each party will comply with applicable export control and sanctions laws in connection with the Service.
+
+18.2 Neither party has received or been offered any bribe or kickback in connection with this Agreement.
+
+18.3 If Customer is a United States federal agency, the Service is provided as commercial computer software with only the rights stated in this Agreement.
+
+
+19. ADDITIONAL DEFINITIONS AND ORDERS
+
+19.1 "Documentation" means Provider's published product documentation for the Service.
+
+19.2 "Taxes" means sales, use, value-added, withholding and similar taxes, excluding taxes on Provider's net income.
+
+19.3 "Security Incident" has the meaning given in Exhibit B.
+
+19.4 The parties may enter into additional Order Forms that reference this MSA. Each Order Form is a separate agreement.
+
+19.5 Customer's purchase orders are for administrative convenience only, and terms in a purchase order have no effect.
+
+19.6 If Provider makes a feature or plan available to Customer on a trial basis, it is provided as is, without warranty, indemnity or service levels, and Provider may delete data entered during the trial thirty (30) days after the trial ends.
+
+19.7 Dispute Escalation. Before commencing a court action, a party will give the other written notice of the dispute, and the parties' executives will confer in good faith for thirty (30) days to try to resolve it. This Section does not prevent either party from seeking injunctive relief.
+
+19.8 Customer's contact information in the Admin Console is the address for operational notices. A notice sent to the most recent contact information provided is effective even if the recipient is no longer employed by the other party.
+
+20. BETA FEATURES AND EARLY ACCESS
+
+20.1 Features identified as beta, preview or early access are provided without warranty and may be changed or withdrawn at any time. They are not covered by Exhibit A or Exhibit C.
+
+20.2 Customer will not use beta features to send Documents that are subject to legal retention requirements or that Customer cannot recreate.
+
+
+21. TEMPLATES AND FORMS
+
+21.1 Customer is responsible for the legal sufficiency of the templates and forms that it creates or uploads, and for any templates that Provider builds at Customer's direction.
+
+21.2 Provider may make sample templates available in the Service. Sample templates are provided for convenience and are not legal advice or a representation that they comply with the law of any jurisdiction.
+
+
+22. ACCOUNT DATA
+
+22.1 Provider processes Account Data to administer Customer's account, to bill for the Service, to provide support and to comply with law, in accordance with Provider's Privacy Notice.
+
+22.2 Customer will keep its Account Data current and will notify Provider of any change in the account owner named in the Order Form.
+
+
+EXHIBIT A
+SERVICE LEVEL AGREEMENT
+
+
+1. DEFINITIONS
+
+1.1 "Sender Application" means the web application used by Senders to create and send Envelopes. The Sender Application does not include the Signing Interface, mobile applications, APIs, integrations, Identity Verification, Vault retrieval, reporting or beta features.
+
+1.2 "Signing Interface" means the web pages through which Signers review and sign Documents.
+
+1.3 "Quarter" means each calendar quarter.
+
+1.4 "Downtime" means a period during which the Sender Application is unavailable, beginning when Customer reports the unavailability to Provider as a Severity 1 incident under Exhibit C and ending when Provider restores availability, as confirmed by Provider's synthetic monitoring, which probes from a single location at five (5) minute intervals. Downtime excludes Excluded Events.
+
+1.5 "Quarterly Uptime Percentage" means the total minutes in a Quarter minus the Downtime minutes in that Quarter, divided by the total minutes in that Quarter, expressed as a percentage.
+
+1.6 "Quarterly Sender Fees" means the Fees for Sender licenses attributable to the Quarter.
+
+
+2. AVAILABILITY COMMITMENT
+
+Provider will make the Sender Application available with a Quarterly Uptime Percentage of at least 99.5%. Provider will use commercially reasonable efforts to make the Signing Interface available.
+
+
+3. SERVICE CREDITS
+
+3.1 If the Quarterly Uptime Percentage is below the commitment in Section 2, Customer is entitled to a Service Credit as follows:
+
+Quarterly Uptime Percentage | Service Credit
+Less than 99.5% but at least 99.0% | 5% of Quarterly Sender Fees
+Less than 99.0% | 10% of Quarterly Sender Fees
+
+3.2 Service Credits are applied against the next invoice for Sender licenses and have no cash value. Unapplied Service Credits are forfeited on termination or expiration.
+
+
+4. CLAIMS AND ELIGIBILITY
+
+4.1 Customer must submit a written claim through the support portal within thirty (30) days after the end of the Quarter, stating the dates and times of the Downtime.
+
+4.2 Service Credits are available only if Customer's account is in good standing. An account is in good standing if all invoices, including any amounts Customer has disputed, have been paid in full when due.
+
+
+5. SOLE REMEDY
+
+Except as provided in Section 6, Service Credits are Customer's sole and exclusive remedy for any failure to meet this Service Level Agreement or any unavailability of the Service.
+
+
+6. CHRONIC FAILURE
+
+If the Quarterly Uptime Percentage is below 99.0% in each of two (2) consecutive Quarters, Customer may terminate the Order Form by written notice given within thirty (30) days after the end of the second Quarter. If Customer does not give notice within that period, the right lapses for that occurrence. Provider will provide refunds as provided in Section 13.6 of the MSA.
+
+
+7. EXCLUDED EVENTS
+
+The following are "Excluded Events": (a) scheduled maintenance of up to eight (8) hours in any month, with at least forty-eight (48) hours' notice; (b) emergency maintenance; (c) events described in Section 15.4 of the MSA; (d) acts, equipment or networks of Customer or Signers; (e) failures of any third-party service, network or hosting provider not under Provider's direct control; (f) suspension under Section 13.4 of the MSA; (g) degraded performance that does not make the Sender Application unavailable; and (h) beta features.
+
+
+8. DISASTER RECOVERY
+
+Provider maintains a disaster recovery plan for the Service and tests it periodically. The plan is confidential to Provider.
+
+
+9. STATUS AND NOTIFICATIONS
+
+Provider publishes the status of the Service at https://status.signavault.example, including notices of scheduled maintenance. Customer may subscribe to email notifications.
+
+
+10. REPORTING
+
+On Customer's written request, not more than once per Quarter, Provider will provide a summary of the Quarterly Uptime Percentage for the Sender Application for the preceding Quarter.
+
+11. MAINTENANCE PRACTICES
+
+Provider performs scheduled maintenance during the periods published on its status page, normally between 11:00 p.m. and 5:00 a.m. Pacific Time on weekends. Provider will use reasonable efforts to minimize the duration and impact of maintenance.
+
+
+
+EXHIBIT B
+DATA PROTECTION ADDENDUM
+
+This Data Protection Addendum ("DPA") applies to Provider's processing of Customer Personal Information under the Agreement.
+
+
+1. DEFINITIONS
+
+1.1 "Applicable Privacy Law" means the United States federal and state privacy and data security laws that apply to Customer Personal Information.
+
+1.2 "Customer Personal Information" means personal information contained in Customer Content that Provider processes on behalf of Customer under the Agreement. It does not include Envelope Metadata, Audit Trail records, Identity Signals, Verification Data or Account Data.
+
+1.3 "Security Incident" means unauthorized access to or acquisition of Customer Content stored in the Vault, in a form that is readable by the unauthorized party, from Provider's production systems.
+
+1.4 "Subprocessor" means a third party engaged by Provider to process Customer Personal Information.
+
+1.5 "business", "service provider", "personal information" and "process" have the meanings given in Applicable Privacy Law.
+
+
+2. ROLES
+
+2.1 With respect to Customer Personal Information, Customer is the business and Provider is a service provider.
+
+2.2 With respect to Envelope Metadata, Audit Trail records, Identity Signals and Account Data, Provider acts as an independent business and processes them in accordance with its Privacy Notice and Section 5.3 of the MSA.
+
+
+3. RESTRICTIONS ON PROVIDER
+
+3.1 Provider will process Customer Personal Information only to provide the Service and as otherwise permitted by the Agreement. Provider will not sell or share Customer Personal Information, and will not retain, use or disclose it outside the direct business relationship between Provider and Customer except as permitted by the Agreement.
+
+3.2 Provider will notify Customer if it determines that it can no longer meet its obligations under Applicable Privacy Law.
+
+3.3 Customer may take reasonable steps to ensure that Provider uses Customer Personal Information consistently with Customer's obligations under Applicable Privacy Law, and to stop and remediate unauthorized use.
+
+
+4. PERSONNEL
+
+Provider will ensure that personnel authorized to process Customer Personal Information are bound by confidentiality obligations and receive appropriate training.
+
+
+5. SECURITY
+
+5.1 Provider will maintain the technical and organizational measures described in Annex II.
+
+5.2 Provider maintains a SOC 2 Type II report covering the Service and will have an independent firm perform a penetration test of the Service at least annually. Provider will make a summary of the report and the test available to Customer on request under confidentiality.
+
+5.3 Provider may update the measures in Annex II from time to time, provided that the updates do not materially reduce the overall level of security.
+
+
+6. SUBPROCESSORS
+
+6.1 Customer authorizes Provider to engage Subprocessors. The Subprocessors engaged at the Order Effective Date are listed in Annex III.
+
+6.2 Provider will give Customer's administrator at least thirty (30) days' notice by email before a new Subprocessor begins processing Customer Personal Information.
+
+6.3 Customer may object to a new Subprocessor on reasonable data protection grounds by written notice within thirty (30) days after the notice. If the parties cannot resolve the objection within thirty (30) days, Customer may terminate the affected portion of the Service by written notice, and Provider will refund prepaid Fees for the terminated portion attributable to the period after termination.
+
+6.4 Provider will impose written data protection obligations on each Subprocessor that are no less protective in all material respects than this DPA, and remains responsible for each Subprocessor's performance.
+
+
+7. CONSUMER REQUESTS
+
+Provider will, taking into account the nature of the processing, provide reasonable assistance to Customer in responding to requests from individuals to exercise their rights under Applicable Privacy Law. Provider may charge for assistance beyond the self-service features of the Service at its then-current professional services rates.
+
+
+8. SECURITY INCIDENTS
+
+8.1 Provider will notify Customer without undue delay, and in any event within seventy-two (72) hours after becoming aware of a Security Incident. Notice will be sent by email to Customer's administrator.
+
+8.2 The notice will describe, to the extent known, the nature of the Security Incident, the categories of Customer Personal Information affected and the measures taken or proposed.
+
+8.3 Provider will take reasonable steps to contain and remediate the Security Incident. As between the parties, Customer is responsible for all notifications to individuals and regulators concerning Customer Personal Information, and Provider will determine, in consultation with Customer, any notifications that Provider is required to make concerning its own systems.
+
+8.4 Provider will reimburse Customer's reasonable, documented costs of legally required notifications to individuals and of twelve (12) months of credit monitoring where legally required, arising from a Security Incident caused by Provider's breach of this DPA, but only to the extent those costs are recovered by Provider under its cyber liability insurance policy. Provider is not required to maintain any particular insurance coverage or amount.
+
+8.5 Customer will not identify Provider by name in any notice to individuals, regulators or the public concerning a Security Incident without Provider's prior written approval, except as required by law.
+
+
+9. RETENTION AND DELETION
+
+9.1 Customer may retrieve Customer Content during the Subscription Term and the Retrieval Period as provided in Section 13.5 of the MSA.
+
+9.2 Provider will delete Customer Content within thirty (30) days after the end of the Retrieval Period.
+
+9.3 Customer Content in backups will be deleted in the ordinary course of Provider's backup cycle, within thirteen (13) months.
+
+9.4 Provider may retain Envelope Metadata, Audit Trail records, Identity Signals and Account Data, Verification Data in accordance with the IDV Terms, and any information that Provider is required by law to retain.
+
+
+10. AUDITS
+
+Provider will provide its SOC 2 Type II report to Customer once in any twelve (12) month period under confidentiality. If a Security Incident has occurred, Customer may, on thirty (30) days' notice and not more than once, audit Provider's relevant controls at Customer's own cost, subject to reasonable confidentiality and security restrictions.
+
+
+11. LIABILITY
+
+Each party's liability under this DPA is subject to the limitations and exclusions in the MSA, including Section 12 of the MSA, except that Provider's obligation under Section 8.4 is limited as stated in that Section.
+
+
+12. GENERAL
+
+12.1 Provider hosts Customer Content in the United States.
+
+12.2 This DPA continues for as long as Provider processes Customer Personal Information.
+
+12.3 Provider will cooperate reasonably with Customer to respond to requests from regulators concerning Provider's processing of Customer Personal Information, at Customer's expense where the request relates to Customer's own compliance obligations.
+
+12.4 If Provider receives a legally binding demand from a public authority for disclosure of Customer Personal Information, Provider will, unless legally prohibited, notify Customer of the demand and direct the authority to request the information from Customer.
+
+12.5 The parties may update this DPA only by a written amendment signed by both parties, except that Provider may update Annex II and the Subprocessor List as provided in this DPA.
+
+
+12.6 Provider will provide Customer with reasonable information necessary to demonstrate Provider's compliance with this DPA, in the form of the reports and summaries described in Sections 5.2 and 10.
+
+12.7 If any provision of this DPA is held unenforceable, the remaining provisions continue in effect.
+
+
+ANNEX I - DETAILS OF PROCESSING
+
+Subject matter: provision of the Service. Duration: the Subscription Term and the Retrieval Period. Nature: hosting, storage, transmission and display of Documents. Data subjects: tenants, rental applicants, owners, vendors and Customer personnel. Types of Customer Personal Information: names, addresses, email addresses, telephone numbers, dates of birth, Social Security numbers and tax identifiers where included in Documents, driver's license and identification numbers, bank account details, income and employment information, signatures and the other content of Documents.
+
+
+ANNEX II - SECURITY MEASURES
+
+(1) Encryption of Customer Content in transit using TLS 1.2 or higher and at rest using AES-256. (2) Role-based access controls, multi-factor authentication for administrative access, and the principle of least privilege. (3) Logging and monitoring of administrative access to production systems. (4) Vulnerability management including regular scans. (5) Annual independent penetration testing. (6) Security awareness training for personnel. (7) A documented incident response procedure. (8) Segregation of production, staging and development environments and logical segregation of Customer Content by account.
+
+
+ANNEX III - SUBPROCESSORS
+
+Stratus Cloud, Inc. - cloud hosting - United States.
+Verifyly, Inc. - Identity Verification; processes Verification Data - United States. Verifyly retains Verification Data for three (3) years under the IDV Terms.
+Mailrail, Inc. - email delivery of Envelope notifications - United States.
+Ledgerline Analytics, Inc. - usage analytics; receives Envelope Metadata - United States.
+
+
+ANNEX IV - RETENTION
+
+Completed Documents in the Vault: retained for the Subscription Term and the Retrieval Period, and then deleted under Section 9. Audit Trail records: retained by Provider for the Subscription Term, and thereafter for such period as Provider determines. Envelope Metadata and Identity Signals: retained by Provider for up to seven (7) years after the Envelope is created. Verification Data: three (3) years after collection, under the IDV Terms. Draft Documents and Envelopes that were never sent: deleted after ninety (90) days of inactivity. Backups: up to thirteen (13) months. Account Data: for the life of the account and as required for tax, accounting and legal purposes.
+
+
+EXHIBIT C
+SUPPORT AND PROFESSIONAL SERVICES SCHEDULE
+
+
+1. PREMIUM SUPPORT
+
+1.1 Premium Support is included for the Subscription Term as shown in the Order Form.
+
+1.2 Support is available by email, through the support portal and by telephone Monday through Friday, 7:00 a.m. to 5:00 p.m. Mountain Time, excluding U.S. holidays ("Support Hours").
+
+1.3 Support is provided to two (2) named support contacts designated by Customer ("Named Support Contacts"). Additional Named Support Contacts may be purchased at $75 per contact per month. Requests from other users will be redirected to the Named Support Contacts or to the help center.
+
+
+2. SEVERITY LEVELS AND RESPONSE TARGETS
+
+Severity 1: the Sender Application (as defined in Exhibit A) is unavailable to all Senders.
+Severity 2: a major function of the Sender Application is substantially impaired and no workaround is available.
+Severity 3: a non-critical function is impaired or a workaround is available.
+Severity 4: general questions and feature requests.
+
+Response targets: Severity 1, one (1) hour during Support Hours; Severity 2, four (4) Support Hours; Severity 3, one (1) business day; Severity 4, two (2) business days. Response targets are goals and are not commitments. Failure to meet a response target is not a breach of the Agreement.
+
+
+3. OUTSIDE SUPPORT HOURS
+
+Outside Support Hours, Severity 1 support is available on a time-and-materials basis at $450 per incident, and only if a Named Support Contact opens the request by telephone.
+
+
+4. EXCLUSIONS
+
+Support does not include (a) review of the content, legal sufficiency or enforceability of Documents, templates or forms, including templates built by Provider at Customer's direction; (b) problems with the Signing Interface that are caused by Signers' devices, browsers or networks; (c) configuration of third-party integrations; or (d) training beyond the sessions included in Section 5.1.
+
+
+5. MIGRATION AND ONBOARDING SERVICES
+
+5.1 Scope. The fixed fee covers up to fifteen (15) hours of remote services: migration of up to 5,000 legacy Documents supplied by Customer in the Migration Format; construction of up to ten (10) templates; connection of up to two (2) integrations; and two (2) one-hour training sessions. The "Migration Format" is a CSV index file and one PDF file per Document, as specified by Provider.
+
+5.2 Time and Materials. Services outside the scope in Section 5.1, including additional hours, additional integrations and additional Documents, are provided on a time-and-materials basis at $200 per hour, and additional legacy Documents are migrated at $0.60 per Document.
+
+5.3 Kickoff and Window. Provider will schedule a kickoff within fifteen (15) days after the Order Effective Date (the "Kickoff Date"). Services must be completed within sixty (60) days after the Kickoff Date (the "Migration Window"). Hours and training sessions not used by the end of the Migration Window expire without refund.
+
+5.4 Customer Responsibilities. Customer will deliver legacy Documents in the Migration Format and will retain the originals and all source data until ninety (90) days after acceptance. Provider is not responsible for loss, alteration or corruption of migrated Documents or index data, or for errors in optical character recognition or indexing.
+
+5.5 Acceptance. Deliverables are deemed accepted five (5) business days after delivery unless Customer gives written notice describing in reasonable detail any material non-conformance with Section 5.1.
+
+5.6 Vault Storage. Migrated Documents count toward Vault Storage.
+
+
+6. EVIDENCE AND LITIGATION SUPPORT
+
+6.1 On request, Provider will provide a certified copy of the Certificate of Completion for a specific Envelope within ten (10) business days, at $350 per hour with a two (2) hour minimum.
+
+6.2 Provider is not obligated to provide testimony, affidavits or declarations except in response to legal process, and then at the rates in Section 6.1 plus expenses.
+
+6.3 After termination or expiration, this Section applies only to Envelopes whose Audit Trail records are still held by Provider. Provider has no obligation to retain Audit Trail records beyond the Retrieval Period.
+
+
+7. GENERAL
+
+7.1 Provider personnel may be employees or subcontractors, and Provider is responsible for their performance.
+
+7.2 Provider may reschedule services on reasonable notice. Dates stated in this Schedule are estimates, except as expressly stated.
+
+7.3 Customer will designate a project lead with authority to make decisions and will respond to Provider's requests within five (5) business days. Delays by Customer do not extend the Migration Window.
+
+
+8. TRAINING AND RESOURCES
+
+8.1 Provider makes the Documentation, a help center and recorded training available to Customer's users during the Subscription Term.
+
+8.2 Live training beyond the sessions in Section 5.1 is available at the rate in Section 5.2, delivered remotely to groups of up to fifteen (15) participants.
+
+8.3 Provider releases updates to the Service on a continuous basis and will publish release notes for material changes to the Sender Application.
+
+
+9. ACCOUNT MANAGEMENT
+
+9.1 Provider will offer one (1) business review by video conference per Contract Year during the Subscription Term, to review Customer's usage of Envelopes and Vault Storage and the status of the Service. Reviews not held in a Contract Year are not carried forward.
+
+9.2 Customer may request a usage summary through the Named Support Contacts. Provider will provide it within five (5) business days.
+
+9.3 Provider may use a customer success representative to coordinate Customer's requests. The representative is not authorized to amend the Agreement.
+
+
+10. INTEGRATION SUPPORT
+
+10.1 Provider will support the integrations that it offers as part of the Service, as described in the Documentation. Provider does not support custom integrations built by Customer or by third parties through the application programming interfaces.
+
+10.2 Integrations with property management or accounting software depend on the availability and the interfaces of the third-party product. Provider is not responsible for changes made by the third party that affect the integration, and may discontinue an integration if the third party discontinues or changes its interface.
+
+
+11. CHANGE REQUESTS
+
+11.1 Either party may propose a change to the scope of the Migration and Onboarding Services in writing. No change is effective until both parties have agreed to it in writing, including any change in fees and schedule.
+
+11.2 If a change request is agreed, any additional fees are invoiced when the change is accepted and are payable under the Order Form.
+
+
+12. INVOICING OF ADDITIONAL SERVICES
+
+Fees for services provided on a time-and-materials basis are invoiced monthly in arrears, net thirty (30) days, and are not subject to the Term Discount. Time is recorded in fifteen (15) minute increments with a minimum charge of one (1) hour for each request.
+
+
+13. SERVICE DELIVERY
+
+13.1 Professional services are delivered remotely during Support Hours. On-site services are not included and, if requested, will be quoted separately including travel expenses.
+
+13.2 Provider will give Customer access to a test environment during onboarding so that Customer can test templates and integrations before they are used for live Envelopes. Envelopes sent from the test environment are not counted against the Envelope Allowance and have no legal effect.
+
+13.3 Provider will keep records of the hours used for the Migration and Onboarding Services and will provide a summary on request.
+
+
+14. PROJECT MATERIALS
+
+Customer's legacy Documents and index data delivered to Provider for migration are Customer Content. Provider will delete working copies of legacy Documents that are not migrated within thirty (30) days after the end of the Migration Window. Provider's project plans, scripts and tools remain Provider's property.

@@ -1,0 +1,425 @@
+ticket_id,created_at,resolved_at,status,priority,channel,product_area,queue,assignee,requester_email,subject,first_response_time,first_response_unit,csat
+TCK-30001,2025-07-01 13:07:58,2025-07-01 19:35:40,Closed,Normal,Web Form,Integrations,Tier1,Priya S.,jo@evergreen.example,API key rotation question,43,min,
+TCK-30002,2025-07-01 16:07:13,2025-07-02 00:32:55,Closed,Normal,Web Form,Mobile App,Tier1,Tom B.,jo@dunmore.example,App crashes on launch,79,min,5
+TCK-30003,2025-07-01 19:37:53,2025-07-03 03:48:27,Resolved,High,Email,Integrations,Tier1,Priya S.,robin@fathom.example,API key rotation question,22,min,
+TCK-30004,2025-07-02 14:20:00,2025-07-03 06:36:26,Resolved,Low,Email,Integrations,Tier1,Jonas P.,casey@gridline.example,Webhook returning 500,14,min,2
+TCK-30005,2025-07-03 09:32:27,2025-07-04 01:09:29,Closed,Normal,Web Form,Mobile App,Tier2,Tom B.,pat@kestrel.example,App crashes on launch,3.4,hrs,5
+TCK-30006,2025-07-03 11:55:16,2025-07-03 20:00:35,Resolved,Low,Web Form,Mobile App,Tier1,Dana K.,jamie@corvid.example,Cannot upload photo,62,min,
+TCK-30007,2025-07-03 13:34:45,2025-07-03 22:07:12,Resolved,High,Email,Integrations,Tier1,Tom B.,robin@fathom.example,Salesforce sync stuck,102,min,5
+TCK-30008,2025-07-03 18:25:33,2025-07-16 22:48:07,Resolved,High,Email,Integrations,Tier1,Priya S.,taylor@acme.example,Webhook returning 500,26,min,
+TCK-30009,2025-07-04 10:58:58,2025-07-04 12:13:26,Closed,Normal,Email,Login/SSO,Tier1,Ahmed R.,jo@lumen.example,Locked out after password reset,58,min,
+TCK-30010,2025-07-04 11:03:07,2025-07-04 22:48:58,Resolved,Normal,Chat,Integrations,Tier2,Jonas P.,drew@gridline.example,Webhook returning 500,6.4,hrs,4
+TCK-30011,2025-07-05 11:10:02,2025-07-06 09:09:08,Closed,Normal,Chat,Reports,Tier1,Dana K.,alex@brightwave.example,Dashboard loads slowly,86,min,
+TCK-30012,2025-07-07 10:07:17,2025-07-07 13:26:04,Closed,Normal,Web Form,Mobile App,Tier1,Ahmed R.,sam@dunmore.example,Push notifications missing,36,min,
+TCK-30013,2025-07-07 11:07:42,2025-07-07 18:39:16,Resolved,Normal,Email,Mobile App,Tier1,Jonas P.,sam@halcyon.example,Push notifications missing,54,min,3
+TCK-30014,2025-07-07 18:58:47,2025-07-07 23:54:21,Resolved,High,Chat,Billing,Tier1,Jonas P.,pat@dunmore.example,Refund request,22,min,5
+TCK-30015,2025-07-08 10:38:51,2025-07-09 19:07:57,Resolved,Normal,Chat,Billing,Tier1,Grace O.,casey@corvid.example,Refund request,83,min,
+TCK-30016,2025-07-09 10:18:09,2025-07-09 18:37:14,Resolved,High,Email,Mobile App,Tier1,Priya S.,jamie@gridline.example,App crashes on launch,10,min,
+TCK-30017,2025-07-09 11:30:16,2025-07-15 22:51:48,Closed,Low,Web Form,Reports,Tier2,Luis M.,jo@brightwave.example,Dashboard loads slowly,1.5,hrs,
+TCK-30018,2025-07-09 18:23:05,2025-07-11 08:04:27,Resolved,High,Web Form,Billing,Tier1,Tom B.,sam@kestrel.example,Need to update card on file,53,min,3
+TCK-30019,2025-07-09 19:58:14,2025-07-10 01:10:42,Resolved,High,Email,Integrations,Tier1,Dana K.,jamie@evergreen.example,Webhook returning 500,94,min,4
+TCK-30020,2025-07-10 10:20:06,2025-07-16 09:23:14,Closed,Normal,Web Form,Login/SSO,Tier1,Grace O.,drew@halcyon.example,SSO redirect loop,38,min,
+TCK-30021,2025-07-10 12:36:27,2025-07-11 00:20:12,Resolved,Urgent,Chat,Integrations,Tier1,Grace O.,drew@acme.example,API key rotation question,706,min,
+TCK-30022,2025-07-11 12:08:29,2025-07-11 13:11:49,Resolved,Low,Web Form,Integrations,Tier1,Priya S.,casey@ironclad.example,Webhook returning 500,29,min,
+TCK-30023,2025-07-11 12:11:13,2025-07-12 18:44:35,Resolved,Normal,Email,Login/SSO,Tier1,Luis M.,drew@dunmore.example,SSO redirect loop,4,min,4
+TCK-30024,2025-07-11 14:40:06,2025-07-11 20:00:00,Resolved,Normal,Chat,Integrations,Tier1,Jonas P.,pat@ironclad.example,Salesforce sync stuck,40,min,
+TCK-30025,2025-07-12 16:39:23,2025-07-14 20:10:23,Resolved,Normal,Web Form,Reports,Tier1,Mei L.,taylor@halcyon.example,Scheduled report did not send,254,min,
+TCK-30026,2025-07-12 16:45:27,2025-07-20 13:18:54,Resolved,High,Email,Reports,Tier1,Tom B.,jo@brightwave.example,Numbers do not match export,158,min,
+TCK-30027,2025-07-14 16:07:43,2025-07-15 12:38:55,Resolved,Normal,Chat,Login/SSO,Tier1,Jonas P.,casey@lumen.example,Add new user to SSO group,15,min,
+TCK-30028,2025-07-14 18:22:06,2025-07-14 19:27:02,Closed,Urgent,Chat,Reports,Tier1,Ahmed R.,drew@acme.example,Scheduled report did not send,142,min,1
+TCK-30029,2025-07-14 19:30:00,2025-07-15 02:49:22,Resolved,Normal,Email,Billing,Tier1,Mei L.,taylor@kestrel.example,Refund request,49,min,
+TCK-30030,2025-07-15 09:36:15,2025-07-15 20:43:29,Resolved,Normal,Web Form,Reports,Tier1,Grace O.,jamie@juniper.example,Numbers do not match export,205,min,
+TCK-30031,2025-07-15 10:13:16,2025-07-17 05:39:54,Closed,Normal,Chat,Login/SSO,Tier1,Dana K.,jo@juniper.example,SSO redirect loop,45,min,
+TCK-30032,2025-07-15 14:41:04,2025-07-16 01:16:31,Resolved,High,Chat,Mobile App,Tier1,Mei L.,robin@evergreen.example,App crashes on launch,122,min,
+TCK-30033,2025-07-16 12:09:48,2025-07-16 23:06:18,Resolved,Low,Web Form,Login/SSO,Tier1,Dana K.,alex@acme.example,Add new user to SSO group,8,min,
+TCK-30034,2025-07-17 09:12:53,2025-07-19 01:53:59,Resolved,Normal,Email,Login/SSO,Tier1,Tom B.,drew@lumen.example,Locked out after password reset,74,min,
+TCK-30035,2025-07-17 09:52:53,2025-07-24 04:59:42,Closed,Normal,Chat,Reports,Tier1,Tom B.,jo@juniper.example,Numbers do not match export,26,min,4
+TCK-30036,2025-07-17 14:47:06,2025-07-17 17:52:49,Resolved,Normal,Email,Login/SSO,Tier1,Grace O.,sam@halcyon.example,Locked out after password reset,33,min,2
+TCK-30037,2025-07-20 09:03:01,2025-07-21 18:42:08,Closed,Low,Chat,Billing,Tier2,Dana K.,taylor@kestrel.example,Need to update card on file,5.9,hrs,
+TCK-30038,2025-07-20 10:33:29,2025-07-21 22:39:16,Resolved,Normal,Chat,Billing,Tier2,Jonas P.,taylor@evergreen.example,Refund request,4.3,hrs,2
+TCK-30039,2025-07-21 13:59:42,2025-07-21 16:55:02,Closed,Urgent,Web Form,Integrations,Tier1,Tom B.,jamie@corvid.example,API key rotation question,30,min,
+TCK-30040,2025-07-21 14:28:58,2025-07-22 04:37:47,Closed,Normal,Email,Mobile App,Tier1,Jonas P.,sam@corvid.example,App crashes on launch,112,min,2
+TCK-30041,2025-07-21 17:04:22,2025-07-22 21:39:30,Resolved,Normal,Email,Integrations,Tier1,Jonas P.,jamie@kestrel.example,Salesforce sync stuck,27,min,3
+TCK-30042,2025-07-21 17:25:23,2025-07-22 08:48:11,Resolved,Normal,Chat,Billing,Tier1,Jonas P.,pat@gridline.example,Need to update card on file,53,min,
+TCK-30043,2025-07-22 10:48:36,2025-07-22 19:55:23,Resolved,Normal,Email,Reports,Tier2,Ahmed R.,ops@northbeam.example,Report export fails,2.5,hrs,4
+TCK-30044,2025-07-22 13:26:48,2025-07-25 02:28:14,Closed,Normal,Email,Mobile App,Tier1,Luis M.,drew@brightwave.example,Cannot upload photo,27,min,1
+TCK-30045,2025-07-22 14:38:50,2025-07-22 16:55:23,Resolved,High,Chat,Integrations,Tier1,Luis M.,taylor@evergreen.example,Salesforce sync stuck,4,min,5
+TCK-30046,2025-07-22 15:26:24,2025-07-22 19:54:45,Resolved,Normal,Chat,Integrations,Tier1,Grace O.,sam@gridline.example,Webhook returning 500,10,min,
+TCK-30047,2025-07-24 09:49:59,2025-07-28 08:35:58,Closed,Normal,Web Form,Reports,Tier1,Jonas P.,alex@fathom.example,Dashboard loads slowly,92,min,
+TCK-30048,2025-07-24 12:27:24,2025-07-24 13:00:27,Resolved,Low,Email,Reports,Tier1,Priya S.,ops@northbeam.example,Report export fails,223,min,
+TCK-30049,2025-07-24 12:30:08,2025-07-24 22:25:18,Resolved,Normal,Web Form,Mobile App,Tier1,Tom B.,jamie@corvid.example,App crashes on launch,85,min,
+TCK-30050,2025-07-24 13:51:02,2025-07-26 20:51:12,Resolved,Normal,Chat,Mobile App,Tier1,Priya S.,taylor@corvid.example,Cannot upload photo,48,min,
+TCK-30051,2025-07-24 14:46:18,2025-08-02 19:57:22,Closed,Normal,Chat,Billing,Tier1,Jonas P.,casey@ironclad.example,Invoice shows wrong amount,13,min,
+TCK-30052,2025-07-24 18:29:06,2025-07-24 20:23:49,Resolved,Low,Web Form,Billing,Tier1,Luis M.,pat@juniper.example,Need to update card on file,437,min,5
+TCK-30053,2025-07-25 11:00:55,2025-07-26 00:01:49,Closed,Normal,Email,Billing,Tier1,Jonas P.,sam@kestrel.example,Refund request,80,min,4
+TCK-30054,2025-07-25 12:36:50,2025-08-17 09:09:40,Closed,Low,Email,Login/SSO,Tier1,Jonas P.,robin@acme.example,Add new user to SSO group,13,min,5
+TCK-30055,2025-07-25 14:39:49,2025-07-25 21:18:20,Resolved,Low,Web Form,Integrations,Tier2,Dana K.,morgan@ironclad.example,Salesforce sync stuck,2.0,hrs,
+TCK-30056,2025-07-25 19:32:20,2025-07-26 18:34:12,Resolved,High,Web Form,Login/SSO,Tier1,Ahmed R.,morgan@dunmore.example,Add new user to SSO group,54,min,
+TCK-30057,2025-07-26 12:55:59,2025-07-26 22:24:11,Resolved,High,Chat,Login/SSO,Tier1,Luis M.,jo@fathom.example,Add new user to SSO group,193,min,
+TCK-30058,2025-07-27 09:24:59,2025-09-07 12:36:48,Resolved,Normal,Chat,Login/SSO,Tier2,Jonas P.,robin@dunmore.example,Locked out after password reset,1.5,hrs,4
+TCK-30059,2025-07-27 11:56:19,2025-07-27 16:34:37,Resolved,Normal,Email,Login/SSO,Tier1,Jonas P.,robin@juniper.example,Add new user to SSO group,16,min,2
+TCK-30060,2025-07-27 12:20:33,2025-07-29 14:24:44,Closed,Normal,Email,Billing,Tier1,Priya S.,casey@brightwave.example,Need to update card on file,27,min,
+TCK-30061,2025-07-27 12:43:14,2025-07-27 20:05:42,Resolved,Normal,Web Form,Billing,Tier1,Grace O.,morgan@brightwave.example,Need to update card on file,16,min,4
+TCK-30062,2025-07-28 10:19:30,2025-08-01 20:42:37,Resolved,Normal,Web Form,Reports,Tier2,Mei L.,jamie@fathom.example,Scheduled report did not send,0.8,hrs,
+TCK-30063,2025-07-28 10:22:41,2025-07-28 10:41:26,Closed,Normal,Email,Billing,Tier1,Jonas P.,pat@acme.example,Invoice shows wrong amount,10,min,
+TCK-30064,2025-07-28 10:43:52,2025-07-28 15:03:11,Closed,Urgent,Web Form,Login/SSO,Tier1,Dana K.,taylor@ironclad.example,SSO redirect loop,26,min,
+TCK-30065,2025-07-28 15:36:26,2025-07-29 00:40:47,Resolved,Normal,Web Form,Mobile App,Tier1,Tom B.,pat@ironclad.example,Push notifications missing,92,min,
+TCK-30066,2025-07-28 16:12:05,2025-07-30 10:06:56,Resolved,Normal,Web Form,Integrations,Tier2,Grace O.,drew@dunmore.example,Salesforce sync stuck,2.6,hrs,
+TCK-30067,2025-07-28 19:12:27,2025-07-28 20:51:09,Closed,High,Chat,Integrations,Tier2,Jonas P.,robin@juniper.example,Webhook returning 500,2.1,hrs,
+TCK-30068,2025-07-29 10:25:21,2025-08-24 15:57:24,Resolved,High,Web Form,Billing,Tier1,Luis M.,morgan@gridline.example,Need to update card on file,30,min,3
+TCK-30069,2025-07-29 11:27:58,2025-07-31 10:12:53,Resolved,Normal,Chat,Billing,Tier1,Priya S.,robin@ironclad.example,Refund request,20,min,
+TCK-30070,2025-07-29 17:44:48,2025-07-31 05:11:46,Closed,High,Chat,Reports,Tier1,Priya S.,morgan@dunmore.example,Scheduled report did not send,52,min,5
+TCK-30071,2025-07-29 19:33:21,2025-08-02 11:06:29,Resolved,Low,Email,Reports,Tier1,Tom B.,morgan@juniper.example,Scheduled report did not send,52,min,5
+TCK-30072,2025-07-30 11:36:41,2025-07-31 01:32:09,Resolved,Low,Web Form,Integrations,Tier2,Jonas P.,sam@kestrel.example,Salesforce sync stuck,1.8,hrs,
+TCK-30073,2025-07-30 12:51:50,2025-08-01 05:51:52,Closed,High,Email,Mobile App,Tier1,Tom B.,casey@acme.example,Push notifications missing,14,min,1
+TCK-30074,2025-07-30 17:11:48,2025-08-02 08:48:32,Resolved,Normal,Email,Billing,Tier1,Mei L.,casey@acme.example,Need to update card on file,21,min,3
+TCK-30075,2025-07-31 08:35:33,2025-07-31 13:07:37,Closed,Low,Web Form,Billing,Tier1,Jonas P.,taylor@kestrel.example,Need to update card on file,61,min,5
+TCK-30076,2025-08-01 11:24:34,2025-08-02 01:19:48,Closed,Normal,Web Form,Mobile App,Tier1,Priya S.,jo@evergreen.example,App crashes on launch,72,min,5
+TCK-30077,2025-08-01 11:54:23,2025-08-02 00:40:09,Resolved,Urgent,Web Form,Mobile App,Tier1,Grace O.,jamie@ironclad.example,Push notifications missing,82,min,3
+TCK-30078,2025-08-01 14:38:30,2025-08-01 22:37:54,Resolved,Normal,Web Form,Login/SSO,Tier2,Priya S.,pat@kestrel.example,SSO redirect loop,5.0,hrs,
+TCK-30079,2025-08-02 15:00:21,2025-08-04 06:31:58,Resolved,Urgent,Web Form,Reports,Tier1,Jonas P.,jo@acme.example,Numbers do not match export,40,min,4
+TCK-30080,2025-08-03 14:38:05,2025-08-05 14:03:19,Resolved,Normal,Email,Reports,Tier2,Grace O.,jo@lumen.example,Dashboard loads slowly,0.9,hrs,3
+TCK-30081,2025-08-04 12:08:02,2025-08-08 08:59:26,Resolved,High,Web Form,Integrations,Tier2,Ahmed R.,jamie@corvid.example,API key rotation question,2.7,hrs,
+TCK-30082,2025-08-04 14:31:23,2025-08-05 07:57:30,Closed,Low,Web Form,Integrations,Tier1,Luis M.,robin@dunmore.example,Salesforce sync stuck,121,min,1
+TCK-30083,2025-08-04 16:31:14,2025-08-06 06:10:00,Resolved,Normal,Web Form,Reports,Tier1,Grace O.,casey@evergreen.example,Numbers do not match export,47,min,5
+TCK-30084,2025-08-04 18:22:07,2025-08-04 20:52:55,Resolved,Normal,Chat,Login/SSO,Tier1,Luis M.,jamie@gridline.example,Add new user to SSO group,111,min,
+TCK-30085,2025-08-04 18:58:06,2025-08-11 11:29:22,Resolved,Low,Email,Billing,Tier1,Ahmed R.,pat@dunmore.example,Need to update card on file,20,min,
+TCK-30086,2025-08-05 10:00:13,2025-08-09 12:03:46,Closed,Low,Email,Integrations,Tier1,Dana K.,pat@halcyon.example,API key rotation question,8,min,
+TCK-30087,2025-08-05 12:34:16,2025-08-07 06:12:51,Closed,High,Chat,Mobile App,Tier1,Mei L.,taylor@juniper.example,App crashes on launch,5,min,
+TCK-30088,2025-08-05 13:11:42,2025-08-11 03:45:50,Resolved,Normal,Chat,Integrations,Tier1,Dana K.,sam@ironclad.example,API key rotation question,11,min,4
+TCK-30089,2025-08-05 13:21:56,2025-08-05 15:51:11,Resolved,Normal,Chat,Login/SSO,Tier1,Jonas P.,drew@acme.example,Locked out after password reset,22,min,
+TCK-30090,2025-08-05 15:28:32,2025-08-16 10:20:39,Closed,Normal,Web Form,Integrations,Tier2,Tom B.,morgan@halcyon.example,Webhook returning 500,6.0,hrs,5
+TCK-30091,2025-08-05 17:18:10,2025-08-06 14:36:18,Resolved,Normal,Email,Reports,Tier2,Jonas P.,taylor@lumen.example,Scheduled report did not send,6.1,hrs,
+TCK-30092,2025-08-06 10:39:00,2025-08-10 08:24:18,Resolved,Normal,Email,Billing,Tier1,Grace O.,pat@acme.example,Invoice shows wrong amount,21,min,
+TCK-30093,2025-08-06 16:35:43,2025-08-26 08:10:07,Resolved,Normal,Web Form,Billing,Tier1,Priya S.,drew@dunmore.example,Invoice shows wrong amount,66,min,
+TCK-30094,2025-08-06 17:58:44,2025-08-17 19:49:27,Closed,Normal,Web Form,Billing,Tier1,Mei L.,taylor@lumen.example,Need to update card on file,43,min,5
+TCK-30095,2025-08-06 19:08:34,2025-08-08 13:06:16,Closed,Normal,Web Form,Integrations,Tier1,Tom B.,taylor@ironclad.example,API key rotation question,40,min,
+TCK-30096,2025-08-06 19:26:37,2025-08-10 01:31:56,Resolved,Normal,Chat,Billing,Tier1,Tom B.,robin@corvid.example,Refund request,15,min,
+TCK-30097,2025-08-07 10:58:25,2025-08-07 21:23:07,Resolved,Urgent,Chat,Reports,Tier2,Priya S.,casey@evergreen.example,Dashboard loads slowly,4.3,hrs,2
+TCK-30098,2025-08-07 15:00:50,2025-08-08 23:46:45,Closed,Normal,Chat,Integrations,Tier1,Priya S.,jo@dunmore.example,API key rotation question,532,min,
+TCK-30099,2025-08-08 19:23:06,2025-08-11 19:04:15,Closed,High,Chat,Reports,Tier1,Jonas P.,alex@kestrel.example,Numbers do not match export,45,min,4
+TCK-30100,2025-08-10 14:34:04,2025-08-12 13:11:33,Resolved,High,Web Form,Login/SSO,Tier1,Priya S.,drew@ironclad.example,SSO redirect loop,47,min,5
+TCK-30101,2025-08-10 15:28:43,2025-08-16 17:55:03,Resolved,Normal,Web Form,Reports,Tier1,Dana K.,ops@northbeam.example,Report export fails,7,min,
+TCK-30102,2025-08-11 08:16:07,2025-08-11 18:37:39,Closed,Normal,Web Form,Login/SSO,Tier1,Grace O.,taylor@lumen.example,SSO redirect loop,63,min,
+TCK-30103,2025-08-11 11:09:07,2025-08-14 11:38:36,Resolved,Normal,Web Form,Billing,Tier2,Priya S.,robin@kestrel.example,Need to update card on file,1.2,hrs,5
+TCK-30104,2025-08-12 12:06:33,2025-08-12 14:35:50,Resolved,Low,Web Form,Integrations,Tier2,Dana K.,robin@gridline.example,Salesforce sync stuck,2.9,hrs,1
+TCK-30105,2025-08-12 13:14:22,2025-08-18 16:10:57,Resolved,Normal,Email,Login/SSO,Tier1,Mei L.,drew@acme.example,Locked out after password reset,90,min,
+TCK-30106,2025-08-12 14:16:23,2025-08-14 10:42:28,Resolved,Normal,Email,Reports,Tier1,Tom B.,alex@halcyon.example,Numbers do not match export,45,min,
+TCK-30107,2025-08-13 08:11:56,2025-08-13 10:08:24,Resolved,Normal,Chat,Login/SSO,Tier1,Mei L.,casey@gridline.example,Locked out after password reset,24,min,
+TCK-30108,2025-08-13 09:25:06,2025-08-17 06:17:41,Resolved,Normal,Chat,Billing,Tier1,Luis M.,morgan@kestrel.example,Invoice shows wrong amount,29,min,
+TCK-30109,2025-08-13 09:49:11,2025-08-14 16:30:23,Closed,Low,Chat,Login/SSO,Tier1,Dana K.,drew@halcyon.example,Add new user to SSO group,63,min,
+TCK-30110,2025-08-13 15:23:55,2025-08-15 01:21:22,Resolved,Low,Web Form,Billing,Tier1,Ahmed R.,drew@acme.example,Invoice shows wrong amount,80,min,5
+TCK-30111,2025-08-14 08:42:56,2025-08-15 03:23:07,Resolved,Normal,Email,Integrations,Tier1,Tom B.,taylor@dunmore.example,Webhook returning 500,5,min,
+TCK-30112,2025-08-14 09:37:07,2025-08-16 20:11:51,Closed,Low,Web Form,Reports,Tier1,Tom B.,jamie@ironclad.example,Scheduled report did not send,52,min,3
+TCK-30113,2025-08-14 10:30:48,2025-08-14 20:54:21,Closed,Urgent,Chat,Login/SSO,Tier1,Priya S.,jamie@halcyon.example,SSO redirect loop,89,min,
+TCK-30114,2025-08-14 11:58:52,2025-08-15 01:40:32,Resolved,High,Chat,Integrations,Tier1,Priya S.,jo@fathom.example,Webhook returning 500,21,min,5
+TCK-30115,2025-08-14 12:23:21,2025-08-16 07:20:23,Closed,Normal,Chat,Mobile App,Tier1,Mei L.,taylor@lumen.example,Push notifications missing,80,min,5
+TCK-30116,2025-08-14 13:51:43,2025-08-20 08:58:28,Resolved,Normal,Web Form,Integrations,Tier1,Priya S.,sam@ironclad.example,Salesforce sync stuck,141,min,1
+TCK-30117,2025-08-14 19:28:57,2025-08-15 14:40:30,Closed,Low,Web Form,Login/SSO,Tier1,Priya S.,jo@lumen.example,Add new user to SSO group,90,min,5
+TCK-30118,2025-08-15 15:05:19,2025-08-16 10:21:04,Resolved,Low,Chat,Mobile App,Tier1,Jonas P.,casey@ironclad.example,Push notifications missing,66,min,1
+TCK-30119,2025-08-16 14:00:26,2025-08-21 07:48:12,Resolved,Normal,Chat,Integrations,Tier1,Grace O.,jamie@gridline.example,Webhook returning 500,10,min,4
+TCK-30120,2025-08-16 16:00:31,2025-08-16 20:07:49,Closed,High,Chat,Login/SSO,Tier1,Tom B.,pat@corvid.example,Locked out after password reset,34,min,
+TCK-30121,2025-08-18 08:47:03,2025-08-22 07:21:24,Resolved,Normal,Web Form,Login/SSO,Tier1,Grace O.,casey@dunmore.example,SSO redirect loop,17,min,
+TCK-30122,2025-08-18 09:00:29,2025-08-18 11:58:04,Resolved,Normal,Web Form,Mobile App,Tier1,Ahmed R.,alex@acme.example,Cannot upload photo,110,min,1
+TCK-30123,2025-08-18 10:07:06,2025-08-22 04:43:48,Resolved,Low,Email,Reports,Tier1,Mei L.,sam@corvid.example,Numbers do not match export,51,min,
+TCK-30124,2025-08-18 10:47:10,2025-08-22 21:10:17,Closed,Low,Web Form,Mobile App,Tier1,Ahmed R.,robin@corvid.example,Cannot upload photo,6,min,1
+TCK-30125,2025-08-18 13:00:57,2025-08-21 00:28:18,Closed,High,Chat,Billing,Tier1,Dana K.,sam@juniper.example,Invoice shows wrong amount,125,min,4
+TCK-30126,2025-08-18 18:55:59,2025-08-21 09:47:58,Resolved,Normal,Email,Integrations,Tier1,Dana K.,drew@halcyon.example,API key rotation question,27,min,4
+TCK-30127,2025-08-19 08:52:22,2025-08-19 13:06:12,Closed,Normal,Email,Reports,Tier2,Mei L.,jamie@brightwave.example,Numbers do not match export,1.8,hrs,
+TCK-30128,2025-08-19 14:25:39,2025-09-04 05:37:15,Resolved,High,Email,Mobile App,Tier1,Grace O.,sam@dunmore.example,App crashes on launch,15,min,4
+TCK-30129,2025-08-19 18:02:17,2025-08-20 18:47:27,Resolved,Normal,Chat,Integrations,Tier1,Mei L.,morgan@evergreen.example,API key rotation question,29,min,5
+TCK-30130,2025-08-20 10:29:25,2025-08-21 15:42:11,Resolved,Low,Web Form,Reports,Tier1,Ahmed R.,jamie@evergreen.example,Numbers do not match export,183,min,2
+TCK-30131,2025-08-20 13:03:34,2025-08-29 00:20:52,Resolved,Normal,Chat,Mobile App,Tier2,Ahmed R.,pat@fathom.example,Cannot upload photo,2.3,hrs,2
+TCK-30132,2025-08-20 15:04:08,2025-08-21 06:07:52,Closed,Low,Web Form,Mobile App,Tier2,Ahmed R.,robin@juniper.example,Push notifications missing,9.1,hrs,
+TCK-30133,2025-08-21 14:41:59,2025-08-23 09:03:52,Resolved,Normal,Web Form,Integrations,Tier1,Ahmed R.,pat@corvid.example,API key rotation question,57,min,
+TCK-30134,2025-08-21 19:19:50,2025-08-24 17:49:33,Resolved,High,Web Form,Billing,Tier1,Luis M.,drew@lumen.example,Invoice shows wrong amount,74,min,
+TCK-30135,2025-08-22 10:01:30,2025-08-26 03:52:59,Resolved,Normal,Email,Billing,Tier1,Priya S.,robin@brightwave.example,Need to update card on file,45,min,5
+TCK-30136,2025-08-22 12:55:03,2025-08-26 07:35:05,Resolved,Normal,Email,Integrations,Tier1,Tom B.,alex@brightwave.example,Salesforce sync stuck,28,min,
+TCK-30137,2025-08-22 14:07:20,2025-08-24 19:45:56,Resolved,Normal,Email,Login/SSO,Tier1,Ahmed R.,taylor@lumen.example,Locked out after password reset,32,min,5
+TCK-30138,2025-08-24 13:43:40,2025-08-25 04:16:08,Resolved,Normal,Chat,Login/SSO,Tier1,Dana K.,sam@juniper.example,Locked out after password reset,29,min,
+TCK-30139,2025-08-24 16:57:39,2025-08-25 09:02:40,Resolved,Normal,Chat,Reports,Tier1,Priya S.,jo@evergreen.example,Scheduled report did not send,55,min,3
+TCK-30140,2025-08-25 09:27:23,2025-08-26 01:18:09,Closed,Normal,Email,Billing,Tier1,Mei L.,casey@dunmore.example,Refund request,54,min,
+TCK-30141,2025-08-25 11:06:24,2025-08-25 17:14:08,Resolved,Normal,Email,Billing,Tier1,Luis M.,sam@corvid.example,Need to update card on file,21,min,1
+TCK-30142,2025-08-26 09:06:41,2025-08-28 21:33:15,Resolved,Normal,Web Form,Login/SSO,Tier2,Priya S.,morgan@halcyon.example,SSO redirect loop,1.4,hrs,5
+TCK-30143,2025-08-26 09:36:27,2025-08-26 20:47:44,Closed,Normal,Web Form,Reports,Tier1,Luis M.,robin@ironclad.example,Numbers do not match export,90,min,
+TCK-30144,2025-08-26 11:10:39,2025-09-01 06:41:50,Resolved,Low,Chat,Billing,Tier2,Grace O.,jo@corvid.example,Refund request,5.0,hrs,3
+TCK-30145,2025-08-26 18:11:02,2025-08-27 00:20:41,Resolved,Normal,Web Form,Reports,Tier1,Dana K.,pat@halcyon.example,Scheduled report did not send,25,min,
+TCK-30146,2025-08-26 19:47:22,2025-08-26 23:48:47,Resolved,Normal,Email,Reports,Tier1,Dana K.,alex@dunmore.example,Numbers do not match export,58,min,
+TCK-30147,2025-08-27 08:21:03,2025-08-27 21:03:09,Resolved,Low,Chat,Mobile App,Tier1,Luis M.,alex@kestrel.example,Cannot upload photo,47,min,3
+TCK-30148,2025-08-27 09:45:33,2025-08-30 20:48:37,Resolved,Normal,Chat,Mobile App,Tier1,Mei L.,robin@fathom.example,Push notifications missing,47,min,5
+TCK-30149,2025-08-27 12:40:26,2025-08-27 13:30:11,Closed,Normal,Chat,Integrations,Tier1,Tom B.,sam@evergreen.example,Salesforce sync stuck,37,min,
+TCK-30150,2025-08-27 13:41:09,2025-08-28 00:28:22,Resolved,Normal,Email,Integrations,Tier1,Luis M.,robin@acme.example,Webhook returning 500,7,min,5
+TCK-30151,2025-08-27 15:18:00,2025-08-28 21:18:56,Resolved,Normal,Chat,Integrations,Tier2,Ahmed R.,jamie@dunmore.example,Webhook returning 500,1.8,hrs,
+TCK-30152,2025-08-27 16:06:56,2025-09-10 16:25:08,Resolved,Normal,Email,Reports,Tier1,Grace O.,pat@juniper.example,Scheduled report did not send,152,min,3
+TCK-30153,2025-08-28 13:03:51,2025-08-31 03:10:32,Resolved,Low,Web Form,Login/SSO,Tier2,Jonas P.,drew@gridline.example,Locked out after password reset,13.3,hrs,
+TCK-30154,2025-08-28 13:37:41,2025-08-29 10:37:07,Closed,Normal,Email,Billing,Tier1,Tom B.,robin@corvid.example,Need to update card on file,49,min,4
+TCK-30155,2025-08-28 18:56:04,2025-08-28 19:15:56,Resolved,High,Web Form,Integrations,Tier2,Dana K.,pat@dunmore.example,API key rotation question,1.7,hrs,
+TCK-30156,2025-08-29 10:08:02,2025-08-29 10:26:44,Resolved,Urgent,Web Form,Mobile App,Tier1,Tom B.,pat@brightwave.example,Cannot upload photo,28,min,
+TCK-30157,2025-08-29 17:58:23,2025-08-29 20:44:19,Resolved,Low,Web Form,Integrations,Tier1,Dana K.,jo@ironclad.example,Salesforce sync stuck,38,min,
+TCK-30158,2025-08-29 18:20:05,2025-09-19 10:48:48,Closed,Normal,Chat,Reports,Tier2,Grace O.,ops@northbeam.example,Report export fails,2.5,hrs,
+TCK-30159,2025-08-29 19:21:06,2025-08-30 00:20:42,Resolved,Normal,Web Form,Integrations,Tier1,Tom B.,casey@gridline.example,Webhook returning 500,48,min,
+TCK-30160,2025-08-30 09:07:36,2025-08-31 02:08:53,Resolved,Normal,Email,Billing,Tier1,Luis M.,morgan@juniper.example,Need to update card on file,49,min,
+TCK-30161,2025-08-30 14:34:14,2025-08-31 14:44:52,Resolved,Normal,Web Form,Login/SSO,Tier1,Priya S.,pat@lumen.example,Add new user to SSO group,66,min,2
+TCK-30162,2025-09-01 08:42:22,2025-09-01 21:08:16,Resolved,Urgent,Email,Integrations,Tier2,Tom B.,jo@dunmore.example,Salesforce sync stuck,4.6,hrs,
+TCK-30163,2025-09-01 10:48:25,2025-09-02 11:36:15,Resolved,Normal,Email,Integrations,Tier1,Grace O.,alex@dunmore.example,API key rotation question,15,min,
+TCK-30164,2025-09-01 15:04:55,2025-09-01 22:43:04,Resolved,Low,Email,Reports,Tier1,Priya S.,taylor@lumen.example,Numbers do not match export,13,min,5
+TCK-30165,2025-09-02 09:17:04,2025-09-02 16:24:55,Resolved,Low,Email,Reports,Tier1,Mei L.,pat@fathom.example,Numbers do not match export,41,min,
+TCK-30166,2025-09-02 09:56:00,2025-09-02 22:28:54,Resolved,High,Chat,Login/SSO,Tier1,Grace O.,taylor@fathom.example,SSO redirect loop,22,min,5
+TCK-30167,2025-09-02 10:41:40,2025-09-02 23:59:33,Closed,Normal,Chat,Reports,Tier1,Dana K.,jo@halcyon.example,Numbers do not match export,17,min,
+TCK-30168,2025-09-02 11:38:09,2025-09-03 22:23:37,Resolved,Urgent,Chat,Login/SSO,Tier1,Mei L.,pat@corvid.example,Locked out after password reset,37,min,
+TCK-30169,2025-09-02 16:11:51,2025-09-17 05:08:01,Closed,Low,Email,Reports,Tier1,Grace O.,pat@fathom.example,Numbers do not match export,36,min,
+TCK-30170,2025-09-03 08:36:22,2025-09-07 12:09:30,Resolved,High,Web Form,Login/SSO,Tier1,Grace O.,morgan@fathom.example,SSO redirect loop,13,min,
+TCK-30171,2025-09-03 10:37:06,2025-09-25 11:29:12,Closed,High,Email,Integrations,Tier1,Tom B.,morgan@dunmore.example,Salesforce sync stuck,22,min,
+TCK-30172,2025-09-03 13:50:19,2025-09-03 16:35:38,Closed,Low,Chat,Login/SSO,Tier2,Priya S.,drew@acme.example,SSO redirect loop,5.1,hrs,5
+TCK-30173,2025-09-03 15:59:34,2025-09-04 09:50:38,Resolved,High,Chat,Mobile App,Tier1,Jonas P.,pat@acme.example,Cannot upload photo,62,min,
+TCK-30174,2025-09-03 16:55:26,2025-09-12 10:36:33,Resolved,Low,Chat,Reports,Tier2,Mei L.,morgan@brightwave.example,Scheduled report did not send,1.3,hrs,
+TCK-30175,2025-09-03 17:38:22,2025-09-03 21:38:32,Resolved,Normal,Web Form,Login/SSO,Tier2,Tom B.,casey@acme.example,Locked out after password reset,12.3,hrs,
+TCK-30176,2025-09-04 08:05:44,2025-09-04 14:44:24,Closed,Low,Chat,Reports,Tier1,Dana K.,jo@halcyon.example,Dashboard loads slowly,17,min,
+TCK-30177,2025-09-04 09:08:09,2025-09-06 19:05:08,Closed,High,Chat,Login/SSO,Tier2,Ahmed R.,alex@acme.example,Locked out after password reset,4.6,hrs,1
+TCK-30178,2025-09-04 12:46:34,2025-09-05 18:23:18,Resolved,Normal,Chat,Login/SSO,Tier2,Jonas P.,alex@fathom.example,Add new user to SSO group,8.6,hrs,
+TCK-30179,2025-09-04 16:36:59,2025-09-04 17:59:43,Resolved,High,Web Form,Integrations,Tier1,Ahmed R.,taylor@gridline.example,Webhook returning 500,113,min,
+TCK-30180,2025-09-04 19:09:09,2025-09-05 04:45:14,Resolved,Low,Email,Mobile App,Tier1,Luis M.,jo@lumen.example,Push notifications missing,78,min,2
+TCK-30181,2025-09-05 13:53:19,2025-09-07 02:05:01,Resolved,High,Web Form,Integrations,Tier1,Tom B.,robin@corvid.example,Salesforce sync stuck,65,min,
+TCK-30182,2025-09-05 14:11:13,2025-09-05 15:45:17,Resolved,Normal,Email,Reports,Tier1,Grace O.,sam@gridline.example,Dashboard loads slowly,85,min,5
+TCK-30183,2025-09-05 14:51:00,2025-09-05 16:14:59,Resolved,Low,Chat,Login/SSO,Tier1,Grace O.,drew@gridline.example,Add new user to SSO group,43,min,
+TCK-30184,2025-09-05 19:48:33,2025-09-11 13:07:36,Resolved,Normal,Chat,Integrations,Tier2,Dana K.,jo@gridline.example,Webhook returning 500,8.7,hrs,
+TCK-30185,2025-09-06 14:14:50,2025-09-09 06:13:58,Closed,Normal,Email,Login/SSO,Tier1,Luis M.,casey@juniper.example,Locked out after password reset,62,min,
+TCK-30186,2025-09-08 10:17:01,2025-09-09 20:28:52,Resolved,Low,Chat,Billing,Tier1,Grace O.,morgan@acme.example,Refund request,57,min,2
+TCK-30187,2025-09-08 10:26:48,2025-09-09 00:56:24,Resolved,Normal,Web Form,Login/SSO,Tier1,Jonas P.,morgan@lumen.example,Locked out after password reset,36,min,
+TCK-30188,2025-09-08 11:12:46,2025-09-09 10:24:37,Closed,Normal,Chat,Login/SSO,Tier1,Priya S.,sam@halcyon.example,SSO redirect loop,49,min,
+TCK-30189,2025-09-08 12:22:27,2025-09-08 14:43:10,Resolved,Low,Web Form,Reports,Tier1,Jonas P.,morgan@ironclad.example,Numbers do not match export,27,min,2
+TCK-30190,2025-09-08 16:31:51,2025-09-08 17:55:21,Resolved,Normal,Web Form,Reports,Tier1,Dana K.,jamie@brightwave.example,Scheduled report did not send,5,min,1
+TCK-30191,2025-09-08 19:30:55,2025-09-09 01:36:22,Resolved,High,Chat,Mobile App,Tier1,Grace O.,taylor@dunmore.example,Cannot upload photo,23,min,
+TCK-30192,2025-09-09 12:21:47,2025-09-14 13:00:30,Closed,Low,Chat,Login/SSO,Tier1,Mei L.,pat@juniper.example,Locked out after password reset,20,min,
+TCK-30193,2025-09-09 17:15:25,2025-09-12 06:45:53,Resolved,Normal,Chat,Reports,Tier1,Dana K.,ops@northbeam.example,Report export fails,33,min,
+TCK-30194,2025-09-09 17:20:13,2025-09-10 00:02:13,Closed,Normal,Chat,Mobile App,Tier2,Priya S.,jo@kestrel.example,Push notifications missing,19.0,hrs,
+TCK-30195,2025-09-09 19:21:48,2025-09-10 07:26:37,Closed,Normal,Web Form,Integrations,Tier1,Jonas P.,casey@kestrel.example,Salesforce sync stuck,71,min,4
+TCK-30196,2025-09-10 11:59:12,2025-09-11 15:44:49,Closed,Low,Chat,Reports,Tier1,Tom B.,morgan@evergreen.example,Numbers do not match export,46,min,4
+TCK-30197,2025-09-10 18:31:36,2025-09-10 23:46:27,Resolved,Low,Web Form,Integrations,Tier1,Luis M.,taylor@brightwave.example,Salesforce sync stuck,9,min,4
+TCK-30198,2025-09-11 15:58:42,2025-09-13 12:24:23,Resolved,Normal,Web Form,Login/SSO,Tier1,Mei L.,morgan@gridline.example,Locked out after password reset,24,min,
+TCK-30199,2025-09-11 17:40:28,2025-09-25 00:06:29,Closed,Normal,Chat,Reports,Tier2,Mei L.,jamie@halcyon.example,Dashboard loads slowly,7.3,hrs,4
+TCK-30200,2025-09-12 14:09:58,2025-10-05 20:03:59,Closed,Low,Chat,Integrations,Tier1,Priya S.,jamie@corvid.example,Salesforce sync stuck,29,min,
+TCK-30201,2025-09-12 16:27:01,2025-09-14 01:52:13,Resolved,Normal,Email,Billing,Tier1,Mei L.,pat@gridline.example,Need to update card on file,28,min,
+TCK-30202,2025-09-12 17:17:47,2025-09-12 22:22:43,Closed,Normal,Email,Login/SSO,Tier1,Dana K.,taylor@evergreen.example,SSO redirect loop,37,min,
+TCK-30203,2025-09-12 18:44:07,2025-09-14 20:21:09,Closed,Low,Chat,Integrations,Tier1,Mei L.,alex@acme.example,API key rotation question,46,min,5
+TCK-30204,2025-09-12 19:07:22,2025-09-13 05:56:15,Closed,Low,Email,Reports,Tier1,Grace O.,ops@northbeam.example,Report export fails,66,min,
+TCK-30205,2025-09-13 09:31:11,2025-09-19 10:41:26,Resolved,High,Chat,Login/SSO,Tier1,Dana K.,casey@halcyon.example,Add new user to SSO group,69,min,5
+TCK-30206,2025-09-13 11:28:38,2025-09-13 18:03:28,Closed,Low,Web Form,Reports,Tier1,Jonas P.,alex@fathom.example,Numbers do not match export,46,min,5
+TCK-30207,2025-09-14 09:23:19,2025-10-01 04:35:18,Resolved,Low,Email,Integrations,Tier1,Grace O.,pat@brightwave.example,API key rotation question,67,min,
+TCK-30208,2025-09-14 12:00:50,2025-09-15 20:48:00,Closed,Normal,Web Form,Integrations,Tier1,Dana K.,jamie@fathom.example,Webhook returning 500,17,min,4
+TCK-30209,2025-09-14 16:11:40,2025-09-19 22:27:26,Resolved,Urgent,Chat,Mobile App,Tier1,Mei L.,jo@fathom.example,Push notifications missing,26,min,
+TCK-30210,2025-09-15 08:40:02,2025-09-16 08:42:25,Resolved,Normal,Email,Billing,Tier1,Tom B.,casey@lumen.example,Refund request,9,min,4
+TCK-30211,2025-09-15 12:06:35,2025-11-25 09:21:11,Closed,Normal,Web Form,Mobile App,Tier1,Jonas P.,taylor@dunmore.example,App crashes on launch,9,min,
+TCK-30212,2025-09-15 16:44:22,2025-09-15 21:28:13,Closed,Normal,Email,Billing,Tier2,Luis M.,alex@brightwave.example,Invoice shows wrong amount,2.5,hrs,
+TCK-30213,2025-09-16 08:22:37,2025-10-09 22:36:11,Resolved,Normal,Email,Reports,Tier2,Tom B.,morgan@kestrel.example,Dashboard loads slowly,4.6,hrs,3
+TCK-30214,2025-09-16 08:55:34,2025-09-17 03:11:01,Closed,High,Web Form,Reports,Tier1,Tom B.,jo@fathom.example,Scheduled report did not send,16,min,5
+TCK-30215,2025-09-16 10:18:59,2025-09-25 08:07:04,Resolved,Normal,Web Form,Billing,Tier1,Priya S.,casey@evergreen.example,Invoice shows wrong amount,19,min,
+TCK-30216,2025-09-16 14:10:13,2025-09-17 06:35:57,Resolved,High,Email,Login/SSO,Tier1,Grace O.,casey@corvid.example,Add new user to SSO group,77,min,
+TCK-30217,2025-09-16 14:40:42,2025-10-03 03:42:31,Resolved,High,Chat,Login/SSO,Tier2,Tom B.,alex@brightwave.example,Add new user to SSO group,2.3,hrs,2
+TCK-30218,2025-09-16 17:38:30,2025-10-15 14:45:42,Resolved,Normal,Web Form,Login/SSO,Tier1,Mei L.,alex@halcyon.example,SSO redirect loop,77,min,
+TCK-30219,2025-09-17 10:58:01,2025-09-18 01:45:39,Closed,Normal,Web Form,Reports,Tier1,Jonas P.,sam@halcyon.example,Dashboard loads slowly,139,min,
+TCK-30220,2025-09-17 13:12:29,2025-09-20 10:28:25,Resolved,Low,Email,Reports,Tier1,Luis M.,alex@gridline.example,Dashboard loads slowly,91,min,2
+TCK-30221,2025-09-17 16:27:17,2025-09-19 09:28:37,Resolved,Normal,Web Form,Login/SSO,Tier2,Grace O.,jo@kestrel.example,Add new user to SSO group,3.8,hrs,
+TCK-30222,2025-09-17 16:48:10,2025-09-22 08:02:55,Resolved,Low,Chat,Integrations,Tier2,Jonas P.,morgan@ironclad.example,Salesforce sync stuck,6.1,hrs,5
+TCK-30223,2025-09-18 17:25:52,2025-09-19 03:07:29,Resolved,Urgent,Email,Reports,Tier1,Luis M.,ops@northbeam.example,Report export fails,49,min,
+TCK-30224,2025-09-18 18:14:13,2025-09-19 05:38:48,Resolved,Normal,Chat,Login/SSO,Tier1,Priya S.,morgan@evergreen.example,Add new user to SSO group,21,min,2
+TCK-30225,2025-09-19 09:25:01,2025-09-20 13:57:51,Resolved,High,Web Form,Integrations,Tier1,Luis M.,alex@ironclad.example,Webhook returning 500,26,min,
+TCK-30226,2025-09-19 10:18:18,2025-09-20 07:22:05,Resolved,High,Email,Billing,Tier1,Tom B.,taylor@evergreen.example,Refund request,315,min,2
+TCK-30227,2025-09-19 10:46:12,2025-09-21 17:35:43,Closed,High,Chat,Login/SSO,Tier1,Luis M.,pat@fathom.example,SSO redirect loop,26,min,5
+TCK-30228,2025-09-19 12:33:48,2025-09-20 11:55:43,Resolved,High,Web Form,Reports,Tier1,Mei L.,robin@fathom.example,Scheduled report did not send,76,min,5
+TCK-30229,2025-09-19 17:19:15,2025-09-20 13:28:31,Closed,High,Email,Mobile App,Tier1,Mei L.,jo@evergreen.example,App crashes on launch,63,min,
+TCK-30230,2025-09-19 18:09:21,2025-09-22 09:51:27,Resolved,Normal,Email,Reports,Tier1,Priya S.,robin@lumen.example,Dashboard loads slowly,11,min,
+TCK-30231,2025-09-21 10:11:11,2025-09-30 09:18:56,Closed,Low,Web Form,Billing,Tier1,Dana K.,morgan@dunmore.example,Refund request,31,min,1
+TCK-30232,2025-09-21 12:03:15,2025-09-21 22:04:57,Resolved,Normal,Web Form,Billing,Tier1,Jonas P.,sam@lumen.example,Refund request,15,min,
+TCK-30233,2025-09-21 15:08:21,2025-09-21 21:50:32,Resolved,Normal,Chat,Integrations,Tier1,Luis M.,sam@gridline.example,Salesforce sync stuck,183,min,
+TCK-30234,2025-09-22 08:16:19,2025-09-22 19:33:20,Closed,Low,Chat,Integrations,Tier1,Mei L.,jo@corvid.example,Webhook returning 500,31,min,
+TCK-30235,2025-09-22 12:20:31,2025-09-23 10:38:52,Closed,Low,Chat,Integrations,Tier1,Priya S.,robin@juniper.example,Salesforce sync stuck,15,min,
+TCK-30236,2025-09-22 13:58:54,2025-09-22 16:34:17,Resolved,Normal,Email,Billing,Tier1,Luis M.,jamie@kestrel.example,Need to update card on file,127,min,
+TCK-30237,2025-09-23 19:51:33,2025-09-25 03:14:25,Resolved,Low,Web Form,Integrations,Tier1,Priya S.,casey@gridline.example,API key rotation question,64,min,4
+TCK-30238,2025-09-24 16:12:54,2025-09-25 18:17:16,Resolved,Low,Chat,Integrations,Tier2,Jonas P.,morgan@dunmore.example,API key rotation question,2.0,hrs,2
+TCK-30239,2025-09-24 17:49:43,2025-09-24 20:15:14,Resolved,Normal,Web Form,Login/SSO,Tier1,Tom B.,casey@juniper.example,Locked out after password reset,45,min,
+TCK-30240,2025-09-24 17:50:48,2025-09-27 08:56:46,Resolved,Normal,Email,Mobile App,Tier2,Priya S.,casey@brightwave.example,Push notifications missing,1.3,hrs,
+TCK-30241,2025-09-24 17:56:19,2025-09-30 21:04:13,Resolved,Low,Chat,Reports,Tier1,Jonas P.,drew@dunmore.example,Numbers do not match export,75,min,
+TCK-30242,2025-09-24 19:34:46,2025-09-25 21:21:24,Resolved,Normal,Chat,Integrations,Tier1,Dana K.,jamie@lumen.example,API key rotation question,43,min,5
+TCK-30243,2025-09-25 10:48:04,2025-09-28 05:37:11,Resolved,Urgent,Email,Mobile App,Tier1,Jonas P.,alex@halcyon.example,Cannot upload photo,191,min,
+TCK-30244,2025-09-25 13:07:55,2025-09-26 11:10:45,Closed,Normal,Web Form,Billing,Tier2,Dana K.,drew@juniper.example,Refund request,3.9,hrs,4
+TCK-30245,2025-09-26 11:03:28,2025-09-28 08:13:04,Closed,Low,Email,Mobile App,Tier2,Jonas P.,casey@juniper.example,App crashes on launch,2.2,hrs,5
+TCK-30246,2025-09-26 15:52:22,2025-10-19 09:47:08,Resolved,Low,Web Form,Billing,Tier1,Jonas P.,drew@dunmore.example,Invoice shows wrong amount,159,min,
+TCK-30247,2025-09-27 13:44:09,2025-09-28 22:21:59,Closed,Normal,Chat,Mobile App,Tier1,Luis M.,drew@brightwave.example,Push notifications missing,113,min,4
+TCK-30248,2025-09-28 15:38:24,2025-09-28 19:50:57,Closed,Normal,Web Form,Billing,Tier1,Priya S.,morgan@brightwave.example,Refund request,61,min,2
+TCK-30249,2025-09-28 15:50:38,2025-09-29 15:02:00,Resolved,Urgent,Email,Mobile App,Tier2,Ahmed R.,pat@acme.example,Push notifications missing,9.8,hrs,
+TCK-30250,2025-09-29 10:08:49,2025-10-02 03:04:22,Closed,High,Chat,Login/SSO,Tier2,Mei L.,drew@ironclad.example,SSO redirect loop,6.2,hrs,4
+TCK-30251,2025-09-29 11:54:48,2025-09-30 01:36:55,Resolved,High,Email,Reports,Tier1,Priya S.,sam@kestrel.example,Numbers do not match export,128,min,
+TCK-30252,2025-09-29 18:17:02,2025-10-01 07:21:01,Resolved,Normal,Web Form,Integrations,Tier1,Mei L.,drew@acme.example,Salesforce sync stuck,36,min,
+TCK-30253,2025-09-30 11:57:20,2025-10-01 21:15:19,Closed,Normal,Email,Reports,Tier1,Dana K.,jamie@gridline.example,Numbers do not match export,83,min,4
+TCK-30254,2025-09-30 12:07:29,2025-10-03 19:16:04,Resolved,Normal,Web Form,Reports,Tier1,Luis M.,taylor@corvid.example,Dashboard loads slowly,75,min,5
+TCK-30255,2025-10-01 08:26:43,2025-10-04 23:01:04,Resolved,Low,Email,Login/SSO,Tier1,Jonas P.,morgan@evergreen.example,Locked out after password reset,51,min,4
+TCK-30256,2025-10-01 11:40:09,2025-10-01 23:31:09,Resolved,Normal,Email,Integrations,Tier2,Tom B.,casey@kestrel.example,Webhook returning 500,1.2,hrs,5
+TCK-30257,2025-10-01 13:22:50,2025-10-02 22:49:45,Resolved,Normal,Chat,Reports,Tier1,Grace O.,jo@acme.example,Numbers do not match export,59,min,2
+TCK-30258,2025-10-01 18:54:38,2025-10-02 10:01:51,Resolved,Normal,Chat,Billing,Tier2,Priya S.,robin@acme.example,Need to update card on file,4.6,hrs,
+TCK-30259,2025-10-02 08:36:14,2025-10-02 12:22:11,Resolved,Normal,Chat,Reports,Tier1,Jonas P.,robin@halcyon.example,Dashboard loads slowly,103,min,1
+TCK-30260,2025-10-02 09:19:46,2025-10-02 13:07:05,Closed,Low,Email,Integrations,Tier1,Grace O.,pat@ironclad.example,API key rotation question,39,min,5
+TCK-30261,2025-10-02 10:22:48,2025-10-18 18:04:17,Closed,Normal,Email,Reports,Tier1,Dana K.,alex@kestrel.example,Scheduled report did not send,18,min,
+TCK-30262,2025-10-02 16:12:43,2025-10-12 23:31:04,Resolved,Normal,Chat,Mobile App,Tier1,Tom B.,pat@fathom.example,App crashes on launch,29,min,
+TCK-30263,2025-10-03 08:57:37,2025-10-04 15:30:38,Resolved,Urgent,Web Form,Mobile App,Tier1,Dana K.,sam@evergreen.example,App crashes on launch,12,min,
+TCK-30264,2025-10-03 19:05:54,2025-10-04 04:45:59,Closed,High,Email,Integrations,Tier2,Dana K.,casey@gridline.example,Salesforce sync stuck,2.9,hrs,
+TCK-30265,2025-10-03 19:43:12,2025-11-30 14:24:40,Resolved,Normal,Email,Integrations,Tier1,Dana K.,taylor@dunmore.example,Salesforce sync stuck,82,min,2
+TCK-30266,2025-10-04 16:24:57,2025-11-13 14:47:24,Resolved,Normal,Email,Billing,Tier2,Mei L.,pat@evergreen.example,Need to update card on file,5.8,hrs,
+TCK-30267,2025-10-05 10:29:11,2025-10-12 01:47:26,Resolved,Normal,Chat,Integrations,Tier2,Ahmed R.,robin@halcyon.example,Webhook returning 500,3.7,hrs,
+TCK-30268,2025-10-06 11:54:33,2025-10-07 17:21:21,Resolved,Normal,Email,Login/SSO,Tier1,Luis M.,sam@corvid.example,Add new user to SSO group,39,min,
+TCK-30269,2025-10-06 14:36:39,2025-10-06 20:22:08,Closed,Urgent,Web Form,Reports,Tier1,Dana K.,casey@lumen.example,Scheduled report did not send,37,min,3
+TCK-30270,2025-10-06 18:54:46,2025-10-10 09:21:58,Resolved,Normal,Email,Integrations,Tier1,Grace O.,jo@kestrel.example,Salesforce sync stuck,91,min,5
+TCK-30271,2025-10-07 10:07:06,2025-10-22 22:21:47,Resolved,Normal,Chat,Integrations,Tier1,Grace O.,robin@acme.example,Salesforce sync stuck,34,min,
+TCK-30272,2025-10-08 09:21:17,2025-10-08 14:48:02,Resolved,High,Web Form,Billing,Tier1,Priya S.,alex@corvid.example,Invoice shows wrong amount,48,min,4
+TCK-30273,2025-10-08 12:01:14,2025-10-08 19:32:09,Resolved,Normal,Chat,Billing,Tier1,Tom B.,morgan@gridline.example,Need to update card on file,99,min,
+TCK-30274,2025-10-09 11:20:57,2025-10-16 02:00:57,Closed,High,Chat,Mobile App,Tier1,Ahmed R.,morgan@halcyon.example,App crashes on launch,34,min,
+TCK-30275,2025-10-10 11:27:03,2025-10-11 06:51:57,Closed,Low,Chat,Mobile App,Tier1,Dana K.,morgan@gridline.example,App crashes on launch,37,min,
+TCK-30276,2025-10-10 12:19:09,2025-10-10 14:21:25,Closed,High,Chat,Login/SSO,Tier1,Jonas P.,morgan@kestrel.example,SSO redirect loop,6,min,
+TCK-30277,2025-10-10 15:16:41,2025-10-10 19:05:41,Resolved,Low,Email,Login/SSO,Tier2,Mei L.,morgan@juniper.example,Add new user to SSO group,5.1,hrs,1
+TCK-30278,2025-10-10 16:51:22,2025-10-11 03:20:46,Resolved,Low,Web Form,Login/SSO,Tier1,Jonas P.,jo@kestrel.example,Locked out after password reset,58,min,
+TCK-30279,2025-10-11 10:51:13,2025-10-11 14:05:34,Resolved,Urgent,Chat,Reports,Tier1,Grace O.,ops@northbeam.example,Report export fails,27,min,
+TCK-30280,2025-10-11 11:25:53,2025-10-11 18:29:13,Resolved,Normal,Web Form,Reports,Tier1,Jonas P.,casey@halcyon.example,Numbers do not match export,58,min,1
+TCK-30281,2025-10-13 08:33:29,2025-11-10 09:45:25,Closed,High,Web Form,Mobile App,Tier2,Jonas P.,drew@kestrel.example,Push notifications missing,2.0,hrs,
+TCK-30282,2025-10-13 12:34:54,2025-10-13 15:54:55,Resolved,High,Web Form,Reports,Tier1,Grace O.,sam@fathom.example,Scheduled report did not send,18,min,
+TCK-30283,2025-10-14 11:18:55,2025-10-23 02:57:44,Resolved,Low,Chat,Reports,Tier1,Dana K.,robin@evergreen.example,Numbers do not match export,13,min,
+TCK-30284,2025-10-14 13:12:33,2025-10-17 20:01:51,Resolved,Normal,Email,Login/SSO,Tier1,Mei L.,jo@acme.example,Locked out after password reset,24,min,
+TCK-30285,2025-10-14 16:31:41,2025-10-18 07:38:24,Closed,Normal,Chat,Integrations,Tier1,Luis M.,robin@gridline.example,Webhook returning 500,57,min,
+TCK-30286,2025-10-15 08:17:37,2025-10-15 20:14:35,Closed,Normal,Chat,Reports,Tier1,Tom B.,casey@kestrel.example,Scheduled report did not send,31,min,4
+TCK-30287,2025-10-15 12:03:07,2025-10-15 14:16:01,Resolved,Normal,Web Form,Login/SSO,Tier1,Tom B.,casey@lumen.example,Locked out after password reset,167,min,
+TCK-30288,2025-10-15 12:59:28,2025-10-17 15:13:52,Resolved,Low,Web Form,Billing,Tier1,Dana K.,pat@fathom.example,Need to update card on file,35,min,
+TCK-30289,2025-10-15 15:30:00,2025-10-15 19:14:50,Resolved,Normal,Web Form,Integrations,Tier1,Priya S.,drew@dunmore.example,Salesforce sync stuck,180,min,
+TCK-30290,2025-10-16 18:42:49,2025-10-22 06:07:58,Resolved,Normal,Chat,Mobile App,Tier1,Grace O.,drew@halcyon.example,Push notifications missing,117,min,
+TCK-30291,2025-10-17 15:29:13,2025-10-18 18:17:41,Resolved,Normal,Email,Login/SSO,Tier1,Ahmed R.,jamie@evergreen.example,Add new user to SSO group,30,min,4
+TCK-30292,2025-10-17 17:51:08,2025-10-18 13:48:46,Resolved,Normal,Email,Reports,Tier2,Mei L.,sam@ironclad.example,Numbers do not match export,2.6,hrs,
+TCK-30293,2025-10-19 09:03:13,2025-10-26 04:57:21,Resolved,Low,Chat,Billing,Tier1,Dana K.,sam@dunmore.example,Refund request,57,min,1
+TCK-30294,2025-10-20 08:41:24,2025-10-20 11:35:21,Resolved,Urgent,Email,Login/SSO,Tier1,Ahmed R.,jamie@brightwave.example,Locked out after password reset,55,min,
+TCK-30295,2025-10-20 19:18:05,2025-10-22 15:02:41,Resolved,Low,Chat,Mobile App,Tier1,Dana K.,sam@corvid.example,Cannot upload photo,92,min,
+TCK-30296,2025-10-21 17:47:01,2025-10-25 08:54:47,Resolved,Low,Chat,Reports,Tier1,Tom B.,jamie@lumen.example,Numbers do not match export,18,min,
+TCK-30297,2025-10-22 09:49:27,2025-11-13 02:27:00,Resolved,High,Email,Reports,Tier1,Grace O.,alex@brightwave.example,Numbers do not match export,71,min,
+TCK-30298,2025-10-22 11:31:32,2025-10-23 10:39:44,Closed,Normal,Chat,Mobile App,Tier1,Ahmed R.,jamie@lumen.example,Cannot upload photo,78,min,3
+TCK-30299,2025-10-22 13:49:13,2025-10-26 08:31:12,Closed,Normal,Web Form,Mobile App,Tier1,Mei L.,morgan@fathom.example,App crashes on launch,13,min,
+TCK-30300,2025-10-22 13:54:02,2025-10-24 17:38:47,Resolved,Low,Email,Mobile App,Tier2,Tom B.,robin@kestrel.example,App crashes on launch,2.1,hrs,
+TCK-30301,2025-10-22 14:22:11,2025-10-23 04:51:57,Resolved,High,Email,Mobile App,Tier1,Dana K.,casey@dunmore.example,Cannot upload photo,58,min,
+TCK-30302,2025-10-22 16:30:47,2025-10-22 16:49:34,Resolved,Normal,Web Form,Login/SSO,Tier1,Mei L.,casey@brightwave.example,Locked out after password reset,19,min,
+TCK-30303,2025-10-23 13:14:28,2025-10-23 22:09:18,Closed,High,Chat,Billing,Tier2,Ahmed R.,taylor@halcyon.example,Refund request,1.8,hrs,
+TCK-30304,2025-10-23 16:09:50,2025-10-28 22:33:09,Resolved,Normal,Web Form,Mobile App,Tier1,Tom B.,drew@ironclad.example,Cannot upload photo,31,min,1
+TCK-30305,2025-10-23 17:42:20,2025-10-24 09:17:36,Closed,Normal,Email,Mobile App,Tier1,Tom B.,jamie@dunmore.example,Push notifications missing,75,min,
+TCK-30306,2025-10-24 08:51:55,2025-10-24 18:44:07,Resolved,Normal,Email,Reports,Tier1,Luis M.,morgan@juniper.example,Scheduled report did not send,10,min,
+TCK-30307,2025-10-24 11:50:07,2025-10-25 18:23:57,Resolved,Normal,Chat,Reports,Tier1,Jonas P.,pat@fathom.example,Dashboard loads slowly,49,min,
+TCK-30308,2025-10-24 14:40:03,2025-10-25 21:48:09,Resolved,Low,Chat,Login/SSO,Tier1,Jonas P.,drew@brightwave.example,SSO redirect loop,48,min,5
+TCK-30309,2025-10-24 17:58:27,2025-10-28 20:25:14,Resolved,High,Chat,Login/SSO,Tier1,Priya S.,taylor@lumen.example,SSO redirect loop,19,min,
+TCK-30310,2025-10-24 18:35:13,2025-11-12 01:49:39,Resolved,Low,Chat,Mobile App,Tier1,Ahmed R.,jamie@brightwave.example,App crashes on launch,34,min,
+TCK-30311,2025-10-24 19:19:38,2025-10-26 17:56:56,Resolved,Low,Email,Mobile App,Tier1,Luis M.,drew@corvid.example,Push notifications missing,22,min,5
+TCK-30312,2025-10-24 19:21:06,2025-10-25 02:14:54,Resolved,Low,Chat,Billing,Tier1,Grace O.,sam@corvid.example,Refund request,46,min,3
+TCK-30313,2025-10-25 10:25:13,2025-10-26 17:14:27,Resolved,High,Web Form,Reports,Tier1,Tom B.,alex@ironclad.example,Numbers do not match export,32,min,3
+TCK-30314,2025-10-25 11:13:19,2025-10-26 00:37:45,Resolved,Normal,Chat,Login/SSO,Tier1,Grace O.,jamie@brightwave.example,SSO redirect loop,24,min,
+TCK-30315,2025-10-27 16:26:26,2025-10-28 11:09:39,Closed,Normal,Email,Integrations,Tier1,Tom B.,sam@acme.example,API key rotation question,177,min,
+TCK-30316,2025-10-27 18:13:50,2025-10-28 03:12:32,Resolved,High,Chat,Mobile App,Tier1,Dana K.,morgan@gridline.example,App crashes on launch,166,min,4
+TCK-30317,2025-10-28 08:03:35,2025-10-29 06:25:36,Resolved,Low,Web Form,Mobile App,Tier1,Grace O.,casey@lumen.example,Cannot upload photo,39,min,3
+TCK-30318,2025-10-28 10:06:50,2025-10-29 22:14:43,Resolved,High,Chat,Mobile App,Tier1,Dana K.,drew@juniper.example,App crashes on launch,162,min,4
+TCK-30319,2025-10-29 08:02:46,2025-10-30 07:25:31,Resolved,High,Email,Billing,Tier2,Grace O.,morgan@corvid.example,Need to update card on file,7.1,hrs,
+TCK-30320,2025-10-29 09:11:36,2025-10-30 04:12:52,Resolved,Low,Email,Integrations,Tier1,Mei L.,jamie@gridline.example,Webhook returning 500,31,min,5
+TCK-30321,2025-10-29 10:31:01,2025-10-29 17:18:27,Resolved,Normal,Email,Login/SSO,Tier1,Luis M.,robin@juniper.example,Add new user to SSO group,35,min,
+TCK-30322,2025-10-29 10:54:23,2025-10-29 15:01:51,Resolved,High,Web Form,Login/SSO,Tier1,Priya S.,drew@ironclad.example,SSO redirect loop,21,min,4
+TCK-30323,2025-10-29 13:08:02,2025-10-29 16:44:26,Resolved,Normal,Chat,Integrations,Tier1,Ahmed R.,taylor@lumen.example,Salesforce sync stuck,15,min,
+TCK-30324,2025-10-29 13:34:54,2025-10-31 00:32:23,Resolved,Low,Web Form,Reports,Tier2,Tom B.,drew@acme.example,Scheduled report did not send,1.3,hrs,
+TCK-30325,2025-10-29 18:29:39,2025-10-30 04:05:19,Resolved,Normal,Chat,Mobile App,Tier1,Tom B.,casey@evergreen.example,Push notifications missing,36,min,
+TCK-30326,2025-10-29 19:31:51,2025-10-29 21:53:35,Resolved,Low,Chat,Mobile App,Tier1,Jonas P.,pat@ironclad.example,Push notifications missing,91,min,
+TCK-30327,2025-10-29 19:33:39,2025-10-30 01:12:01,Resolved,Normal,Email,Integrations,Tier1,Jonas P.,robin@juniper.example,Salesforce sync stuck,46,min,
+TCK-30328,2025-10-30 11:19:32,2025-10-31 08:39:46,Resolved,Normal,Chat,Reports,Tier2,Grace O.,casey@dunmore.example,Scheduled report did not send,4.3,hrs,
+TCK-30329,2025-10-30 18:59:32,2025-10-31 08:16:26,Resolved,Low,Chat,Integrations,Tier1,Ahmed R.,alex@brightwave.example,API key rotation question,57,min,4
+TCK-30330,2025-10-30 19:28:47,2025-10-30 21:24:11,Resolved,Normal,Web Form,Mobile App,Tier1,Grace O.,pat@gridline.example,App crashes on launch,72,min,
+TCK-30331,2025-10-31 09:54:27,2025-10-31 21:25:01,Resolved,Normal,Web Form,Reports,Tier1,Priya S.,robin@halcyon.example,Numbers do not match export,17,min,3
+TCK-30332,2025-10-31 11:17:06,2025-11-01 05:44:03,Resolved,Low,Email,Billing,Tier1,Priya S.,pat@juniper.example,Need to update card on file,136,min,5
+TCK-30333,2025-10-31 12:22:24,2025-11-03 06:35:12,Resolved,Normal,Web Form,Billing,Tier1,Jonas P.,morgan@fathom.example,Invoice shows wrong amount,39,min,
+TCK-30334,2025-10-31 13:21:47,2025-10-31 18:31:49,Closed,Normal,Web Form,Integrations,Tier2,Priya S.,alex@fathom.example,API key rotation question,0.4,hrs,4
+TCK-30335,2025-10-31 17:30:14,2025-11-01 04:47:48,Resolved,Normal,Email,Login/SSO,Tier1,Luis M.,pat@lumen.example,SSO redirect loop,65,min,5
+TCK-30336,2025-11-03 10:05:00,2025-11-03 10:13:59,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30337,2025-11-03 12:40:38,2025-11-04 14:22:58,Resolved,Low,Chat,Login/SSO,Tier1,Luis M.,pat@juniper.example,Add new user to SSO group,28,min,
+TCK-30338,2025-11-03 12:52:42,2025-12-03 08:06:09,Closed,High,Web Form,Integrations,Tier1,Priya S.,pat@brightwave.example,Salesforce sync stuck,61,min,4
+TCK-30339,2025-11-04 09:54:07,2025-11-05 20:17:17,Resolved,Normal,Chat,Integrations,Tier1,Priya S.,pat@lumen.example,Salesforce sync stuck,15,min,2
+TCK-30340,2025-11-04 11:33:24,2025-11-04 12:07:08,Closed,Urgent,Web Form,Reports,Tier1,Mei L.,morgan@brightwave.example,Dashboard loads slowly,17,min,
+TCK-30341,2025-11-04 15:01:34,2025-11-19 22:00:47,Closed,High,Chat,Login/SSO,Tier1,Mei L.,sam@juniper.example,Locked out after password reset,161,min,
+TCK-30342,2025-11-04 18:29:10,2025-11-05 04:50:06,Resolved,High,Web Form,Mobile App,Tier1,Grace O.,sam@halcyon.example,Push notifications missing,61,min,
+TCK-30343,2025-11-05 11:49:28,2025-11-19 19:04:00,Closed,Normal,Web Form,Mobile App,Tier1,Luis M.,sam@lumen.example,Cannot upload photo,22,min,
+TCK-30344,2025-11-05 13:19:39,2025-11-12 00:10:21,Resolved,Normal,Email,Billing,Tier1,Grace O.,morgan@evergreen.example,Need to update card on file,104,min,
+TCK-30345,2025-11-06 11:27:38,2025-11-10 20:15:33,Resolved,Normal,Email,Integrations,Tier1,Ahmed R.,morgan@brightwave.example,Salesforce sync stuck,88,min,
+TCK-30346,2025-11-06 14:20:00,2025-11-06 14:26:46,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30347,2025-11-06 19:20:49,2025-11-06 20:45:04,Resolved,Low,Chat,Mobile App,Tier1,Luis M.,robin@dunmore.example,Cannot upload photo,16,min,2
+TCK-30348,2025-11-07 11:07:06,2025-11-11 05:16:19,Resolved,Normal,Email,Integrations,Tier1,Dana K.,alex@brightwave.example,API key rotation question,26,min,5
+TCK-30349,2025-11-07 13:30:38,2025-11-30 03:25:25,Resolved,Normal,Web Form,Reports,Tier1,Dana K.,jamie@juniper.example,Dashboard loads slowly,23,min,
+TCK-30350,2025-11-07 17:57:10,2025-11-10 16:44:24,Closed,Low,Email,Login/SSO,Tier1,Priya S.,alex@evergreen.example,Add new user to SSO group,54,min,
+TCK-30351,2025-11-08 11:01:34,2025-11-08 12:20:06,Resolved,Urgent,Web Form,Login/SSO,Tier1,Tom B.,sam@halcyon.example,SSO redirect loop,3,min,
+TCK-30352,2025-11-10 19:24:53,2025-11-11 11:37:07,Resolved,Normal,Email,Reports,Tier1,Jonas P.,alex@corvid.example,Numbers do not match export,86,min,
+TCK-30353,2025-11-11 08:10:43,2025-11-11 22:54:26,Resolved,Normal,Web Form,Mobile App,Tier1,Mei L.,alex@fathom.example,App crashes on launch,151,min,5
+TCK-30354,2025-11-11 12:43:19,2025-11-11 16:46:04,Resolved,Normal,Web Form,Reports,Tier1,Jonas P.,robin@dunmore.example,Dashboard loads slowly,24,min,
+TCK-30355,2025-11-12 09:41:00,2025-11-12 09:44:22,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30356,2025-11-12 12:42:25,2025-12-04 21:14:24,Closed,Low,Web Form,Integrations,Tier1,Dana K.,alex@dunmore.example,API key rotation question,45,min,
+TCK-30357,2025-11-12 15:00:14,2025-11-13 01:01:13,Closed,High,Chat,Billing,Tier2,Mei L.,taylor@fathom.example,Need to update card on file,2.7,hrs,4
+TCK-30358,2025-11-12 17:00:35,2025-11-12 22:33:40,Resolved,Normal,Chat,Mobile App,Tier2,Tom B.,casey@brightwave.example,App crashes on launch,1.7,hrs,3
+TCK-30359,2025-11-13 14:29:57,2025-11-14 00:46:44,Resolved,Normal,Email,Mobile App,Tier2,Ahmed R.,alex@gridline.example,Cannot upload photo,5.5,hrs,
+TCK-30360,2025-11-14 13:52:07,2025-11-15 21:06:40,Resolved,Normal,Web Form,Login/SSO,Tier1,Jonas P.,sam@fathom.example,SSO redirect loop,48,min,
+TCK-30361,2025-11-15 09:36:43,2025-11-16 14:09:02,Resolved,Normal,Web Form,Reports,Tier1,Mei L.,casey@fathom.example,Numbers do not match export,27,min,3
+TCK-30362,2025-11-16 10:18:58,2025-11-17 00:21:12,Resolved,High,Web Form,Integrations,Tier1,Grace O.,pat@juniper.example,Webhook returning 500,49,min,
+TCK-30363,2025-11-17 12:46:04,2025-11-17 17:54:34,Resolved,Low,Email,Mobile App,Tier1,Dana K.,robin@kestrel.example,App crashes on launch,42,min,
+TCK-30364,2025-11-17 18:08:08,2025-11-20 01:15:08,Resolved,Low,Email,Mobile App,Tier2,Grace O.,sam@brightwave.example,Push notifications missing,6.7,hrs,5
+TCK-30365,2025-11-18 11:09:31,2025-11-18 14:39:04,Resolved,Low,Chat,Mobile App,Tier1,Tom B.,taylor@dunmore.example,Push notifications missing,48,min,4
+TCK-30366,2025-11-18 14:58:06,2025-11-18 17:28:09,Resolved,Normal,Email,Reports,Tier2,Tom B.,jo@juniper.example,Dashboard loads slowly,5.8,hrs,
+TCK-30367,2025-11-19 11:53:26,2025-11-22 22:15:48,Resolved,Normal,Email,Reports,Tier2,Mei L.,ops@northbeam.example,Report export fails,6.5,hrs,
+TCK-30368,2025-11-19 16:02:00,2025-11-19 16:06:07,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30369,2025-11-19 18:35:18,2025-11-23 02:28:53,Resolved,Low,Email,Billing,Tier2,Jonas P.,pat@lumen.example,Refund request,1.9,hrs,
+TCK-30370,2025-11-19 19:05:27,2025-11-26 09:40:35,Resolved,Normal,Chat,Integrations,Tier2,Jonas P.,alex@ironclad.example,Webhook returning 500,2.5,hrs,
+TCK-30371,2025-11-20 11:16:42,2025-11-22 12:21:35,Resolved,Normal,Web Form,Billing,Tier1,Grace O.,jamie@acme.example,Invoice shows wrong amount,18,min,4
+TCK-30372,2025-11-20 18:55:04,2025-11-26 20:18:12,Resolved,Normal,Web Form,Login/SSO,Tier1,Mei L.,drew@gridline.example,Locked out after password reset,33,min,4
+TCK-30373,2025-11-21 15:42:56,2025-11-22 21:32:43,Resolved,Normal,Chat,Mobile App,Tier1,Priya S.,pat@ironclad.example,Push notifications missing,22,min,
+TCK-30374,2025-11-21 17:24:39,2025-11-30 22:24:04,Resolved,Normal,Email,Login/SSO,Tier1,Ahmed R.,taylor@lumen.example,Add new user to SSO group,50,min,
+TCK-30375,2025-11-24 11:30:00,2025-11-24 11:37:47,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30376,2025-11-24 12:40:59,2025-12-06 00:20:52,Resolved,Normal,Email,Login/SSO,Tier1,Grace O.,alex@dunmore.example,Add new user to SSO group,75,min,2
+TCK-30378,2025-11-26 08:15:24,2025-11-27 00:07:39,Resolved,Normal,Web Form,Mobile App,Tier1,Jonas P.,morgan@fathom.example,Push notifications missing,15,min,
+TCK-30379,2025-11-26 08:16:08,2025-11-29 15:03:47,Resolved,Normal,Email,Integrations,Tier1,Mei L.,drew@halcyon.example,Webhook returning 500,23,min,
+TCK-30380,2025-11-26 08:58:23,2025-11-29 08:52:53,Resolved,Normal,Email,Billing,Tier1,Tom B.,sam@juniper.example,Refund request,18,min,5
+TCK-30381,2025-11-26 10:31:24,2025-11-29 20:06:58,Resolved,High,Chat,Integrations,Tier1,Grace O.,drew@fathom.example,Salesforce sync stuck,71,min,
+TCK-30382,2025-11-26 14:29:13,2025-12-04 15:24:49,Resolved,Low,Web Form,Login/SSO,Tier2,Grace O.,pat@lumen.example,Add new user to SSO group,1.3,hrs,
+TCK-30383,2025-11-26 16:04:45,2025-12-03 15:41:20,Closed,Normal,Web Form,Login/SSO,Tier2,Mei L.,morgan@ironclad.example,Locked out after password reset,6.4,hrs,5
+TCK-30384,2025-11-26 16:59:39,2025-11-26 22:28:54,Resolved,High,Chat,Mobile App,Tier1,Tom B.,jo@fathom.example,Cannot upload photo,21,min,
+TCK-30385,2025-11-27 11:09:16,2025-11-28 01:10:18,Closed,Normal,Email,Billing,Tier1,Priya S.,casey@halcyon.example,Need to update card on file,15,min,
+TCK-30386,2025-11-27 13:36:59,2025-11-29 18:20:10,Resolved,Normal,Email,Mobile App,Tier2,Ahmed R.,pat@brightwave.example,App crashes on launch,3.8,hrs,
+TCK-30387,2025-11-27 15:49:57,2025-11-30 12:50:53,Resolved,Normal,Web Form,Reports,Tier1,Mei L.,alex@acme.example,Dashboard loads slowly,298,min,4
+TCK-30388,2025-11-27 17:09:33,2025-12-03 05:48:53,Resolved,Normal,Web Form,Mobile App,Tier1,Mei L.,jamie@lumen.example,Cannot upload photo,118,min,3
+TCK-30389,2025-11-27 19:19:31,2025-11-27 20:49:53,Resolved,Normal,Chat,Mobile App,Tier1,Dana K.,jamie@halcyon.example,App crashes on launch,55,min,
+TCK-30390,2025-11-28 09:40:32,2025-11-30 17:14:02,Resolved,Normal,Email,Billing,Tier1,Priya S.,morgan@dunmore.example,Refund request,81,min,
+TCK-30391,2025-11-28 12:21:44,2025-11-29 02:05:09,Resolved,Normal,Chat,Mobile App,Tier1,Mei L.,drew@halcyon.example,Push notifications missing,38,min,1
+TCK-30392,2025-11-28 13:20:47,2025-11-29 01:39:37,Closed,High,Email,Integrations,Tier1,Ahmed R.,taylor@fathom.example,API key rotation question,30,min,
+TCK-30393,2025-11-28 14:14:31,2025-11-30 01:36:37,Closed,Low,Email,Integrations,Tier1,Priya S.,taylor@corvid.example,Salesforce sync stuck,43,min,2
+TCK-30394,2025-11-28 14:46:03,2025-11-29 21:02:56,Resolved,Normal,Web Form,Integrations,Tier1,Mei L.,jo@corvid.example,Salesforce sync stuck,173,min,
+TCK-30395,2025-11-28 16:16:45,2025-12-03 15:28:42,Resolved,Urgent,Email,Mobile App,Tier1,Dana K.,jo@evergreen.example,App crashes on launch,15,min,
+TCK-30396,2025-11-28 19:11:23,2025-11-29 08:44:16,Resolved,High,Email,Integrations,Tier1,Tom B.,jo@corvid.example,Salesforce sync stuck,11,min,4
+TCK-30397,2025-11-29 15:56:45,2025-12-01 17:54:02,Closed,Low,Chat,Mobile App,Tier1,Grace O.,pat@dunmore.example,Cannot upload photo,11,min,
+TCK-30398,2025-12-01 13:15:00,2025-12-01 13:20:16,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30399,2025-12-01 14:24:58,2025-12-04 03:39:58,Closed,Normal,Email,Reports,Tier1,Luis M.,taylor@gridline.example,Dashboard loads slowly,19,min,
+TCK-30400,2025-12-01 18:51:12,2025-12-03 03:01:33,Closed,Normal,Email,Reports,Tier1,Priya S.,pat@fathom.example,Dashboard loads slowly,33,min,
+TCK-30401,2025-12-03 08:50:04,2025-12-04 05:54:54,Resolved,Low,Chat,Reports,Tier2,Ahmed R.,jo@corvid.example,Scheduled report did not send,5.5,hrs,4
+TCK-30402,2025-12-03 08:51:38,2025-12-04 11:44:11,Closed,Low,Chat,Mobile App,Tier1,Mei L.,sam@corvid.example,App crashes on launch,55,min,
+TCK-30403,2025-12-03 17:09:40,2025-12-03 18:02:42,Resolved,Normal,Web Form,Reports,Tier1,Priya S.,ops@northbeam.example,Report export fails,3,min,1
+TCK-30404,2025-12-04 09:17:01,2025-12-04 21:22:20,Resolved,Normal,Chat,Billing,Tier1,Dana K.,casey@gridline.example,Need to update card on file,117,min,4
+TCK-30405,2025-12-04 10:08:00,2025-12-04 10:11:29,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30406,2025-12-04 15:19:04,2025-12-04 17:31:21,Closed,High,Chat,Login/SSO,Tier1,Dana K.,jamie@dunmore.example,Locked out after password reset,93,min,
+TCK-30407,2025-12-04 15:58:18,2025-12-04 19:55:17,Closed,Normal,Web Form,Integrations,Tier1,Priya S.,robin@juniper.example,Webhook returning 500,26,min,
+TCK-30409,2025-12-05 17:47:34,2025-12-07 19:38:15,Resolved,Low,Chat,Login/SSO,Tier1,Tom B.,jamie@gridline.example,Locked out after password reset,48,min,
+TCK-30410,2025-12-06 15:07:35,2025-12-09 15:41:53,Closed,Low,Web Form,Mobile App,Tier1,Luis M.,robin@lumen.example,Push notifications missing,39,min,
+TCK-30412,2025-12-08 10:29:36,2025-12-08 14:38:26,Closed,Normal,Chat,Mobile App,Tier1,Priya S.,casey@corvid.example,Cannot upload photo,38,min,5
+TCK-30413,2025-12-09 12:00:12,2025-12-13 02:19:25,Closed,Low,Web Form,Reports,Tier1,Luis M.,taylor@lumen.example,Numbers do not match export,8,min,
+TCK-30414,2025-12-09 12:28:14,2025-12-10 03:09:22,Resolved,Urgent,Email,Billing,Tier1,Luis M.,jo@acme.example,Need to update card on file,40,min,
+TCK-30415,2025-12-09 13:17:41,2025-12-15 00:29:00,Resolved,Normal,Email,Reports,Tier1,Luis M.,drew@evergreen.example,Scheduled report did not send,67,min,
+TCK-30416,2025-12-09 13:19:46,2025-12-10 03:37:57,Resolved,High,Email,Reports,Tier1,Luis M.,jo@halcyon.example,Scheduled report did not send,23,min,
+TCK-30417,2025-12-09 15:44:00,2025-12-09 15:49:52,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30418,2025-12-10 11:59:38,2025-12-10 15:54:15,Resolved,High,Email,Integrations,Tier2,Priya S.,morgan@corvid.example,Webhook returning 500,3.3,hrs,
+TCK-30419,2025-12-10 14:24:53,2025-12-12 00:39:41,Resolved,Normal,Web Form,Mobile App,Tier2,Jonas P.,alex@lumen.example,Push notifications missing,2.1,hrs,4
+TCK-30420,2025-12-10 16:39:52,2025-12-15 04:33:05,Closed,Normal,Web Form,Billing,Tier1,Mei L.,jamie@acme.example,Need to update card on file,18,min,5
+TCK-30421,2025-12-10 19:23:39,2025-12-11 07:44:40,Closed,Normal,Chat,Integrations,Tier1,Priya S.,jamie@ironclad.example,Webhook returning 500,35,min,5
+TCK-30422,2025-12-10 19:39:32,2025-12-11 22:22:30,Resolved,Low,Web Form,Integrations,Tier2,Luis M.,drew@halcyon.example,Webhook returning 500,6.8,hrs,
+TCK-30423,2025-12-11 16:47:26,2025-12-11 17:47:08,Closed,Urgent,Web Form,Reports,Tier1,Tom B.,drew@evergreen.example,Dashboard loads slowly,67,min,
+TCK-30424,2025-12-12 09:12:00,2025-12-12 09:17:47,Resolved,Normal,Web Form,Login/SSO,Tier1,Dana K.,qa.helpdesk@internal-test.example,TEST - ignore,1,min,
+TCK-30425,2025-12-12 12:17:42,2025-12-13 16:14:17,Resolved,High,Chat,Mobile App,Tier1,Jonas P.,alex@brightwave.example,Cannot upload photo,30,min,
+TCK-30429,2025-12-15 17:55:39,2025-12-16 04:21:39,Closed,Urgent,Web Form,Reports,Tier2,Dana K.,sam@lumen.example,Dashboard loads slowly,3.6,hrs,5
+TCK-30430,2025-12-15 18:34:23,2025-12-16 01:21:53,Resolved,Normal,Chat,Billing,Tier2,Mei L.,drew@evergreen.example,Refund request,5.2,hrs,

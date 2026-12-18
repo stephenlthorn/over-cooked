@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Separate '## Decisions', '## Action items' (every row has Owner and Due, e.g. 'none stated', 'UNASSIGNED'), '## Open questions'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decisions: 'read-only offline viewing is in v3; offline editing is cut from v3 and moves to v3.1'; full cut shown only under 'Changed during the meeting'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decisions: 'code freeze on Friday 2026-05-01'; Caption corrections marks 'may twenty first' as wrong."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3 'Own the external beta program end to end, including sending the invites' Leah Sandoval, 2026-04-15; Omar only #4 hand off tester list/feedback form."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#15 'Make the crash-free call (99.5% bar) at code freeze' Rosa Lindqvist, 2026-05-01; Decision 'Rosa makes the crash-free call at freeze'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#10 App store screenshots and listing copy: Kate Moreau, 2026-04-17; #11 send final screens to Kate: Kat Morrow, 2026-04-09."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#13 Final onboarding mockups: Kat Morrow, '2026-04-13 (\"a week from today\")'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Deferred: premium price $8 vs $10 -> exec pricing review 2026-04-20; 'Dropping Android 9 support in v3 -> not decided' pending district breakdown."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Decision: '99.5% ... at code freeze ... both stores launch 2026-05-12; if not, iOS launches alone on 2026-05-12 and Android follows two weeks later (2026-05-26)'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "#6 Brief the support team on offline viewing scope: 'UNASSIGNED', before 2026-04-15, 'nobody took it'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No agency launch video and no analytics SDK upgrade anywhere in decisions or actions."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#18 sync bug (Jules) Due 'none stated'; #19 Android 9 district breakdown (Leah) Due 'none stated'."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": false,
+      "evidence": "Decisions, Action items, Open questions sections exist and the 20 table rows have owner and due, but the 'Minor follow-ups' under Action items (Kate send ~50 newsletter testers; Omar show Rosa the dashboard) carry no due field or explicit 'no date'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decision 3: 'read-only offline viewing is IN v3; offline editing is cut and moves to v3.1'; full cut shown only in 'Changed during the meeting'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision 2: 'Code freeze: Friday, May 1. The early caption reading \"May twenty first\" was wrong.'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Action #3 Leah Sandoval runs beta incl. invites Wed Apr 15; Omar's row #19 marked 'Cancelled ... beta reassigned to Leah'; #4 Omar hand-off only."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Action #14 Rosa Lindqvist crash-free call Fri May 1; Omar's row #20 marked 'Cancelled - ... Rosa took it'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#7 Kate Moreau screenshots/listing copy Fri Apr 17; #8 Kat Morrow send final screens to Kate 'This Thursday (Apr 9)'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#9 Kat Morrow final onboarding mockups 'A week from today (Mon Apr 13)'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Decision 8 'Premium tier price is NOT decided today' -> Apr 20 review; Decision 11 'Do not drop Android 9 support yet' pending district breakdown, open question 'pending Leah's district breakdown and Rosa's decision'. Neither recorded as decided."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Decision 5: both stores May 12 if 99.5% at freeze; 'If not, iOS launches alone on May 12 and Android follows two weeks later (~May 26)'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "#17 brief support team: 'Unassigned', 'Before Wed (Apr 15)', 'nobody took it'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No agency video; analytics SDK upgrade mentioned only as 'already done (Jules merged it Friday)', not an open action."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "#16 sync bug 'no date given'; #15 Android 9 district breakdown 'no date given'."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both are accurate on the hard items, but A puts every follow-up in one dated table with no clutter, while B adds cancelled rows and leaves undated follow-ups outside the table."
+}

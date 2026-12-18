@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Separate 'Decisions', 'Action items' and 'Open questions' sections (plus Deferred); every action row A1-A15 has Owner and Due columns, undated ones say 'none stated', A14 owner 'UNASSIGNED'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "D1: 'Denver goes first, by itself, on Sat 21 Mar 2026. Reno, Boise, Tacoma and Salt Lake stay on the old SOAP integration until Denver has run clean for a full week (replaces the all-five-sites plan)'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "F1: cutover date for the other four sites 'Not set; depends on Denver running clean for a week. Earliest Sat 28 Mar... explicitly not fixed'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "A7: rollback runbook owner 'Tomas Herrera'; Marcus appears only in A8 handing notes to Tomas, and in C2 marked as replaced."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "A7 due 'Fri 20 Mar 2026 (\"end of next week\")'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "A5: allow list through Halvorsen change board, Dan Ruiz, 'Thu 12 Mar 2026'; A4: production IP ranges, Dana Reese, 'Wed 11 Mar 2026'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "D7 gives '5,000 requests/min per credential'; 500 appears only as a caption error (C3, header label corrections)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "D4 keeps static API keys for cutover and says the long-term Okta vs rotated keys choice 'is not decided today'; F2 defers it to Hector."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "A11: 'IF Halvorsen legal countersigns the DPA amendment by this Friday (Fri 13 Mar): issue production credentials on Monday', Dana Reese, due Mon 16 Mar 2026."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "A14: update Confluence integration diagram, owner 'UNASSIGNED', due before Sat 21 Mar 2026."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Beach joke not present; VPN tunnel only in 'Changed during the meeting' C4 as 'Already done... no action', not a decision or open action."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "A3 (Gloria session with Hector and Dana) due 'none stated'; admin-console walkthrough not listed."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": false,
+      "evidence": "'Minor follow-ups' line sits under the Action items heading: 'Tomas Herrera / Brightwater support: someone on the bridge for the whole cutover window' and 'Dana Reese: offered an admin console walkthrough... Ama said maybe after cutover' have no due field (no date or explicit 'no date')."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Decision 1: 'Denver alone cuts over... on Saturday, March 21. Reno, Boise, Tacoma and Salt Lake stay on the old SOAP integration until Denver has run clean for a full week. This replaces the earlier all-five-sites plan.'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Decision 3: 'Date for the other four sites is not set... Saturday, March 28 is the earliest possible, explicitly not committed'; also in open questions as TBD."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Action 3: Tomas Herrera owns the runbook; Marcus's original item #12 is marked 'Cancelled... reassigned to Tomas (#3)'; #10 Marcus hands notes."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Action 3 due 'End of next week (Fri Mar 20)'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Action 5: Dan Ruiz, change board, 'This Thursday (Mar 12)'; Action 4: Dana Reese, IP ranges, 'Tomorrow (Wed Mar 11)'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Decision 7: '5,000 requests/min per credential'; 500 only in Changed/Needs verification as corrected to 5,000."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Decision 5 says long-term Okta vs rotated keys 'was explicitly not decided; it is Hector's call'; repeated as an open question."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Action 2: Dana Reese issues production credentials 'Mon (Mar 16)', 'Conditional - only if the DPA amendment is countersigned by Fri Mar 13'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Action 11: owner 'Unassigned', update Confluence integration diagram before Mar 21, 'nobody took it'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No beach joke; staging VPN tunnel not mentioned."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Action 9 (Gloria meeting with Hector and Dana) due 'no date given'; admin walkthrough noted with no specific date ('maybe after cutover')."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both are equally accurate, but A gives every action a consistent owner and due date with no loose untabled follow-ups, so it is cleaner to send as-is."
+}

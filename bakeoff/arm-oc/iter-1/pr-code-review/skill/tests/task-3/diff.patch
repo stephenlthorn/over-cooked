@@ -1,0 +1,203 @@
+diff --git a/app/main.py b/app/main.py
+index 080c5f1..8c8fb9f 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,7 +1,8 @@
+ from fastapi import FastAPI
+ 
+-from app.routers import accounts, credits
++from app.routers import accounts, credits, webhooks
+ 
+ app = FastAPI(title="billing-api")
+ app.include_router(accounts.router)
+ app.include_router(credits.router)
++app.include_router(webhooks.router)
+diff --git a/app/notify.py b/app/notify.py
+new file mode 100644
+index 0000000..de68e0c
+--- /dev/null
++++ b/app/notify.py
+@@ -0,0 +1,34 @@
++import smtplib
++import time
++from email.message import EmailMessage
++
++import requests
++
++from app.config import settings
++
++
++def _send(to: str, subject: str, body: str) -> None:
++    msg = EmailMessage()
++    msg["From"] = settings.mail_from
++    msg["To"] = to
++    msg["Subject"] = subject
++    msg.set_content(body)
++    with smtplib.SMTP(settings.smtp_host, settings.smtp_port, timeout=10) as smtp:
++        smtp.send_message(msg)
++
++
++def send_receipt_email_retrying(to: str, invoice_id: str | None) -> None:
++    for attempt in range(3):
++        try:
++            _send(to, "Your receipt", f"Thanks for your payment. Invoice {invoice_id}.")
++            return
++        except smtplib.SMTPException:
++            time.sleep(2**attempt)
++
++
++async def page_oncall(customer_id: str, failures: int) -> None:
++    requests.post(
++        settings.pager_url,
++        json={"summary": f"{failures} consecutive payment failures for {customer_id}"},
++        timeout=5,
++    )
+diff --git a/app/routers/webhooks.py b/app/routers/webhooks.py
+new file mode 100644
+index 0000000..1d355da
+--- /dev/null
++++ b/app/routers/webhooks.py
+@@ -0,0 +1,35 @@
++import hashlib
++import hmac
++
++from fastapi import APIRouter, BackgroundTasks, Depends, Header, HTTPException, Request
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.config import settings
++from app.deps import get_session
++from app.notify import send_receipt_email_retrying
++from app.schemas_billing import BillingEvent
++from app.services import billing_events
++
++router = APIRouter(prefix="/webhooks", tags=["webhooks"])
++
++
++def _valid_signature(payload: bytes, header: str) -> bool:
++    expected = hmac.new(settings.billing_webhook_secret.encode(), payload, hashlib.sha256).hexdigest()
++    return hmac.compare_digest(expected, header)
++
++
++@router.post("/billing")
++async def billing_webhook(
++    request: Request,
++    background: BackgroundTasks,
++    x_signature: str = Header(...),
++    session: AsyncSession = Depends(get_session),
++):
++    raw = await request.body()
++    if not _valid_signature(raw, x_signature):
++        raise HTTPException(status_code=401, detail="bad signature")
++    event = BillingEvent.model_validate_json(raw)
++    await billing_events.handle(session, event)
++    if event.type == "invoice.paid":
++        background.add_task(send_receipt_email_retrying, event.customer_email, event.invoice_id)
++    return {"ok": True}
+diff --git a/app/schemas_billing.py b/app/schemas_billing.py
+new file mode 100644
+index 0000000..46eaa7b
+--- /dev/null
++++ b/app/schemas_billing.py
+@@ -0,0 +1,11 @@
++from pydantic import BaseModel
++
++
++class BillingEvent(BaseModel):
++    id: str
++    type: str
++    customer_id: str
++    customer_email: str
++    invoice_id: str | None = None
++    plan: str | None = None
++    amount_cents: int = 0
+diff --git a/app/services/billing_events.py b/app/services/billing_events.py
+new file mode 100644
+index 0000000..c7d4529
+--- /dev/null
++++ b/app/services/billing_events.py
+@@ -0,0 +1,38 @@
++from sqlalchemy import insert, update
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app import notify
++from app.models.billing import Account, BillingLog
++from app.schemas_billing import BillingEvent
++
++CREDITS_PER_PLAN = {"starter": 500, "team": 5_000, "scale": 50_000}
++
++_failed_counts: dict[str, int] = {}
++
++
++async def _grant_credits(session: AsyncSession, event: BillingEvent) -> None:
++    credits = CREDITS_PER_PLAN.get(event.plan or "", 0)
++    await session.execute(
++        update(Account)
++        .where(Account.billing_customer_id == event.customer_id)
++        .values(credits=Account.credits + credits)
++    )
++    session.add(BillingLog(event_id=event.id, type=event.type))
++    await session.commit()
++    _failed_counts.pop(event.customer_id, None)
++
++
++async def _record_failure(session: AsyncSession, event: BillingEvent) -> None:
++    count = _failed_counts.get(event.customer_id, 0) + 1
++    await session.execute(insert(BillingLog).values(event_id=event.id, type=event.type))
++    await session.commit()
++    _failed_counts[event.customer_id] = count
++    if count >= 3:
++        await notify.page_oncall(event.customer_id, count)
++
++
++async def handle(session: AsyncSession, event: BillingEvent) -> None:
++    if event.type == "invoice.paid":
++        await _grant_credits(session, event)
++    elif event.type == "invoice.payment_failed":
++        await _record_failure(session, event)
+diff --git a/tests/test_webhooks.py b/tests/test_webhooks.py
+new file mode 100644
+index 0000000..7f32349
+--- /dev/null
++++ b/tests/test_webhooks.py
+@@ -0,0 +1,41 @@
++import hashlib
++import hmac
++import json
++
++import pytest
++
++SECRET = "test-secret"
++
++
++def signed(payload: dict) -> tuple[bytes, dict]:
++    raw = json.dumps(payload).encode()
++    sig = hmac.new(SECRET.encode(), raw, hashlib.sha256).hexdigest()
++    return raw, {"X-Signature": sig, "Content-Type": "application/json"}
++
++
++@pytest.mark.asyncio
++async def test_rejects_bad_signature(client):
++    resp = await client.post("/webhooks/billing", content=b"{}", headers={"X-Signature": "nope"})
++    assert resp.status_code == 401
++
++
++@pytest.mark.asyncio
++async def test_paid_invoice_grants_credits(client, account):
++    raw, headers = signed(
++        {"id": "evt_1", "type": "invoice.paid", "customer_id": account.billing_customer_id,
++         "customer_email": "a@example.com", "invoice_id": "in_1", "plan": "team"}
++    )
++    resp = await client.post("/webhooks/billing", content=raw, headers=headers)
++    assert resp.status_code == 200
++    await account.refresh()
++    assert account.credits == 5_000
++
++
++@pytest.mark.asyncio
++async def test_unknown_event_type_is_ignored(client, account):
++    raw, headers = signed(
++        {"id": "evt_2", "type": "customer.updated", "customer_id": account.billing_customer_id,
++         "customer_email": "a@example.com"}
++    )
++    resp = await client.post("/webhooks/billing", content=raw, headers=headers)
++    assert resp.status_code == 200

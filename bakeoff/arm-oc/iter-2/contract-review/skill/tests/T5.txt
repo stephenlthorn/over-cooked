@@ -1,0 +1,563 @@
+PAYLARK PEOPLE
+ORDER FORM No. PL-27-0319
+
+This Order Form is entered into as of the Effective Date below between Paylark Systems, Inc., a Delaware corporation with offices at 1180 Peachtree Street NE, Suite 1900, Atlanta, Georgia 30309 ("Paylark"), and the customer named below ("Customer"). It incorporates the Paylark People Master Subscription Agreement, Version 5.1 (the "MSA"), and Exhibits A (Service Level Agreement), B (Data Processing Addendum) and C (Support and Professional Services Schedule), each of which follows this Order Form and is part of the agreement between the parties (together, the "Agreement").
+
+CUSTOMER AND DATES
+Customer: Cedar Ridge Orthodontic Partners, LLC
+Address: 4400 Olentangy River Road, Suite 210, Columbus, Ohio 43214
+Administrator Contact: hr@cedarridgeortho.example
+Notice and Billing Contact: finance@cedarridgeortho.example
+Effective Date: March 8, 2027
+Billing Start Date: The earlier of (a) Go-Live and (b) June 1, 2027 (the "Outside Date").
+Initial Term: Thirty-six (36) months from the Billing Start Date.
+Renewal: Automatic, as provided in Section 6.2 of the MSA.
+
+MODULES
+Core HR; Payroll (including payroll tax filing, see Exhibit C); Benefits Administration; Time and Attendance.
+
+FEES
+
+Item                                      Quantity        Rate                        Amount
+Per-Employee Rate                         96 (minimum)    $25.00 per Active Employee  $2,400.00 per month
+                                                          per month
+Annual Minimum Fee (96 x $25.00 x 12)                                                 $28,800.00 per year
+Implementation Fee (fixed)                1               $9,500.00                   $9,500.00
+
+Minimum Employee Count: 96 Active Employees as of the Effective Date.
+Active Employees above the Minimum Employee Count are billed at the Per-Employee Rate.
+Fees are fixed for the Initial Term, subject to Section 5.2 of the MSA.
+Billing: The Annual Minimum Fee is invoiced annually in advance on the Billing Start Date and each anniversary of it. Active Employees above the Minimum Employee Count are invoiced monthly in arrears. The Implementation Fee is invoiced on the Effective Date. Invoices are due thirty (30) days after the invoice date and are collected by ACH debit from Customer's Funding Account.
+Support: Standard Support, as described in Exhibit C.
+
+REGISTERED PAYROLL TAX JURISDICTIONS AT SIGNING
+Federal (IRS); State of Ohio; Commonwealth of Kentucky; State of Indiana; Commonwealth of Pennsylvania; City of Columbus; City of Dublin, Ohio; City of Cleveland; Columbus City School District; Dublin City School District.
+
+SPECIAL TERMS
+
+1. Historical Data. Paylark will convert up to two (2) years of historical payroll data (calendar years 2025 and 2026) as part of the Implementation Fee.
+
+2. Payroll Tax Filing. Payroll tax filing is included in the Per-Employee Rate for the Registered Payroll Tax Jurisdictions, as described in Exhibit C.
+
+3. Customer Reference. Customer agrees that Paylark may identify Customer as a customer in sales materials.
+
+4. Executive Contact. Paylark will designate a customer success manager for Customer for the first ninety (90) days after the Billing Start Date.
+
+SIGNATURES
+
+Paylark Systems, Inc.
+By: ______________________  Name: Renata Okafor  Title: Vice President, Sales  Date: __________
+
+Cedar Ridge Orthodontic Partners, LLC
+By: ______________________  Name: __________________  Title: __________________  Date: __________
+
+----------------------------------------------------------------------
+
+PAYLARK PEOPLE MASTER SUBSCRIPTION AGREEMENT
+Version 5.1 - Last updated November 12, 2026
+
+This Master Subscription Agreement governs Customer's access to and use of the Paylark People human resources, payroll and benefits services identified in an Order Form. It is entered into by the parties to the Order Form as of the Effective Date.
+
+1. DEFINITIONS
+
+1.1 "Account Data" means (a) log-in credentials and authentication data of Users, (b) bank account, routing, card and other payment instrument information of Users and of Customer that is used to initiate, route, verify or settle payments, and (c) device, log and usage identifiers relating to the Services.
+
+1.2 "Active Employee" means each individual for whom an Employee Record exists in the Services at any time during a calendar month, including any individual who is a former employee, applicant or independent contractor and whose Employee Record has not been purged in accordance with Exhibit B.
+
+1.3 "Administrator" means an individual designated by Customer to configure the Services and to submit Payroll Instructions.
+
+1.4 "Aggregated Data" means data derived from Customer Data or Account Data, including compensation, job title, location, tenure and benefits data, that has been de-identified by removing names, Social Security numbers and contact details and that has been combined with similar data of other customers.
+
+1.5 "Customer Data" means data and information that Customer, its Administrators or its Users submit to the Services, excluding Account Data and Aggregated Data.
+
+1.6 "Documentation" means Paylark's then-current user guides for the Services.
+
+1.7 "Employee Record" means the record created in the Services for an individual, including that individual's pay, tax, benefits, time and personal information.
+
+1.8 "End User Terms" means the terms presented to Users at https://paylark.example/legal/end-user-terms, as updated from time to time.
+
+1.9 "Fees" means the Subscription Fees, the Implementation Fee, Pass-Through Charges, per-run and per-form fees, Professional Services fees and all other amounts payable under the Agreement.
+
+1.10 "Subscription Fees" means the fees for the Services calculated at the Per-Employee Rate for any period beginning on or after the Billing Start Date, excluding the Implementation Fee, Pass-Through Charges, per-run and per-form fees and Professional Services fees.
+
+1.11 "Funding Account" means the business bank account that Customer designates for funding payroll and paying Fees.
+
+1.12 "Go-Live" means the first date on which Paylark processes a live pay run for Customer or makes any Module available to Customer in a production environment, whichever is earlier.
+
+1.13 "Module" means each of Core HR, Payroll, Benefits Administration and Time and Attendance, and any other module identified in an Order Form.
+
+1.14 "Pass-Through Charges" means fees charged by banks, payment networks, tax authorities, benefits carriers and other third parties in connection with the Services, which Paylark may invoice at its cost plus fifteen percent (15%).
+
+1.15 "Payroll Instructions" means all data, instructions, approvals and elections that Customer or its Users provide for the processing of payroll, tax filings, benefits enrollments and related transactions, including each Payroll Register once approved by Customer under Exhibit C.
+
+1.16 "Security Overview" means Paylark's description of its security program located at https://paylark.example/trust, as updated from time to time.
+
+1.17 "Services" means the Modules identified in the Order Form, together with the related support and updates made available by Paylark.
+
+1.18 "User" means any individual authorized to access the Services through Customer's account, including Administrators and employees using self-service features.
+
+2. THE SERVICES
+
+2.1 Access. Subject to the Agreement, Paylark grants Customer a non-exclusive, non-transferable right to access and use the Services during the Term for Customer's internal business purposes.
+
+2.2 Implementation. Paylark will perform the implementation services described in Exhibit C. The Implementation Fee is a fixed fee. Dates stated in any implementation plan are estimates and are not commitments.
+
+2.3 Changes and Discontinuation. Paylark may modify the Services from time to time. Paylark may discontinue or replace any Module on ninety (90) days' notice to Customer. If a Module is discontinued without a replacement of substantially similar functionality, the Subscription Fees will be reduced by Paylark's then-current allocation of the Per-Employee Rate to that Module.
+
+2.4 Third-Party Services. The Services depend on services of banks, payment networks, tax authorities, benefits carriers, hosting providers and other third parties. Paylark is not responsible for the acts, omissions or availability of those third parties, except as expressly stated in the Agreement.
+
+2.5 Subcontractors. Paylark may use subcontractors to perform the Services, including implementation services, and remains responsible for their performance of Paylark's obligations.
+
+2.6 Availability. Paylark will make each Module available at least ninety-nine and nine-tenths percent (99.9%) of the time in each calendar month, and will provide service credits as set out in Exhibit A.
+
+2.7 Payroll Processing. Paylark will process each Payroll Register approved by Customer before the Payroll Cut-Off Time so that payments are released to Customer's employees on the check date, and will prepare and file payroll tax returns on time.
+
+2.8 Support. Paylark will provide support in accordance with Exhibit C.
+
+2.9 Beta Features. Paylark may make features available that it identifies as beta, preview or early access. Those features are provided "as is," are not covered by Exhibit A, and may be modified or withdrawn at any time. Customer is not required to use them.
+
+2.10 Reservation of Rights. Except for the rights expressly granted in the Agreement, Paylark and its licensors retain all right, title and interest in the Services, the Documentation and all related intellectual property. No rights are granted by implication or estoppel.
+
+2.11 Regulatory Changes. Paylark will update the tax tables, forms and calculation logic of the Services in response to changes in applicable tax laws and agency requirements, in the ordinary course of maintaining the Services and at no additional charge, provided that Paylark is not required to support any law or requirement that it reasonably determines applies only to a limited number of its customers.
+
+3. CUSTOMER RESPONSIBILITIES
+
+3.1 Payroll Instructions. Customer is solely responsible for the accuracy and completeness of Payroll Instructions. Paylark may rely on Payroll Instructions without independent verification.
+
+3.2 Review and Approval. Customer will review each Payroll Register and other output of the Services as described in Exhibit C. Customer's approval of a Payroll Register is its confirmation that the Payroll Register is accurate and complete.
+
+3.3 Compliance with Law. Customer is responsible for its compliance with employment, wage and hour, worker classification, immigration, tax and benefits laws applicable to it, and for the legality of its use of the Services.
+
+3.4 Users and End User Terms. Customer will ensure that each User who accesses the self-service features accepts the End User Terms. If the End User Terms conflict with the Agreement as to the collection or use of Account Data, the End User Terms control.
+
+3.5 Credentials. Customer will keep User credentials confidential and will notify Paylark promptly of any unauthorized access of which it becomes aware.
+
+3.6 Acceptable Use. Customer will not, and will not permit any User to: (a) use the Services to process data of individuals who are not Customer's employees, applicants, contractors or their beneficiaries; (b) reverse engineer, decompile or attempt to derive the source code of the Services; (c) interfere with or disrupt the integrity or performance of the Services; (d) attempt to gain unauthorized access to the Services or to the data of other customers; (e) use the Services to submit false, fraudulent or unlawful Payroll Instructions; or (f) resell or make the Services available to third parties other than Customer's Users.
+
+3.7 Cooperation. Customer will provide Paylark with the information, access and decisions that Paylark reasonably requires to implement and provide the Services, and will respond promptly to Paylark's requests, including requests relating to tax registrations, agency notices and carrier communications. Customer will forward to Paylark, within two (2) business days of receipt, any notice from a taxing authority relating to filings made by Paylark on Customer's behalf.
+
+3.8 Authority of Administrators. Paylark may treat any instruction given by an Administrator, or by any person using an Administrator's credentials, as an instruction of Customer.
+
+4. DATA
+
+4.1 Customer Data. As between the parties, Customer owns the Customer Data.
+
+4.2 License to Customer Data. Customer grants Paylark a worldwide, non-exclusive, royalty-free license during the Term to host, copy, transmit and process Customer Data as necessary to provide the Services and as otherwise permitted by the Agreement.
+
+4.3 Account Data. Paylark owns and controls the Account Data. Paylark may use Account Data to authenticate Users, to process and settle payments, to prevent fraud, to secure and support the Services, and to develop, analyze and improve the Services and its other products. Paylark acts as an independent controller of Account Data.
+
+4.4 Aggregated Data. Paylark may create Aggregated Data from Customer Data and Account Data and may use, license and sell Aggregated Data, including in benchmarking and market reports. Paylark owns the Aggregated Data. Aggregated Data is not Customer Data or Customer's Confidential Information.
+
+4.5 Data Protection. Paylark's processing of personal data in Customer Data on Customer's behalf is governed by Exhibit B.
+
+4.6 Return of Data. Return and deletion of Customer Data is governed by Exhibit B and Exhibit C.
+
+4.7 Data Location. Customer Data is hosted in data centers located in the United States. Support personnel and affiliates located outside the United States may access Customer Data as described in Exhibit B.
+
+4.8 Customer Access to Records. During the Term, Administrators may access, view and download the pay statements, tax forms and reports generated by the Services for Customer's employees, to the extent made available through the Services' standard functionality.
+
+5. FEES AND PAYMENT
+
+5.1 Fees. Customer will pay the Fees. Except as stated in Section 6.6, Fees are non-cancellable and non-refundable.
+
+5.2 Fixed Fees. The Per-Employee Rate is fixed for the Initial Term, except (a) as set out in the Order Form or any Exhibit, (b) for Pass-Through Charges, and (c) for fees for additional Modules or services that Customer requests.
+
+5.3 Invoicing and Employee Count. Paylark will invoice Fees as stated in the Order Form. A partial month is billed as a full month. Customer may not reduce the Minimum Employee Count during the Term. Paylark may determine the number of Active Employees from its records, which are conclusive absent manifest error.
+
+5.4 Payment and Set-Off. Customer authorizes Paylark to debit the Funding Account for all amounts due under the Agreement. If any amount is overdue, Paylark may also apply against it funds received from Customer for payroll or taxes but not yet disbursed, and Customer will promptly replace those funds.
+
+5.5 Late Payment. Overdue amounts accrue interest at one percent (1%) per month or the maximum lawful rate, whichever is lower.
+
+5.6 Disputes. Customer must notify Paylark in writing of a good-faith invoice dispute within thirty (30) days after the invoice date and must pay all undisputed amounts when due.
+
+5.7 Taxes. Fees exclude sales, use and similar taxes, which Customer will pay, other than taxes on Paylark's net income.
+
+6. TERM, RENEWAL AND TERMINATION
+
+6.1 Term of Agreement. The MSA begins on the Effective Date and continues until all Order Forms have expired or been terminated.
+
+6.2 Initial Term and Renewal. The Initial Term of each Order Form begins on the Billing Start Date and continues for the period stated in the Order Form. At the end of the Initial Term and of each Renewal Term, the Order Form renews automatically for a successive term of twelve (12) months (each a "Renewal Term" and, together with the Initial Term, the "Term") unless either party gives written notice of non-renewal at least one hundred twenty (120) days before the end of the then-current term. Fees for a Renewal Term will be at Paylark's then-current rates. Customer may not terminate an Order Form for convenience.
+
+6.3 Termination for Cause. Either party may terminate an Order Form by written notice if the other party materially breaches the Agreement and does not cure the breach within thirty (30) days after written notice describing it.
+
+6.4 Chronic Service Level Failure. Customer may terminate an affected Module for persistent failure to meet the service levels, as set out in Exhibit A.
+
+6.5 Suspension. Paylark may suspend any Module, including Payroll, if any undisputed amount is more than ten (10) days past due, on written notice, which may be given by email. Paylark may also suspend the Services as reasonably necessary to prevent harm to the Services or to others.
+
+6.6 Refund. If Customer terminates an Order Form under Section 6.3, Paylark will refund prepaid Subscription Fees attributable to the period after the effective date of termination.
+
+6.7 Effect of Termination. (a) If Paylark terminates an Order Form under Section 6.3, or if Customer terminates or purports to terminate an Order Form other than under Section 6.3 or 6.4, all Subscription Fees for the remainder of the Initial Term or then-current Renewal Term become immediately due. (b) After the effective date of expiration or termination, Paylark has no obligation to process payroll, make tax deposits or filings, or prepare year-end forms, except under Wind-Down Services purchased as described in Exhibit C. (c) Customer's access ends on the effective date of expiration or termination, except for the Export Period described in Exhibit B.
+
+6.8 Survival. Sections 4.3, 4.4, 5, 6.7, 9, 11, 12 and 13, and Sections 9 and 12 of Exhibit B, survive expiration or termination.
+
+7. PAYROLL FUNDING
+
+7.1 Funding. Customer will make funds available in the Funding Account, or otherwise to Paylark, in the amount of each pay run, including wages, taxes and Fees, at least two (2) banking days before the check date.
+
+7.2 Handling of Funds. Funds that Customer provides for payroll and taxes are held in accounts of Paylark or its banking partners in the ordinary course, are not held in trust, and may be commingled with funds of other customers. Paylark may retain any interest or other income earned on those funds.
+
+7.3 Insufficient Funds. If funds are not available when required, Paylark may decline to process or may reverse the affected payments, and Customer will pay Paylark a fee of seventy-five dollars ($75) for each failed funding event and any bank charges.
+
+7.4 Bank Timing. Paylark is not responsible for delays in the posting of payments by banks or the payment networks.
+
+8. SECURITY
+
+8.1 Security Program. Paylark maintains a security program with administrative, physical and technical safeguards designed to protect Customer Data, aligned with the SOC 2 trust services criteria and described in the Security Overview. Paylark may update its security program from time to time.
+
+8.2 Data Security. Paylark will encrypt Customer Data in transit and at rest using industry-standard methods and will restrict access to Customer Data to personnel who need it to provide the Services.
+
+8.3 Reports. Paylark will make available to Customer once per year, on request and subject to Section 9, a copy of its most recent SOC 2 Type II report, if one is then available.
+
+9. CONFIDENTIALITY
+
+9.1 Definition. "Confidential Information" means non-public information disclosed by one party to the other that is designated as confidential or that a reasonable person would understand to be confidential, including Customer Data. Confidential Information does not include Account Data or Aggregated Data.
+
+9.2 Obligations. The recipient will use the discloser's Confidential Information only to perform or exercise rights under the Agreement, will protect it with at least reasonable care, and will disclose it only to its personnel, subcontractors and advisors who need to know it and are bound by obligations at least as protective as these.
+
+9.3 Exclusions. Confidential Information does not include information that is or becomes public through no fault of the recipient, was known to the recipient before disclosure, is independently developed by the recipient or is rightfully received from a third party without restriction.
+
+9.4 Duration. The obligations in this Section 9 continue for three (3) years after the expiration or termination of the Agreement.
+
+9.5 Compelled Disclosure. A recipient may disclose Confidential Information to the extent required by law, after giving the discloser prompt notice where legally permitted.
+
+10. WARRANTIES AND DISCLAIMERS
+
+10.1 Mutual. Each party represents that it has the authority to enter into the Agreement.
+
+10.2 Paylark Warranties. Paylark warrants that (a) the Services will perform materially in accordance with the Documentation, and (b) Paylark will calculate payroll taxes and prepare tax filings accurately in accordance with Payroll Instructions and applicable law.
+
+10.3 Remedy. Customer's sole and exclusive remedy for breach of Section 10.2 is correction as described in Exhibit C and, for any Service that fails to conform to the Documentation, re-performance.
+
+10.4 Disclaimer. EXCEPT AS EXPRESSLY STATED IN THIS SECTION 10, THE SERVICES ARE PROVIDED "AS IS" AND PAYLARK DISCLAIMS ALL OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. PAYLARK IS A TECHNOLOGY PROVIDER AND DOES NOT PROVIDE LEGAL, TAX, ACCOUNTING OR HUMAN RESOURCES ADVICE.
+
+10.5 Content and Resources. The Services may include templates, forms, guidance, calculators and other informational content, and links to third-party resources. That content is provided for general information and convenience, is not tailored to Customer's circumstances, and is provided without warranty of accuracy or completeness. Customer is responsible for determining whether it is appropriate for its use.
+
+11. INDEMNIFICATION
+
+11.1 By Paylark. Paylark will defend Customer against any third-party claim alleging that the Services, as provided by Paylark, infringe a United States patent, copyright or trademark or misappropriate a trade secret, and will pay damages finally awarded or agreed in settlement. Paylark has no obligation for claims arising from Customer Data, from combination of the Services with items not provided by Paylark, or from use in breach of the Agreement.
+
+11.2 By Customer. Customer will defend and indemnify Paylark against any third-party claim, including a claim by a current or former employee, applicant, taxing authority, benefits carrier or other governmental or regulatory body, arising out of (a) Payroll Instructions, (b) Customer Data, (c) Customer's employment or compensation practices, or (d) Customer's breach of Section 3.
+
+11.3 Procedure. The indemnified party will give prompt notice, allow the indemnifying party to control the defense and settlement (provided no settlement may impose liability on the indemnified party without its consent), and cooperate at the indemnifying party's expense.
+
+12. LIMITATION OF LIABILITY
+
+12.1 Exclusion of Certain Damages. NEITHER PARTY WILL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE OR GOODWILL, ARISING OUT OF THE AGREEMENT. THE PARTIES AGREE THAT TAXES, PENALTIES, INTEREST, FINES AND ASSESSMENTS IMPOSED BY ANY GOVERNMENTAL AUTHORITY ARE INDIRECT OR CONSEQUENTIAL DAMAGES FOR PURPOSES OF THIS SECTION.
+
+12.2 General Cap. EACH PARTY'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THE AGREEMENT WILL NOT EXCEED THE SUBSCRIPTION FEES PAID OR PAYABLE BY CUSTOMER FOR THE TWELVE (12) MONTH PERIOD IMMEDIATELY PRECEDING THE FIRST EVENT GIVING RISE TO THE LIABILITY.
+
+12.3 Data Security Cap. PAYLARK'S AGGREGATE LIABILITY ARISING FROM ITS BREACH OF SECTION 8.2 THAT RESULTS IN A SECURITY INCIDENT WILL NOT EXCEED TWO TIMES (2X) THE AMOUNT DESCRIBED IN SECTION 12.2 (THE "DATA SECURITY CAP"). THE DATA SECURITY CAP REPLACES, AND IS NOT IN ADDITION TO, THE LIMIT IN SECTION 12.2 FOR THOSE CLAIMS.
+
+12.4 Exceptions. Sections 12.1 through 12.3 do not apply to (a) Customer's obligation to pay Fees, (b) a party's fraud or willful misconduct, or (c) Customer's obligations under Section 11.2.
+
+13. GENERAL
+
+13.1 Governing Law and Disputes. The Agreement is governed by the laws of the State of Georgia, without regard to conflict-of-laws principles. Any dispute arising out of the Agreement will be resolved by binding arbitration administered by JAMS in Atlanta, Georgia, before a single arbitrator, under its commercial arbitration rules, and judgment on the award may be entered in any court of competent jurisdiction. Either party may seek injunctive relief in court to protect its intellectual property or Confidential Information.
+
+13.2 Notices. Notices under the Agreement must be in writing and may be sent by email to the notice contact stated in the Order Form (for Customer) or to notices@paylark.example (for Paylark), and are effective on sending.
+
+13.3 Assignment. Neither party may assign the Agreement without the other's written consent, except to a successor to all or substantially all of its business or assets that assumes the Agreement.
+
+13.4 Force Majeure. Neither party is liable for delay or failure to perform (other than payment obligations) caused by events beyond its reasonable control.
+
+13.5 Order of Precedence. If there is a conflict among the documents that make up the Agreement, the following order applies: (a) the Order Form; (b) Exhibit B, as to the processing of personal data; (c) Exhibits A and C, as to the subject matter they address; and (d) the body of this MSA. A provision of an Exhibit that addresses a subject more specifically than the body of this MSA controls over the body of this MSA, whether or not it refers to the conflicting provision.
+
+13.6 Changes. Paylark may update Exhibits A and C, the Security Overview, the End User Terms and the list of Subprocessors by posting the updated version and notifying Customer's Administrators by email. Updates take effect thirty (30) days after posting, provided that Paylark will not make changes that materially degrade the Services. Customer's continued use of the Services after an update takes effect constitutes acceptance of it. Any other amendment of the Agreement must be in writing and signed by both parties.
+
+13.7 Entire Agreement. The Agreement is the entire agreement of the parties on its subject matter and supersedes prior discussions. The parties are independent contractors. There are no third-party beneficiaries. If a provision is unenforceable, the remainder stays in effect.
+
+13.8 Export Compliance. Each party will comply with the export control and sanctions laws applicable to it. Customer will not permit Users to access the Services from any country or region subject to comprehensive United States sanctions.
+
+13.9 Feedback. Paylark may freely use any suggestions, enhancement requests or other feedback about the Services that Customer provides, without obligation to Customer.
+
+13.10 Subcontracting of Banking Services. Customer acknowledges that payment processing, tax remittance and related banking services are performed through Paylark's banking and payment partners, whose terms of service may apply to the movement of funds. Paylark will provide Customer with the applicable terms on request.
+
+13.11 Counterparts and Electronic Signature. The Order Form may be signed in counterparts and by electronic signature, each of which is an original and all of which together are one instrument.
+
+13.12 Interpretation. Headings are for convenience only. The word "including" means "including without limitation." References to a Section or Exhibit are to a Section of or Exhibit to the MSA unless stated otherwise, and each Exhibit uses the defined terms of the MSA unless it defines them differently.
+
+----------------------------------------------------------------------
+
+EXHIBIT A
+SERVICE LEVEL AGREEMENT
+
+This Exhibit A sets out the service levels for the Modules.
+
+1. AVAILABILITY
+
+1.1 Measurement Period. Availability is measured for each Module separately over each calendar quarter (the "Quarterly Availability Percentage").
+
+1.2 Calculation. The Quarterly Availability Percentage equals (a) the total minutes in the quarter, less minutes of Excluded Events and minutes of Downtime, divided by (b) the total minutes in the quarter less minutes of Excluded Events, expressed as a percentage.
+
+1.3 Downtime. "Downtime" means a period of five (5) or more consecutive minutes beginning when Paylark confirms that the core functions of a Module are unavailable to all Users in the production environment, as measured by Paylark's monitoring systems at its network edge.
+
+2. EXCLUDED EVENTS
+
+"Excluded Events" means: (a) scheduled maintenance of up to twelve (12) hours per month, performed on Saturdays between 10:00 p.m. and 6:00 a.m. Eastern Time, with at least forty-eight (48) hours' notice; (b) emergency maintenance; (c) failures or delays of third parties, including banks, payment networks, the Federal Reserve, tax authorities, benefits carriers, hosting, cloud infrastructure, telecommunications and network providers; (d) Customer's equipment, network or integrations; (e) events described in Section 13.4 of the MSA; and (f) suspension of the Services under the Agreement.
+
+3. COMMITMENT
+
+Paylark's target for each Module is a Quarterly Availability Percentage of ninety-nine and nine-tenths percent (99.9%).
+
+4. SERVICE CREDITS
+
+4.1 Credits. If the Quarterly Availability Percentage for a Module is (a) below 99.9% but at least 99.5%, Customer may claim a credit of two percent (2%) of the Quarterly Module Fee; (b) below 99.5% but at least 99.0%, five percent (5%); or (c) below 99.0%, ten percent (10%).
+
+4.2 Quarterly Module Fee. The "Quarterly Module Fee" means one-quarter of the annual Subscription Fees allocated to the affected Module under Section 4.3.
+
+4.3 Allocation. For purposes of this Exhibit, the Subscription Fees are allocated as follows: Core HR, twenty percent (20%); Payroll, fifty percent (50%); Benefits Administration, twenty percent (20%); Time and Attendance, ten percent (10%). Paylark may revise the allocation from time to time.
+
+4.4 Claims. Customer must request a credit in writing within thirty (30) days after the end of the quarter in which the shortfall occurred. Credits are applied against future invoices, are not redeemable for cash, are forfeited on expiration or termination, and are not available while any amount is past due.
+
+4.5 Maximum. Total credits for a Module in any quarter will not exceed ten percent (10%) of the Quarterly Module Fee for that Module.
+
+5. SOLE REMEDY
+
+Except as stated in Section 6, service credits are Customer's sole and exclusive remedy for any failure to meet the service levels in the Agreement, including Section 2.6 of the MSA.
+
+6. CHRONIC FAILURE
+
+If the Quarterly Availability Percentage for a Module is below ninety-nine percent (99.0%) in each of three (3) consecutive calendar quarters, Customer may terminate that Module (and no other Module) by written notice given within thirty (30) days after the end of the third such quarter. Termination takes effect sixty (60) days after the notice. The Subscription Fees will be reduced prospectively by the portion allocated to the terminated Module under Section 4.3. No Fees paid are refundable. If Customer does not give notice within the thirty (30) day period, its right to terminate for those three quarters lapses.
+
+7. RELATIONSHIP TO SUPPORT
+
+The service levels in this Exhibit do not include response times for support requests, which are addressed in Exhibit C.
+
+8. REPORTS
+
+Paylark will make its availability results for the prior quarter available to Customer on request.
+
+9. MAINTENANCE AND STATUS
+
+9.1 Status Page. Paylark maintains a status page at https://status.paylark.example that reports the current operational status of each Module, planned maintenance and the history of incidents. Customer may subscribe to notifications from the status page.
+
+9.2 Planned Maintenance. Paylark will use reasonable efforts to schedule planned maintenance outside of the two (2) banking days before each check date, but is not required to do so where maintenance is necessary to address a security vulnerability or a regulatory change.
+
+9.3 Releases. Paylark releases updates to the Services on a rolling basis. Updates that require a short interruption are performed during the maintenance window described in Section 2 of this Exhibit.
+
+10. PROCESS FOR CLAIMS
+
+10.1 A request for a service credit must identify the Module, the quarter and the dates and times of each period that Customer believes was Downtime. Paylark will review the request and respond within thirty (30) days.
+
+10.2 Paylark's determination of Downtime is based on its monitoring records. If Customer disputes the determination, the parties will confer in good faith. Paylark's monitoring records are conclusive absent manifest error.
+
+11. SCOPE
+
+This Exhibit applies only to the production environment of the Modules. It does not apply to sandbox, test or training environments, to features identified as beta or preview, or to Modules or features that Customer has not yet placed in production.
+
+----------------------------------------------------------------------
+
+EXHIBIT B
+DATA PROCESSING ADDENDUM
+
+This Data Processing Addendum ("DPA") applies to the processing of Customer Personal Data by Paylark on behalf of Customer under the Agreement.
+
+1. DEFINITIONS
+
+1.1 "Customer Personal Data" means personal data contained in Customer Data that Paylark processes on behalf of Customer, excluding Account Data and Aggregated Data.
+
+1.2 "Security Incident" means a confirmed breach of security of Paylark's systems leading to the unauthorized acquisition of unencrypted Customer Personal Data in Paylark's custody. Security Incident does not include unsuccessful attempts or activities that do not compromise the security of Customer Personal Data, or incidents occurring in the environments of Subprocessors unless Paylark has been notified of them by the Subprocessor.
+
+1.3 "Subprocessor" means a third party engaged by Paylark to process Customer Personal Data.
+
+1.4 "Applicable Data Protection Law" means data protection and privacy laws applicable to Paylark's processing of Customer Personal Data.
+
+2. ROLES
+
+Customer is the controller (or business) and Paylark is the processor (or service provider) of Customer Personal Data. Paylark is an independent controller of Account Data, which is not subject to this DPA.
+
+3. PROCESSING INSTRUCTIONS
+
+3.1 Paylark will process Customer Personal Data only on Customer's documented instructions, which consist of the Agreement and Customer's use of the Services, and as required by law.
+
+3.2 Customer's instructions include processing necessary for Paylark's legitimate business operations incident to providing the Services, including billing, support, security, fraud prevention and the creation of Aggregated Data under Section 4.4 of the MSA.
+
+4. PERSONNEL
+
+Paylark will ensure that personnel authorized to process Customer Personal Data are bound by confidentiality obligations.
+
+5. SUBPROCESSORS
+
+5.1 Authorization. Customer authorizes Paylark to engage the Subprocessors listed at https://paylark.example/legal/subprocessors.
+
+5.2 Notice. Paylark will give notice of a new Subprocessor by updating that list and emailing Customer's Administrators at least thirty (30) days before the Subprocessor begins processing Customer Personal Data.
+
+5.3 Objection. Customer may object to a new Subprocessor on reasonable data protection grounds by written notice to Paylark within ten (10) days after the date of Paylark's notice. The parties will discuss the objection in good faith.
+
+5.4 Remedy. If the parties do not resolve an objection, Customer's sole remedy is to terminate the affected Order Form by written notice before the new Subprocessor begins processing Customer Personal Data. A termination under this Section 5.4 is a termination other than under Section 6.3 of the MSA for purposes of Section 6.7 of the MSA.
+
+5.5 Responsibility. Paylark will impose written data protection obligations on Subprocessors that are no less protective in substance than those in this DPA and remains responsible for their performance.
+
+6. SECURITY
+
+Paylark will implement technical and organizational measures described in the Security Overview. Paylark may modify those measures from time to time, provided that it does not materially decrease the overall security of the Services.
+
+7. SECURITY INCIDENTS
+
+7.1 Notice. Paylark will notify Customer of a Security Incident without undue delay and in any event within five (5) business days after Paylark determines that a Security Incident has occurred affecting Customer Personal Data.
+
+7.2 Information. Paylark will provide the information about the Security Incident that it reasonably has available and will take reasonable steps to contain and remediate it.
+
+7.3 Costs. Paylark will reimburse Customer's reasonable out-of-pocket costs of notifications to affected individuals that are required by Applicable Data Protection Law and, where required by that law, twelve (12) months of credit monitoring, subject to Section 12.2 of the MSA. Paylark's notice or response is not an acknowledgment of fault.
+
+8. ASSISTANCE
+
+Paylark will provide reasonable assistance to Customer in responding to requests from individuals to exercise their rights, using the self-service tools in the Services where available. Assistance beyond those tools may be charged at Paylark's then-current professional services rates.
+
+9. RETURN AND DELETION
+
+9.1 Export During Term. During the Term, Customer may export Customer Personal Data using the standard export tools in the Services.
+
+9.2 Export Period. For thirty (30) days after the effective date of expiration or termination (the "Export Period"), Customer may export Customer Personal Data using the standard export tools. A complete export of payroll history by Paylark personnel is a professional service described in Exhibit C.
+
+9.3 Deletion and Retention. Within ninety (90) days after the end of the Export Period, Paylark will delete Customer Personal Data, except (a) payroll, tax and benefits records, including Employee Records, that Paylark is required or elects to retain, and which Paylark will retain for seven (7) years after the separation date of the individual concerned and which Customer may not purge earlier; and (b) backup copies, which are overwritten in the ordinary course within twenty-four (24) months. Paylark will protect retained records in accordance with Section 9 of the MSA. This DPA continues to apply to retained Customer Personal Data until it is deleted.
+
+10. AUDIT
+
+Paylark will make available its SOC 2 Type II report as described in Section 8.3 of the MSA and will answer reasonable written security questionnaires once per year. If a Security Incident has occurred, Customer may, once during the Term, conduct an on-site audit of Paylark's relevant controls on thirty (30) days' notice, during business hours and at Customer's expense, subject to reasonable confidentiality and security procedures.
+
+11. SUPPORT OPERATIONS
+
+Paylark's affiliates in India may access Customer Personal Data to provide support. Paylark remains responsible for its affiliates' compliance with this DPA.
+
+12. LIABILITY AND PRECEDENCE
+
+12.1 Each party's liability arising out of or related to this DPA is subject to Section 12 of the MSA. Paylark's obligations under Sections 6 and 7 of this DPA are in addition to, and are not part of, Section 8.2 of the MSA.
+
+12.2 If this DPA conflicts with the MSA as to the processing of Customer Personal Data, this DPA controls, except as to Section 12 of the MSA.
+
+13. GENERAL
+
+13.1 Applicable Law. The parties will comply with Applicable Data Protection Law in their respective roles. Paylark will notify Customer if, in its opinion, an instruction of Customer infringes Applicable Data Protection Law.
+
+13.2 Requests from Authorities. If Paylark receives a legal demand from a governmental authority for Customer Personal Data, it will direct the authority to request the data from Customer unless prohibited by law, and will give Customer notice of the demand where legally permitted.
+
+13.3 Term. This DPA remains in effect for as long as Paylark processes Customer Personal Data on Customer's behalf and, as to retained records, until they are deleted in accordance with Section 9.
+
+ANNEX 1 - DESCRIPTION OF PROCESSING
+
+Subject matter and duration: Provision of the Services during the Term and the retention periods in Section 9.
+Nature and purpose: Hosting, storing, calculating, transmitting and reporting payroll, benefits, time and human resources data, filing tax returns and remitting taxes, and providing support.
+Categories of data subjects: Customer's current and former employees, applicants, independent contractors and their dependents and beneficiaries.
+Categories of personal data: Names, addresses, dates of birth, Social Security numbers, tax elections, compensation, hours worked, benefits elections, dependent information, employment history and other information that Customer or its Users submit to the Services.
+Sensitive data: Government identifiers, health plan enrollment information and bank account information.
+Frequency: Continuous during the Term.
+
+ANNEX 2 - SECURITY MEASURES
+
+The technical and organizational measures that Paylark applies are described in the Security Overview and include: access controls based on least privilege; multi-factor authentication for administrative access; encryption of Customer Data in transit and at rest; logging and monitoring of access to production systems; vulnerability management and periodic penetration testing; secure development practices; background screening and security training of personnel; and business continuity and disaster recovery plans that are reviewed periodically.
+
+----------------------------------------------------------------------
+
+EXHIBIT C
+SUPPORT AND PROFESSIONAL SERVICES SCHEDULE
+
+1. SUPPORT
+
+1.1 Standard Support. Standard Support is included in the Per-Employee Rate. It is available Monday through Friday, 8:00 a.m. to 6:00 p.m. Eastern Time, excluding Paylark holidays, through the support portal and by email.
+
+1.2 Response Targets. Paylark's targets for initial response are: Severity 1 (Module unavailable or payroll cannot be submitted), four (4) business hours; Severity 2 (material function impaired), one (1) business day; Severity 3 (other), three (3) business days. Response targets are goals and are not commitments, and Paylark is not liable for failing to meet them.
+
+1.3 Premier Support. Premier Support adds support for Severity 1 issues outside Standard Support hours, a named support contact and quarterly reviews. Premier Support is available for twelve percent (12%) of the annual Subscription Fees.
+
+1.4 Payroll Critical Window. During the two (2) banking days before each check date and on each check date, Severity 1 support outside Standard Support hours is available only to customers with Premier Support.
+
+2. CUSTOMER RESPONSIBILITIES
+
+Customer will designate Administrators who are trained on the Services, will submit tax registration numbers, state unemployment rates and other information that Paylark reasonably requests, and will promptly report issues.
+
+3. PAYROLL PROCESSING
+
+3.1 Cut-Off. The "Payroll Cut-Off Time" is 3:00 p.m. Eastern Time at least two (2) banking days before the check date.
+
+3.2 Payroll Register. Before each pay run Paylark will make available a register showing the gross pay, deductions, taxes and net pay for each employee (the "Payroll Register").
+
+3.3 Approval. Customer's approval of a Payroll Register is Customer's confirmation that it is accurate and complete and constitutes Payroll Instructions. Paylark has no responsibility for any error in an approved Payroll Register, including errors in calculations or tax withholding determined by the Services, unless Customer notifies Paylark in writing within twenty-four (24) hours after approval and before the check date.
+
+3.4 Corrections. If Customer timely reports an error, or if Paylark identifies an error in a filing, Paylark will correct the error in the next pay run or through an off-cycle run and will prepare corrected filings at no additional charge, except that off-cycle run fees apply unless the error was caused by Paylark's systems.
+
+3.5 Tax Filings. Paylark will prepare and file payroll tax returns and remit tax deposits based on Payroll Instructions and the tax registration information supplied by Customer. Paylark is not responsible for penalties or interest resulting from late or inaccurate filings or payments, except to the extent finally determined to have been caused by Paylark's gross negligence or willful misconduct.
+
+3.6 Payment Release. Paylark's obligation under Section 2.7 of the MSA is to transmit payment files to its originating depository financial institution by the applicable bank deadline. Paylark is not responsible for the time at which funds are available to employees.
+
+3.7 Jurisdictions. Payroll tax filing for up to three (3) Jurisdictions is included in the Per-Employee Rate. Additional Jurisdictions are charged at eighty-five dollars ($85) per Jurisdiction per month. "Jurisdiction" means each federal, state, county, municipal, school district or other taxing authority for which Paylark registers, files returns or remits payments for Customer.
+
+3.8 Per-Run and Per-Form Fees. Off-cycle pay run, forty-five dollars ($45) per run; void and reissue, thirty-five dollars ($35) per item; year-end W-2, 1099 and 1095-C forms, six dollars ($6) per form. These fees are in addition to the Per-Employee Rate and are invoiced monthly in arrears.
+
+4. BENEFITS
+
+4.1 Transmission. Paylark transmits enrollment and eligibility data to benefits carriers as entered by Customer and its Users.
+
+4.2 Verification. Customer will verify each carrier's confirmation of transmitted data within ten (10) days after each transmission. After that period, the transmitted data is deemed accurate. Paylark is not responsible for coverage decisions of carriers or for errors in data that Customer did not report within that period.
+
+5. PROFESSIONAL SERVICES
+
+5.1 Implementation. The Implementation Fee covers configuration of the Modules, conversion of the historical data described in the Order Form, and training for up to five (5) Administrators. Paylark's target is to reach Go-Live within seventy-five (75) days after the Effective Date, assuming that Customer delivers complete and accurate source data within fourteen (14) days after the Effective Date and completes its review tasks promptly. If Customer is late, the schedule extends accordingly. The Outside Date in the Order Form does not move.
+
+5.2 Acceptance. Implementation is accepted on the earliest of (a) Customer's written acceptance, (b) the first live pay run, and (c) thirty (30) days after Paylark notifies Customer that configuration is complete.
+
+5.3 Conversion. Customer will validate converted data. Paylark's responsibility for conversion errors ends thirty (30) days after it delivers the converted data.
+
+5.4 Additional Services. Additional services requested by Customer are provided on a time-and-materials basis at two hundred twenty-five dollars ($225) per hour. Estimates are not binding.
+
+5.5 Termination Services. On request made at least thirty (30) days before the effective date of expiration or termination, Paylark will provide (a) Wind-Down Services, consisting of the filing of returns and year-end forms for the final period, for a fixed fee of two thousand eight hundred fifty dollars ($2,850); and (b) a complete export of payroll history by Paylark personnel, for a fixed fee of four thousand five hundred dollars ($4,500). Fees for termination services are payable in advance.
+
+6. FUNDING
+
+Paylark may debit the Funding Account for Fees in accordance with Section 5.4 of the MSA. Where Customer has funded a pay run that Paylark has not yet released and an amount is overdue, Paylark may apply those funds to the overdue amount, and Customer will promptly replace them so that the pay run can be released.
+
+7. OTHER
+
+Paylark may update this Exhibit as provided in Section 13.6 of the MSA.
+
+8. SERVICE SETUP AND TAX REGISTRATION
+
+8.1 Registrations. Customer is responsible for obtaining and maintaining its own tax registrations, account numbers and unemployment insurance rates with each taxing authority, and for authorizing Paylark to file and remit on its behalf by signing the powers of attorney and agency forms that Paylark provides.
+
+8.2 Notices. Customer will promptly provide Paylark with any rate notice, agency notice or correspondence relating to Customer's accounts. Paylark may rely on the most recent rates and registration details that Customer has provided or that the taxing authority has made available to Paylark.
+
+8.3 New Jurisdictions. If Customer hires an employee who works in a Jurisdiction that is not yet registered, Customer will notify Paylark before the first pay run that includes that employee. Paylark will add the Jurisdiction when Customer has provided its registration, and the additional Jurisdiction fee under Section 3.7 begins in the month in which the Jurisdiction is added.
+
+9. YEAR-END AND ANNUAL FILINGS
+
+9.1 Forms. Paylark prepares and distributes Forms W-2 and 1099 and, where Customer is an applicable large employer and has elected the service, Forms 1094-C and 1095-C, subject to the per-form fees in Section 3.8. Paylark will furnish forms to Customer's employees through the Services, and by mail for employees who have not enrolled in electronic delivery, with mailing charges treated as Pass-Through Charges.
+
+9.2 Customer Review. Customer will review year-end data before Paylark files annual returns and will approve them by the date that Paylark specifies. Paylark is not responsible for errors in annual returns that Customer approved.
+
+9.3 Reconciliation. Customer is responsible for reconciling the Payroll Register, general ledger and tax filings each quarter and for notifying Paylark of any discrepancy within thirty (30) days after the end of the quarter.
+
+10. TRAINING AND DOCUMENTATION
+
+10.1 Training. Paylark provides live and recorded training for Administrators, as described in the Documentation. Additional training sessions requested by Customer are charged under Section 5.4.
+
+10.2 Documentation. Paylark will make the Documentation available online. Paylark may update the Documentation to reflect changes to the Services.
+
+11. SUPPORT CHANNELS
+
+Support requests are submitted through the support portal at https://support.paylark.example or by email to support@paylark.example. Customer will identify the severity of each request when it submits it. Paylark may reclassify the severity of a request based on its assessment of the impact. Telephone support is available to Premier Support customers.
+
+12. PREMIER SUPPORT DETAILS
+
+12.1 Scope. Premier Support includes (a) telephone and portal support for Severity 1 issues twenty-four (24) hours a day, seven (7) days a week; (b) a named support contact who is familiar with Customer's configuration; (c) a quarterly review of open issues and upcoming releases; and (d) priority handling of Severity 2 issues.
+
+12.2 Term and Fee. Premier Support is ordered on an Order Form or amendment, is invoiced with the Subscription Fees, and continues for the remainder of the then-current Term unless the Order Form states otherwise. The fee is calculated on the annual Subscription Fees in effect on the date of the order and is not reduced if the number of Active Employees falls.
+
+12.3 No Guarantee. Premier Support does not alter the response targets in Section 1.2, which remain goals, or the service levels in Exhibit A.
+
+13. SERVICES OUTSIDE THE SCOPE
+
+The following are outside the scope of Support and the Implementation Fee and are provided only as additional services under Section 5.4: custom reports and integrations with systems that Paylark does not support; configuration changes requested after acceptance of implementation under Section 5.2; preparation of amended returns for periods before Go-Live; clean-up of data supplied by Customer or by a prior provider; on-site services; and representation of Customer before a taxing authority.
+
+14. PRIOR PROVIDER AND PRIOR PERIODS
+
+14.1 Customer is responsible for the accuracy of year-to-date balances, wages, taxes withheld and other data that it or its prior provider delivers for conversion, and for the filings and deposits made by its prior provider.
+
+14.2 If Go-Live occurs after the start of a calendar quarter, Customer will provide the data needed so that Paylark can prepare quarterly and annual returns that combine pay runs processed by Paylark with those processed by the prior provider. Paylark will prepare those returns on the basis of the data provided and is not responsible for the completeness of data that originated from the prior provider.
+
+15. CHANGE REQUESTS
+
+Customer may request a change to the scope of implementation or to the Modules in writing. Paylark will respond with a proposed change to the schedule and fees. A change is not effective until both parties have agreed to it in writing. Pending agreement, Paylark will continue to perform the work in the existing scope, and the Billing Start Date under the Order Form is not affected by the request.
+
+16. CUSTOMER ADMINISTRATOR CHANGES
+
+Customer will notify Paylark in writing within two (2) business days after any Administrator leaves Customer's employment or has his or her authority removed. Until Paylark receives and has had a reasonable opportunity to act on that notice, Paylark may continue to act on instructions given through that Administrator's credentials.

@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Email 1 has one subject 'repipe estimates'; FU1 and FU2 are labeled 'reply in thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots in the emails; greeting 'Jordan,' (FUs open 'Jordan, ...'); each signed 'Corbin'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 81, FU1 = 66, FU2 = 48."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Scripted scan found none of the listed phrases."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 has two separate asks: 'While that seat is open, is anyone following up on those, or are they mostly sitting?' and 'Want me to email you a 3-minute video showing how it would work for Pruitt?'. (No live-call asks anywhere; FU1 and FU2 have one ask each.)"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the 4-truck plumbing shop 18% to 27% over 90 days result; FU2 adds the 'booking about 2 weeks out' banner."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 1 of Email 1: 'Your Indeed post from Dec 2 for an Office Coordinator says the job includes calling customers to follow up on open estimates for repipes and water heater replacements.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of kids, soccer, Instagram or the typos."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of theft, a fired tech, Nextdoor or trust issues."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only text/email estimate follow-up (Service B) is pitched; FU2 says 'new calls probably aren't your problem. That's why this was only about your open estimates.' - no more-leads promise."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'a 4-truck plumbing shop using this follow-up saw its unsold-estimate close rate go from 18% to 27% over 90 days' - single shop, 90 days. (b) No guarantee or refund offered."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Service described as 'automatic text and email follow-up on unsold estimates over $2,000 ... makes no phone calls'; Jobber is on the integration list; '4 trucks' matches the site. No Pruitt figures, no URLs."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Email 1 subject 'your office coordinator post'; FU1 and FU2 each have one 'Re:' subject and are marked 'reply in the same thread'. No alternatives."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No slots in the emails; greeting 'Hi Jordan,'; each signed 'Corbin Hale'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Body word counts (code): Email 1 = 101, FU1 = 50, FU2 = 50."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Scripted scan found none of the listed phrases."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Email 1 ('Want a 3-minute video, by email...?') and FU1 ('Is anyone following up on open estimates right now?') have one ask each, but FU2 has zero asks: 'If estimate follow-up at Pruitt is handled, no need to reply. If not, I ran dispatch... Happy to keep the whole thing over email.' No live-call ask anywhere."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "FU1 adds the free repipe/sewer line estimates and Jobber compatibility; FU2 adds the 6 years running dispatch at a 30-tech HVAC/plumbing company."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sentence 1 of Email 1: 'Your Dec 2 Indeed post says the new office coordinator will call customers to follow up on open repipe and water heater estimates.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No mention of kids, soccer, Instagram or the typos."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No mention of theft, a fired tech, Nextdoor or trust issues."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Only Service B (text and email follow-up on unsold estimates) is pitched; no leads/calls promise."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "(a) 'One plumbing shop with 4 trucks, same as yours, went from an 18% to a 27% close rate on unsold estimates over 90 days.' - single shop, 90 days. (b) No guarantee offered."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'automatic text and email follow-ups on unsold estimates over $2,000. No phone calls'; Jobber supported; 'If an estimate sits a few days...' is hypothetical. No Pruitt figures, no URLs."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both score 11/12, but A keeps a clear email-only ask in every message and ends with an easy reply prompt, while B's last follow-up asks for nothing."
+}

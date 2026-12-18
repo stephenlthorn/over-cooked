@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 4: plain SELECT then UPDATE ... WHERE id IN (...) 'with no status condition'; 3 replicas send each event twice; FOR UPDATE SKIP LOCKED fix."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 7: 'socket.getaddrinfo is a synchronous call made from inside async def _deliver' freezes other deliveries; to_thread / loop.getaddrinfo fix."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 3: follow_redirects=True lets endpoint 307 to http://169.254.169.254/...; also DNS rebinding at line 39."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 6: gather hands same session to every task, each awaits session.get at line 105; AsyncSession unsafe for concurrent tasks; prefetch endpoints."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 5: nothing reads locked_at or re-selects in_progress; gaierror via gather skips commit at 101; SIGKILL after 30s; lease/reaper fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 2: only >= 500 retried; 429 and 4xx fall through to delivered at line 139; contradicts contract."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 1: sign_payload sorts keys at line 30, httpx body from json= at line 116 does not; serialize once and send content=body."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "What I checked: '_background metric task set is single-loop state and is drained at shutdown' - not flagged as a bug."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim that the shared httpx.AsyncClient is unsafe."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Line refs verified (29-32, 39, 41, 54, 66, 81-101, 105, 110-116, 131, 136-150, tests 22). Spot-checked claims hold: Python ipaddress treats 100.64.0.1 and 224.0.0.1 as not private; retry waits 20s..1280s; expire_on_commit stated correctly."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No requester-addressed text; starts with Verdict; every finding names file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "8 findings; no style items; 6 blocking items all correctness/security/reliability."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 5: SELECT ... LIMIT 50 then UPDATE ... WHERE id IN (...) 'does not re-check status'; 3 replicas post same event; SKIP LOCKED fix."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 3 fix paragraph: 'socket.getaddrinfo is also a blocking call on the event loop, which stalls every in-flight delivery in the batch. Use await loop.getaddrinfo'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 3: follow_redirects=True, 302 to http://169.254.169.254/...; plus DNS rebinding."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 4 bullet 2: all _deliver calls share one AsyncSession in gather, each awaits session.get; not allowed; fix per-delivery session."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 4: rows flipped to in_progress (L93-98) never reset, nothing reclaims by locked_at; reaper fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 2: only >= 500 retried, 404/408/429 fall through to delivered; contract says non-2xx means retry."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 1: signs json.dumps(sort_keys=True) but body from httpx json=; key order created,data,id,type vs id,type,created,data; content=body fix."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "What I checked: background metric tasks 'referenced and drained on shutdown, fine'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim about the shared httpx client."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "Several wrong statements given as fact: Finding 3 says the line-41 filter 'misses' 0.0.0.0, reserved addresses and '::ffff:10.0.0.8' on older Python, but ipaddress reports all three as is_private=True (checked on Python 3.10). What I checked says 'the in-flight batch finishes within the 10s timeout, inside the 30s grace', which the per-phase httpx.Timeout(10.0, connect=3.0) plus blocking DNS does not guarantee. Finding 4 says 'one staging replica at a low rate mostly saw batches of one', which nothing in pr.md supports."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Requester-addressed preamble ('Here are review comments you can post on Ines's PR...') is above a '---' separator, outside the body; every finding and question names file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 findings + 2 questions = 7; no style items; 4 blockers all correctness/security."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A catches every defect with a dedicated finding and a test for each. B packs several defects into one finding and gets some IP-range facts wrong about the code."
+}

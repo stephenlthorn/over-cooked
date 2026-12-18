@@ -1,0 +1,431 @@
+order_id,order_date,customer_email,region,channel,order_type,currency,amount,fx_to_usd,original_order_id,notes
+ORD-10001,2026-07-01,no.cust0@mailbox.example,North America,marketplace,sale,USD,77.19,1.0,,
+ORD-10002,2026-07-02,ap.cust25@mailbox.example,APAC,app,sale,USD,67.17,1.0,,
+ORD-10003,2026-07-03,no.cust47@mailbox.example,North America,app,sale,USD,135.51,1.0,,
+ORD-10004,2026-07-03,no.cust47@mailbox.example,North America,app,sale,USD,114.42,1.0,,
+ORD-20003,2026-07-03,qa.tester@ourshop.example,North America,web,sale,USD,1.00,1.0,,TEST ORDER
+ORD-10005,2026-07-04,uk.cust24@mailbox.example,UK,app,sale,GBP,46.95,1.27,,promo10
+ORD-10006,2026-07-04,ap.cust14@mailbox.example,APAC,app,sale,USD,57.59,1.0,,
+ORD-20010,2026-07-04,qa.tester@ourshop.example,Europe,web,sale,EUR,500.00,1.08,,
+ORD-10007,2026-07-05,ap.cust9@mailbox.example,APAC,web,sale,USD,157.39,1.0,,
+ORD-10008,2026-07-06,no.cust69@mailbox.example,North America,web,sale,USD,224.66,1.0,,
+ORD-10009,2026-07-06,eu.cust32@mailbox.example,Europe,web,sale,EUR,103.66,1.08,,
+ORD-10010,2026-07-07,no.cust34@mailbox.example,North America,app,sale,USD,122.44,1.0,,gift
+ORD-10011,2026-07-07,uk.cust23@mailbox.example,UK,web,sale,GBP,106.20,1.27,,gift
+ORD-10012,2026-07-08,no.cust21@mailbox.example,North America,web,sale,USD,192.84,1.0,,
+ORD-10013,2026-07-08,no.cust51@mailbox.example,North America,web,sale,USD,168.76,1.0,,
+ORD-10014,2026-07-08,eu.cust16@mailbox.example,Europe,app,sale,EUR,138.93,1.08,,
+ORD-10015,2026-07-08,eu.cust66@mailbox.example,Europe,web,sale,EUR,58.44,1.08,,
+ORD-20004,2026-07-08,qa.tester@ourshop.example,North America,web,sale,USD,500.00,1.0,,
+ORD-10016,2026-07-09,no.cust55@mailbox.example,North America,web,sale,USD,285.28,1.0,,
+ORD-10017,2026-07-09,no.cust49@mailbox.example,N. America,web,sale,USD,131.48,1.0,,
+ORD-10018,2026-07-09,no.cust7@mailbox.example,North America,web,sale,USD,144.51,1.0,,
+ORD-10019,2026-07-09,uk.cust26@mailbox.example,UK,web,sale,GBP,105.61,1.27,,gift
+ORD-10020,2026-07-09,ap.cust15@mailbox.example,APAC,web,sale,USD,67.58,1.0,,
+ORD-10021,2026-07-09,ap.cust37@mailbox.example,APAC,web,sale,USD,44.59,1.0,,
+ ord-10017 ,2026-07-09,no.cust49@mailbox.example,North America,web,sale,USD,131.48,1.0,,
+ORD-10022,2026-07-10,no.cust46@mailbox.example,North America,web,sale,USD,140.19,1.0,,
+ORD-10023,2026-07-10,no.cust53@mailbox.example,North America,web,sale,USD,221.20,1.0,,
+ORD-10024,2026-07-10,uk.cust31@mailbox.example,UK,web,sale,GBP,120.67,1.27,,
+ORD-10025,2026-07-10,uk.cust40@mailbox.example,UK,web,sale,GBP,76.97,1.27,,
+ORD-10026,2026-07-10,no.cust46@mailbox.example,North America,app,sale,USD,154.63,1.0,,
+ORD-10027,2026-07-11,no.cust8@mailbox.example,North America,web,sale,USD,59.54,1.0,,gift
+ORD-10028,2026-07-11,no.cust19@mailbox.example,North America,marketplace,sale,USD,107.01,1.0,,
+ORD-10029,2026-07-11,no.cust53@mailbox.example,North America,marketplace,sale,USD,121.22,1.0,,gift
+ORD-10030,2026-07-11,no.cust93@mailbox.example,North America,web,sale,USD,76.49,1.0,,gift
+ORD-10031,2026-07-11,eu.cust15@mailbox.example,Europe,web,sale,EUR,117.59,1.08,,
+ORD-10032,2026-07-11,eu.cust31@mailbox.example,Europe,marketplace,sale,EUR,91.44,1.08,,
+ORD-10033,2026-07-11,eu.cust15@mailbox.example,Europe,web,sale,EUR,29.05,1.08,,
+ORD-10034,2026-07-12,uk.cust47@mailbox.example,UK,web,sale,GBP,122.42,1.27,,
+ORD-10035,2026-07-12,uk.cust44@mailbox.example,UK,app,sale,GBP,76.63,1.27,,
+ORD-10036,2026-07-12,ap.cust21@mailbox.example,APAC ,web,sale,USD,69.86,1.0,,
+ORD-10037,2026-07-12,procurement72@bigcorp-apac.example,APAC,sales_assisted,sale,USD,11537.50,1.0,,bulk
+ORD-10038,2026-07-12,uk.cust47@mailbox.example,U.K.,app,sale,GBP,66.11,1.27,,
+ORD-10039,2026-07-13,no.cust29@mailbox.example,North America,app,sale,USD,167.22,1.0,,
+ORD-10040,2026-07-13,no.cust69@mailbox.example,North America,web,sale,USD,98.92,1.0,,
+ORD-10041,2026-07-13,no.cust65@mailbox.example,North America,web,sale,USD,181.37,1.0,,
+ORD-10042,2026-07-13,eu.cust3@mailbox.example,Europe,web,sale,EUR,132.17,1.08,,
+ORD-10043,2026-07-13,eu.cust28@mailbox.example,Europe,web,sale,EUR,82.29,1.08,,
+ORD-10044,2026-07-13,uk.cust14@mailbox.example,UK,web,sale,GBP,115.21,1.27,,
+ORD-10045,2026-07-13,uk.cust29@mailbox.example,UK,app,sale,GBP,245.10,1.27,,
+ORD-10046,2026-07-13,uk.cust29@mailbox.example,UK,app,sale,GBP,48.86,1.27,,
+ORD-10047,2026-07-14,no.cust93@mailbox.example,North America,web,sale,USD,84.00,1.0,,
+ORD-10048,2026-07-14,eu.cust79@mailbox.example,Europe,web,sale,EUR,137.81,1.08,,
+ORD-10049,2026-07-14,ap.cust49@mailbox.example,APAC,app,sale,USD,109.76,1.0,,
+ORD-10050,2026-07-14,ap.cust1@mailbox.example,APAC,app,sale,USD,259.08,1.0,,
+ORD-10051,2026-07-15,no.cust67@mailbox.example,North America,marketplace,sale,USD,102.00,1.0,,promo10
+ORD-10052,2026-07-15,eu.cust62@mailbox.example,Europe,web,sale,EUR,129.53,1.08,,
+ORD-10053,2026-07-15,eu.cust31@mailbox.example,Europe,marketplace,sale,EUR,66.45,1.08,,
+ORD-10054,2026-07-15,eu.cust11@mailbox.example,Europe,marketplace,sale,EUR,106.32,1.08,,
+ORD-10055,2026-07-15,eu.cust50@mailbox.example,Europe,app,sale,EUR,67.12,1.08,,
+ORD-10056,2026-07-15,uk.cust5@mailbox.example,UK,web,sale,GBP,36.76,1.27,,gift
+ORD-10057,2026-07-15,ap.cust49@mailbox.example,APAC,web,sale,USD,78.76,1.0,,
+ORD-10058,2026-07-15,no.cust67@mailbox.example,North America,web,sale,USD,233.82,1.0,,
+ ord-10054 ,2026-07-15,eu.cust11@mailbox.example,Europe,marketplace,sale,EUR,106.32,1.08,,
+ORD-10059,2026-07-16,no.cust86@mailbox.example,North America,app,sale,USD,319.54,1.0,,
+ORD-10060,2026-07-16,no.cust18@mailbox.example,North America,web,sale,USD,81.29,1.0,,
+ORD-10061,2026-07-16,eu.cust8@mailbox.example,Europe,web,sale,EUR,143.70,1.08,,
+ORD-10062,2026-07-16,eu.cust69@mailbox.example,Europe,web,sale,EUR,144.15,1.08,,
+ORD-10063,2026-07-16,eu.cust12@mailbox.example,Europe,web,sale,EUR,104.87,1.08,,
+ORD-10064,2026-07-16,uk.cust44@mailbox.example,UK,web,sale,GBP,61.31,1.27,,promo10
+ORD-10065,2026-07-16,uk.cust44@mailbox.example,UK,web,sale,GBP,46.49,1.27,,promo10
+ORD-10066,2026-07-16,uk.cust15@mailbox.example,UK,web,sale,GBP,192.25,1.27,,
+ORD-10067,2026-07-16,ap.cust0@mailbox.example,APAC,marketplace,sale,USD,91.40,1.0,,
+ORD-10068,2026-07-16,ap.cust5@mailbox.example,APAC,marketplace,sale,USD,27.09,1.0,,
+ORD-10069,2026-07-17,eu.cust6@mailbox.example,Europe,web,sale,EUR,143.97,1.08,,
+ORD-10070,2026-07-17,eu.cust28@mailbox.example,Europe,web,sale,EUR,112.98,1.08,,
+ORD-10071,2026-07-17,ap.cust26@mailbox.example,APAC,web,sale,USD,123.56,1.0,,promo10
+ORD-10072,2026-07-17,ap.cust26@mailbox.example,Apac,app,sale,USD,64.81,1.0,,
+ORD-10073,2026-07-18,no.cust36@mailbox.example,N. America,web,sale,USD,84.46,1.0,,
+ORD-10074,2026-07-18,no.cust4@mailbox.example,North America,marketplace,sale,USD,52.86,1.0,,gift
+ORD-10075,2026-07-18,no.cust89@mailbox.example,North America,web,sale,USD,101.94,1.0,,promo10
+ORD-10076,2026-07-18,no.cust23@mailbox.example,North America,web,sale,USD,188.90,1.0,,
+ORD-10077,2026-07-18,no.cust66@mailbox.example,North America,web,sale,USD,105.47,1.0,,
+ORD-10078,2026-07-18,eu.cust52@mailbox.example,Europe,marketplace,sale,EUR,100.06,1.08,,
+ORD-10079,2026-07-18,uk.cust18@mailbox.example,U.K.,marketplace,sale,GBP,49.75,1.27,,gift
+ORD-10080,2026-07-19,no.cust98@mailbox.example,North America,marketplace,sale,USD,64.78,1.0,,gift
+ORD-10081,2026-07-19,no.cust53@mailbox.example,North America,app,sale,USD,171.84,1.0,,
+ORD-10082,2026-07-19,ap.cust27@mailbox.example,APAC ,web,sale,USD,133.19,1.0,,
+ORD-10083,2026-07-19,ap.cust51@mailbox.example,APAC,web,sale,USD,154.85,1.0,,
+RF-10060,2026-07-19,no.cust18@mailbox.example,north america ,web,refund,USD,-81.29,1.0,ORD-10060,
+ORD-10084,2026-07-20,eu.cust25@mailbox.example,Europe,marketplace,sale,EUR,95.18,1.08,,
+ORD-10085,2026-07-20,ap.cust51@mailbox.example,APAC,web,sale,USD,199.41,1.0,,
+ORD-10086,2026-07-20,procurement42@bigcorp-apac.example,APAC,sales_assisted,sale,USD,10992.76,1.0,,bulk
+ORD-10087,2026-07-21,no.cust11@mailbox.example,North America,web,sale,USD,189.16,1.0,,
+ORD-10088,2026-07-21,no.cust67@mailbox.example,North America,web,sale,USD,141.91,1.0,,
+ORD-10089,2026-07-21,no.cust11@mailbox.example,North America,app,sale,USD,83.55,1.0,,
+ORD-10090,2026-07-21,uk.cust26@mailbox.example,UK,web,sale,GBP,66.39,1.27,,
+RF-10024,2026-07-21,uk.cust31@mailbox.example,UK,web,refund,GBP,-120.67,1.27,ORD-10024,
+ORD-10091,2026-07-22,no.cust63@mailbox.example,North America,web,sale,USD,125.78,1.0,,promo10
+ORD-10092,2026-07-22,ap.cust6@mailbox.example,APAC,web,sale,USD,108.89,1.0,,
+RF-10079,2026-07-22,uk.cust18@mailbox.example,UK,marketplace,refund,GBP,-49.75,1.27,ORD-10079,
+ ord-10091 ,2026-07-22,no.cust63@mailbox.example,North America,web,sale,USD,125.78,1.0,,promo10
+ORD-10093,2026-07-23,no.cust93@mailbox.example,North America,marketplace,sale,USD,139.17,1.0,,
+ORD-10094,2026-07-23,eu.cust59@mailbox.example,Europe,web,sale,EUR,132.30,1.08,,
+ORD-10095,2026-07-23,uk.cust43@mailbox.example,UK,web,sale,GBP,45.65,1.27,,
+ORD-10096,2026-07-23,ap.cust44@mailbox.example,APAC,app,sale,USD,123.87,1.0,,
+ORD-10097,2026-07-23,ap.cust43@mailbox.example,APAC,web,sale,USD,52.64,1.0,,
+ORD-20005,2026-07-23,qa.tester@ourshop.example,North America,web,sale,USD,999.00,1.0,,TEST ORDER
+ORD-20006,2026-07-23,test+checkout@ourshop.example,North America,web,sale,USD,1.00,1.0,,
+ORD-10098,2026-07-24,no.cust88@mailbox.example,North America,web,sale,USD,119.18,1.0,,gift
+ORD-10099,2026-07-24,no.cust32@mailbox.example,North America,web,sale,USD,61.23,1.0,,
+ORD-10100,2026-07-24,no.cust78@mailbox.example,North America,web,sale,USD,100.80,1.0,,
+ORD-10101,2026-07-24,no.cust44@mailbox.example,North America,marketplace,sale,USD,299.98,1.0,,
+ORD-10102,2026-07-24,eu.cust56@mailbox.example,Europe,web,sale,EUR,63.97,1.08,,
+ORD-10103,2026-07-24,eu.cust57@mailbox.example,Europe,web,sale,EUR,68.00,1.08,,
+ORD-10104,2026-07-24,eu.cust10@mailbox.example,Europe,web,sale,EUR,71.80,1.08,,gift
+ORD-10105,2026-07-24,uk.cust46@mailbox.example,UK,web,sale,GBP,64.55,1.27,,
+ORD-10106,2026-07-24,uk.cust39@mailbox.example,UK,app,sale,GBP,140.63,1.27,,
+ORD-10107,2026-07-24,uk.cust27@mailbox.example,UK,app,sale,GBP,83.16,1.27,,
+ORD-10108,2026-07-24,no.cust88@mailbox.example,North America,app,sale,USD,49.02,1.0,,
+ORD-10109,2026-07-25,no.cust60@mailbox.example,North America,app,sale,USD,125.56,1.0,,
+ORD-10110,2026-07-25,no.cust60@mailbox.example,North America,web,sale,USD,168.05,1.0,,
+ORD-10111,2026-07-25,ap.cust18@mailbox.example,APAC,web,sale,USD,69.67,1.0,,
+ORD-10112,2026-07-26,eu.cust28@mailbox.example,Europe,web,sale,EUR,108.49,1.08,,promo10
+ORD-10113,2026-07-26,eu.cust7@mailbox.example,Europe,web,sale,EUR,95.76,1.08,,
+ORD-10114,2026-07-26,ap.cust14@mailbox.example,Apac,web,sale,USD,74.66,1.0,,
+RF-10078,2026-07-26,eu.cust52@mailbox.example,Europe,marketplace,refund,EUR,-100.06,1.08,ORD-10078,
+ORD-10115,2026-07-27,eu.cust78@mailbox.example,Europe,web,sale,EUR,70.34,1.08,,
+ORD-10116,2026-07-27,uk.cust10@mailbox.example,UK,web,sale,GBP,78.02,1.27,,
+ORD-10117,2026-07-27,ap.cust47@mailbox.example,APAC,web,sale,USD,91.92,1.0,,
+ ord-10117 ,2026-07-27,ap.cust47@mailbox.example,APAC,web,sale,USD,91.92,1.0,,
+ORD-10118,2026-07-28,no.cust22@mailbox.example,North America,marketplace,sale,USD,75.78,1.0,,
+ORD-10119,2026-07-28,procurement69@bigcorp-apac.example,APAC,sales_assisted,sale,USD,10683.26,1.0,,bulk
+ORD-10120,2026-07-29,no.cust66@mailbox.example,North America,web,sale,USD,172.98,1.0,,
+ORD-10121,2026-07-29,no.cust55@mailbox.example,North America,marketplace,sale,USD,189.96,1.0,,gift
+ORD-10122,2026-07-29,no.cust30@mailbox.example,North America,app,sale,USD,110.12,1.0,,
+ORD-10123,2026-07-29,eu.cust58@mailbox.example,Europe,web,sale,EUR,110.32,1.08,,gift
+ORD-10124,2026-07-29,eu.cust49@mailbox.example,Europe,app,sale,EUR,75.04,1.08,,gift
+ORD-10125,2026-07-29,no.cust55@mailbox.example,North America,app,sale,USD,124.57,1.0,,
+ORD-10126,2026-07-29,no.cust66@mailbox.example,North America,app,sale,USD,127.73,1.0,,
+ORD-10127,2026-07-30,no.cust96@mailbox.example,North America,marketplace,sale,USD,103.30,1.0,,promo10
+ORD-10128,2026-07-30,uk.cust31@mailbox.example,UK,web,sale,GBP,103.67,1.27,,
+ORD-10129,2026-07-30,ap.cust50@mailbox.example,APAC,web,sale,USD,179.06,1.0,,
+ORD-10130,2026-07-31,no.cust97@mailbox.example,north america ,web,sale,USD,126.72,1.0,,
+ORD-10131,2026-07-31,eu.cust67@mailbox.example,Europe,web,sale,EUR,28.17,1.08,,promo10
+ORD-10132,2026-07-31,eu.cust0@mailbox.example,Europe,web,sale,EUR,61.05,1.08,,
+ORD-10133,2026-07-31,eu.cust31@mailbox.example,Europe,marketplace,sale,EUR,70.59,1.08,,gift
+ORD-10134,2026-07-31,uk.cust6@mailbox.example,UK,app,sale,GBP,119.66,1.27,,
+ORD-10135,2026-07-31,ap.cust46@mailbox.example,APAC,web,sale,USD,78.86,1.0,,gift
+ORD-10136,2026-08-01,uk.cust36@mailbox.example,United Kingdom,web,sale,GBP,36.27,1.27,,
+ORD-20002,2026-08-01,test+checkout@ourshop.example,North America,web,sale,USD,1.00,1.0,,
+ORD-10137,2026-08-02,procurement37@bigcorp-apac.example,APAC,sales_assisted,sale,USD,6062.43,1.0,,bulk
+ORD-10138,2026-08-03,eu.cust63@mailbox.example,Europe,web,sale,EUR,52.68,1.08,,
+ORD-10139,2026-08-03,eu.cust31@mailbox.example,Europe,web,sale,EUR,125.34,1.08,,
+ORD-10140,2026-08-03,ap.cust18@mailbox.example,APAC,app,sale,USD,48.83,1.0,,promo10
+ORD-10141,2026-08-03,eu.cust31@mailbox.example,Europe,app,sale,EUR,149.74,1.08,,
+ORD-10142,2026-08-03,eu.cust31@mailbox.example,Europe,app,sale,EUR,71.38,1.08,,
+ORD-10143,2026-08-04,no.cust47@mailbox.example,North America,marketplace,sale,USD,51.81,1.0,,
+ORD-10144,2026-08-04,no.cust29@mailbox.example,North America,marketplace,sale,USD,40.33,1.0,,gift
+ORD-10145,2026-08-05,no.cust96@mailbox.example,North America,web,sale,USD,171.49,1.0,,
+ORD-10146,2026-08-05,eu.cust44@mailbox.example,Europe,web,sale,EUR,62.45,1.08,,
+ORD-10147,2026-08-05,eu.cust3@mailbox.example,Europe,web,sale,EUR,391.69,1.08,,
+ORD-10148,2026-08-05,uk.cust42@mailbox.example,UK,web,sale,GBP,82.03,1.27,,
+RF-10096,2026-08-05,ap.cust44@mailbox.example,APAC,app,refund,USD,-123.87,1.0,ORD-10096,
+ORD-10149,2026-08-06,no.cust17@mailbox.example,North America,web,sale,USD,50.22,1.0,,
+ORD-10150,2026-08-06,no.cust66@mailbox.example,North America,marketplace,sale,USD,157.64,1.0,,promo10
+ORD-10151,2026-08-06,no.cust80@mailbox.example,North America,app,sale,USD,175.62,1.0,,
+ORD-10152,2026-08-06,no.cust24@mailbox.example,North America,app,sale,USD,113.54,1.0,,gift
+ORD-10153,2026-08-06,eu.cust45@mailbox.example,Europe,app,sale,EUR,111.11,1.08,,
+ORD-10154,2026-08-06,uk.cust21@mailbox.example,UK,marketplace,sale,GBP,58.72,1.27,,gift
+ORD-10155,2026-08-06,uk.cust15@mailbox.example,UK,marketplace,sale,GBP,69.59,1.27,,
+ORD-10156,2026-08-07,eu.cust22@mailbox.example,europe,web,sale,EUR,114.50,1.08,,promo10
+ORD-10157,2026-08-07,uk.cust39@mailbox.example,UK,web,sale,GBP,71.81,1.27,,
+ORD-10158,2026-08-08,no.cust36@mailbox.example,North America,web,sale,USD,214.45,1.0,,
+ORD-10159,2026-08-08,no.cust11@mailbox.example,North America,web,sale,USD,476.10,1.0,,
+ORD-10160,2026-08-08,eu.cust39@mailbox.example,Europe,web,sale,EUR,61.30,1.08,,promo10
+ORD-10161,2026-08-08,eu.cust19@mailbox.example,Europe,web,sale,EUR,126.31,1.08,,gift
+ORD-10162,2026-08-08,uk.cust15@mailbox.example,United Kingdom,web,sale,GBP,50.37,1.27,,
+ORD-20007,2026-08-08,test+checkout@ourshop.example,North America,web,sale,USD,500.00,1.0,,TEST ORDER
+ORD-20008,2026-08-08,test+checkout@ourshop.example,North America,web,sale,USD,500.00,1.0,,
+ORD-10163,2026-08-09,no.cust49@mailbox.example,North America,marketplace,sale,USD,84.98,1.0,,
+ORD-10164,2026-08-09,no.cust67@mailbox.example,North America,web,sale,USD,92.39,1.0,,
+ORD-10165,2026-08-09,no.cust0@mailbox.example,North America,web,sale,USD,326.90,1.0,,
+ORD-10166,2026-08-09,no.cust56@mailbox.example,North America,web,sale,USD,148.59,1.0,,
+ORD-10167,2026-08-09,uk.cust22@mailbox.example,UK,web,sale,GBP,130.49,1.27,,
+RF-10118,2026-08-09,no.cust22@mailbox.example,North America,marketplace,refund,USD,-75.78,1.0,ORD-10118,
+RF-10122,2026-08-09,no.cust30@mailbox.example,North America,app,refund,USD,-110.12,1.0,ORD-10122,
+ORD-10168,2026-08-10,no.cust31@mailbox.example,North America,web,sale,USD,64.97,1.0,,
+ORD-10169,2026-08-10,eu.cust38@mailbox.example,Europe,app,sale,EUR,60.43,1.08,,
+ORD-10170,2026-08-10,eu.cust41@mailbox.example,Europe,web,sale,EUR,59.29,1.08,,
+ORD-10171,2026-08-11,eu.cust57@mailbox.example,europe,web,sale,EUR,18.20,1.08,,
+ORD-10172,2026-08-11,uk.cust7@mailbox.example,UK,web,sale,GBP,65.37,1.27,,
+ORD-10173,2026-08-11,uk.cust18@mailbox.example,UK,web,sale,GBP,108.88,1.27,,
+ORD-10174,2026-08-11,ap.cust49@mailbox.example,APAC,web,sale,USD,66.18,1.0,,gift
+RF-10144,2026-08-11,no.cust29@mailbox.example,North America,marketplace,refund,USD,-40.33,1.0,ORD-10144,
+ ord-10174 ,2026-08-11,ap.cust49@mailbox.example,APAC,web,sale,USD,66.18,1.0,,gift
+ORD-10175,2026-08-12,no.cust65@mailbox.example,North America,marketplace,sale,USD,228.99,1.0,,
+ORD-10176,2026-08-12,uk.cust13@mailbox.example,UK,web,sale,GBP,56.58,1.27,,promo10
+ORD-10177,2026-08-13,no.cust94@mailbox.example,North America,marketplace,sale,USD,135.41,1.0,,
+ORD-10178,2026-08-13,eu.cust56@mailbox.example,Europe,app,sale,EUR,86.63,1.08,,
+ORD-10179,2026-08-13,ap.cust18@mailbox.example,APAC,web,sale,USD,65.45,1.0,,gift
+ORD-10180,2026-08-13,ap.cust19@mailbox.example,APAC,web,sale,USD,44.61,1.0,,
+ORD-10181,2026-08-14,eu.cust70@mailbox.example,Europe,web,sale,EUR,110.55,1.08,,
+ORD-10182,2026-08-15,uk.cust17@mailbox.example,UK,web,sale,GBP,133.32,1.27,,gift
+ORD-10183,2026-08-15,ap.cust1@mailbox.example,APAC,web,sale,USD,39.88,1.0,,
+ORD-10184,2026-08-15,ap.cust8@mailbox.example,APAC,web,sale,USD,119.31,1.0,,
+ORD-10185,2026-08-16,no.cust91@mailbox.example,North America,web,sale,USD,144.53,1.0,,gift
+ORD-10186,2026-08-16,no.cust22@mailbox.example,North America,web,sale,USD,42.27,1.0,,
+ORD-10187,2026-08-16,eu.cust5@mailbox.example,Europe,web,sale,EUR,134.24,1.08,,
+ORD-10188,2026-08-16,uk.cust36@mailbox.example,UK,web,sale,GBP,137.18,1.27,,
+ORD-10189,2026-08-16,ap.cust35@mailbox.example,APAC,web,sale,USD,69.74,1.0,,
+ORD-10190,2026-08-16,eu.cust5@mailbox.example,Europe,web,sale,EUR,44.73,1.08,,
+ORD-10191,2026-08-17,no.cust94@mailbox.example,North America,marketplace,sale,USD,150.53,1.0,,gift
+ORD-10192,2026-08-17,eu.cust77@mailbox.example,Europe,app,sale,EUR,77.33,1.08,,
+ORD-10193,2026-08-17,eu.cust2@mailbox.example,Europe,web,sale,EUR,98.54,1.08,,
+ORD-10194,2026-08-18,no.cust29@mailbox.example,North America,web,sale,USD,48.46,1.0,,
+ORD-10195,2026-08-18,no.cust16@mailbox.example,North America,web,sale,USD,167.66,1.0,,promo10
+ORD-10196,2026-08-18,no.cust16@mailbox.example,North America,web,sale,USD,160.99,1.0,,
+ORD-10197,2026-08-18,no.cust21@mailbox.example,North America,app,sale,USD,82.56,1.0,,
+ORD-10198,2026-08-18,no.cust49@mailbox.example,North America,app,sale,USD,148.04,1.0,,
+ORD-10199,2026-08-18,ap.cust11@mailbox.example,Apac,web,sale,USD,95.92,1.0,,
+ORD-10200,2026-08-18,ap.cust27@mailbox.example,APAC,marketplace,sale,USD,103.02,1.0,,
+ORD-10201,2026-08-19,no.cust83@mailbox.example,North America,app,sale,USD,208.38,1.0,,promo10
+ORD-10202,2026-08-19,no.cust40@mailbox.example,North America,web,sale,USD,328.03,1.0,,
+ORD-20009,2026-08-19,qa.tester@ourshop.example,Europe,web,sale,EUR,1.00,1.08,,TEST ORDER
+ORD-10203,2026-08-20,no.cust99@mailbox.example,North America,web,sale,USD,132.82,1.0,,
+ORD-10204,2026-08-20,eu.cust36@mailbox.example,Europe,app,sale,EUR,158.28,1.08,,
+ORD-10205,2026-08-20,ap.cust37@mailbox.example,APAC,app,sale,USD,302.27,1.0,,
+ORD-10206,2026-08-20,ap.cust28@mailbox.example,APAC,web,sale,USD,159.37,1.0,,
+ORD-10207,2026-08-21,no.cust87@mailbox.example,North America,marketplace,sale,USD,139.53,1.0,,gift
+ORD-10208,2026-08-21,no.cust7@mailbox.example,North America,marketplace,sale,USD,149.10,1.0,,
+ORD-10209,2026-08-21,uk.cust30@mailbox.example,U.K.,web,sale,GBP,161.09,1.27,,
+ORD-10210,2026-08-21,uk.cust1@mailbox.example,United Kingdom,web,sale,GBP,76.20,1.27,,
+ORD-10211,2026-08-21,uk.cust7@mailbox.example,UK,marketplace,sale,GBP,90.52,1.27,,promo10
+ORD-10212,2026-08-21,ap.cust46@mailbox.example,APAC,app,sale,USD,156.69,1.0,,
+ORD-10213,2026-08-21,ap.cust8@mailbox.example,APAC,app,sale,USD,79.25,1.0,,
+ORD-10214,2026-08-21,ap.cust16@mailbox.example,APAC,web,sale,USD,208.98,1.0,,
+ORD-10215,2026-08-22,no.cust31@mailbox.example,North America,app,sale,USD,35.67,1.0,,
+ORD-10216,2026-08-22,eu.cust76@mailbox.example,Europe,web,sale,EUR,83.14,1.08,,
+ORD-10217,2026-08-22,eu.cust61@mailbox.example,Europe,web,sale,EUR,93.82,1.08,,
+ORD-10218,2026-08-23,no.cust13@mailbox.example,North America,web,sale,USD,121.01,1.0,,
+ORD-10219,2026-08-23,no.cust97@mailbox.example,North America,web,sale,USD,65.93,1.0,,
+ORD-10220,2026-08-23,no.cust8@mailbox.example,North America,app,sale,USD,113.78,1.0,,
+ORD-10221,2026-08-23,eu.cust31@mailbox.example,europe,web,sale,EUR,101.97,1.08,,
+ORD-10222,2026-08-23,eu.cust29@mailbox.example,Europe,web,sale,EUR,86.04,1.08,,
+ORD-10223,2026-08-23,ap.cust34@mailbox.example,APAC,marketplace,sale,USD,24.13,1.0,,gift
+ORD-10224,2026-08-24,eu.cust57@mailbox.example,Europe,web,sale,EUR,51.25,1.08,,gift
+ORD-10225,2026-08-24,ap.cust42@mailbox.example,APAC,web,sale,USD,101.51,1.0,,promo10
+ORD-10226,2026-08-24,ap.cust27@mailbox.example,APAC,web,sale,USD,55.57,1.0,,gift
+ORD-10227,2026-08-24,ap.cust43@mailbox.example,APAC,web,sale,USD,52.69,1.0,,
+RF-10150,2026-08-24,no.cust66@mailbox.example,North America,marketplace,refund,USD,-157.64,1.0,ORD-10150,
+ORD-10228,2026-08-25,no.cust26@mailbox.example,North America,web,sale,USD,113.17,1.0,,
+ORD-10229,2026-08-25,uk.cust7@mailbox.example,UK,web,sale,GBP,37.19,1.27,,
+ORD-10230,2026-08-25,uk.cust10@mailbox.example,UK,web,sale,GBP,131.45,1.27,,
+ORD-10231,2026-08-25,uk.cust39@mailbox.example,UK,app,sale,GBP,100.02,1.27,,
+ORD-10232,2026-08-25,ap.cust28@mailbox.example,APAC ,web,sale,USD,65.53,1.0,,
+ORD-10233,2026-08-25,uk.cust39@mailbox.example,UK,web,sale,GBP,77.51,1.27,,
+ORD-10234,2026-08-26,no.cust45@mailbox.example,North America,app,sale,USD,235.71,1.0,,
+ORD-10235,2026-08-26,eu.cust9@mailbox.example,Europe,marketplace,sale,EUR,173.81,1.08,,
+ORD-10236,2026-08-26,ap.cust29@mailbox.example,APAC,web,sale,USD,69.09,1.0,,gift
+ORD-10237,2026-08-26,ap.cust7@mailbox.example,APAC,web,sale,USD,119.09,1.0,,
+ORD-10238,2026-08-27,eu.cust49@mailbox.example,Europe,web,sale,EUR,48.05,1.08,,
+ORD-10239,2026-08-27,eu.cust1@mailbox.example,Europe,web,sale,EUR,80.85,1.08,,
+ORD-10240,2026-08-27,uk.cust32@mailbox.example,UK,app,sale,GBP,148.43,1.27,,
+ORD-10241,2026-08-27,ap.cust13@mailbox.example,APAC,web,sale,USD,145.91,1.0,,
+ORD-10242,2026-08-28,no.cust81@mailbox.example,North America,web,sale,USD,173.15,1.0,,
+ORD-10243,2026-08-28,no.cust78@mailbox.example,north america ,marketplace,sale,USD,104.50,1.0,,
+ORD-10244,2026-08-28,uk.cust24@mailbox.example,U.K.,app,sale,GBP,176.02,1.27,,promo10
+ORD-10245,2026-08-28,ap.cust23@mailbox.example,APAC,app,sale,USD,48.19,1.0,,
+RF-10178,2026-08-28,eu.cust56@mailbox.example,Europe,app,refund,EUR,-86.63,1.08,ORD-10178,
+ORD-20012,2026-08-28,test+checkout@ourshop.example,Europe,web,sale,EUR,999.00,1.08,,
+ORD-10246,2026-08-29,no.cust9@mailbox.example,North America,marketplace,sale,USD,158.07,1.0,,promo10
+ORD-10247,2026-08-29,ap.cust17@mailbox.example,APAC,web,sale,USD,44.86,1.0,,
+ORD-10248,2026-08-29,ap.cust16@mailbox.example,APAC,web,sale,USD,88.43,1.0,,gift
+ORD-10249,2026-08-29,ap.cust16@mailbox.example,APAC,web,sale,USD,93.78,1.0,,
+ORD-10250,2026-08-30,eu.cust32@mailbox.example,Europe,web,sale,EUR,25.55,1.08,,
+ORD-10251,2026-08-30,eu.cust42@mailbox.example,Europe,marketplace,sale,EUR,31.84,1.08,,
+ORD-10252,2026-08-30,uk.cust25@mailbox.example,UK,app,sale,GBP,73.55,1.27,,
+RF-10204,2026-08-30,eu.cust36@mailbox.example,Europe,app,refund,EUR,-158.28,1.08,ORD-10204,
+ORD-20011,2026-08-30,qa.tester@ourshop.example,Europe,web,sale,EUR,500.00,1.08,,TEST ORDER
+ORD-10253,2026-08-31,no.cust16@mailbox.example,North America,web,sale,USD,203.28,1.0,,
+ORD-10254,2026-08-31,no.cust5@mailbox.example,North America,marketplace,sale,USD,83.22,1.0,,
+ORD-10255,2026-08-31,eu.cust24@mailbox.example,Europe,app,sale,EUR,32.76,1.08,,
+ORD-10256,2026-08-31,eu.cust7@mailbox.example,Europe,web,sale,EUR,129.40,1.08,,gift
+ORD-10257,2026-09-01,no.cust88@mailbox.example,North America,app,sale,USD,91.37,1.0,,
+ORD-10258,2026-09-01,no.cust38@mailbox.example,North America,marketplace,sale,USD,195.78,1.0,,
+ORD-10259,2026-09-01,no.cust36@mailbox.example,North America,web,sale,USD,192.60,1.0,,
+ORD-10260,2026-09-01,no.cust20@mailbox.example,north america ,web,sale,USD,87.96,1.0,,
+ORD-10261,2026-09-01,ap.cust15@mailbox.example,APAC,web,sale,USD,81.38,1.0,,
+ORD-10262,2026-09-01,ap.cust22@mailbox.example,APAC,marketplace,sale,USD,67.53,1.0,,
+ORD-10263,2026-09-01,no.cust36@mailbox.example,North America,web,sale,USD,141.59,1.0,,
+ORD-10264,2026-09-02,eu.cust40@mailbox.example,Europe,web,sale,EUR,150.10,1.08,,promo10
+ORD-10265,2026-09-02,eu.cust32@mailbox.example,Europe,marketplace,sale,EUR,77.76,1.08,,
+ORD-10266,2026-09-02,eu.cust18@mailbox.example,Europe,marketplace,sale,EUR,105.95,1.08,,promo10
+ORD-10267,2026-09-02,eu.cust76@mailbox.example,Europe,marketplace,sale,EUR,107.89,1.08,,
+RF-10236,2026-09-02,ap.cust29@mailbox.example,APAC,web,refund,USD,-69.09,1.0,ORD-10236,
+ORD-10268,2026-09-03,no.cust27@mailbox.example,North America,app,sale,USD,105.18,1.0,,promo10
+ORD-10269,2026-09-03,eu.cust63@mailbox.example,Europe,web,sale,EUR,38.04,1.08,,
+ORD-10270,2026-09-03,ap.cust9@mailbox.example,APAC,marketplace,sale,USD,85.49,1.0,,promo10
+ORD-10271,2026-09-03,eu.cust63@mailbox.example,Europe,web,sale,EUR,96.75,1.08,,
+ORD-10272,2026-09-04,eu.cust2@mailbox.example,Europe,web,sale,EUR,114.19,1.08,,
+ORD-10273,2026-09-04,eu.cust37@mailbox.example,Europe,web,sale,EUR,128.94,1.08,,
+RF-10203,2026-09-04,no.cust99@mailbox.example,North America,web,refund,USD,-132.82,1.0,ORD-10203,
+ORD-10274,2026-09-05,no.cust93@mailbox.example,North America,web,sale,USD,169.23,1.0,,
+ORD-10275,2026-09-05,uk.cust46@mailbox.example,UK,app,sale,GBP,74.41,1.27,,
+ORD-10276,2026-09-06,no.cust5@mailbox.example,North America,web,sale,USD,217.77,1.0,,
+ORD-10277,2026-09-06,no.cust72@mailbox.example,North America,app,sale,USD,99.89,1.0,,
+ORD-10278,2026-09-06,no.cust61@mailbox.example,north america ,app,sale,USD,59.39,1.0,,
+ORD-10279,2026-09-06,uk.cust46@mailbox.example,UK,web,sale,GBP,50.50,1.27,,
+ORD-10280,2026-09-07,eu.cust8@mailbox.example,Europe,app,sale,EUR,51.49,1.08,,gift
+ORD-10281,2026-09-07,eu.cust61@mailbox.example,Europe,web,sale,EUR,94.95,1.08,,
+ORD-10282,2026-09-07,uk.cust46@mailbox.example,UK,marketplace,sale,GBP,130.46,1.27,,
+ORD-10283,2026-09-07,ap.cust12@mailbox.example,APAC,app,sale,USD,53.90,1.0,,gift
+ORD-10284,2026-09-08,eu.cust37@mailbox.example,Europe,web,sale,EUR,62.14,1.08,,
+ORD-10285,2026-09-08,eu.cust39@mailbox.example,Europe,web,sale,EUR,238.12,1.08,,
+ORD-10286,2026-09-08,eu.cust31@mailbox.example,Europe,web,sale,EUR,149.27,1.08,,
+ORD-10287,2026-09-08,uk.cust17@mailbox.example,UK,web,sale,GBP,244.25,1.27,,
+ORD-10288,2026-09-09,no.cust57@mailbox.example,north america ,marketplace,sale,USD,262.52,1.0,,promo10
+ORD-10289,2026-09-09,no.cust75@mailbox.example,North America,web,sale,USD,175.76,1.0,,
+ORD-10290,2026-09-09,uk.cust18@mailbox.example,UK,web,sale,GBP,90.94,1.27,,
+ORD-10291,2026-09-09,ap.cust27@mailbox.example,APAC,app,sale,USD,87.41,1.0,,promo10
+RF-10244,2026-09-09,uk.cust24@mailbox.example,UK,app,refund,GBP,-176.02,1.27,ORD-10244,
+RF-10238,2026-09-09,eu.cust49@mailbox.example,Europe,web,refund,EUR,-48.05,1.08,ORD-10238,
+ORD-10292,2026-09-10,uk.cust4@mailbox.example,UK,web,sale,GBP,54.74,1.27,,
+ORD-10293,2026-09-10,uk.cust26@mailbox.example,United Kingdom,marketplace,sale,GBP,85.26,1.27,,
+ORD-20001,2026-09-10,qa.tester@ourshop.example,North America,web,sale,USD,999.00,1.0,,TEST ORDER
+ORD-10294,2026-09-11,no.cust19@mailbox.example,North America,marketplace,sale,USD,81.76,1.0,,
+ORD-10295,2026-09-11,no.cust5@mailbox.example,North America,app,sale,USD,121.45,1.0,,
+ORD-10296,2026-09-11,eu.cust70@mailbox.example,Europe,web,sale,EUR,108.94,1.08,,
+ORD-10297,2026-09-11,ap.cust39@mailbox.example,APAC,web,sale,USD,132.58,1.0,,gift
+RF-10224,2026-09-11,eu.cust57@mailbox.example,Europe,web,refund,EUR,-51.25,1.08,ORD-10224,
+ORD-10298,2026-09-12,uk.cust25@mailbox.example,UK,app,sale,GBP,44.24,1.27,,promo10
+ORD-10299,2026-09-12,uk.cust16@mailbox.example,UK,app,sale,GBP,94.35,1.27,,
+ORD-10300,2026-09-12,uk.cust20@mailbox.example,UK,marketplace,sale,GBP,78.16,1.27,,
+ORD-10301,2026-09-12,ap.cust23@mailbox.example,APAC,marketplace,sale,USD,77.98,1.0,,
+ORD-10302,2026-09-13,no.cust24@mailbox.example,North America,marketplace,sale,USD,74.71,1.0,,
+ORD-10303,2026-09-13,eu.cust52@mailbox.example,Europe,app,sale,EUR,56.33,1.08,,
+ORD-10304,2026-09-14,uk.cust29@mailbox.example,UK,marketplace,sale,GBP,151.65,1.27,,gift
+ORD-10305,2026-09-15,eu.cust9@mailbox.example,europe,app,sale,EUR,34.99,1.08,,gift
+ORD-10306,2026-09-15,uk.cust28@mailbox.example,UK,app,sale,GBP,100.72,1.27,,
+ORD-10307,2026-09-15,uk.cust44@mailbox.example,UK,app,sale,GBP,178.87,1.27,,gift
+RF-10272,2026-09-15,eu.cust2@mailbox.example,Europe,web,refund,EUR,-114.19,1.08,ORD-10272,
+ORD-10308,2026-09-16,no.cust81@mailbox.example,North America,web,sale,USD,215.01,1.0,,
+ORD-10309,2026-09-16,eu.cust12@mailbox.example,Europe,web,sale,EUR,43.18,1.08,,
+ORD-10310,2026-09-16,eu.cust28@mailbox.example,Europe,web,sale,EUR,114.00,1.08,,
+ORD-10311,2026-09-17,no.cust77@mailbox.example,North America,web,sale,USD,113.37,1.0,,
+ORD-10312,2026-09-17,no.cust47@mailbox.example,North America,app,sale,USD,57.45,1.0,,promo10
+ORD-10313,2026-09-17,no.cust10@mailbox.example,North America,app,sale,USD,158.78,1.0,,gift
+ORD-10314,2026-09-17,no.cust95@mailbox.example,North America,app,sale,USD,99.82,1.0,,
+ORD-10315,2026-09-17,no.cust42@mailbox.example,North America,app,sale,USD,147.97,1.0,,gift
+ORD-10316,2026-09-17,eu.cust71@mailbox.example,Europe,app,sale,EUR,37.31,1.08,,
+ORD-10317,2026-09-17,eu.cust67@mailbox.example,Europe,web,sale,EUR,114.97,1.08,,
+ORD-10318,2026-09-17,eu.cust63@mailbox.example,Europe,marketplace,sale,EUR,62.52,1.08,,gift
+ORD-10319,2026-09-17,eu.cust71@mailbox.example,Europe,web,sale,EUR,144.35,1.08,,
+ORD-10320,2026-09-17,no.cust42@mailbox.example,North America,app,sale,USD,90.78,1.0,,
+ORD-10321,2026-09-18,no.cust7@mailbox.example,N. America,web,sale,USD,133.79,1.0,,promo10
+ORD-10322,2026-09-18,ap.cust27@mailbox.example,APAC,marketplace,sale,USD,54.35,1.0,,
+ORD-10323,2026-09-18,ap.cust11@mailbox.example,APAC,app,sale,USD,185.33,1.0,,
+ORD-10324,2026-09-19,eu.cust9@mailbox.example,Europe,web,sale,EUR,148.41,1.08,,
+ORD-10325,2026-09-19,eu.cust57@mailbox.example,Europe,web,sale,EUR,94.65,1.08,,promo10
+ORD-10326,2026-09-19,eu.cust28@mailbox.example,Europe,web,sale,EUR,124.87,1.08,,
+ORD-10327,2026-09-19,ap.cust3@mailbox.example,APAC,web,sale,USD,75.79,1.0,,
+ORD-10328,2026-09-20,no.cust50@mailbox.example,N. America,marketplace,sale,USD,50.02,1.0,,
+ORD-10329,2026-09-20,no.cust7@mailbox.example,North America,web,sale,USD,100.22,1.0,,gift
+ORD-10330,2026-09-20,eu.cust77@mailbox.example,Europe,app,sale,EUR,115.99,1.08,,
+ORD-10331,2026-09-20,eu.cust31@mailbox.example,Europe,web,sale,EUR,73.15,1.08,,gift
+ORD-10332,2026-09-20,eu.cust14@mailbox.example,Europe,marketplace,sale,EUR,150.25,1.08,,promo10
+ORD-10333,2026-09-20,uk.cust46@mailbox.example,UK,app,sale,GBP,116.07,1.27,,
+RF-10268,2026-09-20,no.cust27@mailbox.example,North America,app,refund,USD,-105.18,1.0,ORD-10268,
+ORD-10334,2026-09-21,ap.cust19@mailbox.example,APAC,web,sale,USD,122.03,1.0,,promo10
+ORD-10335,2026-09-21,ap.cust16@mailbox.example,APAC,web,sale,USD,51.54,1.0,,promo10
+ORD-10336,2026-09-22,no.cust79@mailbox.example,North America,app,sale,USD,69.61,1.0,,
+ORD-10337,2026-09-22,no.cust72@mailbox.example,North America,web,sale,USD,42.49,1.0,,
+ORD-10338,2026-09-22,ap.cust50@mailbox.example,APAC,marketplace,sale,USD,112.55,1.0,,
+ORD-10339,2026-09-22,ap.cust14@mailbox.example,APAC ,marketplace,sale,USD,71.43,1.0,,
+RF-10289,2026-09-22,no.cust75@mailbox.example,North America,web,refund,USD,-175.76,1.0,ORD-10289,
+ORD-10340,2026-09-23,no.cust80@mailbox.example,North America,app,sale,USD,182.69,1.0,,
+ORD-10341,2026-09-23,eu.cust20@mailbox.example,Europe,app,sale,EUR,165.15,1.08,,
+ORD-10342,2026-09-23,eu.cust4@mailbox.example,Europe,app,sale,EUR,105.06,1.08,,
+ORD-10343,2026-09-23,uk.cust21@mailbox.example,UK,web,sale,GBP,126.03,1.27,,
+RF-10300,2026-09-23,uk.cust20@mailbox.example,UK,marketplace,refund,GBP,-78.16,1.27,ORD-10300,
+ORD-10344,2026-09-24,no.cust53@mailbox.example,North America,web,sale,USD,64.56,1.0,,
+ORD-10345,2026-09-24,no.cust35@mailbox.example,North America,app,sale,USD,205.44,1.0,,gift
+ORD-10346,2026-09-24,eu.cust68@mailbox.example,Europe,web,sale,EUR,23.36,1.08,,
+ORD-10347,2026-09-24,eu.cust75@mailbox.example,Europe,app,sale,EUR,39.13,1.08,,
+ORD-10348,2026-09-24,procurement26@bigcorp-apac.example,APAC,sales_assisted,sale,USD,11162.44,1.0,,bulk
+ORD-10349,2026-09-25,no.cust41@mailbox.example,North America,web,sale,USD,167.48,1.0,,
+ORD-10350,2026-09-25,no.cust85@mailbox.example,North America,app,sale,USD,175.53,1.0,,
+ORD-10351,2026-09-25,no.cust38@mailbox.example,north america ,app,sale,USD,185.28,1.0,,
+ORD-10352,2026-09-25,uk.cust39@mailbox.example,UK,web,sale,GBP,67.70,1.27,,
+ORD-10353,2026-09-25,uk.cust39@mailbox.example,UK,web,sale,GBP,64.47,1.27,,
+ ord-10352 ,2026-09-25,uk.cust39@mailbox.example,UK,web,sale,GBP,67.70,1.27,,
+ORD-10354,2026-09-26,no.cust76@mailbox.example,North America,web,sale,USD,60.21,1.0,,
+ORD-10355,2026-09-26,no.cust39@mailbox.example,North America,web,sale,USD,89.29,1.0,,
+ORD-10356,2026-09-26,eu.cust43@mailbox.example,Europe,marketplace,sale,EUR,124.01,1.08,,
+ORD-10357,2026-09-26,eu.cust19@mailbox.example,Europe,web,sale,EUR,59.10,1.08,,
+ORD-10358,2026-09-27,no.cust44@mailbox.example,North America,web,sale,USD,138.39,1.0,,
+ORD-10359,2026-09-27,no.cust11@mailbox.example,North America,web,sale,USD,84.21,1.0,,
+ORD-10360,2026-09-27,eu.cust22@mailbox.example,Europe,web,sale,EUR,50.71,1.08,,
+ORD-10361,2026-09-27,eu.cust5@mailbox.example,Europe,web,sale,EUR,58.51,1.08,,promo10
+ORD-10362,2026-09-27,ap.cust6@mailbox.example,APAC,app,sale,USD,36.21,1.0,,
+ORD-10363,2026-09-27,ap.cust18@mailbox.example,APAC,marketplace,sale,USD,96.58,1.0,,
+ORD-10364,2026-09-28,eu.cust46@mailbox.example,Europe,app,sale,EUR,84.37,1.08,,
+ORD-10365,2026-09-28,eu.cust46@mailbox.example,Europe,marketplace,sale,EUR,45.73,1.08,,
+ORD-10366,2026-09-28,eu.cust57@mailbox.example,Europe,app,sale,EUR,156.43,1.08,,
+ORD-10367,2026-09-28,uk.cust45@mailbox.example,UK,marketplace,sale,GBP,168.91,1.27,,gift
+ORD-10368,2026-09-28,eu.cust46@mailbox.example,Europe,web,sale,EUR,62.69,1.08,,
+ORD-10369,2026-09-29,no.cust81@mailbox.example,North America,web,sale,USD,261.98,1.0,,
+ORD-10370,2026-09-29,no.cust18@mailbox.example,North America,web,sale,USD,319.23,1.0,,
+ORD-10371,2026-09-29,eu.cust17@mailbox.example,Europe,web,sale,EUR,62.48,1.08,,
+ORD-10372,2026-09-29,ap.cust23@mailbox.example,APAC ,marketplace,sale,USD,116.67,1.0,,
+ORD-10373,2026-09-30,no.cust87@mailbox.example,North America,web,sale,USD,130.07,1.0,,promo10
+ORD-10374,2026-09-30,no.cust1@mailbox.example,North America,web,sale,USD,112.81,1.0,,
+ORD-10375,2026-09-30,eu.cust17@mailbox.example,Europe,app,sale,EUR,96.17,1.08,,gift
+RF-10374,2026-09-30,no.cust1@mailbox.example,North America,web,refund,USD,-112.81,1.0,ORD-10374,
+RF-10314,2026-09-30,no.cust95@mailbox.example,North America,app,refund,USD,-99.82,1.0,ORD-10314,
+ORD-10347,2026-09-24,eu.cust75@mailbox.example,Europe,app,sale,EUR,39.13,1.08,,
+ORD-10109,2026-07-25,no.cust60@mailbox.example,North America,app,sale,USD,125.56,1.0,,
+ORD-10030,2026-07-11,no.cust93@mailbox.example,N. America,web,sale,USD,76.49,1.0,,gift
+ORD-10119,2026-07-28,procurement69@bigcorp-apac.example,APAC,sales_assisted,sale,USD,10683.26,1.0,,bulk
+ORD-10121,2026-07-29,no.cust55@mailbox.example,North America,marketplace,sale,USD,189.96,1.0,,gift
+ORD-10244,2026-08-28,uk.cust24@mailbox.example,UK,app,sale,GBP,176.02,1.27,,promo10
+ORD-10209,2026-08-21,uk.cust30@mailbox.example,UK,web,sale,GBP,161.09,1.27,,
+ORD-10326,2026-09-19,eu.cust28@mailbox.example,Europe,web,sale,EUR,124.87,1.08,,
+ORD-10339,2026-09-22,ap.cust14@mailbox.example,APAC,marketplace,sale,USD,71.43,1.0,,
+ORD-10199,2026-08-18,ap.cust11@mailbox.example,APAC,web,sale,USD,95.92,1.0,,
+ORD-10229,2026-08-25,uk.cust7@mailbox.example,UK,web,sale,GBP,37.19,1.27,,
+ORD-10342,2026-09-23,eu.cust4@mailbox.example,Europe,app,sale,EUR,105.06,1.08,,
+ORD-10266,2026-09-02,eu.cust18@mailbox.example,EU,marketplace,sale,EUR,105.95,1.08,,promo10
+ORD-10134,2026-07-31,uk.cust6@mailbox.example,UK,app,sale,GBP,119.66,1.27,,
+ORD-10294,2026-09-11,no.cust19@mailbox.example,North America,marketplace,sale,USD,81.76,1.0,,

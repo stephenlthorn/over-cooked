@@ -1,0 +1,325 @@
+diff --git a/app/core/config.py b/app/core/config.py
+index ffc7012..73b1963 100644
+--- a/app/core/config.py
++++ b/app/core/config.py
+@@ -10,5 +10,9 @@
+     jwt_ttl_minutes: int = 30
+     pdf_renderer_url: str = "http://pdf-renderer:8080"
+ 
++    webhook_poll_interval_seconds: float = 2.0
++    webhook_max_attempts: int = 8
++    webhook_max_backoff_seconds: int = 3600
++
+ 
+ settings = Settings()
+diff --git a/app/services/webhooks.py b/app/services/webhooks.py
+index c6382f7..b11605f 100644
+--- a/app/services/webhooks.py
++++ b/app/services/webhooks.py
+@@ -1,22 +1,14 @@
+-import asyncio
+ import logging
++import time
+ import uuid
++from datetime import datetime, timezone
+ 
+-import httpx
+ from sqlalchemy import select
+ from sqlalchemy.ext.asyncio import AsyncSession
+ 
+-from app.models.webhook import WebhookEndpoint
++from app.models.webhook import WebhookDelivery, WebhookEndpoint
+ 
+ logger = logging.getLogger(__name__)
+-
+-
+-async def _post_event(url: str, payload: dict) -> None:
+-    try:
+-        async with httpx.AsyncClient(timeout=5.0) as client:
+-            await client.post(url, json=payload)
+-    except httpx.HTTPError:
+-        logger.exception("webhook post failed", extra={"url": url})
+ 
+ 
+ async def enqueue_event(
+@@ -26,6 +18,7 @@
+     event_type: str,
+     payload: dict,
+ ) -> int:
++    """Adds one delivery row per subscribed endpoint. Committed with the caller's transaction."""
+     result = await session.execute(
+         select(WebhookEndpoint).where(
+             WebhookEndpoint.org_id == org_id,
+@@ -33,7 +26,24 @@
+             WebhookEndpoint.event_types.any(event_type),
+         )
+     )
+-    endpoints = list(result.scalars())
+-    for endpoint in endpoints:
+-        asyncio.create_task(_post_event(endpoint.url, payload))
+-    return len(endpoints)
++    now = datetime.now(timezone.utc)
++    event = {
++        "id": f"evt_{uuid.uuid4().hex}",
++        "type": event_type,
++        "created": int(time.time()),
++        "data": payload,
++    }
++    deliveries = [
++        WebhookDelivery(
++            endpoint_id=endpoint.id,
++            org_id=org_id,
++            event_type=event_type,
++            payload=event,
++            status="pending",
++            attempts=0,
++            next_attempt_at=now,
++        )
++        for endpoint in result.scalars()
++    ]
++    session.add_all(deliveries)
++    return len(deliveries)
+diff --git a/app/workers/__main__.py b/app/workers/__main__.py
+new file mode 100644
+index 0000000..77c2509
+--- /dev/null
++++ b/app/workers/__main__.py
+@@ -0,0 +1,22 @@
++import asyncio
++import logging
++import signal
++
++from app.core.logging import configure_logging
++from app.db.engine import worker_session_factory
++from app.workers.webhook_dispatcher import WebhookDispatcher
++
++logger = logging.getLogger("app.workers")
++
++
++async def main() -> None:
++    configure_logging()
++    dispatcher = WebhookDispatcher(worker_session_factory)
++    loop = asyncio.get_running_loop()
++    for sig in (signal.SIGTERM, signal.SIGINT):
++        loop.add_signal_handler(sig, dispatcher.stop)
++    await dispatcher.run()
++
++
++if __name__ == "__main__":
++    asyncio.run(main())
+diff --git a/app/workers/webhook_dispatcher.py b/app/workers/webhook_dispatcher.py
+new file mode 100644
+index 0000000..02bcd13
+--- /dev/null
++++ b/app/workers/webhook_dispatcher.py
+@@ -0,0 +1,162 @@
++import asyncio
++import hashlib
++import hmac
++import ipaddress
++import json
++import logging
++import socket
++import time
++from datetime import datetime, timedelta, timezone
++from urllib.parse import urlsplit
++
++import httpx
++from sqlalchemy import select, update
++from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
++
++from app.core.config import settings
++from app.models.webhook import WebhookDelivery, WebhookEndpoint
++from app.observability.metrics import record_delivery_metric
++
++logger = logging.getLogger(__name__)
++
++BATCH_SIZE = 50
++
++
++class UnsafeDestination(Exception):
++    pass
++
++
++def sign_payload(secret: str, timestamp: int, payload: dict) -> str:
++    body = json.dumps(payload, sort_keys=True)
++    message = f"{timestamp}.{body}".encode()
++    return hmac.new(secret.encode(), message, hashlib.sha256).hexdigest()
++
++
++def assert_public_destination(url: str) -> None:
++    parts = urlsplit(url)
++    if parts.scheme != "https" or not parts.hostname:
++        raise UnsafeDestination(f"unsupported url: {url}")
++    for info in socket.getaddrinfo(parts.hostname, parts.port or 443):
++        address = ipaddress.ip_address(info[4][0])
++        if address.is_private or address.is_loopback or address.is_link_local:
++            raise UnsafeDestination(f"{parts.hostname} resolves to {address}")
++
++
++def retry_delay(attempts: int) -> timedelta:
++    return timedelta(seconds=min(settings.webhook_max_backoff_seconds, 10 * 2**attempts))
++
++
++class WebhookDispatcher:
++    def __init__(self, session_factory: async_sessionmaker[AsyncSession]) -> None:
++        self._session_factory = session_factory
++        self._client = httpx.AsyncClient(
++            timeout=httpx.Timeout(10.0, connect=3.0),
++            follow_redirects=True,
++            headers={"User-Agent": "Orchardline-Webhooks/1.0"},
++        )
++        self._stopping = asyncio.Event()
++        self._background: set[asyncio.Task] = set()
++
++    def stop(self) -> None:
++        self._stopping.set()
++
++    async def run(self) -> None:
++        logger.info("webhook dispatcher started")
++        while not self._stopping.is_set():
++            claimed = await self.dispatch_once()
++            if claimed == 0:
++                try:
++                    await asyncio.wait_for(
++                        self._stopping.wait(), timeout=settings.webhook_poll_interval_seconds
++                    )
++                except asyncio.TimeoutError:
++                    pass
++        await asyncio.gather(*self._background, return_exceptions=True)
++        await self._client.aclose()
++        logger.info("webhook dispatcher stopped")
++
++    async def dispatch_once(self) -> int:
++        async with self._session_factory() as session:
++            now = datetime.now(timezone.utc)
++            result = await session.execute(
++                select(WebhookDelivery)
++                .where(
++                    WebhookDelivery.status == "pending",
++                    WebhookDelivery.next_attempt_at <= now,
++                )
++                .order_by(WebhookDelivery.next_attempt_at)
++                .limit(BATCH_SIZE)
++            )
++            batch = list(result.scalars())
++            if not batch:
++                return 0
++            await session.execute(
++                update(WebhookDelivery)
++                .where(WebhookDelivery.id.in_([d.id for d in batch]))
++                .values(status="in_progress", locked_at=now)
++            )
++            await session.commit()
++
++            await asyncio.gather(*(self._deliver(session, d) for d in batch))
++            await session.commit()
++            return len(batch)
++
++    async def _deliver(self, session: AsyncSession, delivery: WebhookDelivery) -> None:
++        endpoint = await session.get(WebhookEndpoint, delivery.endpoint_id)
++        if endpoint is None or not endpoint.enabled:
++            delivery.status = "cancelled"
++            return
++        timestamp = int(time.time())
++        signature = sign_payload(endpoint.secret, timestamp, delivery.payload)
++        started = time.monotonic()
++        try:
++            assert_public_destination(endpoint.url)
++            response = await self._client.post(
++                endpoint.url,
++                json=delivery.payload,
++                headers={
++                    "Orchardline-Signature": f"t={timestamp},v1={signature}",
++                    "Orchardline-Event": delivery.event_type,
++                    "Orchardline-Delivery": str(delivery.id),
++                },
++            )
++        except UnsafeDestination as exc:
++            logger.warning(
++                "blocked webhook destination",
++                extra={"endpoint_id": str(endpoint.id), "reason": str(exc)},
++            )
++            delivery.status = "failed"
++            delivery.last_error = str(exc)
++            return
++        except httpx.HTTPError as exc:
++            self._schedule_retry(delivery, error=repr(exc))
++            return
++        delivery.last_status_code = response.status_code
++        delivery.duration_ms = int((time.monotonic() - started) * 1000)
++        if response.status_code >= 500:
++            self._schedule_retry(delivery, error=f"HTTP {response.status_code}")
++            return
++        delivery.status = "delivered"
++        delivery.delivered_at = datetime.now(timezone.utc)
++        self._emit_metric(endpoint, delivery)
++
++    def _schedule_retry(self, delivery: WebhookDelivery, *, error: str) -> None:
++        delivery.attempts += 1
++        delivery.last_error = error[:500]
++        if delivery.attempts >= settings.webhook_max_attempts:
++            delivery.status = "failed"
++            return
++        delivery.status = "pending"
++        delivery.next_attempt_at = datetime.now(timezone.utc) + retry_delay(delivery.attempts)
++
++    def _emit_metric(self, endpoint: WebhookEndpoint, delivery: WebhookDelivery) -> None:
++        task = asyncio.create_task(
++            record_delivery_metric(
++                org_id=endpoint.org_id,
++                event_type=delivery.event_type,
++                duration_ms=delivery.duration_ms,
++                attempts=delivery.attempts + 1,
++            )
++        )
++        self._background.add(task)
++        task.add_done_callback(self._background.discard)
+diff --git a/tests/workers/test_webhook_dispatcher.py b/tests/workers/test_webhook_dispatcher.py
+new file mode 100644
+index 0000000..cd49dc9
+--- /dev/null
++++ b/tests/workers/test_webhook_dispatcher.py
+@@ -0,0 +1,42 @@
++import hashlib
++import hmac
++import json
++
++import httpx
++import pytest
++import respx
++
++from app.workers.webhook_dispatcher import (
++    UnsafeDestination,
++    WebhookDispatcher,
++    assert_public_destination,
++    sign_payload,
++)
++
++pytestmark = pytest.mark.anyio
++
++
++def test_signature_matches_documented_scheme():
++    payload = {"type": "invoice.paid", "data": {"id": "inv_1"}}
++    expected = hmac.new(
++        b"whsec_test", f"1700000000.{json.dumps(payload, sort_keys=True)}".encode(), hashlib.sha256
++    ).hexdigest()
++    assert sign_payload("whsec_test", 1700000000, payload) == expected
++
++
++@pytest.mark.parametrize(
++    "url", ["http://example.com/hook", "https://127.0.0.1/hook", "https://10.0.0.8/hook"]
++)
++def test_rejects_unsafe_destinations(url):
++    with pytest.raises(UnsafeDestination):
++        assert_public_destination(url)
++
++
++@respx.mock
++async def test_dispatch_marks_delivery_delivered(session_factory, pending_delivery):
++    respx.post(pending_delivery.endpoint.url).mock(return_value=httpx.Response(200))
++    dispatcher = WebhookDispatcher(session_factory)
++    assert await dispatcher.dispatch_once() == 1
++    async with session_factory() as session:
++        refreshed = await session.get(type(pending_delivery), pending_delivery.id)
++        assert refreshed.status == "delivered"

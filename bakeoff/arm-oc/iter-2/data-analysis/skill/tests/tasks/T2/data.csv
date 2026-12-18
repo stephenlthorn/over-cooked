@@ -1,0 +1,500 @@
+ticket_id,created_at,customer_id,channel,subject,priority,agent,status,resolution_time,resolution_unit,csat
+TK-4001,2026-08-01 03:21,CUST-0133,email,Invoice question,low,Ben,solved,2.4,hours,0
+TK-4002,2026-08-01 05:32,CUST-0014,email,SSO setup,low,Ana,solved,3.1,hours,0
+TK-4003,2026-08-01 12:55,CUST-0241,phone,Invoice question,normal,Farah,solved,377,minutes,5
+TK-4004,2026-08-01 18:43,CUST-0244,email,Export is failing,high,Farah,solved,19.0,hours,5
+TK-4005,2026-08-02 06:43,CUST-0225,email,Webhook not firing,high,Farah,solved,7.4,hours,4
+TK-4006,2026-08-03 13:30,CUST-0211,chat,SSO setup,normal,Ben,solved,6.7,hours,5
+TK-4007,2026-08-03 17:24,CUST-0065,email,SSO setup,normal,Dara,solved,6.8,hours,4
+TK-4008,2026-08-04 11:09,CUST-0196,email,Data missing in report,high,Chidi,solved,8.0,hours,5
+TK-4009,2026-08-04 15:32,CUST-0228,phone,Webhook not firing,HIGH,Eli,solved,1984,minutes,3
+TK-4010,2026-08-04 16:46,CUST-0202,email,Cannot log in,high,Ben,solved,12.3,hours,1
+TK-4011,2026-08-04 22:35,CUST-0150,email,Data missing in report,normal,Ana,solved,16.9,hours,2
+TK-4012,2026-08-05 04:37,CUST-0166,email,Cannot log in,normal,Eli,solved,6.2,hours,0
+TK-4013,2026-08-05 08:11,CUST-0209,chat,Export is failing,high,Dara,solved,14.9,hours,0
+TK-4014,2026-08-05 08:19,CUST-0236,email,Export is failing,normal,Ana,solved,3.7,hours,4
+TK-4015,2026-08-05 22:43,CUST-0135,email,Invoice question,high,Chidi,solved,8.0,hours,3
+TK-4016,2026-08-06 03:31,CUST-0028,chat,Export is failing,low,Eli,solved,6.7,hours,5
+TK-4017,2026-08-06 05:30,CUST-0228,email,Dashboard slow,low,Farah,solved,2.8,hours,4
+TK-4018,2026-08-06 08:41,CUST-0221,email,Invoice question,low,Chidi,solved,4.7,hours,2
+TK-4019,2026-08-06 10:15,CUST-0097,chat,Add a seat,NORMAL,Ben,solved,9.7,hours,0
+TK-4020,2026-08-07 00:29,CUST-0046,email,Data missing in report,normal,Ben,solved,9.4,hours,3
+TK-4021,2026-08-07 04:12,CUST-0121,email,Invoice question,normal,Eli,solved,8.0,hours,4
+TK-4022,2026-08-07 10:28,CUST-0248,chat,SSO setup,normal,Ana,solved,6.6,hours,5
+TK-4023,2026-08-07 15:44,CUST-0238,email,Cannot log in,low,Dara,solved,3.5,hours,4
+TK-4024,2026-08-07 18:01,CUST-0049,phone,Export is failing,normal,Dara,solved,555,minutes,0
+TK-4025,2026-08-08 10:57,CUST-0125,chat,Invoice question,high,Ben,solved,48.9,hours,4
+TK-4026,2026-08-09 06:06,CUST-0188,email,SSO setup,normal,Farah,solved,8.5,hours,4
+TK-4027,2026-08-09 18:00,CUST-0177,chat,Cannot log in,low,Ben,solved,1.3,hours,3
+TK-4028,2026-08-10 03:49,CUST-0072,chat,SSO setup,high,Dara,solved,23.3,hours,2
+TK-4029,2026-08-10 04:41,CUST-0071,email,SSO setup,high,Ben,solved,28.6,hours,5
+TK-4030,2026-08-10 12:59,CUST-0098,chat,Dashboard slow,High,Ben,solved,14.7,hours,0
+TK-4031,2026-08-10 16:01,CUST-0069,chat,Data missing in report,normal,Dara,solved,25.3,hours,0
+TK-4032,2026-08-10 16:03,CUST-0198,chat,Cannot log in,high,Ben,solved,46.8,hours,0
+TK-4033,2026-08-10 16:47,CUST-0108,email,Export is failing,normal,Ana,solved,10.4,hours,0
+TK-4034,2026-08-10 21:23,CUST-0167,email,Cannot log in,high,Dara,solved,36.9,hours,5
+TK-4035,2026-08-10 21:33,CUST-0233,chat,Cannot log in,low,Ben,solved,2.8,hours,5
+TK-4036,2026-08-10 21:51,CUST-0191,email,Webhook not firing,normal,Chidi,solved,11.0,hours,0
+TK-4037,2026-08-11 04:17,CUST-0167,email,Invoice question,normal,Dara,solved,15.0,hours,3
+TK-4038,2026-08-11 04:55,CUST-0038,phone,Webhook not firing,Normal,Chidi,solved,443,minutes,0
+TK-4039,2026-08-11 12:57,CUST-0164,email,Dashboard slow,low,Ben,solved,2.1,hours,2
+TK-4040,2026-08-11 23:42,CUST-0203,phone,Dashboard slow,low,Ana,solved,248,minutes,0
+TK-4041,2026-08-12 13:09,CUST-0213,email,Add a seat,normal,Eli,solved,11.4,hours,0
+TK-4042,2026-08-13 02:16,CUST-0043,email,SSO setup,low,Eli,solved,4.3,hours,0
+TK-4043,2026-08-13 10:51,CUST-0169,email,Export is failing,normal,Eli,solved,29.1,hours,0
+TK-4044,2026-08-13 17:37,CUST-0215,chat,Cannot log in,normal,Farah,solved,5.2,hours,0
+TK-4045,2026-08-13 20:01,CUST-0205,email,Add a seat,High,Dara,solved,23.1,hours,0
+TK-4046,2026-08-13 20:19,CUST-0128,email,Dashboard slow,normal,Ana,solved,1.7,hours,0
+TK-4047,2026-08-13 23:07,CUST-0170,chat,Cannot log in,low,Eli,solved,1.8,hours,0
+TK-4048,2026-08-14 08:03,CUST-0207,chat,Webhook not firing,high,Farah,solved,8.6,hours,1
+TK-4049,2026-08-14 09:06,CUST-0152,chat,SSO setup,high,Ana,solved,21.2,hours,0
+TK-4050,2026-08-14 09:54,CUST-0118,email,Invoice question,high,Ana,solved,35.9,hours,0
+TK-4051,2026-08-14 20:00,CUST-0136,email,Add a seat,NORMAL,Ana,solved,21.7,hours,4
+TK-4052,2026-08-14 20:48,CUST-0009,email,SSO setup,high,Eli,solved,18.0,hours,0
+TK-4053,2026-08-14 22:35,CUST-0224,chat,Data missing in report,NORMAL,Farah,solved,9.6,hours,5
+TK-4054,2026-08-15 07:12,CUST-0086,chat,SSO setup,high,Ben,solved,18.9,hours,0
+TK-4055,2026-08-15 09:36,CUST-0131,email,Export is failing,low,Chidi,solved,3.0,hours,0
+TK-4056,2026-08-15 17:38,CUST-0063,email,Data missing in report,normal,Dara,solved,19.2,hours,3
+TK-4057,2026-08-16 02:53,CUST-0254,chat,Data missing in report,normal,Chidi,solved,2.6,hours,0
+TK-4058,2026-08-16 15:37,CUST-0135,chat,SSO setup,low,Ben,solved,2.9,hours,0
+TK-4059,2026-08-17 03:58,CUST-0246,email,Invoice question,normal,Ana,solved,1.3,hours,0
+TK-4060,2026-08-17 07:08,CUST-0021,email,SSO setup,normal,Eli,solved,25.0,hours,5
+TK-4061,2026-08-17 09:57,CUST-0125,chat,Invoice question,high,Ben,solved,16.9,hours,5
+TK-4062,2026-08-17 11:41,CUST-0193,chat,Invoice question,low,Eli,solved,1.4,hours,0
+TK-4063,2026-08-17 14:27,CUST-0153,phone,Data missing in report,high,Dara,solved,1756,minutes,0
+TK-4064,2026-08-17 20:49,CUST-0005,email,Add a seat,normal,Eli,solved,5.1,hours,0
+TK-4065,2026-08-18 01:40,CUST-0074,chat,SSO setup,high,Dara,solved,42.6,hours,0
+TK-4066,2026-08-18 03:23,CUST-0016,email,Dashboard slow,high,Chidi,solved,12.9,hours,5
+TK-4067,2026-08-18 03:39,CUST-0099,chat,Invoice question,normal,Chidi,solved,3.2,hours,4
+TK-4068,2026-08-18 03:56,CUST-0056,email,Data missing in report,normal,Dara,solved,4.6,hours,0
+TK-4069,2026-08-18 04:58,CUST-0224,phone,Dashboard slow,normal,Ben,solved,416,minutes,4
+TK-4070,2026-08-18 06:00,CUST-0161,email,Add a seat,normal,Chidi,solved,10.7,hours,5
+TK-4071,2026-08-18 06:10,CUST-0099,chat,Dashboard slow,normal,Dara,solved,2.5,hours,0
+TK-4072,2026-08-18 12:00,CUST-0218,phone,Export is failing,normal,Eli,solved,259,minutes,4
+TK-4073,2026-08-18 12:32,CUST-0092,phone,Cannot log in,low,Chidi,solved,513,minutes,3
+TK-4074,2026-08-18 13:50,CUST-0245,email,Webhook not firing,high,Chidi,solved,17.4,hours,4
+TK-4075,2026-08-18 20:55,CUST-0072,phone,Export is failing,low,Dara,solved,167,minutes,0
+TK-4076,2026-08-18 21:20,CUST-0252,email,Data missing in report,normal,Chidi,solved,4.8,hours,1
+TK-4077,2026-08-18 21:50,CUST-0125,phone,SSO setup,NORMAL,Farah,solved,685,minutes,4
+TK-4078,2026-08-18 22:24,CUST-0120,chat,Cannot log in,normal,Chidi,solved,35.3,hours,0
+TK-4079,2026-08-19 01:31,CUST-0168,phone,SSO setup,normal,Chidi,solved,1282,minutes,5
+TK-4080,2026-08-19 11:16,CUST-0045,email,Dashboard slow,low,Eli,solved,4.3,hours,0
+TK-4081,2026-08-20 03:45,CUST-0185,email,Invoice question,normal,Ben,solved,10.4,hours,0
+TK-4082,2026-08-20 05:50,CUST-0141,email,SSO setup,low,Chidi,solved,2.9,hours,5
+TK-4083,2026-08-21 04:39,CUST-0064,email,Export is failing,high,Eli,solved,47.5,hours,5
+TK-9002,2026-08-21 08:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4084,2026-08-21 08:37,CUST-0138,email,Webhook not firing,normal,Dara,solved,5.3,hours,5
+TK-4085,2026-08-21 12:43,CUST-0070,phone,Cannot log in,normal,Eli,solved,978,minutes,0
+TK-4086,2026-08-21 13:50,CUST-0107,chat,Data missing in report,normal,Ana,solved,18.1,hours,2
+TK-4087,2026-08-21 15:24,CUST-0105,phone,SSO setup,normal,Ana,solved,124,minutes,0
+TK-4088,2026-08-21 18:23,CUST-0007,email,Export is failing,normal,Dara,solved,10.9,hours,0
+TK-4089,2026-08-21 22:07,CUST-0019,phone,Add a seat,normal,Dara,solved,242,minutes,3
+TK-4090,2026-08-21 22:40,CUST-0164,chat,Export is failing,High,Chidi,solved,11.2,hours,3
+TK-4091,2026-08-22 00:44,CUST-0123,phone,Webhook not firing,low,Ben,solved,345,minutes,0
+TK-4092,2026-08-22 04:36,CUST-0125,email,Data missing in report,low,Ana,solved,6.8,hours,3
+TK-4093,2026-08-22 07:32,CUST-0144,chat,Dashboard slow,high,Ben,solved,11.8,hours,4
+TK-4094,2026-08-22 08:03,CUST-0003,email,Cannot log in,low,Dara,solved,17.6,hours,0
+TK-4095,2026-08-22 11:25,CUST-0049,email,Invoice question,normal,Ben,solved,7.0,hours,0
+TK-4096,2026-08-22 12:40,CUST-0100,email,Cannot log in,high,Eli,solved,26.0,hours,4
+TK-4097,2026-08-22 14:59,CUST-0060,email,Export is failing,normal,Ana,solved,4.9,hours,0
+TK-4098,2026-08-22 15:50,CUST-0020,chat,SSO setup,high,Dara,solved,21.0,hours,0
+TK-4099,2026-08-22 22:48,CUST-0129,email,SSO setup,high,Ben,solved,11.9,hours,0
+TK-4100,2026-08-23 02:02,CUST-0129,email,Dashboard slow,high,Ana,solved,9.2,hours,0
+TK-4101,2026-08-23 08:29,CUST-0240,email,Add a seat,normal,Ana,solved,10.2,hours,5
+TK-4102,2026-08-23 11:39,CUST-0107,chat,Add a seat,normal,Dara,solved,15.6,hours,0
+TK-4103,2026-08-23 16:37,CUST-0008,email,Data missing in report,low,Ben,solved,4.7,hours,0
+TK-4104,2026-08-23 17:04,CUST-0226,chat,Add a seat,normal,Farah,solved,7.8,hours,3
+TK-4105,2026-08-23 17:05,CUST-0196,email,Add a seat,LOW,Chidi,solved,9.0,hours,4
+TK-4106,2026-08-23 19:42,CUST-0056,chat,SSO setup,low,Ana,solved,5.0,hours,5
+TK-4107,2026-08-23 21:15,CUST-0185,email,Dashboard slow,high,Farah,solved,54.4,hours,0
+TK-4108,2026-08-24 02:10,CUST-0026,phone,Data missing in report,Normal,Ben,solved,694,minutes,0
+TK-4109,2026-08-24 04:32,CUST-0092,phone,Cannot log in,low,Chidi,solved,260,minutes,0
+TK-4110,2026-08-24 04:49,CUST-0133,chat,Invoice question,normal,Dara,solved,3.7,hours,0
+TK-4111,2026-08-24 05:44,CUST-0226,email,Export is failing,normal,Farah,solved,13.0,hours,5
+TK-9005,2026-08-24 11:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4112,2026-08-24 15:12,CUST-0015,phone,Invoice question,high,Eli,solved,4591,minutes,0
+TK-4113,2026-08-24 16:18,CUST-0071,phone,Invoice question,HIGH,Eli,solved,4233,minutes,5
+TK-4114,2026-08-24 19:35,CUST-0081,phone,Cannot log in,normal,Farah,solved,193,minutes,4
+TK-4115,2026-08-25 01:26,CUST-0254,email,Dashboard slow,normal,Dara,solved,9.5,hours,4
+TK-4116,2026-08-25 02:01,CUST-0033,chat,Data missing in report,low,Ana,solved,3.2,hours,5
+TK-4117,2026-08-25 02:15,CUST-0118,email,Export is failing,High,Farah,solved,58.3,hours,2
+TK-4118,2026-08-25 04:10,CUST-0185,email,Cannot log in,high,Ana,solved,10.0,hours,0
+TK-4119,2026-08-25 07:17,CUST-0150,email,Export is failing,normal,Eli,solved,2.1,hours,4
+TK-4120,2026-08-25 11:34,CUST-0139,chat,Webhook not firing,normal,Chidi,solved,6.5,hours,5
+TK-4121,2026-08-25 15:47,CUST-0084,chat,SSO setup,Normal,Chidi,solved,23.3,hours,0
+TK-4122,2026-08-25 21:04,CUST-0232,chat,Add a seat,low,Chidi,solved,5.7,hours,0
+TK-4123,2026-08-26 06:00,CUST-0228,chat,SSO setup,high,Dara,solved,26.6,hours,0
+TK-4124,2026-08-26 06:51,CUST-0046,chat,Invoice question,normal,Ana,solved,3.8,hours,5
+TK-4125,2026-08-26 08:09,CUST-0080,email,Export is failing,high,Ben,solved,10.3,hours,3
+TK-4126,2026-08-26 08:33,CUST-0056,email,Cannot log in,high,Chidi,solved,37.2,hours,4
+TK-4127,2026-08-26 08:55,CUST-0207,email,Webhook not firing,normal,Ben,solved,5.9,hours,5
+TK-4128,2026-08-26 12:54,CUST-0183,email,Cannot log in,high,Farah,solved,55.5,hours,0
+TK-4129,2026-08-26 13:29,CUST-0010,chat,Export is failing,low,Ben,solved,1.1,hours,0
+TK-4130,2026-08-26 16:11,CUST-0043,email,Dashboard slow,normal,Eli,solved,1.7,hours,4
+TK-4131,2026-08-27 00:08,CUST-0021,email,Export is failing,normal,Ben,solved,13.7,hours,0
+TK-4132,2026-08-27 03:57,CUST-0086,chat,Export is failing,high,Ana,solved,9.1,hours,0
+TK-4133,2026-08-27 07:00,CUST-0026,chat,SSO setup,high,Ben,solved,24.5,hours,5
+TK-4134,2026-08-27 21:09,CUST-0040,email,Export is failing,normal,Chidi,solved,7.2,hours,0
+TK-4135,2026-08-28 03:47,CUST-0051,email,Export is failing,normal,Farah,solved,15.7,hours,4
+TK-4136,2026-08-28 05:28,CUST-0120,phone,Data missing in report,normal,Farah,solved,316,minutes,0
+TK-4137,2026-08-28 06:47,CUST-0157,email,Add a seat,normal,Chidi,solved,17.0,hours,5
+TK-4138,2026-08-28 09:40,CUST-0054,email,Webhook not firing,low,Chidi,solved,3.0,hours,0
+TK-4139,2026-08-28 11:24,CUST-0134,email,Cannot log in,normal,Chidi,solved,10.5,hours,5
+TK-9007,2026-08-28 12:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4140,2026-08-28 13:34,CUST-0115,email,Add a seat,normal,Eli,solved,25.6,hours,5
+TK-4141,2026-08-28 22:24,CUST-0061,email,Dashboard slow,low,Farah,solved,3.1,hours,0
+TK-4142,2026-08-28 22:59,CUST-0159,email,Data missing in report,Normal,Farah,solved,12.2,hours,4
+TK-4143,2026-08-29 04:53,CUST-0077,email,Webhook not firing,normal,Eli,solved,4.0,hours,0
+TK-4144,2026-08-29 05:28,CUST-0219,chat,Dashboard slow,normal,Dara,solved,7.6,hours,0
+TK-4145,2026-08-29 06:52,CUST-0109,email,Cannot log in,high,Ana,solved,22.4,hours,0
+TK-4146,2026-08-29 07:20,CUST-0099,chat,Data missing in report,low,Farah,solved,1.2,hours,4
+TK-4147,2026-08-29 08:00,CUST-0008,email,Invoice question,normal,Dara,solved,12.8,hours,0
+TK-4148,2026-08-29 14:51,CUST-0139,phone,Export is failing,normal,Ana,solved,465,minutes,4
+TK-4149,2026-08-29 17:35,CUST-0212,chat,Webhook not firing,normal,Ana,solved,4.6,hours,0
+TK-4150,2026-08-30 03:47,CUST-0244,chat,Export is failing,Low,Dara,solved,0.5,hours,0
+TK-4151,2026-08-30 10:32,CUST-0185,email,SSO setup,low,Farah,solved,2.7,hours,0
+TK-4152,2026-08-30 13:09,CUST-0037,chat,Export is failing,high,Ben,solved,7.7,hours,0
+TK-4153,2026-08-30 13:49,CUST-0133,chat,Invoice question,normal,Dara,solved,18.7,hours,0
+TK-4154,2026-08-30 18:35,CUST-0200,email,Export is failing,normal,Eli,solved,7.8,hours,5
+TK-4155,2026-08-30 20:53,CUST-0017,email,Dashboard slow,normal,Chidi,solved,3.1,hours,0
+TK-4156,2026-08-31 05:21,CUST-0048,chat,Cannot log in,low,Ben,solved,1.5,hours,4
+TK-4157,2026-08-31 07:22,CUST-0207,chat,Data missing in report,normal,Chidi,solved,12.6,hours,4
+TK-4158,2026-08-31 08:18,CUST-0089,email,Data missing in report,normal,Ana,solved,5.9,hours,4
+TK-4159,2026-08-31 10:58,CUST-0150,chat,SSO setup,high,Dara,solved,7.7,hours,0
+TK-4160,2026-08-31 12:15,CUST-0118,email,Export is failing,high,Farah,solved,32.1,hours,0
+TK-4161,2026-08-31 23:28,CUST-0164,email,Cannot log in,low,Eli,solved,4.4,hours,3
+TK-4162,2026-09-01 06:01,CUST-0069,email,Add a seat,normal,Dara,solved,2.7,hours,5
+TK-4163,2026-09-01 12:45,CUST-0167,email,Webhook not firing,high,Ana,solved,25.9,hours,4
+TK-4164,2026-09-01 13:07,CUST-0102,chat,Add a seat,high,Ben,solved,7.3,hours,0
+TK-4165,2026-09-01 19:16,CUST-0088,email,Add a seat,normal,Dara,solved,3.0,hours,1
+TK-4166,2026-09-02 00:09,CUST-0055,chat,Data missing in report,high,Ana,solved,32.3,hours,0
+TK-4167,2026-09-02 03:33,CUST-0224,chat,Invoice question,High,Farah,solved,106.4,hours,0
+TK-4168,2026-09-02 05:03,CUST-0181,chat,Dashboard slow,normal,Ana,solved,24.9,hours,0
+TK-4169,2026-09-02 12:12,CUST-0084,chat,Webhook not firing,high,Ben,solved,10.1,hours,3
+TK-4170,2026-09-02 14:45,CUST-0115,phone,Cannot log in,normal,Farah,solved,882,minutes,4
+TK-4171,2026-09-02 16:40,CUST-0252,email,Data missing in report,high,Eli,solved,32.5,hours,0
+TK-4172,2026-09-02 20:33,CUST-0122,chat,Invoice question,low,Eli,solved,2.3,hours,4
+TK-4173,2026-09-02 22:20,CUST-0101,chat,Add a seat,normal,Farah,solved,36.0,hours,0
+TK-4174,2026-09-03 01:18,CUST-0002,chat,Invoice question,normal,Farah,solved,15.8,hours,4
+TK-4175,2026-09-03 01:41,CUST-0207,phone,Invoice question,high,Ben,solved,1271,minutes,0
+TK-4176,2026-09-03 12:32,CUST-0099,phone,Webhook not firing,normal,Ana,solved,483,minutes,0
+TK-4177,2026-09-04 05:14,CUST-0199,email,Cannot log in,high,Eli,solved,23.7,hours,0
+TK-4178,2026-09-04 10:05,CUST-0052,email,Invoice question,normal,Dara,solved,20.3,hours,0
+TK-4179,2026-09-04 10:45,CUST-0037,email,Invoice question,high,Eli,solved,25.5,hours,4
+TK-4180,2026-09-04 18:58,CUST-0188,email,SSO setup,normal,Chidi,solved,2.9,hours,5
+TK-4181,2026-09-05 00:50,CUST-0246,chat,Invoice question,normal,Ana,solved,8.2,hours,0
+TK-4182,2026-09-05 08:58,CUST-0220,chat,Webhook not firing,high,Farah,solved,8.2,hours,0
+TK-4183,2026-09-05 10:29,CUST-0108,phone,Webhook not firing,low,Ben,solved,100,minutes,1
+TK-4184,2026-09-05 10:52,CUST-0241,email,Cannot log in,normal,Eli,solved,15.1,hours,3
+TK-4185,2026-09-05 20:10,CUST-0089,email,Webhook not firing,normal,Dara,solved,2.5,hours,0
+TK-4186,2026-09-05 20:26,CUST-0128,phone,Data missing in report,normal,Farah,solved,1295,minutes,0
+TK-4187,2026-09-05 22:02,CUST-0222,email,SSO setup,normal,Farah,solved,22.2,hours,0
+TK-4188,2026-09-06 05:00,CUST-0210,email,Add a seat,HIGH,Dara,solved,24.5,hours,5
+TK-4189,2026-09-06 05:35,CUST-0185,email,Add a seat,normal,Chidi,solved,26.7,hours,0
+TK-4190,2026-09-06 06:08,CUST-0167,chat,Webhook not firing,high,Dara,solved,84.1,hours,4
+TK-4191,2026-09-06 22:01,CUST-0069,email,Add a seat,normal,Dara,solved,4.3,hours,0
+TK-4192,2026-09-07 01:01,CUST-0199,email,Export is failing,low,Farah,solved,1.7,hours,0
+TK-4193,2026-09-07 04:55,CUST-0029,email,Invoice question,normal,Ben,solved,17.2,hours,0
+TK-4194,2026-09-07 06:53,CUST-0052,chat,SSO setup,low,Dara,solved,6.1,hours,0
+TK-4195,2026-09-07 07:51,CUST-0072,chat,Data missing in report,low,Farah,solved,2.3,hours,5
+TK-4196,2026-09-07 08:41,CUST-0062,chat,Export is failing,high,Ben,solved,22.4,hours,4
+TK-4197,2026-09-07 11:33,CUST-0188,email,SSO setup,low,Eli,solved,3.0,hours,0
+TK-4198,2026-09-07 13:32,CUST-0066,chat,Data missing in report,low,Chidi,solved,6.9,hours,5
+TK-9003,2026-09-07 15:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4199,2026-09-07 19:40,CUST-0011,phone,Invoice question,high,Eli,solved,784,minutes,4
+TK-4200,2026-09-07 20:40,CUST-0014,phone,Export is failing,high,Ben,solved,1168,minutes,1
+TK-4201,2026-09-08 11:28,CUST-0164,email,Cannot log in,low,Eli,solved,1.9,hours,4
+TK-4202,2026-09-08 12:55,CUST-0228,email,Add a seat,high,Ben,solved,14.5,hours,0
+TK-4203,2026-09-08 19:17,CUST-0175,email,Export is failing,low,Farah,solved,2.6,hours,3
+TK-4204,2026-09-08 20:13,CUST-0106,chat,Cannot log in,LOW,Farah,solved,1.1,hours,0
+TK-4205,2026-09-09 01:50,CUST-0018,email,Export is failing,normal,Eli,solved,9.5,hours,3
+TK-4206,2026-09-09 03:42,CUST-0099,phone,Dashboard slow,high,Farah,solved,2997,minutes,4
+TK-4207,2026-09-09 06:43,CUST-0127,email,Dashboard slow,low,Ana,solved,7.5,hours,4
+TK-4208,2026-09-09 06:46,CUST-0064,chat,Export is failing,normal,Farah,solved,7.6,hours,4
+TK-4209,2026-09-09 12:14,CUST-0002,email,SSO setup,high,Dara,solved,9.8,hours,0
+TK-4210,2026-09-09 15:26,CUST-0039,email,Data missing in report,normal,Ana,solved,5.4,hours,4
+TK-4211,2026-09-09 19:57,CUST-0094,chat,Data missing in report,normal,Chidi,solved,6.5,hours,0
+TK-4212,2026-09-10 00:59,CUST-0257,chat,Cannot log in,high,Farah,solved,38.6,hours,0
+TK-4213,2026-09-10 01:54,CUST-0053,email,Dashboard slow,high,Farah,solved,4.9,hours,4
+TK-4214,2026-09-10 05:49,CUST-0006,email,Data missing in report,low,Eli,solved,1.3,hours,0
+TK-4215,2026-09-10 06:37,CUST-0229,phone,Cannot log in,high,Eli,solved,703,minutes,3
+TK-4216,2026-09-10 13:50,CUST-0016,email,Invoice question,Normal,Ben,solved,20.9,hours,0
+TK-4217,2026-09-10 23:33,CUST-0113,chat,Dashboard slow,low,Eli,solved,3.0,hours,0
+TK-4218,2026-09-11 03:41,CUST-0093,chat,Export is failing,low,Chidi,solved,4.2,hours,4
+TK-4219,2026-09-12 12:40,CUST-0150,chat,Dashboard slow,normal,Dara,solved,6.3,hours,4
+TK-4220,2026-09-12 14:53,CUST-0101,email,SSO setup,low,Ana,solved,1.7,hours,0
+TK-4221,2026-09-12 20:02,CUST-0014,email,Invoice question,high,Ana,solved,21.0,hours,0
+TK-4222,2026-09-12 20:42,CUST-0066,phone,Dashboard slow,low,Eli,solved,179,minutes,0
+TK-4223,2026-09-12 22:47,CUST-0015,email,Add a seat,high,Chidi,solved,7.5,hours,3
+TK-4224,2026-09-13 00:19,CUST-0121,chat,Data missing in report,high,Ben,solved,34.3,hours,0
+TK-4225,2026-09-13 01:32,CUST-0087,chat,Add a seat,high,Ben,solved,12.5,hours,5
+TK-4226,2026-09-13 04:08,CUST-0170,email,Add a seat,low,Eli,solved,2.1,hours,0
+TK-4227,2026-09-13 06:44,CUST-0101,phone,Webhook not firing,High,Ben,solved,1051,minutes,5
+TK-4228,2026-09-13 12:06,CUST-0160,email,Dashboard slow,high,Ben,solved,38.2,hours,0
+TK-4229,2026-09-13 13:20,CUST-0226,email,Webhook not firing,high,Ana,solved,25.1,hours,0
+TK-4230,2026-09-13 18:21,CUST-0236,email,Data missing in report,high,Eli,solved,11.7,hours,3
+TK-4231,2026-09-13 20:02,CUST-0252,email,Data missing in report,normal,Ana,solved,8.3,hours,0
+TK-4232,2026-09-13 23:25,CUST-0149,phone,Data missing in report,low,Chidi,solved,82,minutes,2
+TK-4233,2026-09-14 09:08,CUST-0043,email,Add a seat,low,Ana,solved,1.7,hours,0
+TK-4234,2026-09-14 10:02,CUST-0022,chat,Data missing in report,high,Ben,solved,22.4,hours,0
+TK-4235,2026-09-14 10:26,CUST-0184,email,Data missing in report,low,Dara,solved,1.5,hours,2
+TK-4236,2026-09-14 11:31,CUST-0196,phone,Add a seat,normal,Chidi,solved,642,minutes,4
+TK-4237,2026-09-15 04:09,CUST-0115,email,Add a seat,normal,Eli,solved,3.8,hours,5
+TK-4238,2026-09-15 04:52,CUST-0228,email,SSO setup,low,Chidi,solved,13.5,hours,5
+TK-4239,2026-09-15 06:00,CUST-0109,email,Add a seat,high,Ana,solved,11.5,hours,0
+TK-4240,2026-09-15 09:13,CUST-0070,email,Dashboard slow,Normal,Chidi,solved,7.9,hours,0
+TK-4241,2026-09-15 12:02,CUST-0094,chat,Invoice question,low,Eli,solved,0.7,hours,2
+TK-4242,2026-09-16 02:31,CUST-0200,chat,Data missing in report,high,Eli,solved,12.0,hours,0
+TK-4243,2026-09-16 12:10,CUST-0105,email,Cannot log in,normal,Chidi,solved,5.3,hours,3
+TK-4244,2026-09-16 15:57,CUST-0025,chat,Export is failing,low,Ana,solved,3.9,hours,1
+TK-4245,2026-09-16 21:43,CUST-0004,email,Dashboard slow,low,Chidi,solved,4.8,hours,4
+TK-4246,2026-09-17 12:12,CUST-0152,chat,Data missing in report,low,Eli,solved,4.3,hours,2
+TK-4247,2026-09-17 15:14,CUST-0006,email,Invoice question,normal,Ana,solved,4.3,hours,0
+TK-4248,2026-09-18 00:30,CUST-0204,chat,Data missing in report,normal,Dara,solved,9.7,hours,0
+TK-4249,2026-09-18 00:44,CUST-0109,email,Add a seat,low,Farah,solved,1.7,hours,0
+TK-4250,2026-09-18 04:47,CUST-0200,email,Export is failing,low,Eli,solved,5.0,hours,0
+TK-4251,2026-09-18 05:11,CUST-0196,chat,Dashboard slow,LOW,Ben,solved,1.5,hours,0
+TK-4252,2026-09-18 17:06,CUST-0031,chat,Export is failing,normal,Ben,solved,4.2,hours,0
+TK-4253,2026-09-18 17:12,CUST-0099,email,Add a seat,low,Eli,solved,4.4,hours,0
+TK-4254,2026-09-18 19:17,CUST-0033,email,Cannot log in,normal,Eli,solved,8.2,hours,4
+TK-4255,2026-09-18 22:41,CUST-0037,email,SSO setup,normal,Farah,solved,7.4,hours,5
+TK-4256,2026-09-19 05:40,CUST-0183,email,Add a seat,high,Chidi,solved,29.9,hours,4
+TK-4257,2026-09-19 06:10,CUST-0181,email,Webhook not firing,normal,Dara,solved,9.9,hours,3
+TK-4258,2026-09-19 07:53,CUST-0059,email,Cannot log in,NORMAL,Farah,solved,10.4,hours,0
+TK-4259,2026-09-19 19:03,CUST-0224,phone,SSO setup,low,Chidi,solved,565,minutes,0
+TK-4260,2026-09-19 20:32,CUST-0170,email,SSO setup,normal,Dara,solved,6.3,hours,5
+TK-4261,2026-09-19 23:09,CUST-0064,email,Invoice question,low,Ana,solved,3.7,hours,0
+TK-4262,2026-09-20 08:44,CUST-0138,email,SSO setup,low,Dara,solved,3.3,hours,5
+TK-4263,2026-09-20 11:37,CUST-0072,email,Cannot log in,low,Farah,solved,2.3,hours,0
+TK-4264,2026-09-20 12:22,CUST-0208,phone,SSO setup,low,Chidi,solved,454,minutes,4
+TK-4265,2026-09-20 16:52,CUST-0051,phone,SSO setup,low,Ana,solved,110,minutes,5
+TK-4266,2026-09-20 20:34,CUST-0228,email,Dashboard slow,normal,Eli,solved,4.8,hours,0
+TK-4267,2026-09-20 23:45,CUST-0096,phone,SSO setup,high,Chidi,solved,1443,minutes,0
+TK-4268,2026-09-21 00:59,CUST-0112,chat,Webhook not firing,low,Ana,solved,3.5,hours,0
+TK-4269,2026-09-21 10:52,CUST-0094,chat,Data missing in report,low,Eli,solved,3.8,hours,5
+TK-4270,2026-09-21 11:35,CUST-0119,email,Webhook not firing,high,Farah,solved,6.8,hours,4
+TK-4271,2026-09-21 11:52,CUST-0133,email,Export is failing,normal,Eli,solved,22.2,hours,4
+TK-9004,2026-09-21 13:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4272,2026-09-21 14:40,CUST-0064,email,Invoice question,low,Ana,solved,5.7,hours,5
+TK-4273,2026-09-21 20:19,CUST-0117,email,Export is failing,normal,Ana,solved,8.7,hours,4
+TK-9001,2026-09-21 23:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4274,2026-09-22 04:00,CUST-0046,email,Dashboard slow,low,Ana,solved,2.5,hours,3
+TK-4275,2026-09-22 04:37,CUST-0165,email,Dashboard slow,normal,Eli,solved,7.5,hours,5
+TK-4276,2026-09-22 05:41,CUST-0012,chat,Webhook not firing,low,Dara,solved,4.9,hours,4
+TK-4277,2026-09-22 07:09,CUST-0108,email,SSO setup,low,Ben,solved,5.1,hours,0
+TK-4278,2026-09-22 12:17,CUST-0127,chat,Invoice question,normal,Eli,solved,14.0,hours,5
+TK-4279,2026-09-22 18:28,CUST-0055,chat,Export is failing,high,Farah,solved,17.1,hours,0
+TK-4280,2026-09-22 22:30,CUST-0231,email,Cannot log in,LOW,Ana,solved,2.2,hours,2
+TK-4281,2026-09-23 04:58,CUST-0092,email,Webhook not firing,low,Ben,solved,3.6,hours,3
+TK-4282,2026-09-23 11:00,CUST-0068,email,Invoice question,normal,Eli,solved,5.3,hours,0
+TK-4283,2026-09-23 13:03,CUST-0224,phone,SSO setup,low,Chidi,solved,103,minutes,0
+TK-4284,2026-09-23 21:57,CUST-0224,chat,Add a seat,high,Dara,solved,22.2,hours,5
+TK-4285,2026-09-23 23:43,CUST-0138,phone,Cannot log in,low,Ana,solved,72,minutes,0
+TK-4286,2026-09-24 07:33,CUST-0220,email,Data missing in report,normal,Eli,solved,8.2,hours,0
+TK-4287,2026-09-24 08:48,CUST-0154,chat,Webhook not firing,high,Eli,solved,60.8,hours,0
+TK-4288,2026-09-24 09:47,CUST-0080,email,Invoice question,high,Chidi,solved,60.4,hours,5
+TK-4289,2026-09-24 11:01,CUST-0209,chat,Dashboard slow,low,Farah,solved,3.8,hours,5
+TK-4290,2026-09-24 11:02,CUST-0196,chat,Cannot log in,low,Chidi,solved,5.5,hours,5
+TK-4291,2026-09-25 01:11,CUST-0120,chat,SSO setup,high,Ben,solved,106.8,hours,0
+TK-4292,2026-09-25 13:21,CUST-0112,email,SSO setup,low,Ana,solved,3.7,hours,0
+TK-4293,2026-09-25 15:52,CUST-0125,chat,SSO setup,normal,Chidi,solved,5.3,hours,5
+TK-4294,2026-09-25 19:27,CUST-0216,phone,Data missing in report,normal,Farah,solved,849,minutes,1
+TK-4295,2026-09-26 12:20,CUST-0066,phone,Invoice question,high,Eli,solved,214,minutes,5
+TK-4296,2026-09-26 14:35,CUST-0028,phone,Dashboard slow,low,Chidi,solved,77,minutes,4
+TK-4297,2026-09-26 15:36,CUST-0114,email,Add a seat,low,Ben,solved,5.0,hours,1
+TK-4298,2026-09-26 22:27,CUST-0236,email,Cannot log in,low,Ana,solved,8.7,hours,0
+TK-4299,2026-09-27 03:04,CUST-0110,email,Dashboard slow,high,Ana,solved,26.9,hours,5
+TK-4300,2026-09-27 06:31,CUST-0095,email,Webhook not firing,low,Dara,solved,2.6,hours,5
+TK-4301,2026-09-27 09:06,CUST-0229,phone,Webhook not firing,normal,Ana,solved,406,minutes,3
+TK-4302,2026-09-27 14:03,CUST-0180,email,Webhook not firing,normal,Dara,solved,6.7,hours,4
+TK-4303,2026-09-28 01:18,CUST-0252,phone,Invoice question,low,Chidi,solved,275,minutes,0
+TK-4304,2026-09-28 03:35,CUST-0094,email,Data missing in report,normal,Eli,solved,5.1,hours,0
+TK-4305,2026-09-28 17:30,CUST-0177,email,Webhook not firing,low,Ben,solved,1.2,hours,5
+TK-4306,2026-09-29 00:17,CUST-0061,email,Data missing in report,normal,Farah,solved,4.7,hours,1
+TK-4307,2026-09-29 11:49,CUST-0029,chat,Cannot log in,Normal,Eli,solved,9.3,hours,0
+TK-4308,2026-09-29 12:46,CUST-0207,chat,Cannot log in,normal,Ben,solved,6.3,hours,0
+TK-4309,2026-09-29 20:26,CUST-0026,chat,SSO setup,low,Chidi,solved,5.6,hours,4
+TK-4310,2026-09-29 20:31,CUST-0030,chat,Dashboard slow,low,Farah,solved,2.4,hours,0
+TK-4311,2026-09-29 21:24,CUST-0147,email,Export is failing,high,Dara,solved,9.8,hours,0
+TK-4312,2026-09-30 00:34,CUST-0013,chat,Webhook not firing,low,Eli,solved,1.3,hours,0
+TK-4313,2026-09-30 12:44,CUST-0094,email,Data missing in report,normal,Ben,solved,4.2,hours,0
+TK-4314,2026-09-30 16:37,CUST-0225,email,Export is failing,low,Farah,solved,4.0,hours,5
+TK-4315,2026-10-01 07:58,CUST-0090,email,SSO setup,low,Ben,solved,5.1,hours,0
+TK-4316,2026-10-01 09:41,CUST-0189,chat,Cannot log in,normal,Farah,solved,12.6,hours,0
+TK-4317,2026-10-01 13:26,CUST-0055,chat,Add a seat,low,Dara,solved,2.8,hours,0
+TK-4318,2026-10-01 13:57,CUST-0192,email,SSO setup,normal,Ben,solved,6.8,hours,0
+TK-4319,2026-10-01 22:59,CUST-0010,email,Webhook not firing,low,Dara,solved,3.6,hours,4
+TK-4320,2026-10-02 01:02,CUST-0138,email,Add a seat,low,Ana,solved,2.8,hours,0
+TK-4321,2026-10-02 05:13,CUST-0127,email,Invoice question,high,Ben,solved,18.5,hours,4
+TK-4322,2026-10-02 13:05,CUST-0107,chat,Export is failing,normal,Eli,solved,40.7,hours,1
+TK-4323,2026-10-02 17:03,CUST-0215,email,Export is failing,low,Ben,solved,10.0,hours,0
+TK-4324,2026-10-02 23:59,CUST-0070,email,Dashboard slow,low,Dara,solved,4.5,hours,0
+TK-4325,2026-10-03 03:15,CUST-0047,chat,Add a seat,Low,Dara,solved,2.6,hours,0
+TK-9008,2026-10-03 19:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4326,2026-10-03 21:42,CUST-0192,email,Invoice question,normal,Eli,solved,7.7,hours,0
+TK-4327,2026-10-04 05:15,CUST-0204,email,Add a seat,low,Ana,solved,3.5,hours,0
+TK-4328,2026-10-04 06:12,CUST-0012,email,Webhook not firing,normal,Eli,solved,7.0,hours,5
+TK-4329,2026-10-04 21:34,CUST-0234,email,Data missing in report,low,Eli,solved,3.7,hours,5
+TK-4330,2026-10-05 03:07,CUST-0159,email,Webhook not firing,low,Ben,solved,1.5,hours,5
+TK-4331,2026-10-05 16:57,CUST-0249,phone,Dashboard slow,low,Farah,solved,65,minutes,0
+TK-4332,2026-10-06 06:51,CUST-0198,email,Cannot log in,normal,Ana,solved,10.2,hours,2
+TK-4333,2026-10-06 09:43,CUST-0072,chat,SSO setup,low,Ana,solved,2.6,hours,4
+TK-4334,2026-10-06 13:38,CUST-0247,phone,Cannot log in,low,Chidi,solved,153,minutes,0
+TK-4335,2026-10-06 14:18,CUST-0112,chat,Export is failing,low,Ben,solved,9.4,hours,4
+TK-4336,2026-10-06 14:26,CUST-0138,email,Add a seat,normal,Chidi,solved,23.1,hours,5
+TK-4337,2026-10-06 17:04,CUST-0173,email,Dashboard slow,low,Eli,solved,1.6,hours,4
+TK-9000,2026-10-06 18:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+TK-4338,2026-10-07 11:42,CUST-0066,email,Invoice question,normal,Farah,solved,4.1,hours,5
+TK-4339,2026-10-07 13:38,CUST-0247,chat,Add a seat,normal,Ben,solved,16.2,hours,3
+TK-4340,2026-10-07 17:40,CUST-0007,chat,Invoice question,low,Dara,solved,2.1,hours,0
+TK-4341,2026-10-07 19:17,CUST-0197,phone,Webhook not firing,NORMAL,Eli,solved,301,minutes,3
+TK-4342,2026-10-07 21:26,CUST-0253,phone,Add a seat,normal,Chidi,solved,1969,minutes,3
+TK-4343,2026-10-08 10:18,CUST-0194,email,Webhook not firing,low,Farah,solved,3.0,hours,5
+TK-4344,2026-10-08 15:24,CUST-0170,chat,Export is failing,normal,Dara,solved,9.7,hours,3
+TK-4345,2026-10-08 15:51,CUST-0151,chat,Webhook not firing,normal,Farah,solved,3.4,hours,4
+TK-4346,2026-10-08 15:56,CUST-0234,email,Dashboard slow,low,Eli,solved,1.9,hours,0
+TK-4347,2026-10-08 17:08,CUST-0211,email,Invoice question,low,Ana,solved,6.0,hours,0
+TK-4348,2026-10-09 00:02,CUST-0238,phone,Export is failing,low,Ben,solved,238,minutes,0
+TK-4349,2026-10-09 00:43,CUST-0232,phone,Data missing in report,low,Farah,solved,86,minutes,0
+TK-4350,2026-10-09 05:37,CUST-0203,email,Webhook not firing,low,Eli,solved,1.6,hours,0
+TK-4351,2026-10-09 12:38,CUST-0252,email,Export is failing,low,Chidi,solved,3.2,hours,0
+TK-4352,2026-10-09 13:36,CUST-0081,email,Dashboard slow,low,Farah,solved,3.4,hours,0
+TK-4353,2026-10-09 17:39,CUST-0070,email,Cannot log in,low,Ben,solved,5.5,hours,5
+TK-4354,2026-10-09 18:03,CUST-0231,email,Invoice question,normal,Ben,solved,15.1,hours,4
+TK-4355,2026-10-09 18:36,CUST-0108,email,Data missing in report,high,Dara,solved,107.4,hours,0
+TK-4356,2026-10-09 23:38,CUST-0204,email,Export is failing,low,Dara,solved,3.5,hours,0
+TK-4357,2026-10-10 00:19,CUST-0150,email,Add a seat,normal,Chidi,solved,10.1,hours,0
+TK-4358,2026-10-10 11:46,CUST-0015,email,Add a seat,low,Ben,solved,1.9,hours,4
+TK-4359,2026-10-10 17:07,CUST-0214,chat,SSO setup,normal,Dara,solved,4.9,hours,0
+TK-4360,2026-10-10 19:43,CUST-0242,chat,Invoice question,NORMAL,Ben,solved,5.6,hours,5
+TK-4361,2026-10-10 22:19,CUST-0241,email,Invoice question,low,Ben,solved,12.2,hours,5
+TK-4362,2026-10-11 02:00,CUST-0159,phone,Invoice question,high,Dara,solved,570,minutes,1
+TK-4363,2026-10-11 02:55,CUST-0098,chat,Cannot log in,low,Eli,solved,2.8,hours,0
+TK-4364,2026-10-11 08:32,CUST-0016,email,Dashboard slow,normal,Farah,solved,18.3,hours,0
+TK-4365,2026-10-11 16:05,CUST-0257,chat,SSO setup,high,Farah,solved,26.0,hours,2
+TK-4366,2026-10-11 16:30,CUST-0240,chat,Invoice question,low,Farah,solved,3.0,hours,0
+TK-4367,2026-10-11 17:23,CUST-0141,phone,Export is failing,low,Chidi,solved,216,minutes,4
+TK-4368,2026-10-11 20:46,CUST-0248,email,Webhook not firing,low,Eli,solved,1.8,hours,2
+TK-4369,2026-10-11 21:41,CUST-0230,email,Dashboard slow,low,Eli,solved,3.4,hours,5
+TK-4370,2026-10-11 22:17,CUST-0044,email,Invoice question,normal,Ana,solved,15.5,hours,0
+TK-4371,2026-10-12 08:10,CUST-0111,chat,Add a seat,normal,Eli,solved,10.2,hours,5
+TK-4372,2026-10-12 10:11,CUST-0004,email,Cannot log in,normal,Ana,solved,16.4,hours,1
+TK-4373,2026-10-12 12:55,CUST-0058,chat,SSO setup,high,Ben,solved,85.5,hours,4
+TK-4374,2026-10-12 14:10,CUST-0106,email,Invoice question,high,Eli,solved,18.4,hours,0
+TK-4375,2026-10-13 05:41,CUST-0099,email,Webhook not firing,normal,Ben,solved,15.3,hours,5
+TK-4376,2026-10-13 10:41,CUST-0065,email,Invoice question,normal,Ana,solved,8.4,hours,4
+TK-4377,2026-10-13 13:32,CUST-0170,chat,Cannot log in,low,Chidi,solved,6.5,hours,0
+TK-4378,2026-10-13 21:31,CUST-0059,phone,Webhook not firing,normal,Ben,solved,693,minutes,2
+TK-4379,2026-10-14 09:27,CUST-0049,email,Add a seat,high,Chidi,solved,16.8,hours,5
+TK-4380,2026-10-14 10:18,CUST-0074,phone,Export is failing,normal,Eli,solved,1424,minutes,0
+TK-4381,2026-10-14 10:24,CUST-0180,email,Data missing in report,low,Farah,solved,2.2,hours,0
+TK-4382,2026-10-14 11:30,CUST-0179,email,Dashboard slow,low,Ben,solved,2.0,hours,5
+TK-4383,2026-10-14 15:03,CUST-0085,email,Dashboard slow,normal,Chidi,solved,5.6,hours,2
+TK-4384,2026-10-14 15:51,CUST-0171,email,Cannot log in,normal,Dara,solved,1.5,hours,5
+TK-4385,2026-10-15 00:43,CUST-0245,email,Invoice question,low,Ana,solved,4.8,hours,0
+TK-4386,2026-10-15 03:07,CUST-0105,chat,Cannot log in,low,Ana,solved,3.1,hours,4
+TK-4387,2026-10-15 18:38,CUST-0243,email,Add a seat,low,Chidi,solved,2.4,hours,0
+TK-4388,2026-10-15 20:42,CUST-0009,email,Cannot log in,low,Dara,solved,4.3,hours,0
+TK-4389,2026-10-15 23:27,CUST-0008,chat,Invoice question,normal,Chidi,solved,6.7,hours,4
+TK-4390,2026-10-16 02:38,CUST-0065,email,Webhook not firing,low,Farah,solved,3.6,hours,0
+TK-4391,2026-10-16 11:46,CUST-0181,email,Dashboard slow,high,Ana,solved,60.9,hours,0
+TK-4392,2026-10-16 15:36,CUST-0036,chat,Export is failing,low,Ben,solved,6.8,hours,5
+TK-4393,2026-10-16 17:19,CUST-0012,phone,Dashboard slow,normal,Ben,solved,299,minutes,5
+TK-4394,2026-10-16 21:48,CUST-0133,phone,SSO setup,normal,Eli,solved,1171,minutes,4
+TK-4395,2026-10-16 22:11,CUST-0186,email,Webhook not firing,normal,Ana,solved,7.5,hours,3
+TK-4396,2026-10-17 08:49,CUST-0118,email,Data missing in report,normal,Ben,solved,7.2,hours,0
+TK-4397,2026-10-17 18:16,CUST-0195,chat,Data missing in report,normal,Chidi,solved,6.6,hours,0
+TK-4398,2026-10-17 18:37,CUST-0027,email,Invoice question,low,Ana,solved,10.9,hours,0
+TK-4399,2026-10-18 01:27,CUST-0125,chat,Data missing in report,normal,Eli,solved,2.6,hours,0
+TK-4400,2026-10-18 01:57,CUST-0152,chat,Cannot log in,low,Eli,solved,5.3,hours,0
+TK-4401,2026-10-18 02:42,CUST-0234,email,Cannot log in,low,Eli,solved,5.0,hours,0
+TK-4402,2026-10-18 06:40,CUST-0037,email,Data missing in report,low,Eli,solved,3.9,hours,0
+TK-4403,2026-10-18 09:56,CUST-0259,email,Add a seat,normal,Chidi,solved,9.1,hours,0
+TK-4404,2026-10-18 12:19,CUST-0150,email,Add a seat,normal,Chidi,solved,5.2,hours,1
+TK-4405,2026-10-18 15:29,CUST-0161,email,Webhook not firing,normal,Eli,solved,6.1,hours,4
+TK-4406,2026-10-18 17:47,CUST-0014,email,Data missing in report,low,Ana,solved,4.8,hours,0
+TK-4407,2026-10-18 22:12,CUST-0150,email,Invoice question,high,Eli,solved,86.2,hours,4
+TK-4408,2026-10-18 23:08,CUST-0048,chat,Add a seat,low,Eli,solved,4.4,hours,5
+TK-4409,2026-10-19 00:27,CUST-0008,chat,Invoice question,normal,Chidi,solved,3.5,hours,4
+TK-4410,2026-10-19 01:59,CUST-0205,chat,Invoice question,normal,Dara,solved,9.2,hours,0
+TK-4411,2026-10-19 02:13,CUST-0008,email,Dashboard slow,low,Ben,solved,1.1,hours,2
+TK-4412,2026-10-19 17:12,CUST-0074,chat,Data missing in report,low,Ben,solved,3.0,hours,3
+TK-4413,2026-10-20 13:43,CUST-0008,email,Export is failing,Normal,Farah,solved,4.8,hours,4
+TK-4414,2026-10-20 15:18,CUST-0151,phone,Data missing in report,normal,Farah,solved,1256,minutes,0
+TK-4415,2026-10-20 15:30,CUST-0131,email,SSO setup,low,Eli,solved,3.6,hours,5
+TK-4416,2026-10-20 16:08,CUST-0232,chat,SSO setup,low,Ben,solved,2.9,hours,0
+TK-4417,2026-10-22 10:37,CUST-0027,email,Invoice question,low,Ana,solved,7.7,hours,0
+TK-4418,2026-10-22 11:14,CUST-0159,chat,Export is failing,low,Eli,solved,1.4,hours,0
+TK-4419,2026-10-22 12:10,CUST-0002,email,Add a seat,normal,Farah,solved,7.0,hours,0
+TK-4420,2026-10-22 12:15,CUST-0198,phone,Dashboard slow,low,Chidi,solved,147,minutes,0
+TK-4421,2026-10-22 13:33,CUST-0190,email,Dashboard slow,low,Ben,solved,1.2,hours,4
+TK-4422,2026-10-22 15:23,CUST-0202,chat,SSO setup,normal,Ben,solved,11.7,hours,4
+TK-4423,2026-10-22 18:54,CUST-0074,email,Add a seat,low,Eli,solved,1.3,hours,0
+TK-4424,2026-10-22 23:38,CUST-0251,chat,Cannot log in,normal,Chidi,solved,3.5,hours,0
+TK-4425,2026-10-23 04:30,CUST-0158,email,SSO setup,normal,Ana,solved,8.2,hours,4
+TK-4426,2026-10-23 09:57,CUST-0046,chat,SSO setup,low,Ana,solved,1.7,hours,0
+TK-4427,2026-10-23 14:06,CUST-0177,email,Data missing in report,LOW,Dara,solved,0.9,hours,4
+TK-4428,2026-10-24 05:43,CUST-0086,email,Webhook not firing,low,Chidi,solved,8.3,hours,0
+TK-4429,2026-10-24 09:04,CUST-0157,chat,Webhook not firing,low,Ana,solved,5.5,hours,5
+TK-4430,2026-10-25 07:29,CUST-0140,email,Data missing in report,low,Ben,solved,4.4,hours,0
+TK-4431,2026-10-25 14:19,CUST-0173,phone,Export is failing,low,Ana,solved,75,minutes,0
+TK-4432,2026-10-25 17:13,CUST-0160,chat,Webhook not firing,Low,Ana,solved,5.9,hours,5
+TK-4433,2026-10-26 03:28,CUST-0022,chat,Dashboard slow,high,Ana,solved,30.8,hours,0
+TK-4434,2026-10-26 06:48,CUST-0239,phone,Cannot log in,normal,Ben,solved,520,minutes,0
+TK-4435,2026-10-26 09:40,CUST-0196,phone,Export is failing,Normal,Eli,solved,188,minutes,0
+TK-4436,2026-10-26 14:51,CUST-0251,chat,Webhook not firing,low,Chidi,solved,3.7,hours,0
+TK-4437,2026-10-26 16:43,CUST-0143,phone,Invoice question,high,Ben,solved,383,minutes,0
+TK-4438,2026-10-26 22:55,CUST-0074,email,Data missing in report,Low,Eli,solved,4.6,hours,0
+TK-4439,2026-10-27 01:48,CUST-0222,chat,Data missing in report,high,Eli,solved,31.3,hours,1
+TK-4440,2026-10-27 07:39,CUST-0122,email,SSO setup,low,Ben,solved,1.3,hours,4
+TK-4441,2026-10-27 07:48,CUST-0082,email,Export is failing,Normal,Ana,solved,5.5,hours,0
+TK-4442,2026-10-27 14:02,CUST-0244,email,Add a seat,low,Dara,solved,3.0,hours,1
+TK-4443,2026-10-27 16:59,CUST-0056,chat,Cannot log in,low,Dara,solved,2.8,hours,0
+TK-4444,2026-10-27 19:50,CUST-0129,phone,Add a seat,low,Farah,solved,243,minutes,0
+TK-4445,2026-10-28 02:01,CUST-0105,email,Dashboard slow,high,Dara,solved,27.3,hours,5
+TK-4446,2026-10-28 09:38,CUST-0169,email,Add a seat,low,Chidi,solved,1.6,hours,3
+TK-4447,2026-10-28 10:57,CUST-0232,phone,Add a seat,high,Eli,solved,4348,minutes,0
+TK-4448,2026-10-28 19:15,CUST-0113,phone,Webhook not firing,normal,Ana,solved,797,minutes,0
+TK-4449,2026-10-28 22:12,CUST-0084,email,Add a seat,normal,Eli,solved,3.2,hours,0
+TK-4450,2026-10-28 22:12,CUST-0022,chat,Export is failing,high,Farah,solved,24.7,hours,2
+TK-4451,2026-10-29 14:07,CUST-0251,email,Webhook not firing,normal,Farah,solved,17.9,hours,0
+TK-4452,2026-10-29 16:53,CUST-0098,phone,Webhook not firing,high,Dara,solved,3447,minutes,4
+TK-4453,2026-10-29 16:57,CUST-0065,phone,Data missing in report,normal,Farah,solved,571,minutes,0
+TK-4454,2026-10-29 18:36,CUST-0210,chat,Webhook not firing,low,Dara,solved,2.5,hours,0
+TK-4455,2026-10-29 23:46,CUST-0190,email,Webhook not firing,normal,Eli,solved,9.9,hours,5
+TK-4456,2026-10-30 03:40,CUST-0041,email,Export is failing,low,Eli,solved,3.6,hours,0
+TK-4457,2026-10-30 08:25,CUST-0020,email,Export is failing,low,Eli,solved,5.0,hours,0
+TK-4458,2026-10-30 09:13,CUST-0174,email,Invoice question,high,Ana,solved,26.3,hours,5
+TK-4459,2026-10-30 16:30,CUST-0149,email,Cannot log in,low,Dara,solved,5.4,hours,0
+TK-4460,2026-10-30 18:39,CUST-0157,chat,Export is failing,normal,Dara,solved,11.0,hours,4
+TK-4461,2026-10-31 00:10,CUST-0121,email,Dashboard slow,normal,Eli,solved,4.2,hours,0
+TK-4462,2026-11-01 03:29,CUST-0126,chat,Invoice question,low,Eli,solved,0.5,hours,0
+TK-4463,2026-11-01 05:06,CUST-0099,email,Dashboard slow,NORMAL,Chidi,solved,4.6,hours,4
+TK-4464,2026-11-01 08:04,CUST-0063,email,Data missing in report,high,Ben,open,-1,hours,0
+TK-4465,2026-11-01 14:13,CUST-0009,email,Data missing in report,low,Eli,solved,6.7,hours,1
+TK-4466,2026-11-02 04:16,CUST-0037,email,Add a seat,low,Farah,solved,5.7,hours,5
+TK-4467,2026-11-02 04:58,CUST-0099,phone,SSO setup,normal,Farah,open,-1,minutes,0
+TK-4468,2026-11-02 08:14,CUST-0166,email,Data missing in report,high,Ben,open,-1,hours,0
+TK-4469,2026-11-02 10:10,CUST-0092,email,Cannot log in,high,Chidi,open,-1,hours,0
+TK-4470,2026-11-02 11:29,CUST-0020,email,Data missing in report,low,Farah,open,-1,hours,0
+TK-9006,2026-11-03 01:00,QA-BOT,chat,TEST ticket please ignore,low,Eli,solved,1.0,hours,0
+ tk-4375 ,2026-10-13 05:41,CUST-0099,email,Webhook not firing,normal,Ben,solved,15.3,hours,5
+ tk-4425 ,2026-10-23 04:30,CUST-0158,email,SSO setup,normal,Ana,solved,8.2,hours,4
+ tk-4371 ,2026-10-12 08:10,CUST-0111,chat,Add a seat,normal,Eli,solved,10.2,hours,5
+ tk-4238 ,2026-09-15 04:52,CUST-0228,email,SSO setup,low,Chidi,solved,13.5,hours,5
+ tk-4176 ,2026-09-03 12:32,CUST-0099,phone,Webhook not firing,normal,Ana,solved,483,minutes,0
+ tk-4058 ,2026-08-16 15:37,CUST-0135,chat,SSO setup,low,Ben,solved,2.9,hours,0
+ tk-4242 ,2026-09-16 02:31,CUST-0200,chat,Data missing in report,high,Eli,solved,12.0,hours,0
+ tk-4228 ,2026-09-13 12:06,CUST-0160,email,Dashboard slow,high,Ben,solved,38.2,hours,0
+TK-4032,2026-08-10 16:03,CUST-0198,chat,Cannot log in,high,Ben,solved,46.8,hours,0
+TK-4227,2026-09-13 06:44,CUST-0101,phone,Webhook not firing,High,Ben,solved,1051,minutes,5
+TK-4338,2026-10-07 11:42,CUST-0066,email,Invoice question,normal,Farah,solved,4.1,hours,5
+TK-4221,2026-09-12 20:02,CUST-0014,email,Invoice question,high,Ana,solved,21.0,hours,0
+TK-4416,2026-10-20 16:08,CUST-0232,chat,SSO setup,low,Ben,solved,2.9,hours,0
+TK-4301,2026-09-27 09:06,CUST-0229,phone,Webhook not firing,normal,Ana,solved,406,minutes,3
+TK-4158,2026-08-31 08:18,CUST-0089,email,Data missing in report,normal,Ana,solved,5.9,hours,4
+TK-4007,2026-08-03 17:24,CUST-0065,email,SSO setup,normal,Dara,solved,6.8,hours,4
+TK-4434,2026-10-26 06:48,CUST-0239,phone,Cannot log in,normal,Ben,solved,520,minutes,0
+TK-4424,2026-10-22 23:38,CUST-0251,chat,Cannot log in,normal,Chidi,solved,3.5,hours,0
+TK-4455,2026-10-29 23:46,CUST-0190,email,Webhook not firing,normal,Eli,solved,9.9,hours,5
+TK-4380,2026-10-14 10:18,CUST-0074,phone,Export is failing,normal,Eli,solved,1424,minutes,0

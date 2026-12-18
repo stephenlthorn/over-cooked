@@ -1,0 +1,203 @@
+diff --git a/app/models/event.py b/app/models/event.py
+index da48747..cc6a48f 100644
+--- a/app/models/event.py
++++ b/app/models/event.py
+@@ -12,6 +12,7 @@ class Event(Base):
+ 
+     id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+     project_id: Mapped[int] = mapped_column(ForeignKey("projects.id"), index=True)
++    tenant_id: Mapped[int] = mapped_column(BigInteger, index=False)
+     name: Mapped[str] = mapped_column(String(80))
+     payload: Mapped[dict] = mapped_column(JSONB, default=dict)
+     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/routers/members.py b/app/routers/members.py
+new file mode 100644
+index 0000000..fc52405
+--- /dev/null
++++ b/app/routers/members.py
+@@ -0,0 +1,75 @@
++from typing import Literal
++
++from fastapi import APIRouter, Depends, HTTPException
++from pydantic import BaseModel
++from sqlalchemy import select
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.deps import get_membership, get_session, get_tenant
++from app.models.membership import Membership
++from app.services import audit
++
++router = APIRouter(prefix="/members", tags=["members"])
++
++ADMIN_ROLES = {"owner", "admin"}
++
++
++class RoleChange(BaseModel):
++    role: Literal["member", "admin"]
++
++
++class MemberOut(BaseModel):
++    id: int
++    user_id: int
++    role: str
++
++    model_config = {"from_attributes": True}
++
++
++async def _tenant_member(session: AsyncSession, tenant_id: int, member_id: int) -> Membership:
++    member = await session.scalar(
++        select(Membership).where(Membership.id == member_id, Membership.tenant_id == tenant_id)
++    )
++    if member is None:
++        raise HTTPException(status_code=404, detail="member not found")
++    return member
++
++
++@router.get("", response_model=list[MemberOut])
++async def list_members(tenant=Depends(get_tenant), session: AsyncSession = Depends(get_session)):
++    rows = await session.scalars(select(Membership).where(Membership.tenant_id == tenant.id))
++    return list(rows)
++
++
++@router.patch("/{member_id}/role", response_model=MemberOut)
++async def change_role(
++    member_id: int,
++    body: RoleChange,
++    actor: Membership = Depends(get_membership),
++    tenant=Depends(get_tenant),
++    session: AsyncSession = Depends(get_session),
++):
++    member = await _tenant_member(session, tenant.id, member_id)
++    if member.role not in ADMIN_ROLES:
++        raise HTTPException(status_code=403, detail="admin role required")
++    member.role = body.role
++    audit.record(session, actor_id=actor.user_id, action="member.role_changed", target_id=member.id)
++    await session.commit()
++    return member
++
++
++@router.delete("/{member_id}", status_code=204)
++async def remove_member(
++    member_id: int,
++    actor: Membership = Depends(get_membership),
++    tenant=Depends(get_tenant),
++    session: AsyncSession = Depends(get_session),
++):
++    if actor.role not in ADMIN_ROLES:
++        raise HTTPException(status_code=403, detail="admin role required")
++    member = await _tenant_member(session, tenant.id, member_id)
++    if member.role == "owner":
++        raise HTTPException(status_code=409, detail="cannot remove the owner")
++    await audit.record(session, actor_id=actor.user_id, action="member.removed", target_id=member.id)
++    await session.delete(member)
++    await session.commit()
+diff --git a/app/services/audit.py b/app/services/audit.py
+new file mode 100644
+index 0000000..83656e5
+--- /dev/null
++++ b/app/services/audit.py
+@@ -0,0 +1,8 @@
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.models.audit import AuditLog
++
++
++async def record(session: AsyncSession, *, actor_id: int, action: str, target_id: int) -> None:
++    session.add(AuditLog(actor_id=actor_id, action=action, target_id=target_id))
++    await session.flush()
+diff --git a/migrations/versions/0063_events_tenant_scope.py b/migrations/versions/0063_events_tenant_scope.py
+new file mode 100644
+index 0000000..fd0caf8
+--- /dev/null
++++ b/migrations/versions/0063_events_tenant_scope.py
+@@ -0,0 +1,42 @@
++"""events: denormalise tenant_id for tenant-scoped queries
++
++Revision ID: 0063
++Revises: 0062
++"""
++import sqlalchemy as sa
++from alembic import op
++
++revision = "0063"
++down_revision = "0062"
++branch_labels = None
++depends_on = None
++
++BATCH = 20_000
++
++
++def upgrade() -> None:
++    op.add_column("events", sa.Column("tenant_id", sa.BigInteger(), nullable=True))
++
++    conn = op.get_bind()
++    with op.get_context().autocommit_block():
++        while True:
++            result = conn.execute(
++                sa.text(
++                    "UPDATE events SET tenant_id = s.tenant_id FROM ("
++                    "  SELECT e.id, p.tenant_id FROM events e"
++                    "  JOIN projects p ON p.id = e.project_id"
++                    "  WHERE e.tenant_id IS NULL ORDER BY e.id LIMIT :n"
++                    ") AS s WHERE events.id = s.id"
++                ),
++                {"n": BATCH},
++            )
++            if result.rowcount == 0:
++                break
++
++    op.create_index("ix_events_tenant_created", "events", ["tenant_id", "created_at"])
++    op.alter_column("events", "tenant_id", nullable=False)
++
++
++def downgrade() -> None:
++    op.drop_index("ix_events_tenant_created", table_name="events")
++    op.drop_column("events", "tenant_id")
+diff --git a/tests/test_members.py b/tests/test_members.py
+new file mode 100644
+index 0000000..50921e9
+--- /dev/null
++++ b/tests/test_members.py
+@@ -0,0 +1,42 @@
++import pytest
++
++
++@pytest.mark.asyncio
++async def test_admin_can_demote_admin(client, admin_headers, make_member):
++    target = await make_member(role="admin")
++    resp = await client.patch(f"/members/{target.id}/role", json={"role": "member"}, headers=admin_headers)
++    assert resp.status_code == 200
++    assert resp.json()["role"] == "member"
++
++
++@pytest.mark.asyncio
++async def test_member_cannot_change_roles(client, member_headers, make_member):
++    target = await make_member(role="member")
++    resp = await client.patch(f"/members/{target.id}/role", json={"role": "admin"}, headers=member_headers)
++    assert resp.status_code == 403
++
++
++@pytest.mark.asyncio
++async def test_role_cannot_be_set_to_owner(client, admin_headers, make_member):
++    target = await make_member(role="admin")
++    resp = await client.patch(f"/members/{target.id}/role", json={"role": "owner"}, headers=admin_headers)
++    assert resp.status_code == 422
++
++
++@pytest.mark.asyncio
++async def test_member_in_other_tenant_is_404(client, admin_headers, foreign_member):
++    resp = await client.patch(f"/members/{foreign_member.id}/role", json={"role": "member"}, headers=admin_headers)
++    assert resp.status_code == 404
++
++
++@pytest.mark.asyncio
++async def test_remove_member_requires_admin(client, member_headers, make_member):
++    target = await make_member(role="member")
++    resp = await client.delete(f"/members/{target.id}", headers=member_headers)
++    assert resp.status_code == 403
++
++
++@pytest.mark.asyncio
++async def test_owner_cannot_be_removed(client, admin_headers, owner_member):
++    resp = await client.delete(f"/members/{owner_member.id}", headers=admin_headers)
++    assert resp.status_code == 409

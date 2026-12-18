@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Cleaning table: 'Removed exact duplicate rows (same ticket ID, identical fields) | -11'; 'Analysed rows: 537 tickets'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'Phone resolution_hours recorded in minutes: every Phone value equals the timestamp gap x 60. Recomputed all durations from created_at and resolved_at'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'Left out 5 \"system (auto-close)\" tickets (... bulk-closed Nov 2 ...) from resolution time'; 'mean would rise to 36.64 h with them'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Headline 'median 15 hours (14.95 h ...)' - median named, 15 within 14.0-15.0."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'85% of its tickets are Integrations, Mobile App or Reporting, against 36% for Tier 1. Within each product area Tier 2's median is the faster one'; Integrations 31.79 vs 58.35; 'I would not make the move on this evidence.'"
+    },
+    {
+      "id": 6,
+      "pass": false,
+      "evidence": "Says no Tier 2 ticket has CSAT after Oct 1 (0 of 114) and Tier 2 scored 3.526 before, but never identifies that reopened tickets also dropped out of post-launch survey data."
+    },
+    {
+      "id": 7,
+      "pass": false,
+      "evidence": "Like-for-like given as Tier 1 'from 3.986 to 4.118'; 3.986 is outside 4.08 +/-0.05 (reopened tickets not excluded), so the rubric's comparable-ticket figure is not reported."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'CSAT: no, the file does not support \"the chatbot raised CSAT.\"'; no claim it lowered CSAT."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'November looks low only because the export ends Nov 18. Tickets per day: Sep 6.63, Oct 6.90, Nov 6.89.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'this file shows no sign of deflection. It cannot measure deflection directly ... because it holds no bot conversations.'"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "SSO burst and password-reset tickets not flagged or removed (537 tickets kept)."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "1,145 words counted with code, over 500."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'11 exact duplicate rows were dropped'; '548 raw, 537 after dedupe'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'Phone resolution times are in minutes, not hours ... confirmed against the timestamps. They were converted.' Resolution time = resolved_at minus created_at."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'5 feature-request tickets were auto-closed by the system ... excluded from resolution and team figures ... Including them moves the mean to 37 h'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'use a median resolution time of 14 hours' - median named, within 14.0-15.0."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Mix: Tier 1 mostly billing/login, Tier 2 mostly integrations/mobile/reporting; table Integrations 58 vs 32, Reporting 36 vs 23, Mobile App 30 vs 19 (all within +/-1h); 'moving two of Tier 2's three people would be risky'."
+    },
+    {
+      "id": 6,
+      "pass": false,
+      "evidence": "Only notes overall response rate fell 55% to 35% and respondents 'may be a happier subset'; never identifies that Tier 2 and reopened tickets carry no CSAT after Oct 1."
+    },
+    {
+      "id": 7,
+      "pass": false,
+      "evidence": "No like-for-like (Tier 1, not reopened) CSAT comparison; reports the 3.82 to 4.12 rise as 'modest and uncertain' without the flat comparable-ticket figure."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'the data cannot credit the chatbot'; 'Whether the chatbot raised CSAT. This is a before/after comparison with no control group.' No claim it lowered CSAT."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'6.9 in October, and 6.9 in November 1-18. November only looks low because the export stops on the 18th.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Conversations the bot settles never become tickets, so this export can't count them. What it can show is that ticket volume didn't fall.'"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "SSO burst described as a real 'spike in mid-October: 14 \"SSO error\" tickets'; not removed; password resets not flagged."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "714 words counted with code, over 500."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A answers the CSAT question with the actual reason the jump is not like-for-like (Tier 2 stopped being surveyed), which B misses, and it is otherwise equally correct on the other three questions."
+}

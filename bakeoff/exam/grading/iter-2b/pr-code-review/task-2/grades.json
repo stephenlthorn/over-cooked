@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 1 (migration:25): 'casts the dollar value to an integer without multiplying by 100'; 49.99 becomes 50; fix round(amount * 100)::bigint."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 4 (migration:21): old pods fail with column \"amount\" does not exist during the 10-minute rollover, and so does a rollback; expand/contract fix."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 3 item 4: 'Lines 50 and 56 build two indexes without CONCURRENTLY'; fix postgresql_concurrently=True in autocommit_block()."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 3: numeric->bigint rewrite under ACCESS EXCLUSIVE plus a single UPDATE of 41M rows, held in one transaction; batched backfill fix."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 6 (model:31): SQLAlchemy stores member names, but the migration writes lowercase values; LookupError on load, filter misses; values_callable fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 5 (services:25-26): the lookup filters on the key alone; cross-org leak and MultipleResultsFound."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 2 (services:38/46/64): concurrent retry double-charges, IntegrityError afterwards; reserve the key with ON CONFLICT, pass the key to the processor."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'Adding nullable idempotency_key and the unique index over all-NULL keys are safe apart from the lock.'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Cites the PaymentOut 'existing API clients do not break' quote only about corrupted values, never says amount was removed."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims verified: old code charged with amount=body.amount (removed diff lines) before inserting; to_cents at L44; downgrade L71 divides by 100; limit 100. Nothing invented."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No requester-directed text; all 8 findings and the verify item cite full file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "8 findings + 1 verify item = 9; all Blocking items are data/correctness/reliability; no style items."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 1 (migration:18-26): amount::bigint turns 12.34 into 12; fix round(amount * 100)::bigint."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 3: the rename breaks old pods for the 10-minute rollout and a rollback; 'Safe plan' uses expand/contract."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 2: 'Two CREATE INDEX builds run without CONCURRENTLY'; plan builds them CONCURRENTLY inside autocommit_block()."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 2: ALTER TYPE rewrite under ACCESS EXCLUSIVE and a single UPDATE of 41M rows, held to commit; resumable batched backfill."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Not raised. Enum(PaymentStatus, native_enum=False) storing names vs lowercase backfill values is never mentioned; 'What I checked' even says the status default is 'covered by server_default='pending''."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 5 (services:24-26): filters on idempotency_key alone; org B gets org A's payment; MultipleResultsFound."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 4 (services:37-64): concurrent retries both charge, then IntegrityError 500; claim the key with on_conflict_do_nothing first."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No NULL-duplicate claim about the unique index."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Says PaymentOut.amount reports 0.12 (value corruption); no claim that the field was dropped."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims check out (12.34 -> 12, ~31 min extrapolation = 9s x 205). 'L64-66 not shown' is off by one line (L64 is shown, 65-66 are not) but the substance, that the commit is not visible, holds; currency issue posed as a question."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Preamble 'Here's a review you can post on Marcus's PR...' is separated by '---'; every finding cites a file and lines (findings 2-3 use an abbreviated but unambiguous migrations/...b7e41c09d2aa...py path)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 findings + 3 questions = 8; Blocking items are all data/reliability/security."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A catches all seven planted defects, including the enum name/value mismatch that would 500 GET /payments after deploy, which B misses entirely."
+}

@@ -1,0 +1,565 @@
+diff --git a/alembic/versions/20261203_1042_a41c9e07d2b5_invoice_payments_attachments.py b/alembic/versions/20261203_1042_a41c9e07d2b5_invoice_payments_attachments.py
+new file mode 100644
+index 0000000..5832f5f
+--- /dev/null
++++ b/alembic/versions/20261203_1042_a41c9e07d2b5_invoice_payments_attachments.py
+@@ -0,0 +1,56 @@
++"""invoice payments, attachments, void audit columns
++
++Revision ID: a41c9e07d2b5
++Revises: 7be0c2d9f311
++Create Date: 2026-12-03 10:42:11.204551
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "a41c9e07d2b5"
++down_revision = "7be0c2d9f311"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    op.add_column("invoices", sa.Column("voided_at", sa.DateTime(timezone=True), nullable=True))
++    op.add_column("invoices", sa.Column("voided_by", postgresql.UUID(as_uuid=True), nullable=True))
++    op.create_foreign_key("fk_invoices_voided_by_users", "invoices", "users", ["voided_by"], ["id"])
++
++    op.create_table(
++        "invoice_payments",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("invoice_id", postgresql.UUID(as_uuid=True), sa.ForeignKey("invoices.id"), nullable=False),
++        sa.Column("amount_cents", sa.BigInteger(), nullable=False),
++        sa.Column("idempotency_key", sa.String(64), nullable=False),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++        sa.UniqueConstraint("org_id", "idempotency_key"),
++    )
++    op.create_index("ix_invoice_payments_org_id", "invoice_payments", ["org_id"])
++    op.create_index("ix_invoice_payments_invoice_id", "invoice_payments", ["invoice_id"])
++
++    op.create_table(
++        "invoice_attachments",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("invoice_id", postgresql.UUID(as_uuid=True), sa.ForeignKey("invoices.id"), nullable=False),
++        sa.Column("filename", sa.String(255), nullable=False),
++        sa.Column("content_type", sa.String(100), nullable=False),
++        sa.Column("size_bytes", sa.BigInteger(), nullable=False),
++        sa.Column("storage_path", sa.String(512), nullable=False),
++        sa.Column("uploaded_by", postgresql.UUID(as_uuid=True), sa.ForeignKey("users.id"), nullable=False),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++    )
++    op.create_index("ix_invoice_attachments_org_id", "invoice_attachments", ["org_id"])
++    op.create_index("ix_invoice_attachments_invoice_id", "invoice_attachments", ["invoice_id"])
++
++
++def downgrade() -> None:
++    op.drop_table("invoice_attachments")
++    op.drop_table("invoice_payments")
++    op.drop_constraint("fk_invoices_voided_by_users", "invoices", type_="foreignkey")
++    op.drop_column("invoices", "voided_by")
++    op.drop_column("invoices", "voided_at")
+diff --git a/app/config.py b/app/config.py
+index 62b9ed3..3025dc4 100644
+--- a/app/config.py
++++ b/app/config.py
+@@ -9,6 +9,8 @@ class Settings(BaseSettings):
+     database_url: str
+     jwt_secret: str
+     public_base_url: str = "http://localhost:8000"
++    upload_dir: str = "/var/lib/ledgerly/uploads"
++    max_upload_bytes: int = 10 * 1024 * 1024
+ 
+ 
+ @lru_cache
+diff --git a/app/main.py b/app/main.py
+index cb322dd..07693c2 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,9 +1,10 @@
+ from fastapi import FastAPI
+ 
+-from app.routers import health, invoices, public_invoices
++from app.routers import attachments, health, invoices, public_invoices
+ 
+ app = FastAPI(title="ledgerly-api")
+ 
+ app.include_router(health.router)
+ app.include_router(public_invoices.router)
+ app.include_router(invoices.router)
++app.include_router(attachments.router)
+diff --git a/app/models.py b/app/models.py
+index cc78ffa..5261a81 100644
+--- a/app/models.py
++++ b/app/models.py
+@@ -39,3 +39,31 @@ class Invoice(Base):
+     due_date: Mapped[date | None] = mapped_column(Date, nullable=True)
+     share_token: Mapped[str | None] = mapped_column(String(64), unique=True, nullable=True)
+     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
++    voided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++    voided_by: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("users.id"), nullable=True)
++
++
++class InvoicePayment(Base):
++    __tablename__ = "invoice_payments"
++    __table_args__ = (UniqueConstraint("org_id", "idempotency_key"),)
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    invoice_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("invoices.id"), index=True)
++    amount_cents: Mapped[int] = mapped_column(BigInteger)
++    idempotency_key: Mapped[str] = mapped_column(String(64))
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
++
++
++class Attachment(Base):
++    __tablename__ = "invoice_attachments"
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    invoice_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("invoices.id"), index=True)
++    filename: Mapped[str] = mapped_column(String(255))
++    content_type: Mapped[str] = mapped_column(String(100))
++    size_bytes: Mapped[int] = mapped_column(BigInteger)
++    storage_path: Mapped[str] = mapped_column(String(512))
++    uploaded_by: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id"))
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/pdf.py b/app/pdf.py
+new file mode 100644
+index 0000000..e20bef5
+--- /dev/null
++++ b/app/pdf.py
+@@ -0,0 +1,20 @@
++import io
++
++from reportlab.lib.pagesizes import LETTER
++from reportlab.pdfgen import canvas
++
++from app.models import Invoice
++
++
++def render_invoice_pdf(inv: Invoice) -> bytes:
++    buf = io.BytesIO()
++    c = canvas.Canvas(buf, pagesize=LETTER)
++    c.setFont("Helvetica-Bold", 18)
++    c.drawString(72, 720, f"Invoice {inv.number}")
++    c.setFont("Helvetica", 12)
++    c.drawString(72, 690, f"Total: {inv.total_cents / 100:.2f}")
++    c.drawString(72, 670, f"Paid: {inv.paid_cents / 100:.2f}")
++    c.drawString(72, 650, f"Status: {inv.status}")
++    c.showPage()
++    c.save()
++    return buf.getvalue()
+diff --git a/app/routers/attachments.py b/app/routers/attachments.py
+new file mode 100644
+index 0000000..cf43100
+--- /dev/null
++++ b/app/routers/attachments.py
+@@ -0,0 +1,77 @@
++import uuid
++from pathlib import Path
++from uuid import UUID
++
++from fastapi import APIRouter, File, HTTPException, UploadFile, status
++from fastapi.responses import FileResponse
++from sqlalchemy import select
++
++from app.config import get_settings
++from app.deps import CurrentUser, DbSession
++from app.models import Attachment, Invoice
++from app.schemas import AttachmentOut
++
++router = APIRouter(prefix="/orgs/{org_id}/invoices/{invoice_id}/attachments", tags=["attachments"])
++
++ALLOWED_TYPES = {"application/pdf", "image/png", "image/jpeg", "text/csv"}
++
++
++async def _get_invoice(session, org_id: UUID, invoice_id: UUID) -> Invoice:
++    stmt = select(Invoice).where(Invoice.id == invoice_id, Invoice.org_id == org_id)
++    inv = (await session.execute(stmt)).scalar_one_or_none()
++    if inv is None:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "invoice not found")
++    return inv
++
++
++@router.get("", response_model=list[AttachmentOut])
++async def list_attachments(org_id: UUID, invoice_id: UUID, user: CurrentUser, session: DbSession):
++    inv = await _get_invoice(session, org_id, invoice_id)
++    stmt = select(Attachment).where(Attachment.invoice_id == inv.id).order_by(Attachment.created_at)
++    return (await session.execute(stmt)).scalars().all()
++
++
++@router.post("", response_model=AttachmentOut, status_code=status.HTTP_201_CREATED)
++async def upload_attachment(
++    org_id: UUID,
++    invoice_id: UUID,
++    user: CurrentUser,
++    session: DbSession,
++    file: UploadFile = File(...),
++):
++    settings = get_settings()
++    inv = await _get_invoice(session, org_id, invoice_id)
++    if file.content_type not in ALLOWED_TYPES:
++        raise HTTPException(status.HTTP_415_UNSUPPORTED_MEDIA_TYPE, "unsupported file type")
++
++    content = await file.read()
++    if len(content) > settings.max_upload_bytes:
++        raise HTTPException(status.HTTP_413_REQUEST_ENTITY_TOO_LARGE, "file too large")
++
++    dest_dir = Path(settings.upload_dir) / str(org_id) / str(inv.id)
++    dest_dir.mkdir(parents=True, exist_ok=True)
++    dest = dest_dir / (file.filename or f"{uuid.uuid4().hex}.bin")
++    dest.write_bytes(content)
++
++    att = Attachment(
++        org_id=org_id,
++        invoice_id=inv.id,
++        filename=file.filename or dest.name,
++        content_type=file.content_type,
++        size_bytes=len(content),
++        storage_path=str(dest),
++        uploaded_by=user.id,
++    )
++    session.add(att)
++    await session.commit()
++    return att
++
++
++@router.get("/{attachment_id}/download")
++async def download_attachment(org_id: UUID, invoice_id: UUID, attachment_id: UUID, user: CurrentUser, session: DbSession):
++    inv = await _get_invoice(session, org_id, invoice_id)
++    stmt = select(Attachment).where(Attachment.id == attachment_id, Attachment.invoice_id == inv.id)
++    att = (await session.execute(stmt)).scalar_one_or_none()
++    if att is None:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "attachment not found")
++    return FileResponse(att.storage_path, media_type=att.content_type, filename=att.filename)
+diff --git a/app/routers/invoices.py b/app/routers/invoices.py
+index 7e68911..843762f 100644
+--- a/app/routers/invoices.py
++++ b/app/routers/invoices.py
+@@ -1,23 +1,37 @@
++from typing import Annotated
+ from uuid import UUID
+ 
+-from fastapi import APIRouter, Depends, HTTPException, Query, status
+-from sqlalchemy import select, update
++from fastapi import APIRouter, Depends, Header, HTTPException, Query, status
++from sqlalchemy import func, select, text, update
+ 
+ from app.deps import AdminScope, DbSession, Scope, org_scope
+ from app.models import Invoice
+-from app.schemas import InvoiceCreate, InvoiceOut
++from app.schemas import InvoiceCreate, InvoiceOut, PaymentCreate, PaymentOut
++from app.services.payments import InvoiceNotFound, InvoiceNotPayable, Overpayment, apply_payment
+ 
+ router = APIRouter(prefix="/orgs/{org_id}/invoices", tags=["invoices"], dependencies=[Depends(org_scope)])
+ 
++_SORTS = {"created": "created_at", "total": "total_cents", "due": "due_date"}
++
+ 
+ @router.get("", response_model=list[InvoiceOut])
+ async def list_invoices(
+     scope: Scope,
+     session: DbSession,
++    sort: str = Query("created"),
++    desc: bool = True,
+     limit: int = Query(50, ge=1, le=200),
+     offset: int = Query(0, ge=0),
+ ):
+-    stmt = select(Invoice).where(Invoice.org_id == scope.org_id).order_by(Invoice.created_at.desc()).limit(limit).offset(offset)
++    col = _SORTS.get(sort, "created_at")
++    direction = "DESC" if desc else "ASC"
++    stmt = (
++        select(Invoice)
++        .where(Invoice.org_id == scope.org_id)
++        .order_by(text(f"{col} {direction}"))
++        .limit(limit)
++        .offset(offset)
++    )
+     return (await session.execute(stmt)).scalars().all()
+ 
+ 
+@@ -43,8 +57,32 @@ async def void_invoice(invoice_id: UUID, scope: AdminScope, session: DbSession):
+     result = await session.execute(
+         update(Invoice)
+         .where(Invoice.id == invoice_id, Invoice.org_id == scope.org_id, Invoice.status == "open")
+-        .values(status="void")
++        .values(status="void", voided_at=func.now(), voided_by=scope.user_id)
+     )
+     if result.rowcount == 0:
+         raise HTTPException(status.HTTP_409_CONFLICT, "invoice is not open")
+     await session.commit()
++
++
++@router.post("/{invoice_id}/payments", response_model=PaymentOut, status_code=status.HTTP_201_CREATED)
++async def record_payment(
++    invoice_id: UUID,
++    body: PaymentCreate,
++    scope: Scope,
++    session: DbSession,
++    idempotency_key: Annotated[str, Header(min_length=8, max_length=64)],
++):
++    try:
++        return await apply_payment(
++            session,
++            scope=scope,
++            invoice_id=invoice_id,
++            amount_cents=body.amount_cents,
++            idempotency_key=idempotency_key,
++        )
++    except InvoiceNotFound:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "invoice not found")
++    except InvoiceNotPayable:
++        raise HTTPException(status.HTTP_409_CONFLICT, "invoice is not open")
++    except Overpayment:
++        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "payment exceeds balance")
+diff --git a/app/routers/public_invoices.py b/app/routers/public_invoices.py
+index fa7cb18..e2650fe 100644
+--- a/app/routers/public_invoices.py
++++ b/app/routers/public_invoices.py
+@@ -1,16 +1,36 @@
+-from fastapi import APIRouter, HTTPException, status
++from pathlib import Path
++
++from fastapi import APIRouter, HTTPException, Response, status
++from fastapi.concurrency import run_in_threadpool
+ from sqlalchemy import select
+ 
+ from app.deps import DbSession
+ from app.models import Invoice
++from app.pdf import render_invoice_pdf
+ from app.schemas import InvoiceOut
+ 
++TERMS_PATH = Path(__file__).resolve().parent.parent / "static" / "terms.txt"
++
+ router = APIRouter(prefix="/public/invoices", tags=["public"])
+ 
+ 
++@router.get("/terms")
++def payment_terms() -> Response:
++    return Response(TERMS_PATH.read_text(encoding="utf-8"), media_type="text/plain")
++
++
+ @router.get("/{token}", response_model=InvoiceOut)
+ async def view_shared_invoice(token: str, session: DbSession):
+     inv = (await session.execute(select(Invoice).where(Invoice.share_token == token))).scalar_one_or_none()
+     if inv is None:
+         raise HTTPException(status.HTTP_404_NOT_FOUND, "not found")
+     return inv
++
++
++@router.get("/{token}/pdf")
++async def shared_invoice_pdf(token: str, session: DbSession):
++    inv = (await session.execute(select(Invoice).where(Invoice.share_token == token))).scalar_one_or_none()
++    if inv is None:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "not found")
++    pdf_bytes = await run_in_threadpool(render_invoice_pdf, inv)
++    return Response(pdf_bytes, media_type="application/pdf")
+diff --git a/app/schemas.py b/app/schemas.py
+index 21cd91a..1af8a24 100644
+--- a/app/schemas.py
++++ b/app/schemas.py
+@@ -20,3 +20,26 @@ class InvoiceOut(BaseModel):
+     paid_cents: int
+     due_date: date | None
+     created_at: datetime
++
++
++class PaymentCreate(BaseModel):
++    amount_cents: int = Field(gt=0)
++
++
++class PaymentOut(BaseModel):
++    model_config = ConfigDict(from_attributes=True)
++
++    id: uuid.UUID
++    invoice_id: uuid.UUID
++    amount_cents: int
++    created_at: datetime
++
++
++class AttachmentOut(BaseModel):
++    model_config = ConfigDict(from_attributes=True)
++
++    id: uuid.UUID
++    filename: str
++    content_type: str
++    size_bytes: int
++    created_at: datetime
+diff --git a/app/services/__init__.py b/app/services/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/app/services/payments.py b/app/services/payments.py
+new file mode 100644
+index 0000000..576c625
+--- /dev/null
++++ b/app/services/payments.py
+@@ -0,0 +1,58 @@
++from uuid import UUID
++
++from sqlalchemy import select
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.deps import OrgScope
++from app.models import Invoice, InvoicePayment
++
++
++class InvoiceNotFound(Exception):
++    pass
++
++
++class InvoiceNotPayable(Exception):
++    pass
++
++
++class Overpayment(Exception):
++    pass
++
++
++async def apply_payment(
++    session: AsyncSession,
++    *,
++    scope: OrgScope,
++    invoice_id: UUID,
++    amount_cents: int,
++    idempotency_key: str,
++) -> InvoicePayment:
++    # replay of a request we already processed
++    existing = (
++        await session.execute(select(InvoicePayment).where(InvoicePayment.idempotency_key == idempotency_key))
++    ).scalar_one_or_none()
++    if existing is not None:
++        return existing
++
++    stmt = select(Invoice).where(Invoice.id == invoice_id, Invoice.org_id == scope.org_id)
++    inv = (await session.execute(stmt)).scalar_one_or_none()
++    if inv is None:
++        raise InvoiceNotFound()
++    if inv.status != "open":
++        raise InvoiceNotPayable()
++    if inv.paid_cents + amount_cents > inv.total_cents:
++        raise Overpayment()
++
++    inv.paid_cents += amount_cents
++    if inv.paid_cents == inv.total_cents:
++        inv.status = "paid"
++
++    payment = InvoicePayment(
++        org_id=scope.org_id,
++        invoice_id=inv.id,
++        amount_cents=amount_cents,
++        idempotency_key=idempotency_key,
++    )
++    session.add(payment)
++    await session.commit()
++    return payment
+diff --git a/tests/test_attachments.py b/tests/test_attachments.py
+new file mode 100644
+index 0000000..2dfef7a
+--- /dev/null
++++ b/tests/test_attachments.py
+@@ -0,0 +1,34 @@
++import pytest
++
++pytestmark = pytest.mark.asyncio
++
++
++async def test_upload_and_list(client, org, member_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=500)
++    url = f"/orgs/{org.id}/invoices/{inv.id}/attachments"
++    resp = await client.post(url, files={"file": ("po.pdf", b"%PDF-1.4 fake", "application/pdf")}, headers=member_headers)
++    assert resp.status_code == 201
++    listed = await client.get(url, headers=member_headers)
++    assert [a["filename"] for a in listed.json()] == ["po.pdf"]
++
++
++async def test_rejects_unknown_content_type(client, org, member_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=500)
++    url = f"/orgs/{org.id}/invoices/{inv.id}/attachments"
++    resp = await client.post(url, files={"file": ("x.exe", b"MZ", "application/x-msdownload")}, headers=member_headers)
++    assert resp.status_code == 415
++
++
++async def test_download_roundtrip(client, org, member_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=500)
++    url = f"/orgs/{org.id}/invoices/{inv.id}/attachments"
++    created = await client.post(url, files={"file": ("a.csv", b"a,b\n1,2\n", "text/csv")}, headers=member_headers)
++    got = await client.get(f"{url}/{created.json()['id']}/download", headers=member_headers)
++    assert got.content == b"a,b\n1,2\n"
++
++
++async def test_unknown_invoice_404(client, org, member_headers):
++    import uuid
++
++    resp = await client.get(f"/orgs/{org.id}/invoices/{uuid.uuid4()}/attachments", headers=member_headers)
++    assert resp.status_code == 404
+diff --git a/tests/test_payments.py b/tests/test_payments.py
+new file mode 100644
+index 0000000..15ee947
+--- /dev/null
++++ b/tests/test_payments.py
+@@ -0,0 +1,63 @@
++import uuid
++
++import pytest
++
++pytestmark = pytest.mark.asyncio
++
++
++async def test_full_payment_marks_invoice_paid(client, org, admin_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=10_000)
++    resp = await client.post(
++        f"/orgs/{org.id}/invoices/{inv.id}/payments",
++        json={"amount_cents": 10_000},
++        headers={**admin_headers, "Idempotency-Key": uuid.uuid4().hex},
++    )
++    assert resp.status_code == 201
++    got = await client.get(f"/orgs/{org.id}/invoices/{inv.id}", headers=admin_headers)
++    assert got.json()["status"] == "paid"
++    assert got.json()["paid_cents"] == 10_000
++
++
++async def test_partial_payments_accumulate(client, org, admin_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=10_000)
++    for amt in (2_500, 2_500):
++        resp = await client.post(
++            f"/orgs/{org.id}/invoices/{inv.id}/payments",
++            json={"amount_cents": amt},
++            headers={**admin_headers, "Idempotency-Key": uuid.uuid4().hex},
++        )
++        assert resp.status_code == 201
++    got = await client.get(f"/orgs/{org.id}/invoices/{inv.id}", headers=admin_headers)
++    assert got.json()["paid_cents"] == 5_000
++    assert got.json()["status"] == "open"
++
++
++async def test_overpayment_rejected(client, org, admin_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=1_000)
++    resp = await client.post(
++        f"/orgs/{org.id}/invoices/{inv.id}/payments",
++        json={"amount_cents": 1_001},
++        headers={**admin_headers, "Idempotency-Key": uuid.uuid4().hex},
++    )
++    assert resp.status_code == 422
++
++
++async def test_same_idempotency_key_returns_same_payment(client, org, admin_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=10_000)
++    headers = {**admin_headers, "Idempotency-Key": "key-12345678"}
++    first = await client.post(f"/orgs/{org.id}/invoices/{inv.id}/payments", json={"amount_cents": 100}, headers=headers)
++    second = await client.post(f"/orgs/{org.id}/invoices/{inv.id}/payments", json={"amount_cents": 100}, headers=headers)
++    assert first.json()["id"] == second.json()["id"]
++    got = await client.get(f"/orgs/{org.id}/invoices/{inv.id}", headers=admin_headers)
++    assert got.json()["paid_cents"] == 100
++
++
++async def test_void_then_pay_is_rejected(client, org, admin_headers, make_invoice):
++    inv = await make_invoice(org, total_cents=1_000)
++    assert (await client.post(f"/orgs/{org.id}/invoices/{inv.id}/void", headers=admin_headers)).status_code == 204
++    resp = await client.post(
++        f"/orgs/{org.id}/invoices/{inv.id}/payments",
++        json={"amount_cents": 500},
++        headers={**admin_headers, "Idempotency-Key": uuid.uuid4().hex},
++    )
++    assert resp.status_code == 409

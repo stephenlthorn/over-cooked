@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Issue 1: guarantee 'capped by 11.1... (~$250)' and notice 'within 10 days after the filing's due date' while penalty notices arrive later; fix: 30 days after receipt of agency notice and 7.3 not subject to 11.1/11.2."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Issue 3: 5.2(c) lets Tallyfield pull 'any amount it decides you owe, or reasonably anticipates', no notice or dispute, includes $4,800 via Special Term 1, authorization lasts past termination; fix: 10 business days' notice and dispute, no anticipated amounts."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Issue 2: 8.4 puts notices/credit monitoring on customer and 11.2 excludes those costs 'even when the breach is entirely Tallyfield's fault'; fix makes Tallyfield pay, outside 11.2, with a separate $250,000/3x cap."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Issue 5: (c) covers 'any payroll or tax filing Tallyfield processed, with no exception for Tallyfield's own mistakes', '11.3 makes it uncapped'; fix carves out claims arising from Tallyfield's error/negligence."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Issue 6 and Key dates: leaving before 2029-01-31 'for any reason, including non-renewal' costs $4,800, despite 4.3; fix excludes 4.2 termination and prorates by 1/24 per month."
+    },
+    {
+      "id": 6,
+      "pass": false,
+      "evidence": "Low-priority note describes the 1.1 definition (contractors, former workers through Dec 31) but proposes no fix; no language or ask limits billing to workers paid that month or allows archiving."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Issue 4 covers both the $1,500 one-time export within 30 days then deletion, and the $1,200 Year-End Close Package if the end date is not Dec 31; fix: free export, 90 days read-only, year-end forms for wages processed."
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "evidence": "Low-priority note on 5.4 calls the interest 'Common in the industry' but then says 'More important: ask for a sentence that funds in custodial accounts are held for the benefit of Customer', which recommends negotiating 5.4."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "5.3 is mentioned only neutrally ('Fund the Customer Account early; Tallyfield may delay or cancel...'; checklist calls it favorable); no ask or risk."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Checked 2027-12-02, 2028-12-02, 2027-11-03, 2028-03-01, $250 minimum, $261 at 18, $2,700, quotes from 4.4, 5.2, 7.3, 8.4, 10.2, 11.1-11.3; no material misstatement found."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Must-fix issues 1-5 each have drafted replacement language."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Severity/Priority tiers ranked by cost; each must-fix explains worst case (e.g. ~$3,000 penalty vs $250 recovery); decoys not in top tier."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Issue 3: capped at ~$250 and notice 'within ten (10) days after the due date' while penalty notices arrive later; push-back 3 sets notice 30 days after receipt of agency notice and takes 7.3 out of 11.1."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Issue 4: debits for 'any other amounts that Tallyfield determines are owed' and 'reasonably anticipates', including penalties, 'lasts until 90 days after final payment', 'no invoice, notice or dispute step'; fix limits (c) to invoiced undisputed amounts with notice."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Issue 5: 8.4 customer pays notices and credit monitoring; '11.2 excludes those costs from Tallyfield's liability', 'even for Tallyfield's breach'; fix makes Tallyfield reimburse, deletes the 11.2 words, under a super-cap."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Issue 2: indemnify for claims about 'any payroll run, payment, or Tax Filing processed', 'no exception for Tallyfield's fault', uncapped via 11.3; fix excludes claims caused by Tallyfield."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Issue 6: $4,800 due 'for any reason, including non-renewal by Customer', 'Turns a 12-month term with a 30-day convenience exit into a 24-month lock'; fix prorates and excludes 4.2 and end-of-Initial-Term non-renewal."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Issue 13: contractors and former workers count through Dec 31 of the year they leave; push-back 13 deletes 'and former workers' or counts them only in the month of final payment."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Issue 7: $1,500 export within 30 days, access ends, plus no W-2/941/940 unless $1,200 package if not Dec 31; fix: free export, 90-day access, year-end filings for periods processed."
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "evidence": "Issue 9 (Should-fix) flags 'Agreement 5.3, 5.4' and push-back 9 says 'Add to Section 5.4' (trust and segregation language), which negotiates 5.4."
+    },
+    {
+      "id": 9,
+      "pass": false,
+      "evidence": "Issue 9 lists 5.3 in its Where column and quotes its 'Customer remains responsible' as a should-fix risk; coverage map marks '5.3, 5.4' as Flag. That is not 'standard or acceptable', even though section 5 elsewhere calls payroll funding standard."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Checked Dec 2, 2027/2028, Nov 3, 2027, $3,000, $7,500, $10,500, $8,700, $249/$261, and quotes; no material misstatement found."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "All seven must-fix issues have drafted Preferred and Fallback language in section 7."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Must-fix/Should-fix/Nice-to-have tiers in numbered order, each with a 'What it costs you' column; issue 9 (5.3/5.4) is Should-fix, not top tier."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B makes all seven planted issues must-fix or nice-to-have items with drafted fixes, including the $4,800 lock-in and the Active Employee billing definition. A demotes the lock-in to should-ask and gives no fix for the billing definition."
+}

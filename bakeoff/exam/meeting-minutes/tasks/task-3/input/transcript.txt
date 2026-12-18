@@ -1,0 +1,257 @@
+MEETING: Pinecrest Outfitters / Tallyline - Inventory sync failures escalation | DATE: Wednesday, November 18, 2026 | ATTENDEES: Renee Castillo (Pinecrest, VP Operations), Chris Bauer (Pinecrest, IT Integration Manager), Malik Johnson (Pinecrest, E-commerce Manager), Kris Bowers (Tallyline, Account Manager), Nadia Petrov (Tallyline, Director of Customer Escalations), Wes Tran (Tallyline, Senior Support Engineer), Hollis Grant (Tallyline, Engineering Manager, Integrations)
+[00:00:02] Kris Bowers: okay looks like we've got everyone hi all thanks for making time on short notice
+[00:00:19] Renee Castillo: well we didn't really have a choice did we
+[00:00:31] Kris Bowers: understood understood
+[00:00:36] Kris Bowers: um let me do quick intros on our side i've got Nadia Petrov who runs customer escalations Wes Tran from support who's been on your tickets and Hollis Grant who manages the integrations engineering team
+[00:01:11] Nadia Petrov: hi everyone
+[00:01:16] Hollis Grant: hello
+[00:01:21] Wes Tran: hi
+[00:01:25] Renee Castillo: and on our side it's me Chris Bauer from it and Malik Johnson who runs the web store
+[00:01:45] Malik Johnson: hey
+[00:01:49] Chris Bauer: hi
+[00:01:53] Renee Castillo: i'll be direct we've had three sync failures in eight days
+[00:02:07] Renee Castillo: every one of them oversold product on the website and black friday is in nine days
+[00:02:25] Renee Castillo: i need to leave this call knowing what happened and what you're doing about it before next friday
+[00:02:44] Kris Bowers: absolutely and that's exactly what we want to cover
+[00:02:56] Kris Bowers: first i just want to say um i already escalated this to our vp of engineering last night she's fully aware and she's the one who pulled Hollis in
+[00:03:26] Renee Castillo: okay
+[00:03:30] Kris Bowers: Wes do you want to walk through the timeline
+[00:03:42] Wes Tran: sure so um three incidents november ninth november thirteenth and then this monday the sixteenth
+[00:03:59] Wes Tran: in each case inventory updates from your warehouse system stopped reaching the shopify storefront for between two and six hours
+[00:04:21] Wes Tran: so the storefront kept selling units that were already gone
+[00:04:33] Malik Johnson: and to put a number on it we had about 12,000 orders oversold across the three incidents
+[00:04:52] Malik Johnson: we've been cancelling and apologizing all week my team's underwater
+[00:05:04] Renee Castillo: and we've given out about thirty eight thousand dollars in goodwill credits
+[00:05:19] Kris Bowers: i'm really sorry that's that's awful
+[00:05:28] Wes Tran: so what we know so far
+[00:05:36] Wes Tran: our sync connector sends inventory changes as webhooks to your middleware
+[00:05:50] Wes Tran: when your receiver returns an error we retry
+[00:06:00] Wes Tran: on november ninth we shipped a config change that lowered the retry count from ten to three and after three failures the event gets dropped instead of going to the dead letter queue
+[00:06:34] Hollis Grant: which should never have happened that was a bad change on our side
+[00:06:49] Chris Bauer: and our receiver was returning five oh threes because
+[00:07:01] Chris Bauer: [crosstalk] we were deploying
+[00:07:08] Wes Tran: [crosstalk] your deploys yeah
+[00:07:15] Chris Bauer: sorry yeah our middleware does rolling deploys and there's maybe ninety seconds where a node returns five oh three
+[00:07:36] Wes Tran: right so normally ten retries with backoff rides that out but three doesn't
+[00:07:51] Renee Castillo: so it's your config change
+[00:07:59] Hollis Grant: the root trigger is our config change yes your deploys made it visible but our system should have handled it
+[00:08:20] Renee Castillo: okay i appreciate you saying that
+[00:08:29] Kris Bowers: and um given the impact Renee we're going to credit your full december invoice
+[00:08:45] Renee Castillo: okay that's a start
+[00:08:52] Malik Johnson: that doesn't cover the thirty eight k though
+[00:09:03] Kris Bowers: understood we can talk about that
+[00:09:12] Renee Castillo: let's talk about the weekend first
+[00:09:21] Renee Castillo: here's where i am honestly
+[00:09:29] Renee Castillo: i don't trust the sync right now so for black friday weekend we're turning tallyline sync off
+[00:09:48] Renee Castillo: Malik's team will run manual inventory buffers on the storefront friday through monday
+[00:10:03] Malik Johnson: um okay
+[00:10:08] Renee Castillo: that's my decision for the weekend sync off
+[00:10:19] Kris Bowers: we understand
+[00:10:24] Hollis Grant: can i at least explain what we're doing on the fix before you lock that
+[00:10:41] Renee Castillo: go ahead but that's where i'm at
+[00:10:51] Hollis Grant: so two things
+[00:10:57] Hollis Grant: one we reverted the retry config on monday after the third incident so you're back on ten retries with the dead letter queue
+[00:11:21] Hollis Grant: two we're shipping a hotfix that adds an alert if any event lands in the dead letter queue for your tenant and replays it automatically
+[00:11:47] Hollis Grant: the hotfix goes to your tenant tomorrow night thursday
+[00:11:59] Chris Bauer: what time tomorrow night
+[00:12:06] Hollis Grant: ten pm central is our usual window
+[00:12:16] Chris Bauer: i need to approve that window on our side because we have a code freeze for the holidays
+[00:12:36] Chris Bauer: i'll get the change approved by noon tomorrow
+[00:12:46] Hollis Grant: perfect
+[00:12:50] Wes Tran: and i'd like to write up the root cause analysis i've been on this since the first ticket
+[00:13:10] Wes Tran: i can have a draft rca by friday
+[00:13:21] Kris Bowers: great thanks Wes
+[00:13:27] Renee Castillo: i want that rca in writing and i want it to say what you're changing so this doesn't happen again
+[00:13:49] Wes Tran: absolutely
+[00:13:53] Malik Johnson: if this had happened on black friday itself we'd be on the phone with lawyers right now not you
+[00:14:14] Renee Castillo: yeah honestly
+[00:14:19] Kris Bowers: understood and we don't want to get anywhere near that
+[00:14:31] Wes Tran: so um chris can you export the webhook receiver logs from your side for the three windows
+[00:14:50] Wes Tran: the nginx access logs specifically so we can match request ids
+[00:15:04] Chris Bauer: yeah i can pull those tomorrow morning
+[00:15:13] Wes Tran: great just drop them in the shared folder
+[00:15:24] Chris Bauer: will do
+[00:15:29] Malik Johnson: can i ask how do we know the dropped events are all of them like how do we know there weren't others we didn't notice
+[00:15:55] Wes Tran: that's a good question we're comparing your warehouse system's change log against what we delivered
+[00:16:13] Wes Tran: so far the three windows are the only gaps
+[00:16:24] Malik Johnson: so far
+[00:16:29] Wes Tran: so far yeah we're still going back to october
+[00:16:41] Renee Castillo: i want to know if there are more
+[00:16:51] Wes Tran: understood
+[00:16:56] Nadia Petrov: okay i want to jump in on a few things here
+[00:17:09] Nadia Petrov: first on the rca thank you Wes but for a sev one our process is the rca comes from the incident commander which on this one is me
+[00:17:38] Nadia Petrov: i'll own the rca Wes you're my main contributor for the technical sections
+[00:17:53] Wes Tran: yep that works
+[00:17:59] Nadia Petrov: i'll send a preliminary rca this friday and the final rca two weeks from today
+[00:18:17] Renee Castillo: okay
+[00:18:21] Nadia Petrov: the preliminary will have the timeline and the immediate fixes the final will have the systemic changes and sign off from our cto
+[00:18:45] Renee Castillo: i want the final before end of quarter
+[00:18:56] Nadia Petrov: it will be well before that
+[00:19:05] Nadia Petrov: second and i'm sorry Kris i need to correct something
+[00:19:17] Nadia Petrov: i can't commit to a full month credit on this call
+[00:19:31] Nadia Petrov: service credits under your contract are calculated off the sla terms and they need finance sign off
+[00:19:49] Nadia Petrov: the credit amount will be in the final rca i'm not going to promise a number today that i then have to walk back
+[00:20:15] Kris Bowers: that's fair i got ahead of myself sorry Renee
+[00:20:26] Renee Castillo: so there's no credit
+[00:20:33] Nadia Petrov: there will be a credit i just can't tell you the amount today
+[00:20:49] Renee Castillo: that's not great
+[00:20:55] Nadia Petrov: i understand
+[00:21:00] Malik Johnson: and the thirty eight k in goodwill
+[00:21:10] Nadia Petrov: please send us the breakdown and we'll look at it as part of the same review i'm not promising it's covered
+[00:21:32] Malik Johnson: okay i'll send it
+[00:21:39] Nadia Petrov: thank you
+[00:21:44] Renee Castillo: okay so back to the weekend
+[00:21:53] Renee Castillo: Malik talk to me about what manual actually looks like
+[00:22:06] Malik Johnson: honestly i've been thinking about it while they talked and i'm worried
+[00:22:20] Malik Johnson: last black friday we did about forty thousand orders over the weekend
+[00:22:34] Malik Johnson: if sync is off my team has to manually adjust stock on the storefront from the warehouse reports
+[00:22:54] Malik Johnson: the warehouse reports come every four hours we'd be flying blind in between
+[00:23:09] Malik Johnson: i think we'd oversell more with sync off than with sync on
+[00:23:24] Chris Bauer: yeah and it's eight people on Malik's team for like four thousand skus
+[00:23:39] Malik Johnson: it's seven actually Jordan's out
+[00:23:47] Renee Castillo: hm
+[00:23:51] Hollis Grant: if it helps we could also generate an hourly reconciliation report that compares warehouse stock to the storefront and flags any sku that drifts
+[00:24:16] Hollis Grant: so even if something goes wrong you'd know within the hour
+[00:24:30] Malik Johnson: that would help a lot actually
+[00:24:39] Wes Tran: i can build that report it's mostly a query we already run for support
+[00:24:55] Hollis Grant: Wes can you have it running by friday
+[00:25:06] Wes Tran: yeah running by friday
+[00:25:13] Renee Castillo: and if the report flags drift what happens
+[00:25:23] Hollis Grant: it pages our on call and yours and we replay the missing events
+[00:25:38] Renee Castillo: okay
+[00:25:43] Malik Johnson: and on our side we could put a safety buffer on the top sellers
+[00:25:59] Malik Johnson: like hold back ten percent of stock on the top two hundred skus so even a small drift doesn't oversell
+[00:26:20] Renee Castillo: i like that
+[00:26:27] Renee Castillo: okay i'm going to reverse what i said earlier
+[00:26:38] Renee Castillo: we keep tallyline sync on for black friday weekend
+[00:26:50] Renee Castillo: on the condition that the hotfix is in the hourly reconciliation report is running and we have the ten percent buffer on the top two hundred
+[00:27:17] Renee Castillo: manual is worse i see that now
+[00:27:27] Malik Johnson: thank you
+[00:27:32] Kris Bowers: thank you Renee we won't let you down
+[00:27:42] Renee Castillo: please don't
+[00:27:48] Renee Castillo: Malik when can the buffer be in
+[00:27:57] Malik Johnson: i'll have the buffer set by monday
+[00:28:07] Renee Castillo: this monday coming the twenty third
+[00:28:16] Malik Johnson: yes the twenty third
+[00:28:23] Chris Bauer: um should i hold off on the logs then if we're keeping sync on
+[00:28:39] Wes Tran: no please still send them we need them for the rca
+[00:28:52] Chris Bauer: okay tomorrow morning still
+[00:28:59] Renee Castillo: now i want to talk about the bigger question
+[00:29:11] Renee Castillo: we have a termination for cause clause in our contract for repeated sev ones
+[00:29:27] Renee Castillo: i've had our legal team look at it and three in eight days probably qualifies
+[00:29:44] Kris Bowers: i understand
+[00:29:49] Renee Castillo: i'm not saying we're invoking it
+[00:29:58] Renee Castillo: but i'm also not saying we're not
+[00:30:08] Malik Johnson: and i'll be honest switching vendors before the holidays would be a nightmare for my team
+[00:30:26] Chris Bauer: and for mine the integration took us four months
+[00:30:38] Renee Castillo: i know i know
+[00:30:45] Renee Castillo: but if the rca doesn't convince me this is fixed i need to have that option
+[00:31:03] Nadia Petrov: that's completely fair and i'd want the same in your position
+[00:31:16] Hollis Grant: [crosstalk] and we'd
+[00:31:22] Kris Bowers: [crosstalk] if i could
+[00:31:29] Hollis Grant: sorry go ahead Kris
+[00:31:36] Kris Bowers: i was just going to say we'd like the chance to earn it back
+[00:31:52] Renee Castillo: then earn it back
+[00:31:59] Renee Castillo: to be clear we are not deciding anything about the contract today
+[00:32:13] Renee Castillo: we'll decide after i've read the final rca
+[00:32:24] Kris Bowers: understood
+[00:32:28] Malik Johnson: honestly at this point we should just give every customer who got cancelled a free pony [laughter]
+[00:32:47] Chris Bauer: [laughter] the pony budget's gone
+[00:32:55] Renee Castillo: [laughter] okay okay
+[00:33:01] Chris Bauer: can i ask something on a different topic quickly
+[00:33:13] Chris Bauer: your status page said all systems operational the whole time on all three days
+[00:33:29] Chris Bauer: we only found out because customers were emailing Malik's team
+[00:33:41] Wes Tran: yeah the status page only reflects platform wide incidents not single tenant issues
+[00:33:57] Chris Bauer: that's kind of the problem though from where we sit it was down
+[00:34:12] Hollis Grant: that's fair feedback honestly
+[00:34:19] Hollis Grant: the dead letter alert in the hotfix is partly for that so you'd hear from us before your customers
+[00:34:40] Chris Bauer: okay but does that alert come to us or just to you
+[00:34:54] Hollis Grant: right now just to our on call
+[00:35:04] Chris Bauer: we'd want it too
+[00:35:11] Hollis Grant: uh i think we can add a customer webhook for it but i'd have to check
+[00:35:29] Chris Bauer: okay
+[00:35:33] Malik Johnson: um on volume by the way do we know what you're expecting for black friday traffic on your side
+[00:35:54] Wes Tran: we load test for about three times normal peak across all tenants
+[00:36:08] Malik Johnson: our forecast is about two and a half times last year's peak hour
+[00:36:23] Wes Tran: that should be inside the envelope
+[00:36:32] Malik Johnson: should be
+[00:36:37] Wes Tran: is inside the envelope [laughter] i'll stand behind that
+[00:36:49] Renee Castillo: i'm going to hold you to that
+[00:36:59] Chris Bauer: are you also seeing shopify api throttling on your side during peak
+[00:37:13] Wes Tran: a little last year we back off automatically it adds maybe a few seconds of lag not hours
+[00:37:33] Chris Bauer: okay a few seconds we can live with
+[00:37:43] Malik Johnson: a few seconds is fine it's the hours that kill us
+[00:37:57] Kris Bowers: um sorry my connection dropped for a second did i miss anything
+[00:38:11] Renee Castillo: nothing you need we were talking about the status page
+[00:38:24] Kris Bowers: okay sorry
+[00:38:29] Malik Johnson: and the bopis orders they go through the same sync right
+[00:38:42] Wes Tran: same sync yeah buy online pick up in store uses the same inventory feed
+[00:38:58] Malik Johnson: okay so the buffer covers those too
+[00:39:08] Renee Castillo: it should
+[00:39:13] Kris Bowers: one thing i'd propose for the next couple weeks a daily status call
+[00:39:29] Kris Bowers: fifteen minutes every morning nine am central through cyber monday
+[00:39:41] Renee Castillo: yes i want that
+[00:39:48] Kris Bowers: i'll set it up starting tomorrow
+[00:39:57] Chris Bauer: can you include our on call alias
+[00:40:07] Kris Bowers: absolutely send me the address
+[00:40:14] Chris Bauer: will do
+[00:40:20] Renee Castillo: what's the severity on this right now
+[00:40:29] Nadia Petrov: it's a sev one and it stays a sev one through the weekend
+[00:40:45] Nadia Petrov: if the hotfix runs through sunday with zero sync failures we'll downgrade to sev two on monday
+[00:41:04] Nadia Petrov: if there's even one failure it stays sev one and Hollis's team stays on twenty four seven coverage
+[00:41:23] Renee Castillo: i'd rather you just stay sev one through cyber monday
+[00:41:36] Nadia Petrov: we can talk about that on monday's status call
+[00:41:47] Renee Castillo: okay
+[00:41:52] Hollis Grant: and just so you know my team has someone on call specifically for your tenant through the weekend regardless
+[00:42:12] Renee Castillo: good
+[00:42:17] Malik Johnson: can i go back to something i said earlier
+[00:42:28] Malik Johnson: i gave a number for oversold orders and i saw in the transcript it says twelve thousand
+[00:42:47] Malik Johnson: that's wrong it's twelve hundred one thousand two hundred orders across the three incidents
+[00:43:03] Malik Johnson: i don't want that twelve thousand number ending up in somebody's notes
+[00:43:18] Nadia Petrov: thank you twelve hundred noted
+[00:43:26] Kris Bowers: noted
+[00:43:30] Renee Castillo: still twelve hundred too many
+[00:43:38] Malik Johnson: yeah
+[00:43:42] Wes Tran: um one more thing on the logs Chris it'd help to also have the deploy timestamps from your middleware
+[00:44:03] Chris Bauer: oh yeah i can include the deploy history with the logs
+[00:44:16] Wes Tran: perfect
+[00:44:20] Chris Bauer: and Hollis should we pause our middleware deploys over the weekend anyway belt and suspenders
+[00:44:37] Hollis Grant: wouldn't hurt
+[00:44:43] Chris Bauer: we're already in holiday freeze from friday so that's covered
+[00:44:55] Hollis Grant: perfect
+[00:44:59] Renee Castillo: okay one more thing
+[00:45:06] Renee Castillo: if we're doing this hourly reconciliation report my store managers are going to see stock adjustments they don't understand
+[00:45:27] Renee Castillo: the stores pull from the same inventory pool for buy online pick up in store
+[00:45:44] Renee Castillo: someone needs to tell the store managers what the hourly report is and what to do if they see a flagged sku before the weekend
+[00:46:10] Malik Johnson: yeah that's a good point they'll call the help desk otherwise
+[00:46:24] Chris Bauer: they will absolutely call the help desk [laughter]
+[00:46:34] Kris Bowers: happy to provide a one pager on the report if useful
+[00:46:48] Renee Castillo: maybe let's see
+[00:46:54] Nadia Petrov: okay i want to make sure we've got everything
+[00:47:06] Nadia Petrov: i'm going to have to drop in about two minutes for another escalation
+[00:47:21] Nadia Petrov: Kris can you send a written follow up to everyone today
+[00:47:34] Kris Bowers: yes i'll send the follow up email today
+[00:47:45] Nadia Petrov: thank you
+[00:47:50] Renee Castillo: and Nadia i want a named executive sponsor on your side for the rca
+[00:48:06] Nadia Petrov: that'll be our cto i'll confirm her name in the preliminary
+[00:48:20] Renee Castillo: okay
+[00:48:24] Nadia Petrov: okay i have to drop thanks everyone and again i'm sorry for the impact
+[00:48:40] Renee Castillo: thanks Nadia
+[00:48:45] Kris Bowers: okay anything else from your side Renee
+[00:48:55] Renee Castillo: Malik
+[00:48:59] Malik Johnson: um the october check Wes mentioned
+[00:49:08] Malik Johnson: i want to know if there are other gaps before the weekend not after
+[00:49:24] Wes Tran: i'll finish the october comparison
+[00:49:32] Malik Johnson: when
+[00:49:36] Wes Tran: um i'll get back to you on timing it depends how much data there is
+[00:49:53] Malik Johnson: okay
+[00:49:57] Renee Castillo: Chris anything
+[00:50:03] Chris Bauer: no i'm good logs tomorrow change approval by noon
+[00:50:14] Renee Castillo: okay
+[00:50:18] Renee Castillo: look i'll say this i appreciate that Hollis owned the config change up front
+[00:50:35] Renee Castillo: but owning it on a call is easy i need to see it in the rca
+[00:50:53] Hollis Grant: understood
+[00:50:57] Kris Bowers: you will
+[00:51:02] Renee Castillo: okay thanks everyone
+[00:51:08] Kris Bowers: thank you all talk tomorrow at nine
+[00:51:18] Malik Johnson: bye

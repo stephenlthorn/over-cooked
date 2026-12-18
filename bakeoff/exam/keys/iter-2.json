@@ -1,0 +1,72 @@
+{
+  "cold-email": {
+    "task-1": {
+      "A": "sc",
+      "B": "oc"
+    },
+    "task-2": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-3": {
+      "A": "oc",
+      "B": "sc"
+    }
+  },
+  "data-analysis": {
+    "task-1": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-2": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-3": {
+      "A": "sc",
+      "B": "oc"
+    }
+  },
+  "pr-code-review": {
+    "task-1": {
+      "A": "sc",
+      "B": "oc"
+    },
+    "task-2": {
+      "A": "sc",
+      "B": "oc"
+    },
+    "task-3": {
+      "A": "oc",
+      "B": "sc"
+    }
+  },
+  "meeting-minutes": {
+    "task-1": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-2": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-3": {
+      "A": "sc",
+      "B": "oc"
+    }
+  },
+  "contract-review": {
+    "task-1": {
+      "A": "sc",
+      "B": "oc"
+    },
+    "task-2": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-3": {
+      "A": "oc",
+      "B": "sc"
+    }
+  }
+}

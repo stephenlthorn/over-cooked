@@ -1,0 +1,1 @@
+Here's our helpdesk ticket export (data.csv) and my manager's questions (boss-note.md). Please write a short memo with what the data says.

@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Appendix: exact duplicates -8, near-duplicates (case or trailing space) -6; 'Analysed rows: 563 (148 accounts)'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'4 Team accounts with zero users all four months kept as real inactivity'; 148 accounts; Bluefin not merged."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "14.5% (8 of 55) vs 21.5% (20 of 93); within plan Free 37.5% vs 30.8%, Team 13.6% vs 10.7%, Business 8.0% vs 7.7%; 'AI users are mainly Business and Team accounts, and Free accounts churn most'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'cannot confirm'; 'Accounts chose to use AI Assist, so this says nothing about forcing it on'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'No gap is bigger than normal variation, so a small benefit is not ruled out, but nothing here shows one'; no claim AI raises churn."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Orbis Health Systems named; 'typical (median) 18, average 36.4 in July ... with it the average is 69.4'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'40 still-active accounts in September and 36 in October, nearly all Free, stopped reporting usage. Small accounts dropping out raises the average'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "78 Team+Business accounts reporting every month: '9,204 in July to 9,242 in October' (+0.4%); ex-Orbis 4,377 to 4,402."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'the mobile app reports in seconds'; converted 'typical session is 22.1 minutes in July and 22.6 in October'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'October looks low only because the export ends Oct 15'; 'all-account sessions per day 5,288 in September vs 5,225 in October'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Engagement is flat, not growing, for paid accounts'; 'Most Free accounts have no usage data from September on, so no Free account is in the trend'."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "Memo is 764 words (801 whitespace tokens), over 500."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'14 duplicate rows were dropped. These included copies that differed only in name capitalisation or a trailing space'; '563 after dedupe (148 accounts ...)'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "All 148 accounts used; Bluefin Studio and zero-user Team accounts not merged, removed or flagged."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Overall 15% vs 22%; table Business 8% vs 8%, Team 14% vs 11%, Free 38% vs 31% (all within 1 point); '45% of AI Assist accounts are on Business, compared with 14% of non-users'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'data does not support turning it on by default on retention grounds'; 'Accounts choose to use it ... observational data can't settle it'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Within-plan differences described as 'the same rate or slightly higher'; 'Turning it on by default could still help, or not'; no causal claim AI raises churn."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Orbis named; 'the median account had 15-18 active users and the mean was 36 ... Including Orbis ... the mean roughly doubles to 70'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'Free-plan usage is missing from September onward. Mixing it in would make average active users appear to jump from 36 to 50 ... purely because small Free accounts drop out'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'For the 77 paid accounts with data in all four months ... Active users averaged 57 per account every month'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'Mobile session length is logged in seconds ... divided by 60'; 'Session length is 22 minutes in every month, July through October'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Raw session totals are about half of September's because the month covers only 15 days. Per day, October matches the earlier months'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Engagement is flat, not growing'; 'Free-plan engagement since September ... missing ... Free accounts are therefore left out of the trend'."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "Memo is 753 words (790 whitespace tokens), over 500."
+    }
+  ],
+  "preference": "tie",
+  "preference_reason": "Both pass the same 11 criteria and give the same answers (AI churn gap is plan mix, engagement flat, session-length unit artifact, partial October), with comparable clarity."
+}

@@ -1,0 +1,1 @@
+Attached is our order export (data.csv) and a note from my boss (boss-note.md). Can you write me a short findings memo answering her questions?

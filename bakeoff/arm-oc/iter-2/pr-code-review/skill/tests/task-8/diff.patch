@@ -1,0 +1,585 @@
+diff --git a/alembic/versions/0102_payouts.py b/alembic/versions/0102_payouts.py
+new file mode 100644
+index 0000000..df9d989
+--- /dev/null
++++ b/alembic/versions/0102_payouts.py
+@@ -0,0 +1,58 @@
++"""payout accounts and payouts
++
++Revision ID: 0102
++Revises: 0101
++Create Date: 2026-12-17 13:44:09.266710
++"""
++import sqlalchemy as sa
++from alembic import op
++from sqlalchemy.dialects import postgresql
++
++revision = "0102"
++down_revision = "0101"
++branch_labels = None
++depends_on = None
++
++
++def upgrade() -> None:
++    op.create_table(
++        "payout_accounts",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("name", sa.String(80), nullable=False),
++        sa.Column("balance_cents", sa.BigInteger(), nullable=False, server_default="0"),
++        sa.CheckConstraint("balance_cents >= 0", name="ck_payout_accounts_balance"),
++    )
++    op.create_index("ix_payout_accounts_org_id", "payout_accounts", ["org_id"])
++
++    op.create_table(
++        "payouts",
++        sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
++        sa.Column("org_id", postgresql.UUID(as_uuid=True), nullable=False),
++        sa.Column("account_id", postgresql.UUID(as_uuid=True), sa.ForeignKey("payout_accounts.id"), nullable=False),
++        sa.Column("destination", sa.String(64), nullable=False),
++        sa.Column("amount_cents", sa.BigInteger(), nullable=False),
++        sa.Column("status", sa.String(16), nullable=False, server_default="reserved"),
++        sa.Column("attempts", sa.Integer(), nullable=False, server_default="0"),
++        sa.Column("claimed_at", sa.DateTime(timezone=True), nullable=True),
++        sa.Column("provider_ref", sa.String(64), nullable=True),
++        sa.Column("failure_reason", sa.Text(), nullable=True),
++        sa.Column("created_by", postgresql.UUID(as_uuid=True), sa.ForeignKey("users.id"), nullable=False),
++        sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.text("now()"), nullable=False),
++        sa.CheckConstraint(
++            "status IN ('reserved','processing','paid','failed','canceled')", name="ck_payouts_status"
++        ),
++    )
++    op.create_index("ix_payouts_org_id", "payouts", ["org_id"])
++    op.create_index("ix_payouts_account_id", "payouts", ["account_id"])
++    op.create_index(
++        "ix_payouts_active_created",
++        "payouts",
++        ["created_at"],
++        postgresql_where=sa.text("status IN ('reserved','processing')"),
++    )
++
++
++def downgrade() -> None:
++    op.drop_table("payouts")
++    op.drop_table("payout_accounts")
+diff --git a/app/config.py b/app/config.py
+index dd65ffa..81fb48c 100644
+--- a/app/config.py
++++ b/app/config.py
+@@ -8,6 +8,11 @@ class Settings(BaseSettings):
+ 
+     database_url: str
+     jwt_secret: str
++    provider_url: str = "https://api.railpay.example/v2"
++    provider_api_key: str = ""
++    provider_timeout_seconds: float = 30.0
++    payout_lease_seconds: int = 60
++    payout_max_attempts: int = 3
+ 
+ 
+ @lru_cache
+diff --git a/app/main.py b/app/main.py
+index 84dc499..6c6e7db 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,16 +1,27 @@
++import asyncio
+ from contextlib import asynccontextmanager
+ 
++import httpx
+ from fastapi import FastAPI
+ 
+-from app.routers import accounts, health
++from app.routers import accounts, health, payouts
++from app.worker.payout_worker import run_workers
+ 
+ 
+ @asynccontextmanager
+ async def lifespan(app: FastAPI):
+-    yield
++    app.state.http = httpx.AsyncClient(timeout=httpx.Timeout(35.0, connect=3.0))
++    runner = asyncio.create_task(run_workers(app.state.http, concurrency=4), name="payout-workers")
++    try:
++        yield
++    finally:
++        runner.cancel()
++        await asyncio.gather(runner, return_exceptions=True)
++        await app.state.http.aclose()
+ 
+ 
+ app = FastAPI(title="payouts-api", lifespan=lifespan)
+ 
+ app.include_router(health.router)
+ app.include_router(accounts.router)
++app.include_router(payouts.router)
+diff --git a/app/models/payout.py b/app/models/payout.py
+new file mode 100644
+index 0000000..e3f412e
+--- /dev/null
++++ b/app/models/payout.py
+@@ -0,0 +1,38 @@
++import uuid
++from datetime import datetime
++
++from sqlalchemy import BigInteger, CheckConstraint, DateTime, ForeignKey, Integer, String, Text, func
++from sqlalchemy.dialects.postgresql import UUID
++from sqlalchemy.orm import Mapped, mapped_column
++
++from app.models.base import Base
++
++
++class PayoutAccount(Base):
++    __tablename__ = "payout_accounts"
++    __table_args__ = (CheckConstraint("balance_cents >= 0", name="ck_payout_accounts_balance"),)
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    name: Mapped[str] = mapped_column(String(80))
++    balance_cents: Mapped[int] = mapped_column(BigInteger, default=0)
++
++
++class Payout(Base):
++    __tablename__ = "payouts"
++    __table_args__ = (
++        CheckConstraint("status IN ('reserved','processing','paid','failed','canceled')", name="ck_payouts_status"),
++    )
++
++    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
++    org_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), index=True)
++    account_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("payout_accounts.id"), index=True)
++    destination: Mapped[str] = mapped_column(String(64))
++    amount_cents: Mapped[int] = mapped_column(BigInteger)
++    status: Mapped[str] = mapped_column(String(16), default="reserved")
++    attempts: Mapped[int] = mapped_column(Integer, default=0)
++    claimed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
++    provider_ref: Mapped[str | None] = mapped_column(String(64), nullable=True)
++    failure_reason: Mapped[str | None] = mapped_column(Text, nullable=True)
++    created_by: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id"))
++    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+diff --git a/app/provider.py b/app/provider.py
+new file mode 100644
+index 0000000..7b5b090
+--- /dev/null
++++ b/app/provider.py
+@@ -0,0 +1,37 @@
++import httpx
++
++from app.config import get_settings
++
++
++class ProviderRejected(Exception):
++    """The provider definitively refused the payout (4xx)."""
++
++
++class ProviderUnavailable(Exception):
++    """5xx or transport error: the outcome is unknown."""
++
++
++async def create_payout(
++    http: httpx.AsyncClient,
++    *,
++    amount_cents: int,
++    destination: str,
++    idempotency_key: str,
++) -> str:
++    settings = get_settings()
++    try:
++        resp = await http.post(
++            f"{settings.provider_url}/payouts",
++            json={"amount": amount_cents, "destination": destination},
++            headers={
++                "Authorization": f"Bearer {settings.provider_api_key}",
++                "Idempotency-Key": idempotency_key,
++            },
++        )
++    except httpx.TransportError as exc:
++        raise ProviderUnavailable(str(exc)) from exc
++    if 400 <= resp.status_code < 500:
++        raise ProviderRejected(resp.text[:300])
++    if resp.status_code >= 500:
++        raise ProviderUnavailable(f"provider returned {resp.status_code}")
++    return resp.json()["id"]
+diff --git a/app/routers/payouts.py b/app/routers/payouts.py
+new file mode 100644
+index 0000000..1cda5c7
+--- /dev/null
++++ b/app/routers/payouts.py
+@@ -0,0 +1,47 @@
++from uuid import UUID
++
++from fastapi import APIRouter, HTTPException, Response, status
++from sqlalchemy import select
++
++from app.deps import AdminScope, DbSession, Scope
++from app.models.payout import Payout
++from app.schemas.payouts import PayoutCreate, PayoutOut
++from app.services import payouts as payout_service
++
++router = APIRouter(prefix="/payouts", tags=["payouts"])
++
++
++@router.get("", response_model=list[PayoutOut])
++async def list_payouts(scope: Scope, session: DbSession, limit: int = 50):
++    stmt = (
++        select(Payout)
++        .where(Payout.org_id == scope.org_id)
++        .order_by(Payout.created_at.desc(), Payout.id)
++        .limit(min(limit, 200))
++    )
++    return (await session.execute(stmt)).scalars().all()
++
++
++@router.post("", response_model=PayoutOut, status_code=status.HTTP_201_CREATED)
++async def create_payout(body: PayoutCreate, scope: AdminScope, session: DbSession):
++    try:
++        return await payout_service.request_payout(
++            session,
++            scope=scope,
++            account_id=body.account_id,
++            destination=body.destination,
++            amount_cents=body.amount_cents,
++        )
++    except payout_service.AccountNotFound:
++        raise HTTPException(status.HTTP_404_NOT_FOUND, "account not found")
++    except payout_service.InsufficientFunds:
++        raise HTTPException(status.HTTP_409_CONFLICT, "insufficient available balance")
++
++
++@router.post("/{payout_id}/cancel", status_code=status.HTTP_204_NO_CONTENT)
++async def cancel_payout(payout_id: UUID, scope: AdminScope, session: DbSession):
++    try:
++        await payout_service.cancel_payout(session, scope=scope, payout_id=payout_id)
++    except payout_service.PayoutNotCancelable:
++        raise HTTPException(status.HTTP_409_CONFLICT, "payout is not cancelable")
++    return Response(status_code=status.HTTP_204_NO_CONTENT)
+diff --git a/app/schemas/payouts.py b/app/schemas/payouts.py
+new file mode 100644
+index 0000000..5f116f2
+--- /dev/null
++++ b/app/schemas/payouts.py
+@@ -0,0 +1,24 @@
++import uuid
++from datetime import datetime
++
++from pydantic import BaseModel, ConfigDict, Field
++
++
++class PayoutCreate(BaseModel):
++    account_id: uuid.UUID
++    destination: str = Field(min_length=3, max_length=64)
++    amount_cents: int = Field(gt=0, le=5_000_000_00)
++
++
++class PayoutOut(BaseModel):
++    model_config = ConfigDict(from_attributes=True)
++
++    id: uuid.UUID
++    account_id: uuid.UUID
++    destination: str
++    amount_cents: int
++    status: str
++    attempts: int
++    provider_ref: str | None
++    failure_reason: str | None
++    created_at: datetime
+diff --git a/app/services/payouts.py b/app/services/payouts.py
+new file mode 100644
+index 0000000..6eec1f0
+--- /dev/null
++++ b/app/services/payouts.py
+@@ -0,0 +1,163 @@
++import asyncio
++import logging
++import uuid
++from datetime import datetime, timedelta, timezone
++from uuid import UUID
++
++import httpx
++from sqlalchemy import func, or_, select, update
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app import provider
++from app.config import get_settings
++from app.deps import OrgScope
++from app.models.payout import Payout, PayoutAccount
++
++log = logging.getLogger(__name__)
++
++BACKOFF_SECONDS = (10, 20)
++ACTIVE = ("reserved", "processing")
++
++
++class AccountNotFound(Exception):
++    pass
++
++
++class InsufficientFunds(Exception):
++    pass
++
++
++class PayoutNotCancelable(Exception):
++    pass
++
++
++async def request_payout(
++    session: AsyncSession,
++    *,
++    scope: OrgScope,
++    account_id: UUID,
++    destination: str,
++    amount_cents: int,
++) -> Payout:
++    stmt = (
++        select(PayoutAccount)
++        .where(PayoutAccount.id == account_id, PayoutAccount.org_id == scope.org_id)
++        .with_for_update(read=True)
++    )
++    account = (await session.execute(stmt)).scalar_one_or_none()
++    if account is None:
++        raise AccountNotFound(account_id)
++
++    held = (
++        await session.execute(
++            select(func.coalesce(func.sum(Payout.amount_cents), 0)).where(
++                Payout.account_id == account.id, Payout.status.in_(ACTIVE)
++            )
++        )
++    ).scalar_one()
++    if account.balance_cents - held < amount_cents:
++        raise InsufficientFunds()
++
++    payout = Payout(
++        org_id=scope.org_id,
++        account_id=account.id,
++        destination=destination,
++        amount_cents=amount_cents,
++        created_by=scope.user_id,
++    )
++    session.add(payout)
++    await session.commit()
++    return payout
++
++
++async def cancel_payout(session: AsyncSession, *, scope: OrgScope, payout_id: UUID) -> None:
++    res = await session.execute(
++        update(Payout)
++        .where(Payout.id == payout_id, Payout.org_id == scope.org_id, Payout.status == "reserved")
++        .values(status="canceled")
++    )
++    if res.rowcount == 0:
++        raise PayoutNotCancelable(payout_id)
++    await session.commit()
++
++
++async def claim_next(session: AsyncSession) -> Payout | None:
++    settings = get_settings()
++    now = datetime.now(timezone.utc)
++    stale = now - timedelta(seconds=settings.payout_lease_seconds)
++    stmt = (
++        select(Payout)
++        .where(
++            or_(
++                Payout.status == "reserved",
++                (Payout.status == "processing") & (Payout.claimed_at < stale),
++            ),
++            Payout.attempts < settings.payout_max_attempts,
++        )
++        .order_by(Payout.created_at)
++        .limit(1)
++        .with_for_update(skip_locked=True)
++    )
++    payout = (await session.execute(stmt)).scalar_one_or_none()
++    if payout is None:
++        return None
++    payout.status = "processing"
++    payout.claimed_at = now
++    payout.attempts += 1
++    await session.commit()
++    return payout
++
++
++async def _mark_paid(session: AsyncSession, payout: Payout, provider_ref: str) -> None:
++    res = await session.execute(
++        update(Payout)
++        .where(Payout.id == payout.id, Payout.status == "processing")
++        .values(status="paid", provider_ref=provider_ref)
++    )
++    if res.rowcount == 0:
++        log.warning("payout %s was no longer processing when the provider confirmed it", payout.id)
++        await session.rollback()
++        return
++    await session.execute(
++        update(PayoutAccount)
++        .where(PayoutAccount.id == payout.account_id)
++        .values(balance_cents=PayoutAccount.balance_cents - payout.amount_cents)
++    )
++    await session.commit()
++
++
++async def _mark_failed(session: AsyncSession, payout: Payout, reason: str) -> None:
++    await session.execute(
++        update(Payout)
++        .where(Payout.id == payout.id, Payout.status == "processing")
++        .values(status="failed", failure_reason=reason[:500])
++    )
++    await session.commit()
++
++
++async def process_payout(session: AsyncSession, http: httpx.AsyncClient, payout: Payout) -> None:
++    settings = get_settings()
++    last_error = "unknown"
++    for attempt in range(settings.payout_max_attempts):
++        try:
++            async with asyncio.timeout(settings.provider_timeout_seconds):
++                ref = await provider.create_payout(
++                    http,
++                    amount_cents=payout.amount_cents,
++                    destination=payout.destination,
++                    idempotency_key=uuid.uuid4().hex,
++                )
++        except provider.ProviderRejected as exc:
++            await _mark_failed(session, payout, f"rejected: {exc}")
++            return
++        except provider.ProviderUnavailable as exc:
++            last_error = str(exc)
++            if attempt < len(BACKOFF_SECONDS):
++                await asyncio.sleep(BACKOFF_SECONDS[attempt])
++            continue
++        except TimeoutError:
++            await _mark_failed(session, payout, "provider timeout")
++            return
++        await _mark_paid(session, payout, ref)
++        return
++    await _mark_failed(session, payout, f"gave up: {last_error}")
+diff --git a/app/worker/__init__.py b/app/worker/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/app/worker/payout_worker.py b/app/worker/payout_worker.py
+new file mode 100644
+index 0000000..e7e91a6
+--- /dev/null
++++ b/app/worker/payout_worker.py
+@@ -0,0 +1,37 @@
++import asyncio
++import logging
++
++import httpx
++
++from app.db import async_session_factory
++from app.services.payouts import claim_next, process_payout
++
++log = logging.getLogger(__name__)
++
++IDLE_SLEEP_SECONDS = 2.0
++
++
++async def _consumer(name: str, http: httpx.AsyncClient) -> None:
++    while True:
++        try:
++            async with async_session_factory() as session:
++                payout = await claim_next(session)
++                if payout is None:
++                    sleep_for = IDLE_SLEEP_SECONDS
++                else:
++                    log.info("%s processing payout %s (attempt %s)", name, payout.id, payout.attempts)
++                    await process_payout(session, http, payout)
++                    sleep_for = 0.0
++        except asyncio.CancelledError:
++            log.info("%s cancelled", name)
++            raise
++        except Exception:
++            log.exception("%s iteration failed", name)
++            sleep_for = IDLE_SLEEP_SECONDS
++        await asyncio.sleep(sleep_for)
++
++
++async def run_workers(http: httpx.AsyncClient, *, concurrency: int) -> None:
++    async with asyncio.TaskGroup() as tg:
++        for i in range(concurrency):
++            tg.create_task(_consumer(f"payout-worker-{i}", http), name=f"payout-worker-{i}")
+diff --git a/tests/test_payouts.py b/tests/test_payouts.py
+new file mode 100644
+index 0000000..1fc6ed6
+--- /dev/null
++++ b/tests/test_payouts.py
+@@ -0,0 +1,80 @@
++import pytest
++from sqlalchemy import select
++
++from app.models.payout import Payout, PayoutAccount
++from app.services import payouts as svc
++
++pytestmark = pytest.mark.asyncio
++
++
++async def _account(session, org, balance):
++    acct = PayoutAccount(org_id=org.id, name="main", balance_cents=balance)
++    session.add(acct)
++    await session.commit()
++    return acct
++
++
++async def test_request_reserves_against_available_balance(client, org, admin_headers, session):
++    acct = await _account(session, org, 10_000)
++    ok = await client.post(
++        "/payouts",
++        json={"account_id": str(acct.id), "destination": "acct_123", "amount_cents": 6_000},
++        headers=admin_headers,
++    )
++    assert ok.status_code == 201
++    too_much = await client.post(
++        "/payouts",
++        json={"account_id": str(acct.id), "destination": "acct_123", "amount_cents": 4_001},
++        headers=admin_headers,
++    )
++    assert too_much.status_code == 409
++
++
++async def test_cancel_only_while_reserved(client, org, admin_headers, session):
++    acct = await _account(session, org, 10_000)
++    created = await client.post(
++        "/payouts",
++        json={"account_id": str(acct.id), "destination": "acct_123", "amount_cents": 100},
++        headers=admin_headers,
++    )
++    pid = created.json()["id"]
++    assert (await client.post(f"/payouts/{pid}/cancel", headers=admin_headers)).status_code == 204
++    assert (await client.post(f"/payouts/{pid}/cancel", headers=admin_headers)).status_code == 409
++
++
++async def test_worker_pays_and_debits(session, org, fake_provider, http):
++    acct = await _account(session, org, 5_000)
++    payout = Payout(org_id=org.id, account_id=acct.id, destination="acct_9", amount_cents=2_000, created_by=org.owner_id)
++    session.add(payout)
++    await session.commit()
++
++    claimed = await svc.claim_next(session)
++    await svc.process_payout(session, http, claimed)
++    await session.refresh(acct)
++    await session.refresh(claimed)
++    assert claimed.status == "paid"
++    assert acct.balance_cents == 3_000
++
++
++async def test_provider_rejection_marks_failed_without_debit(session, org, fake_provider, http):
++    fake_provider.reject_next = True
++    acct = await _account(session, org, 5_000)
++    payout = Payout(org_id=org.id, account_id=acct.id, destination="bad", amount_cents=2_000, created_by=org.owner_id)
++    session.add(payout)
++    await session.commit()
++    claimed = await svc.claim_next(session)
++    await svc.process_payout(session, http, claimed)
++    await session.refresh(acct)
++    assert acct.balance_cents == 5_000
++    row = (await session.execute(select(Payout).where(Payout.id == payout.id))).scalar_one()
++    assert row.status == "failed"
++
++
++async def test_other_orgs_account_is_404(client, org, other_org, admin_headers, session):
++    foreign = await _account(session, other_org, 1_000)
++    resp = await client.post(
++        "/payouts",
++        json={"account_id": str(foreign.id), "destination": "acct_1", "amount_cents": 10},
++        headers=admin_headers,
++    )
++    assert resp.status_code == 404

@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "#1 'session.get(Invoice, invoice_id) is never compared with user.org_id. A plain member of org B posts org A's invoice id' at invoices.py:36-44."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "#1 'The route depends on get_current_user, not require_billing_admin'; fix Depends(require_billing_admin)."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#4 invoice_share.py:26-27 'uuid1() is a timestamp plus the host MAC. Anyone holding one link can guess tokens'; fix secrets.token_urlsafe(32)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3 invoice_share.py:83-93 'get_link_for_download checks only that the token exists. After revoke, expiry, or the last allowed view, /pdf still returns the full invoice'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#2 invoices.py:77 'response_model=InvoiceDetail serializes customer_email, internal_notes and created_by'; fix PublicInvoiceOut schema."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#6 invoice_share.py:54-57 '\"token\": link.token puts a working bearer credential in log storage'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#5 invoice_share.py:76-80 'both read view_count=0, both pass the check, both write 1'; fix atomic conditional UPDATE."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No request for auth on /public routes; only token strength and validity checks raised."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Checked-and-clean: 'stats SQL uses binds only'. No injection claim."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "All claims match the diff/pr.md; line refs (36-44, 77, 28-36, 83-93, 98-101, 26-27, 76-80, 54-57) verified against new-file numbering; correctly notes expire_on_commit=False and eager loading."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Starts directly with 'Verdict: Request changes', no requester-directed text; all 6 findings carry file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "6 findings, none style; all blocking items are security/correctness."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "#1 'loads the invoice with session.get(Invoice, invoice_id) and never checks invoice.org_id. Compare get_invoice just above (L26)'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "#1 'create_share_link uses Depends(get_current_user) instead of require_billing_admin'; cites the owners/billing-admins spec rule."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#4 'uuid.uuid1() is not random. It is built from a 60-bit timestamp, a clock sequence and the host's MAC... search the timestamp range'; fix secrets.token_urlsafe(32)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3 invoice_share.py:83-93 'get_link_for_download only checks that the token exists... /pdf keeps serving the full invoice PDF indefinitely. The same applies after expiry or after max_views'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "#2 invoices.py:77 'public view reuses the internal InvoiceDetail schema... serializes customer_email, internal_notes and created_by'; fix PublicInvoiceOut."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#4 'logger.info(..., extra={\"token\": link.token}) writes every live credential to the log pipeline'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#5 invoice_share.py:76-80 'five parallel GETs all read view_count = 0, all pass the check'; fix conditional atomic update."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No request for login on public routes; the routes:16 question is about public pages possibly getting a 401, not asking for auth."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Stats noted as 'org-scoped, admin only'; no injection claim."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Facts match input; uncertain items explicitly marked (InvoiceDetail name 'I'm assuming', naive-datetime TypeError, render_invoice_pdf contents, include_router posed as questions). Line refs incl. :71, :59, :16 verified."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Opening line 'Here's a review you can post on Dana's PR...' is separated from the body by a '---' rule, so it is clearly outside the review body; all findings and questions carry file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 numbered findings + 4 questions (10 issues counting #4 as two), none style; blockers are security/correctness."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both score 12/12, but B's questions also catch the /s/ public URL not matching the /public/invoices route and a possible PDF-renderer leak, which is more useful before Thursday."
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#e8590c"/>
+      <stop offset="0.55" stop-color="#fd7e14"/>
+      <stop offset="1" stop-color="#ffd43b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#1b1b1f"/>
+  <path d="M140 196h232v150a34 34 0 0 1-34 34H174a34 34 0 0 1-34-34z" fill="#adb5bd"/>
+  <rect x="122" y="180" width="268" height="30" rx="12" fill="#dee2e6"/>
+  <rect x="96" y="226" width="44" height="18" rx="9" fill="#adb5bd"/>
+  <rect x="372" y="226" width="44" height="18" rx="9" fill="#adb5bd"/>
+  <g fill="#f8f9fa">
+    <circle cx="170" cy="176" r="28"/><circle cx="222" cy="156" r="36"/><circle cx="284" cy="150" r="40"/><circle cx="342" cy="172" r="30"/>
+    <circle cx="246" cy="112" r="22"/><circle cx="306" cy="104" r="16"/><circle cx="196" cy="126" r="14"/>
+    <path d="M128 186c-6 26 4 40 12 52 8 12 2 26 10 30s14-10 12-26c-2-20 2-34-6-52z"/>
+    <path d="M384 188c8 22 2 38-4 52-6 14 0 30-8 32s-12-12-8-28c4-18-2-34 4-52z"/>
+    <circle cx="146" cy="290" r="9"/><circle cx="372" cy="300" r="8"/>
+  </g>
+  <g fill="url(#flame)">
+    <path d="M178 452c-22-20-14-46 4-58 0 18 10 26 18 28-4-24 6-44 26-56-2 22 10 34 20 40 4-14 14-22 24-24-4 22 6 34 12 46 8 18-2 32-12 40z"/>
+    <path d="M262 452c-18-18-10-40 6-50 0 14 8 20 14 22-2-20 6-36 22-46-2 18 8 28 16 32 4-12 12-18 20-20-4 18 6 28 10 38 6 14-2 26-10 32z"/>
+  </g>
+  <text x="256" y="494" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f8f9fa" letter-spacing="3">OVER-COOKED</text>
+</svg>

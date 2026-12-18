@@ -1,0 +1,686 @@
+HELPWAVE, INC.
+ORDER FORM NO. HW-2027-0418
+Helpwave Desk with Helpwave AI Resolve
+
+This Order Form is entered into under, and forms part of, the Helpwave Master Subscription Agreement (Version 2026.3) (the "MSA") between Helpwave, Inc. ("Provider") and the customer named below ("Customer"). This Order Form, the MSA, Exhibit A (Service Level Agreement), Exhibit B (Data Processing Addendum) and Exhibit C (Support and Professional Services Schedule) together are the "Agreement". Capitalized terms not defined in this Order Form have the meanings given in the MSA.
+
+
+1. PARTIES AND KEY DATES
+
+1.1 Customer: Tidewater Pet Supply, LLC, a North Carolina limited liability company, 410 Front Street, Wilmington, North Carolina 28401. Customer administrator: Marisol Reyes, Operations Manager. Billing contact: ap@tidewaterpet.example.
+
+1.2 Provider: Helpwave, Inc., a Delaware corporation, 2200 Western Avenue, Suite 600, Seattle, Washington 98121.
+
+1.3 Order Effective Date: January 20, 2027.
+
+1.4 Subscription Start Date: March 1, 2027.
+
+1.5 Initial Term: Twelve (12) months, beginning on the Subscription Start Date.
+
+1.6 Customer Integrations: At implementation Customer will connect the following systems to the Service: Shopify (storefront and order data), Slack (internal escalation), Stripe (payment lookups) and Zapier (workflow automation).
+
+
+2. TERM AND RENEWAL
+
+2.1 Subscription Term. The "Subscription Term" is the Initial Term and each Renewal Term.
+
+2.2 Renewal. The Subscription Term renews automatically for successive Renewal Terms of twelve (12) months each, unless Customer gives notice of non-renewal under Section 2.3.
+
+2.3 Renewal Date and Non-Renewal Notice. The "Renewal Date" for a Renewal Term is the date that is thirty (30) days before the first day of that Renewal Term, on which Provider will issue the invoice for that Renewal Term. Customer's notice of non-renewal must be given at least sixty (60) days before the Renewal Date, through the Non-Renewal form on the Subscription page of the Admin Console. Provider may, but is not required to, send a renewal reminder to Customer's billing contact.
+
+2.4 Co-Termination. Seats and other items added during the Subscription Term co-terminate with the then-current Subscription Term.
+
+
+3. SUBSCRIPTION AND FEES
+
+3.1 Fees. Customer will pay the following Fees:
+
+Item | Quantity | Unit Price | Annual Fee
+Helpwave Desk Agent Seats | 10 Seats | $95 per Seat per month | $11,400
+Helpwave AI Resolve - Committed Resolutions | 18,000 Resolutions per Contract Year | $0.99 per Resolution | $17,820
+Premium Support (Exhibit C) | 1 | flat | $1,800
+Recurring Fees | | | $31,020
+Implementation Services (Exhibit C) | up to 20 hours | fixed | $4,500 (one time)
+Total, first Contract Year | | | $35,520
+
+3.2 Overage. Resolutions in excess of the Committed Resolutions in a Contract Year are billed monthly in arrears at the Overage Rate of $1.25 per Resolution, subject to Section 3.5. Unused Committed Resolutions do not carry over to a later Contract Year and are not refundable.
+
+3.3 Commitment. The Committed Resolutions and the related Fees are a minimum purchase commitment for the Subscription Term. They are non-cancellable and will not be reduced or refunded for any reason during the Subscription Term, including if Provider modifies, replaces or discontinues any AI model or AI Feature under Section 3.4 of the MSA or if Customer disables or limits the AI Agent.
+
+3.4 Renewal Commitment. At the start of each Renewal Term, the Committed Resolutions will be reset to the greater of (a) the Committed Resolutions for the immediately preceding Contract Year and (b) the number of Resolutions recorded for the immediately preceding Contract Year, including Resolutions billed as overage.
+
+3.5 Pricing Terms.
+(a) Additional Seats. Seats added after the Order Effective Date are priced at Provider's list price per the Rate Schedule in effect when the Seat is provisioned (currently $115 per Seat per month), billed monthly in arrears from the date the Seat is first provisioned, co-terminated under Section 2.4, and may not be removed before the end of the Subscription Term.
+(b) Rate Schedule. The Overage Rate and the list price for additional Seats are those stated in the Rate Schedule at https://helpwave.example/legal/rates in effect on the date the usage occurs or the Seat is provisioned. The figures in this Order Form are the Rate Schedule as of the Order Effective Date.
+(c) Renewal Adjustment. For each Renewal Term, each unit price in Section 3.1 will increase by the greater of (i) seven percent (7%) and (ii) the percentage increase in the Consumer Price Index for All Urban Consumers (U.S. city average, all items) for the twelve (12) months ending in the December preceding the Renewal Date.
+
+3.6 Fair Use. Use of the Service is subject to the Fair Use Policy included in the Policies. Tickets in excess of the volume included with each human Seat under the Fair Use Policy are billed monthly in arrears at the rate in the Rate Schedule.
+
+3.7 Rate Schedule Excerpt. As of the Order Effective Date the Rate Schedule provides: Overage Rate, $1.25 per Resolution; additional Seat, $115 per Seat per month; included Ticket volume, 500 Tickets per human Seat per month; excess Tickets, $0.12 per Ticket; Optimization Services, $225 per hour; additional named support contact, $60 per month.
+
+
+4. BILLING AND PAYMENT
+
+4.1 Invoicing. Provider will invoice the recurring Fees for each Contract Year annually in advance. The first invoice will be issued on the Order Effective Date and will also include the Implementation Services fee. The invoice for each Renewal Term will be issued on the Renewal Date. Overage and additional Seats are invoiced monthly in arrears.
+
+4.2 Payment. Invoices are due net thirty (30) days from the invoice date. Amounts not paid when due bear interest as provided in the MSA.
+
+4.3 Taxes. Fees do not include Taxes.
+
+4.4 Payment Methods. Customer may pay by ACH transfer or by credit card. Customer will keep its payment details in the Admin Console current. Provider may charge Customer's payment method on file for Fees as they come due.
+
+4.5 Billing Contact. Invoices are sent by email to the billing contact in Section 1.1. Customer will notify Provider in writing of any change to the billing contact. An invoice sent to the most recent billing contact on file is delivered on the date it is sent.
+
+4.6 Purchase Orders. If Customer requires a purchase order number to appear on invoices, Customer will provide it before the first invoice is issued. A missing purchase order number does not delay any due date.
+
+
+5. EXHIBITS AND ORDER OF PRECEDENCE
+
+5.1 Exhibits. The following exhibits are attached: Exhibit A (Service Level Agreement); Exhibit B (Data Processing Addendum); Exhibit C (Support and Professional Services Schedule).
+
+5.2 Order of Precedence. If there is a conflict among the parts of the Agreement, the following order of precedence applies, from highest to lowest: (a) this Order Form; (b) Exhibit B, as to the Processing of Customer Personal Data; (c) Exhibit A, as to availability and Service Credits, and Exhibit C, as to support and professional services; (d) the MSA; and (e) the Policies and the Documentation.
+
+
+6. NOTICES AND CONTACTS
+
+Notices to Customer: Customer address above, with a copy to the billing contact.
+Notices to Provider: Helpwave, Inc., Attn: Legal, at the address above, with a copy to legal@helpwave.example.
+
+
+7. SIGNATURES
+
+HELPWAVE, INC.                               TIDEWATER PET SUPPLY, LLC
+
+By: ______________________________          By: ______________________________
+Name: Colin Aldaine                          Name: ____________________________
+Title: Director, Commercial                  Title: ___________________________
+Date: ____________________________          Date: ____________________________
+
+
+
+HELPWAVE, INC.
+MASTER SUBSCRIPTION AGREEMENT
+Version 2026.3 - last updated November 2, 2026
+
+This Master Subscription Agreement governs Customer's access to and use of the Service under each Order Form signed by the parties.
+
+
+1. DEFINITIONS
+
+1.1 "Admin Console" means the administrative interface of the Service.
+
+1.2 "AI Agent" means the automated agent within AI Resolve that responds to End Users on Customer's behalf.
+
+1.3 "AI Features" means features of the Service that use machine learning or generative models, including AI Resolve, suggested replies, summaries and classification.
+
+1.4 "Committed Resolutions" has the meaning given in the Order Form.
+
+1.5 "Contract Year" means each successive twelve (12) month period beginning on the Subscription Start Date.
+
+1.6 "Conversation" means a thread of messages between an End User and the Service on a single channel, whether or not it relates to a single issue.
+
+1.7 "Customer Content" means Tickets, attachments, macros, knowledge base articles and other data that Customer or its End Users submit to the Service, excluding Service Data.
+
+1.8 "Customer Personal Data" has the meaning given in Exhibit B.
+
+1.9 "Documentation" means Provider's published product documentation for the Service.
+
+1.10 "End User" means any individual who contacts Customer through the Service.
+
+1.11 "Escalated" means transferred by the AI Agent to a human Seat and accepted by that Seat in the Service.
+
+1.12 "Outputs" means all responses, messages, summaries, classifications, suggested replies and actions generated by AI Features, including messages sent by the AI Agent to End Users.
+
+1.13 "Policies" means Provider's Acceptable Use Policy, Fair Use Policy, Third-Party AI Terms, Subprocessor List and Rate Schedule, each as posted at https://helpwave.example/legal.
+
+1.14 "Provider Materials" means the Service, the Documentation, all AI models, prompts, workflows, bot configurations, flow templates and indexes created or used by the Service (including those built using Customer Content), and all improvements to them.
+
+1.15 "Rate Schedule" means the schedule of list prices and usage rates published at https://helpwave.example/legal/rates.
+
+1.16 "Resolution" means (a) each Conversation in which the AI Agent sends at least one substantive response to an End User and that is not Escalated within twenty-four (24) hours after the AI Agent's most recent response, and (b) each additional instance in which an End User message re-opens a Conversation more than twenty-four (24) hours after the AI Agent's most recent response and the AI Agent responds. Whether a Conversation was resolved to the End User's satisfaction is not relevant.
+
+1.17 "Seat" means each named individual user, and each API credential, integration, bot or service account, that is provisioned in the Service with permission to view, create or update Tickets or Conversations.
+
+1.18 "Service" means the Helpwave Desk customer-support platform and the AI Features and other services ordered in an Order Form.
+
+1.19 "Service Data" means data generated by or derived from the use of the Service, including usage logs, Conversation metadata, AI prompts and Outputs, feedback signals, classifications, embeddings, and aggregated or de-identified versions of Customer Content.
+
+1.20 "Subscription Fees" means the fees for Seats purchased in the Order Form and for Committed Resolutions, excluding fees for support, implementation and other services, overage, Seats added after the Order Effective Date, interest and Taxes.
+
+1.21 "Subscription Term" has the meaning given in the Order Form.
+
+1.22 "Third-Party AI Terms" means the terms of the providers of third-party models used in the AI Features, as posted at https://helpwave.example/legal/ai-terms and updated from time to time.
+
+
+2. SERVICE AND USE
+
+2.1 Access. Subject to this Agreement, Provider grants Customer a non-exclusive, non-transferable right during the Subscription Term to access and use the Service for Customer's internal business purposes, through the number of Seats stated in the Order Form.
+
+2.2 Seats. Each human Seat may be used only by one named individual. Customer is responsible for the number of Seats provisioned in its account. Provider may determine the number of Seats from the Service's records. Additional Seats may be added as provided in the Order Form.
+
+2.3 Restrictions. Customer will not (a) reverse engineer or attempt to extract the models or source code of the Service; (b) use the Service to build a competing product; (c) use AI Features to generate content that is unlawful or deceptive; or (d) interfere with the security or operation of the Service.
+
+2.4 Integrations and Actions. Customer may connect third-party systems to the Service. Customer authorizes Provider to access those systems and, where Customer enables an action, to perform actions in them (including issuing refunds, cancelling orders and updating records). Customer determines which actions the AI Agent may perform and is responsible for the permissions and limits it configures.
+
+2.5 Affiliates. Customer's affiliates may use the Service under Customer's Order Form. Customer is responsible for each affiliate's compliance with this Agreement and for all fees incurred by its affiliates.
+
+2.6 Sandbox. Provider may make a sandbox environment available for testing. The sandbox is provided as is, is not covered by Exhibit A, and Customer will not place Personal Data of End Users in it.
+
+2.7 Availability of Features. Some features of the Service depend on the plan purchased. Provider may identify in the Documentation the features included in each plan.
+
+
+3. AI FEATURES
+
+3.1 AI Resolve. AI Resolve enables the AI Agent to respond to End Users and, where configured, to perform actions in connected systems, without review by a human agent.
+
+3.2 Configuration. Customer controls the knowledge base content, instructions, channels and actions available to the AI Agent.
+
+3.3 Third-Party Models. Provider uses third-party models to provide AI Features. The Third-Party AI Terms apply to Customer's use of AI Features and may be updated by Provider's model providers from time to time. Provider may change the models and model providers it uses.
+
+3.4 Modifications. Provider may modify, replace or discontinue features of the Service, including AI Features and the models behind them. Provider will not materially reduce the core ticketing functionality of Helpwave Desk (excluding AI Features) during a Subscription Term. If Provider discontinues an AI Feature entirely, Provider will refund prepaid Fees for that AI Feature attributable to the remainder of the Subscription Term, as provided in Section 13.5.
+
+3.5 Accuracy. AI Features are probabilistic and may produce Outputs that are inaccurate, incomplete or inappropriate. Provider does not guarantee the accuracy of Outputs.
+
+3.6 Satisfaction Guarantee. If Customer reasonably determines that a Resolution was incorrect or unhelpful, Provider will credit the per-Resolution Fee for that Resolution, provided Customer flags the Resolution through the Quality Review process within fourteen (14) days after the Conversation, as described in Exhibit C.
+
+
+4. FEES AND PAYMENT
+
+4.1 Fees. Customer will pay the Fees stated in each Order Form.
+
+4.2 Invoices. Invoices are due as stated in the Order Form. Customer will pay by ACH or card.
+
+4.3 Disputes. Customer must notify Provider in writing of any good-faith dispute about an invoice within thirty (30) days after the invoice date. Amounts not disputed within that period are final.
+
+4.4 Late Payment. Undisputed amounts not paid when due bear interest at one percent (1%) per month or the maximum lawful rate, if lower.
+
+4.5 Taxes. Customer will pay all Taxes arising from its purchases, other than taxes on Provider's net income.
+
+4.6 Fee Commitment. Fees are fixed during the Initial Term, except as set out in the Order Form.
+
+4.7 No Refunds. Except as expressly provided in Sections 3.4 and 13.5, Fees are non-refundable.
+
+4.8 Usage Records. Provider's records of Resolutions and Seats are conclusive absent manifest error. Provider will make usage reports available through the Admin Console.
+
+
+5. CUSTOMER CONTENT AND SERVICE DATA
+
+5.1 Ownership. As between the parties, Customer owns Customer Content, and Provider owns the Provider Materials and the Service Data.
+
+5.2 License to Customer Content. Customer grants Provider a non-exclusive, worldwide license during the Subscription Term to host, copy, process and display Customer Content to provide the Service to Customer.
+
+5.3 Training Restriction. Provider will not use Customer Content to train generalized models made available to other customers, except as described in Section 5.4.
+
+5.4 Service Data. Customer instructs Provider to create Service Data from Customer Content and from Customer's use of the Service. Provider may use Service Data to operate, secure, improve and develop its products and services, including to train and fine-tune AI models, and may disclose aggregated Service Data. Customer grants Provider a perpetual, irrevocable, worldwide license to Service Data to the extent Customer has any rights in it.
+
+
+6. SECURITY AND DATA PROTECTION
+
+6.1 Security Program. Provider maintains an information security program with administrative, technical and physical safeguards, as described in Annex II to Exhibit B.
+
+6.2 DPA. Exhibit B applies to Provider's Processing of Customer Personal Data.
+
+6.3 Frameworks. Provider's security program is designed with reference to recognized industry frameworks such as SOC 2 and ISO/IEC 27001.
+
+
+7. CUSTOMER RESPONSIBILITIES
+
+7.1 Credentials. Customer is responsible for maintaining the confidentiality of credentials issued to its users and for all activity under them, and will notify Provider promptly of any suspected compromise.
+
+7.2 Compliance. Customer will use the Service in compliance with applicable law.
+
+7.3 End User Notices and Consents. Customer is responsible for providing all notices, and obtaining all consents, required for the Processing of End User data through the Service and for End Users' interaction with AI Features, including any disclosure that End Users are communicating with an automated system.
+
+7.4 Outputs. As between the parties, Customer is responsible for all Outputs that are sent to End Users or acted on in connected systems, including any statement, commitment, refund or other action made by the AI Agent within the permissions Customer has configured, as if made by Customer.
+
+7.5 Third-Party AI Terms. Customer will comply with the Third-Party AI Terms.
+
+
+8. SERVICE LEVELS AND SUPPORT
+
+8.1 Availability. Provider will make the Service available as set out in Exhibit A.
+
+8.2 Service Credits. Customer must request Service Credits within thirty (30) days after the end of the calendar month in which the failure to meet the service level occurred.
+
+8.3 Support and Services. Provider will provide support and implementation services as set out in Exhibit C.
+
+
+9. CONFIDENTIALITY
+
+9.1 Each party (the "Recipient") will use the other party's non-public business and technical information that is marked or reasonably understood to be confidential only to perform or exercise rights under this Agreement, and will protect it with at least reasonable care. Customer Content is Customer's confidential information.
+
+9.2 The Recipient may disclose confidential information to employees, contractors and advisers who need to know it and are bound by equivalent written duties, and as required by law after prompt notice where legally permitted.
+
+9.3 Information that is public through no fault of the Recipient, was independently developed, or was rightfully received from a third party without restriction is not confidential information.
+
+9.4 These obligations continue for five (5) years after the end of the Subscription Term and, for trade secrets, for as long as the information remains a trade secret.
+
+
+10. WARRANTIES AND DISCLAIMERS
+
+10.1 Mutual. Each party represents that it has the authority to enter into this Agreement.
+
+10.2 Provider. Provider will provide the Service, including the AI Features, in material conformity with the Documentation.
+
+10.3 Disclaimer. EXCEPT AS EXPRESSLY STATED IN THIS AGREEMENT, THE SERVICE AND ALL OUTPUTS ARE PROVIDED "AS IS", AND PROVIDER DISCLAIMS ALL OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT AND UNINTERRUPTED OR ERROR-FREE OPERATION.
+
+10.4 Beta Features. Features identified as beta or preview are provided without warranty and may be changed or withdrawn at any time.
+
+
+11. INDEMNIFICATION
+
+11.1 By Provider. Provider will defend Customer against any third-party claim alleging that the Service, as provided by Provider, infringes a United States patent, copyright or trademark or misappropriates a trade secret, and will pay the damages and costs finally awarded or agreed in settlement.
+
+11.2 By Customer. Customer will defend Provider against any third-party claim arising out of (a) Customer Content; (b) Customer's use of the Service in breach of this Agreement or applicable law; (c) Outputs that are sent to End Users or acted on in connected systems; or (d) Customer's failure to provide the notices or obtain the consents described in Section 7.3, and will pay the damages and costs finally awarded or agreed in settlement.
+
+11.3 Exclusions. Provider has no obligation under Section 11.1 for any claim arising from (a) Customer Content; (b) modifications not made by Provider; (c) combination of the Service with items not supplied by Provider; or (d) Outputs or other content generated by AI Features.
+
+11.4 Procedure. The indemnified party will give prompt written notice of the claim, allow the indemnifying party to control its defense and settlement (but no settlement may impose liability on the indemnified party without its consent), and cooperate reasonably.
+
+
+12. LIMITATION OF LIABILITY
+
+12.1 Exclusion. NEITHER PARTY WILL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, EVEN IF ADVISED OF THEIR POSSIBILITY. Provider also is not liable for the costs of notifying individuals or regulators, credit monitoring or regulatory response, except as expressly provided in Exhibit B.
+
+12.2 Cap. EACH PARTY'S TOTAL AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT WILL NOT EXCEED THE SUBSCRIPTION FEES PAID BY CUSTOMER DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE FIRST EVENT GIVING RISE TO LIABILITY, LESS THE AMOUNT OF ANY SERVICE CREDITS, QUALITY CREDITS, REFUNDS AND OTHER AMOUNTS PAID OR CREDITED BY PROVIDER TO CUSTOMER DURING THAT PERIOD.
+
+12.3 Data Cap. Provider's total aggregate liability for its breach of Section 5 (Security) of Exhibit B will not exceed two times (2x) the amount determined under Section 12.2 (the "Data Cap"). The Data Cap replaces, and is not in addition to, the limit in Section 12.2.
+
+12.4 Exceptions. Sections 12.1 and 12.2 do not apply to Customer's obligation to pay Fees, to either party's indemnification obligations under Section 11, or to a party's fraud or willful misconduct.
+
+
+13. TERM AND TERMINATION
+
+13.1 Term. This Agreement begins on the Order Effective Date and continues until all Subscription Terms have ended.
+
+13.2 Renewal. Each Subscription Term renews as provided in the Order Form. Provider may elect not to renew by notice given at least thirty (30) days before the Renewal Date.
+
+13.3 Termination for Cause. Either party may terminate an Order Form if the other party materially breaches this Agreement and does not cure the breach within thirty (30) days after written notice. Provider may terminate immediately on written notice if any amount is more than fifteen (15) days past due.
+
+13.4 Termination for Convenience. Provider may terminate any Order Form for convenience on thirty (30) days' written notice. Customer may not terminate an Order Form for convenience.
+
+13.5 Refunds. (a) If Customer terminates under Section 13.3 for Provider's uncured material breach, or under Section 6 of Exhibit A, or if Provider discontinues an AI Feature under Section 3.4, Provider will refund (i) prepaid Fees for Seats and Premium Support attributable to the period after termination, and (ii) prepaid Committed Resolution Fees, less the Resolutions consumed through the effective date of termination valued at the Overage Rate. (b) If Provider terminates under Section 13.4, Provider will refund prepaid Fees for Seats and Premium Support attributable to the period after termination. (c) No other refunds are due on termination or expiration, and Implementation Services fees are not refundable.
+
+13.6 Effect of Termination. On termination or expiration, Customer's access to the Service ends. For thirty (30) days after the effective date, Customer may export Customer Content (Tickets and attachments) in the Service's standard export format through the Admin Console, provided all invoiced Fees have been paid. Provider Materials are not exportable. After that period Provider will delete Customer Content as provided in Exhibit B and may retain Service Data.
+
+13.7 Survival. Sections 1, 4 (as to amounts accrued), 5.4, 7.3, 7.4, 9, 11, 12, 13.5, 13.6, 13.7 and 15 survive termination or expiration.
+
+13.8 Suspension. Provider may suspend access to the Service immediately if it reasonably believes the Service is being used in violation of law or Section 2.3 or that continued access poses a security risk to the Service or other customers, and will restore access promptly once the issue is resolved. Provider may also suspend access if any undisputed amount remains unpaid ten (10) days after written notice.
+
+
+14. MODIFICATIONS
+
+14.1 Policies. Provider may update the Policies at any time, effective on posting. The Third-Party AI Terms may be updated by Provider's model providers from time to time.
+
+14.2 Agreement. Provider may update this MSA (but not an Order Form) by giving thirty (30) days' notice, which may be given by posting the revised MSA at https://helpwave.example/legal/msa and by email to Customer's administrator. Customer's continued use of the Service after the effective date is acceptance of the revised MSA. Customer's sole remedy if it does not accept a revision is to give notice of non-renewal under the Order Form.
+
+
+15. GENERAL
+
+15.1 Order of Precedence. The order of precedence among the parts of the Agreement is set out in the Order Form.
+
+15.2 Notices. Notices must be in writing and delivered by courier or certified mail, or by email with confirmation of receipt, to the addresses in the Order Form. Notices of non-renewal are given as stated in the Order Form.
+
+15.3 Assignment. Neither party may assign this Agreement without the other's written consent, except to a successor in a merger, acquisition or sale of all or substantially all of its relevant assets, on written notice.
+
+15.4 Force Majeure. Neither party is liable for delay or failure caused by events beyond its reasonable control, including failures of the internet, utilities or third-party cloud providers, other than payment obligations.
+
+15.5 Governing Law; Arbitration. This Agreement is governed by the laws of the State of Washington. Any dispute arising out of this Agreement will be resolved by binding arbitration administered by JAMS in Seattle, Washington before a single arbitrator. Each party bears its own attorneys' fees, and the parties will share equally the fees of the arbitrator and JAMS. Disputes may be brought only in an individual capacity and not as a class or representative action. Either party may seek injunctive relief to protect its intellectual property or confidential information in court.
+
+15.6 Publicity. Provider may identify Customer as a customer and use Customer's name and logo on its website and in customer lists.
+
+15.7 Entire Agreement. The Agreement and the Policies are the entire agreement of the parties on their subject and supersede all prior discussions.
+
+15.8 Relationship; Third Parties. The parties are independent contractors. There are no third-party beneficiaries of this Agreement.
+
+15.9 Dispute Escalation. Before starting arbitration, a party will give the other written notice of the dispute, and the parties' executives will meet or confer in good faith for thirty (30) days to try to resolve it. This Section does not prevent either party from seeking injunctive relief under Section 15.5.
+
+15.10 Interpretation. Headings are for convenience only. "Including" means "including without limitation". If the Agreement is translated, the English version controls. If any provision is held unenforceable, the remaining provisions continue in effect, and the unenforceable provision will be enforced to the maximum extent permitted.
+
+16. INTELLECTUAL PROPERTY
+
+16.1 Provider Materials. As between the parties, Provider and its licensors own all right, title and interest in the Provider Materials. Except for the rights expressly granted in this Agreement, no rights are granted to Customer.
+
+16.2 Outputs. Subject to Customer's compliance with this Agreement, and to the extent permitted by law and the Third-Party AI Terms, Provider assigns to Customer its rights in Outputs generated from Customer Content. Provider makes no representation that Outputs are protectable by intellectual property rights or that Outputs will be unique to Customer.
+
+16.3 Feedback. Provider may freely use any suggestions, ideas or feedback that Customer provides about the Service, without obligation to Customer.
+
+16.4 Customer Marks. Customer grants Provider a limited license to use Customer's trademarks as configured by Customer in the Service solely to provide the Service to Customer.
+
+
+17. ACCEPTABLE USE AND FAIR USE
+
+17.1 Acceptable Use. Customer will comply with the Acceptable Use Policy, which prohibits, among other things, sending spam, distributing malware, infringing the rights of others, and using the Service for unlawful surveillance or discrimination.
+
+17.2 Fair Use. The Fair Use Policy states the Ticket volume included with each human Seat and other usage thresholds for the Service. Provider may bill usage above those thresholds at the rates in the Rate Schedule and, where usage is materially above them, may require Customer to move to a plan that fits its usage.
+
+17.3 Monitoring. Provider may monitor use of the Service for security, billing and compliance with this Section.
+
+
+18. COMPLIANCE
+
+18.1 Export Controls. Each party will comply with applicable export control and sanctions laws in connection with the Service.
+
+18.2 Anti-Corruption. Neither party has received or been offered any bribe or kickback in connection with this Agreement.
+
+18.3 Federal Government. If Customer is a United States federal agency, the Service is provided as commercial computer software with only the rights stated in this Agreement.
+
+
+19. ADDITIONAL ORDERS AND TRIALS
+
+19.1 Additional Order Forms. The parties may enter into additional Order Forms that reference this MSA. Each Order Form is a separate agreement, except that Sections 12 and 13 apply to all Order Forms together where this MSA so states.
+
+19.2 Trials. If Provider makes a feature or plan available to Customer on a trial or evaluation basis, it is provided as is, without warranty, indemnity or service levels, and Provider may delete data entered during the trial thirty (30) days after the trial ends.
+
+19.3 Purchase Orders. Customer's purchase orders are for administrative convenience only, and terms in a purchase order have no effect.
+
+19.4 Customer Reference Requests. Provider may ask Customer to participate in case studies or reference calls. Participation requires Customer's separate written agreement.
+
+19.5 Contacts. Each party will keep its contact information in the Admin Console and the Order Form current. A notice sent to the most recent contact information provided is effective even if the recipient is no longer employed by the other party.
+
+
+
+EXHIBIT A
+SERVICE LEVEL AGREEMENT
+
+
+1. DEFINITIONS
+
+1.1 "Core Application" means the Helpwave Desk web interface used by Seats to view and respond to Tickets and the email ingestion function. The Core Application does not include AI Features, APIs, integrations, mobile applications, reporting and analytics, search indexing, sandbox environments or beta features.
+
+1.2 "Downtime" means a period of at least fifteen (15) consecutive minutes during which the Core Application is unavailable to all Seats, as measured by Provider's monitoring systems at the point of ingress to Provider's production environment, excluding Excluded Events.
+
+1.3 "Excluded Events" has the meaning given in Section 7.
+
+1.4 "Monthly Seat Fees" means the Subscription Fees for Seats attributable to the calendar month in which the Downtime occurred.
+
+1.5 "Monthly Uptime Percentage" means the total minutes in a calendar month minus the Downtime minutes in that month, divided by the total minutes in that month, expressed as a percentage.
+
+1.6 "Scheduled Maintenance" means maintenance of up to twelve (12) hours in any calendar month for which Provider posts notice on its status page at least twenty-four (24) hours in advance.
+
+
+2. AVAILABILITY COMMITMENT
+
+Provider will make the Core Application available with a Monthly Uptime Percentage of at least 99.9%.
+
+
+3. SERVICE CREDITS
+
+3.1 If the Monthly Uptime Percentage in a calendar month is below the commitment in Section 2, Customer is entitled to a Service Credit as follows:
+
+Monthly Uptime Percentage | Service Credit
+Less than 99.9% but at least 99.0% | 5% of Monthly Seat Fees
+Less than 99.0% | 10% of Monthly Seat Fees
+
+3.2 Service Credits are applied against future invoices for Seats. They have no cash value.
+
+3.3 Service Credits that have not been applied are forfeited if the Agreement terminates or is not renewed.
+
+
+4. CREDIT CLAIMS
+
+Customer must submit a written claim through Provider's support portal within ten (10) days after the end of the calendar month in which the Downtime occurred, stating the dates and times of the Downtime and including supporting logs. Provider will review the claim and its determination is final absent manifest error.
+
+
+5. SOLE REMEDY
+
+Except as provided in Section 6, Service Credits are Customer's sole and exclusive remedy for any failure to meet this Service Level Agreement or any unavailability of the Service.
+
+
+6. CHRONIC FAILURE
+
+If the Monthly Uptime Percentage is below 99.0% in each of three (3) consecutive calendar months, and Customer submitted a timely claim under Section 4 for each of those months, Customer may terminate the Order Form by written notice given within thirty (30) days after the end of the third month. If Customer does not give notice within that period, the right lapses for that occurrence. Provider will provide refunds as provided in Section 13.5 of the MSA.
+
+
+7. EXCLUDED EVENTS
+
+The following are "Excluded Events": (a) Scheduled Maintenance; (b) emergency maintenance required to address security or stability issues; (c) events described in Section 15.4 of the MSA; (d) acts, equipment or networks of Customer or End Users; (e) failures of any third-party service, network or hosting provider not under Provider's direct control; (f) suspension under Section 13.8 of the MSA; and (g) beta features.
+
+
+8. STATUS PAGE
+
+Provider will publish the status of the Service at https://status.helpwave.example. The status page shows current availability and Provider's notices of Scheduled Maintenance. Historical availability data is published for the preceding three (3) months.
+
+9. MAINTENANCE PRACTICES
+
+9.1 Provider performs Scheduled Maintenance during the periods published on its status page, normally between 10:00 p.m. and 6:00 a.m. Pacific Time on weekends. Provider will use reasonable efforts to minimize the duration and impact of maintenance.
+
+9.2 Customer may subscribe on the status page to receive email notifications of Scheduled Maintenance and of incidents affecting the Core Application.
+
+10. REPORTING
+
+On Customer's written request, not more than once per calendar quarter, Provider will provide a summary of the Monthly Uptime Percentage for the Core Application for the preceding quarter.
+
+
+
+EXHIBIT B
+DATA PROCESSING ADDENDUM
+
+This Data Processing Addendum ("DPA") applies to Provider's Processing of Customer Personal Data under the Agreement.
+
+
+1. DEFINITIONS
+
+1.1 "Applicable Data Protection Law" means the data protection and privacy laws that apply to the Processing of Customer Personal Data, including United States state privacy laws.
+
+1.2 "Customer Personal Data" means Personal Data contained in Customer Content that Provider Processes on behalf of Customer under the Agreement. It does not include Service Data, or Personal Data that Provider Processes as a controller for its own business purposes, including account administration, billing, security and product improvement.
+
+1.3 "Personal Data", "Process", "controller" and "processor" have the meanings given in Applicable Data Protection Law.
+
+1.4 "Security Incident" means a breach of security of Provider's own systems that Provider has determined has resulted in the unauthorized acquisition of Customer Personal Data. Unsuccessful attempts, and incidents affecting only the systems of a Subprocessor, are not Security Incidents unless the Subprocessor has notified Provider that Customer Personal Data was acquired without authorization.
+
+1.5 "Subprocessor" means a third party engaged by Provider to Process Customer Personal Data.
+
+
+2. ROLES
+
+2.1 Customer is the controller, and Provider is the processor, of Customer Personal Data.
+
+2.2 Provider is an independent controller of Personal Data in Service Data and of Personal Data that it Processes for the business purposes described in Section 1.2.
+
+
+3. INSTRUCTIONS
+
+3.1 Provider will Process Customer Personal Data only on Customer's documented instructions. The Agreement, Customer's configuration of the Service and Customer's use of its features are Customer's complete instructions. Customer instructs Provider to Process Customer Personal Data (a) to provide the Service in accordance with the Agreement, and (b) as otherwise permitted by the Agreement.
+
+3.2 Provider will inform Customer if, in its opinion, an instruction infringes Applicable Data Protection Law.
+
+
+4. PERSONNEL
+
+Provider will ensure that personnel authorized to Process Customer Personal Data are bound by confidentiality obligations.
+
+
+5. SECURITY
+
+5.1 Provider will implement the technical and organizational measures described in Annex II.
+
+5.2 Provider may update the measures in Annex II from time to time, provided that the updates do not materially reduce the overall level of security.
+
+
+6. SUBPROCESSORS
+
+6.1 Customer authorizes Provider to engage Subprocessors. The Subprocessors engaged at the Order Effective Date are listed in Annex III.
+
+6.2 Provider will give notice of a new Subprocessor by updating the Subprocessor List at https://helpwave.example/legal/subprocessors at least ten (10) days before the new Subprocessor begins Processing Customer Personal Data. Customer may subscribe to email notification of updates.
+
+6.3 Customer may object to a new Subprocessor on reasonable data protection grounds by written notice given within five (5) days after the update. The parties will discuss the objection in good faith. If it is not resolved within thirty (30) days after the objection, Customer's sole and exclusive remedy is to terminate the Services that depend on the Subprocessor by written notice. A termination under this Section is not a termination for Provider's breach for purposes of the Agreement.
+
+6.4 Provider will impose written data protection obligations on each Subprocessor that are no less protective in all material respects than this DPA, and remains responsible for each Subprocessor's performance.
+
+
+7. DATA SUBJECT REQUESTS
+
+Provider will, taking into account the nature of the Processing, provide reasonable assistance to Customer in responding to requests from individuals to exercise their rights. Provider may charge for assistance beyond the self-service features of the Service at its then-current professional services rates.
+
+
+8. SECURITY INCIDENTS
+
+8.1 Provider will notify Customer without undue delay, and in any event within seventy-two (72) hours after Provider determines that a Security Incident has occurred. Notice will be sent by email to Customer's administrator.
+
+8.2 The notice will describe, to the extent known, the nature of the Security Incident, the categories of Customer Personal Data affected and the measures taken or proposed.
+
+8.3 Provider will take reasonable steps to contain and remediate the Security Incident.
+
+8.4 Provider will reimburse Customer's reasonable, documented out-of-pocket costs of legally required notifications to individuals and regulators, and of twelve (12) months of credit monitoring where legally required, arising from a Security Incident caused by Provider's failure to implement the measures in Annex II. Provider has no other obligation to pay costs arising from a Security Incident. Section 11 applies to this Section.
+
+
+9. RETURN AND DELETION
+
+9.1 Provider will delete Customer Personal Data within thirty (30) days after the effective date of termination or expiration of the Agreement. Customer is responsible for exporting Customer Content before deletion.
+
+9.2 Customer Personal Data in backups will be deleted in the ordinary course of Provider's backup cycle, within twelve (12) months.
+
+9.3 Provider may retain Customer Personal Data to the extent required by law, and may retain Service Data.
+
+
+10. AUDITS
+
+Provider will make available, no more than once in any twelve (12) month period, a summary of its most recent third-party security audit report, if any, and will respond to Customer's reasonable written security questionnaires. These measures satisfy any audit right of Customer under Applicable Data Protection Law, other than an on-site audit required by a regulator.
+
+
+11. LIABILITY
+
+Each party's liability under this DPA is subject to the limitations and exclusions in the MSA, including Section 12 of the MSA.
+
+
+12. GENERAL
+
+12.1 Provider Processes Customer Personal Data in the United States. If a transfer of Customer Personal Data outside the United States requires a transfer mechanism under Applicable Data Protection Law, the parties will enter into the mechanism required.
+
+12.2 To the extent California privacy law applies, Provider acts as a service provider and will not sell or share Customer Personal Data or use it outside its direct business relationship with Customer, except as permitted by the Agreement.
+
+12.3 This DPA continues for as long as Provider Processes Customer Personal Data.
+
+12.4 Provider will cooperate reasonably with Customer to respond to requests from regulators concerning Provider's Processing of Customer Personal Data, at Customer's expense where the request relates to Customer's own compliance obligations.
+
+12.5 If Provider receives a legally binding demand from a public authority for disclosure of Customer Personal Data, Provider will, unless legally prohibited, direct the authority to request the data from Customer and will notify Customer of the demand.
+
+12.6 The parties may update this DPA only by a written amendment signed by both parties, except that Provider may update Annex II and the Subprocessor List as provided in this DPA.
+
+
+ANNEX I - DETAILS OF PROCESSING
+
+Subject matter: provision of the Service. Duration: the Subscription Term and the deletion period in Section 9. Nature: hosting, storage, analysis and generation of responses. Data subjects: End Users and Customer personnel. Types of Customer Personal Data: names, email addresses, telephone numbers, shipping addresses, order history and the content of messages and attachments.
+
+
+ANNEX II - SECURITY MEASURES
+
+(1) Encryption of Customer Content in transit using TLS 1.2 or higher, and at rest where technically feasible. (2) Role-based access controls and the principle of least privilege. (3) Logging of administrative access to production systems. (4) Vulnerability management including periodic scans. (5) Penetration testing at intervals determined by Provider. (6) Security awareness training for personnel. (7) A documented incident response procedure.
+
+Additional description of measures. Physical security of data center facilities is provided by Provider's hosting Subprocessor under its own certified programs. Provider separates production, staging and development environments. Customer Content is logically segregated by customer account. Provider maintains a documented business continuity plan, which it reviews periodically. Provider performs background checks on employees with access to production systems, to the extent permitted by law. Provider removes access for departing personnel promptly.
+
+
+ANNEX III - SUBPROCESSORS
+
+Stratus Cloud, Inc. - cloud hosting - United States.
+Northlight Models, Inc. - language-model inference for AI Features; receives Conversation content - United States. Retention by Northlight is governed by its standard terms.
+Mailrail, Inc. - email delivery - United States.
+Cinder Analytics, Inc. - product analytics; receives Service Data - United States.
+
+
+
+EXHIBIT C
+SUPPORT AND PROFESSIONAL SERVICES SCHEDULE
+
+
+1. PREMIUM SUPPORT
+
+1.1 Premium Support is included for the Subscription Term as shown in the Order Form.
+
+1.2 Support is available by email and through the support portal Monday through Friday, 8:00 a.m. to 6:00 p.m. Pacific Time, excluding U.S. holidays ("Support Hours"). Telephone support is available twenty-four (24) hours a day, seven (7) days a week for Severity 1 issues only.
+
+1.3 Support is provided to Customer's administrators and up to four (4) named support contacts.
+
+
+2. SEVERITY LEVELS AND RESPONSE TARGETS
+
+Severity 1: the Core Application (as defined in Exhibit A) is completely unavailable to all Seats.
+Severity 2: a major function of the Core Application is substantially impaired for most Seats and no workaround is available.
+Severity 3: a non-critical function is impaired or a workaround is available.
+Severity 4: general questions and feature requests.
+
+Response targets: Severity 1, one (1) hour; Severity 2, four (4) Support Hours; Severity 3, one (1) business day; Severity 4, two (2) business days. Response targets are goals and are not commitments. Failure to meet a response target is not a breach of the Agreement.
+
+
+3. EXCLUSIONS
+
+Support does not include (a) the accuracy, quality, tone or completeness of Outputs, resolution rates, or the tuning or optimization of prompts, instructions or knowledge base content; (b) configuration of connected systems or third-party applications; (c) custom development or training; or (d) issues caused by Customer Content or by Customer's configuration. Services described in (a) and (b) are "Optimization Services", which Provider may provide on request at $225 per hour in one-hour increments.
+
+
+4. QUALITY REVIEW
+
+4.1 AI Resolve includes a Quality Review queue in the Admin Console that lists Resolutions from the preceding seventy-two (72) hours.
+
+4.2 Customer may flag a Resolution through the Quality Review queue within seventy-two (72) hours after the end of the Conversation. A flag made after that period will not be considered, notwithstanding Section 3.6 of the MSA.
+
+4.3 Provider will review flagged Resolutions and, where it agrees that the Resolution was incorrect or unhelpful, will issue a credit equal to the per-Resolution Fee. Provider's decision is final.
+
+4.4 Quality credits issued in a Contract Year will not exceed five percent (5%) of the Committed Resolution Fees for that Contract Year. Unused credits expire at the end of the Contract Year and are forfeited on termination or expiration.
+
+
+5. IMPLEMENTATION SERVICES
+
+5.1 Scope. The fixed Implementation Services fee covers up to twenty (20) hours of remote services: configuration of Helpwave Desk; import of up to 50,000 historical Tickets; configuration of AI Resolve for up to two (2) channels; connection of up to three (3) integrations; and two (2) one-hour training sessions.
+
+5.2 Time and Materials. Services outside the scope in Section 5.1, including additional integrations, additional historical Tickets and hours beyond twenty (20), are provided on a time-and-materials basis at $225 per hour.
+
+5.3 Kickoff and Go-Live. Provider will schedule a kickoff within ten (10) business days after the Order Effective Date (the "Kickoff Date"). The "Go-Live Date" is the earlier of (a) the date Helpwave Desk and AI Resolve are enabled in production for End Users, and (b) the forty-fifth (45th) day after the Kickoff Date.
+
+5.4 Customer Dependencies. Customer will provide information, access and decisions within five (5) business days after Provider's request. If Customer does not, Provider may bill the additional time at the time-and-materials rate, and the Go-Live Date under Section 5.3(b) is not extended.
+
+5.5 Acceptance. Deliverables are deemed accepted five (5) business days after delivery unless Customer gives written notice describing in reasonable detail any material non-conformance with Section 5.1.
+
+5.6 Expiration. Implementation hours and training sessions not used within ninety (90) days after the Kickoff Date expire without refund.
+
+
+6. CUSTOMER RESPONSIBILITIES
+
+Customer will designate a project lead, maintain current contact information, keep copies of any source data it asks Provider to import, and ensure it has the right to provide Customer Content for import.
+
+
+7. GENERAL
+
+7.1 Provider personnel may be employees or subcontractors, and Provider is responsible for their performance.
+
+7.2 Configurations, workflows, templates and tools created by Provider in performing services are Provider Materials. Customer may use them during the Subscription Term as part of the Service.
+
+
+8. PREMIUM SUPPORT PLAN DETAILS
+
+8.1 Named Contacts. Each named support contact must complete Provider's onboarding course. Customer may change a named contact once per calendar quarter. Additional named contacts may be purchased at the rate in the Rate Schedule.
+
+8.2 Case Handling. Support cases are logged and tracked in the support portal. A case is closed when Provider has provided a resolution, a workaround or a reasonable explanation of why a resolution is not available, or when Customer has not responded to a request for information for five (5) business days.
+
+8.3 Escalation. Customer may request escalation of a Severity 1 or Severity 2 case to a support manager through the support portal. Provider will use reasonable efforts to assign a support manager during Support Hours.
+
+8.4 Customer Success Review. Provider will offer one (1) quarterly business review by video conference during the Subscription Term. Reviews not held in a quarter are not carried forward.
+
+8.5 Product Updates. Provider releases updates to the Service on a continuous basis. Provider will publish release notes for material changes to the Core Application. Updates to AI Features, including changes to underlying models, may be made without advance notice.
+
+
+9. TRAINING AND ENABLEMENT
+
+9.1 Self-Service Resources. Provider makes the Documentation, a help center and recorded training available to Customer's users during the Subscription Term.
+
+9.2 Live Training. Live training beyond the two (2) sessions in Section 5.1 is available on a time-and-materials basis at the rate in Section 5.2. Live training is delivered remotely to groups of up to fifteen (15) participants.
+
+9.3 Recordings. Customer may record Provider's live training sessions for internal use only.
+
+
+10. CHANGE REQUESTS
+
+10.1 Either party may propose a change to the scope of the Implementation Services in writing. No change is effective until both parties have agreed to it in writing, including any change in fees and schedule.
+
+10.2 If a change request is agreed, any additional fees are invoiced when the change is accepted and are payable under the Order Form.
+
+
+11. PROJECT GOVERNANCE
+
+11.1 Provider's implementation lead will hold a weekly status call with Customer's project lead until the Go-Live Date. Provider will share a project plan at kickoff and update it as the project progresses.
+
+11.2 Provider will give Customer access to a sandbox environment during implementation so that Customer can test the configuration of Helpwave Desk and AI Resolve before it is enabled for End Users. Testing in the sandbox does not extend the Go-Live Date.
+
+11.3 Provider will keep records of the hours spent on Implementation Services and will provide a summary on request.
+
+11.4 After the Go-Live Date, Provider's implementation team will hand over to Provider's support team, and further assistance will be provided under Section 1 or, where it falls outside Section 3, as Optimization Services.

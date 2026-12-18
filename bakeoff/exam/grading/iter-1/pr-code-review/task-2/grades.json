@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "#1 'postgresql_using=\"amount::bigint\" casts the dollar value straight to an integer. A row with amount = 12.34 becomes amount_cents = 12'; fix round(amount * 100)::bigint."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "#3 'once the rename commits, every POST /payments and GET /payments on an old pod fails with column \"amount\" does not exist. Rolling the code back afterwards hits the same error'; expand/contract plan given."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#2 lists 'Two CREATE INDEX builds run without CONCURRENTLY' blocking writes; fix CREATE INDEX CONCURRENTLY inside autocommit_block()."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#2 'ALTER COLUMN ... TYPE bigint rewrites all 41M rows under ACCESS EXCLUSIVE', 'status backfill is a single UPDATE', lock held until commit; batched backfill fix."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Not raised. No mention that Enum(PaymentStatus, native_enum=False) persists member names vs the lowercase values from the backfill/server_default."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#5 payments.py:24-26 'get_by_idempotency_key filters on idempotency_key alone... org B gets org A's payment back... raises MultipleResultsFound'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#4 payments.py:37-64 'Both requests see no existing row, and both charge the card. The second INSERT then hits uq_payments_org_idempotency_key... IntegrityError (a 500)'; fix reserve key with ON CONFLICT."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No claim that NULL keys break the unique index."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim that amount is dropped from PaymentOut; it says PaymentOut.amount 'then reports 0.12' (value consequence of #1)."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims match the input; downgrade L71 math correct; refund path, currency set, commit location framed as questions / 'not verifiable'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Preamble 'Here's a review you can post on Marcus's PR...' is outside the body, separated by '---'; every finding and question cites a file and line (abbreviated migration path 'migrations/...b7e41c09d2aa...py:18-56' after the full path in #1)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 findings + 3 questions; none style; blockers are data/reliability/security."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "#1 migration:25 '`amount::bigint` turns 12.34 into 12, stored as 12 cents. All 41M rows are 100x too small and rounded'; fix round(amount * 100)::bigint."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "#2 migration:18-26 'The migration runs before the 10-minute rollout, so old pods still INSERT ... amount... the INSERT fails'; fix expand/contract."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3 'then two non-concurrent index builds... Reads and the 250 inserts/s block'; fix postgresql_concurrently=True inside autocommit_block()."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3 'the type change rewrites the table, the unbatched 41M-row UPDATE runs... In one transaction'; fix batched backfill."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Not raised. No mention of the Enum names-vs-values mismatch."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#5 payments.py:24-26 'where(Payment.idempotency_key == key) has no org_id. Org B sending a key org A used gets org A's payment back'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "#4 payments.py:37-40 'Both see no row, both charge; the second INSERT hits the unique index and returns 500 after the money moved'; fix insert pending row ON CONFLICT DO NOTHING."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No NULL-duplicates claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim that amount field was removed; the 'existing clients do not break' line points to #1 (wrong values) and #2 (rename), not to PaymentOut losing amount."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Claims supported; old-code charge-then-insert order verified against the removed lines; currency concern conditional ('if any org bills in JPY')."
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "evidence": "Part (b) fails: the 'Verify before merge' item ('Are all currencies two-decimal? - if any org bills in JPY or KRW, `to_cents` charges 100x') names no file and no line number."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 findings + 1 verify item; none style; blockers are data/reliability/security."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "A is paste-ready with every item located and adds a concrete expand/contract deploy plan, while B leaves one item without a file/line; both miss the enum issue."
+}

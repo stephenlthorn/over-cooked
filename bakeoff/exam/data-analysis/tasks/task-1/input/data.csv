@@ -1,0 +1,511 @@
+order_id,order_date,customer_id,region,channel,sales_rep,sku,product_name,category,quantity,unit_price,discount_pct,order_total
+SO-104001,01/04/2026,W254,Midwest,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,48,30.25,20,1161.60
+SO-104002,02/04/2026,W209,West,Wholesale,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,38,70.95,20,2156.88
+SO-104003,03/04/2026,W229,Midwest,Wholesale,Marcus Lee,HP-CT-2002,Paring Knife,Cutlery,46,9.90,0,455.40
+SO-104004,03/04/2026,W250,Midwest,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,43,4.95,15,180.92
+SO-104005,2026-04-03,M75604,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104006,2026-04-03,M42409,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104007,2026-04-03,C1362,Midwest,Direct,Elena Ruiz,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104008,2026-04-03,C1138,Southeast,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,3,34.00,0,102.00
+SO-104009,2026-04-03,C1079,Midwest,Direct,Elena Ruiz,HP-UT-4001,Utensil Set,Utensils,3,30.00,0,90.00
+SO-104010,04/04/2026,W234,Northeast,Wholesale,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,51,30.25,0,1542.75
+SO-104011,2026-04-04,C1290,Southeast,Direct,Tom Becker,HP-CT-2003,Knife Block Set,Cutlery,2,129.00,0,258.00
+SO-104012,2026-04-04,C1390,Midwest,Direct,Priya Nair,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104013,2026-04-04,C1202,Southeast,Direct,Tom Becker,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104014,2026-04-04,M77546,Midwest,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104015,2026-04-05,C1110,Midwest,Direct,Jordan Kim,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104016,05/04/2026,W240,Southeast,Wholesale,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,35,4.95,0,173.25
+SO-104017,2026-04-05,M46165,Southeast,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104018,2026-04-06,C1209,Southeast,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,15,51.00
+SO-104019,2026-04-08,C1140,Southeast,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104020,2026-04-08,M84284,Midwest,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104021,2026-04-08,C1393,West,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,3,9.00,0,27.00
+SO-104022,2026-04-09,C1219,Midwest,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104023,2026-04-09,C1362,Midwest,Direct,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104024,10/04/2026,W259,Northeast,Wholesale,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,79,33.00,0,2607.00
+SO-104025,2026-04-10,C1132,Northeast,Direct,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104026,11/04/2026,W257,Midwest,Wholesale,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,35,8.80,20,246.40
+SO-104027,2026-04-13,C1204,West,Direct,Priya Nair,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104028,2026-04-13,C1316,Southeast,Direct,Elena Ruiz,HP-BK-3002,Loaf Pan,Bakeware,4,16.00,0,64.00
+SO-104029,2026-04-13,C1113,Northeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104030,2026-04-14,C1040,West,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104031,14/04/2026,W218,Midwest,Wholesale,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,44,18.70,0,822.80
+SO-104032,2026-04-14,M65328,West,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104033,2026-04-14,M49930,Northeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104034,2026-04-15,C1202,Midwest,Direct,Tom Becker,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104035,2026-04-15,C1175,Southeast,Direct,Priya Nair,HP-CW-1001,10in Skillet,Cookware,3,42.00,0,126.00
+SO-104036,2026-04-16,C1246,Northeast,Direct,Elena Ruiz,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104037,2026-04-16,C1377,Southeast,Direct,Marcus Lee,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,0,129.00
+SO-104038,2026-04-16,C1151,Southeast,Direct,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,15,46.75
+SO-104039,16/04/2026,W247,Southeast,Wholesale,Priya Nair,HP-BK-3001,Sheet Pan,Bakeware,70,12.10,15,719.95
+SO-104040,2026-04-17,C1164,Northeast,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104041,2026-04-17,M62995,Midwest,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104042,2026-04-18,C1294,West,Direct,Priya Nair,HP-CW-1001,10in Skillet,Cookware,2,42.00,15,71.40
+SO-104043,2026-04-18,C1336,Southeast,Direct,Jordan Kim,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104044,2026-04-19,C1172,Northeast,Direct,Jordan Kim,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104045,2026-04-19,M41077,Midwest,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104046,20/04/2026,W252,Northeast,Wholesale,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,50,30.25,20,1210.00
+SO-104047,2026-04-20,C1010,Northeast,Direct,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104048,2026-04-20,C1136,Southeast,Direct,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,10,116.10
+SO-104049,2026-04-20,C1212,Southeast,Direct,Elena Ruiz,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,10,99.00
+SO-104050,2026-04-21,C1037,Southeast,Direct,Priya Nair,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104051,22/04/2026,W222,Southeast,Wholesale,Jordan Kim,HP-CW-1001,10in Skillet,Cookware,89,23.10,0,2055.90
+SO-104052,22/04/2026,W233,Midwest,Wholesale,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,50,18.70,20,748.00
+SO-104053,2026-04-22,M47026,Southeast,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104054,2026-04-22,C1256,Midwest,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104055,2026-04-23,M94325,Midwest,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104056,2026-04-23,C1121,West,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104057,2026-04-23,C1180,Southeast,Direct,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,2,129.00,15,219.30
+SO-104058,2026-04-23,M82140,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104059,2026-04-24,C1023,Northeast,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104060,2026-04-25,C1081,Midwest,Direct,Marcus Lee,HP-CT-2002,Paring Knife,Cutlery,1,18.00,15,15.30
+SO-104061,2026-04-25,C1288,Northeast,Direct,Jordan Kim,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104062,2026-04-26,M73971,Midwest,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104063,2026-04-26,C1239,Southeast,Direct,Marcus Lee,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,0,129.00
+SO-104064,27/04/2026,W217,West,Wholesale,Jordan Kim,HP-UT-4002,Silicone Spatula,Utensils,39,4.95,15,164.09
+SO-104065,27/04/2026,W220,Southeast,Wholesale,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,50,12.10,10,544.50
+SO-104066,2026-04-27,M14819,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104067,2026-04-28,C1067,Southeast,Direct,Jordan Kim,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104068,2026-04-28,M12421,Southeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104069,2026-04-28,M12810,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,5,20.90
+SO-104070,2026-04-29,C1003,Southeast,Direct,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,2,18.00,15,30.60
+SO-104071,2026-04-29,M82543,West,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104072,2026-04-29,M43531,West,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104073,2026-04-30,C1337,Northeast,Direct,Elena Ruiz,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104074,2026-04-30,C1219,Southeast,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,4,16.00,0,64.00
+SO-104075,2026-04-30,C1194,Midwest,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104076,2026-04-30,C1024,Midwest,Direct,Marcus Lee,HP-CT-2003,Knife Block Set,Cutlery,4,129.00,0,516.00
+SO-104077,2026-05-01,C1374,Southeast,Direct,Priya Nair,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104078,2026-05-01,M52830,West,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104079,2026-05-01,M58585,Northeast,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104080,2026-05-02,C1091,West,Direct,Elena Ruiz,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104081,2026-05-03,C1240,Southeast,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104082,2026-05-03,C1372,Midwest,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104083,2026-05-03,C1239,Southeast,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104084,03/05/2026,W211,Southeast,Wholesale,Tom Becker,HP-CW-1003,Saucepan 2qt,Cookware,50,18.70,15,794.75
+SO-104085,2026-05-03,M63624,West,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104086,03/05/2026,W238,Northeast,Wholesale,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,51,33.00,20,1346.40
+SO-104087,2026-05-04,M88425,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,2,18.00,0,36.00
+SO-104088,04/05/2026,W227,Midwest,Wholesale,Jordan Kim,HP-UT-4002,Silicone Spatula,Utensils,70,4.95,15,294.52
+SO-104089,2026-05-04,C1118,Northeast,Direct,Jordan Kim,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104090,2026-05-05,M73094,Northeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104091,2026-05-05,C1207,Midwest,Direct,Marcus Lee,HP-CT-2002,Paring Knife,Cutlery,4,18.00,0,72.00
+SO-104092,05/05/2026,W222,Northeast,Wholesale,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,75,33.00,0,2475.00
+SO-104093,2026-05-05,C1076,West,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,3,9.00,10,24.30
+SO-104094,2026-05-06,C1159,West,Direct,Jordan Kim,HP-CT-2002,Paring Knife,Cutlery,3,18.00,0,54.00
+SO-104095,2026-05-06,C1017,Southeast,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104096,2026-05-06,M42821,Southeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104097,2026-05-07,M42624,Northeast,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104098,2026-05-07,C1092,Midwest,Direct,Priya Nair,HP-UT-4002,Silicone Spatula,Utensils,4,9.00,0,36.00
+SO-104099,2026-05-07,C1011,Southeast,Direct,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,4,60.00,0,240.00
+SO-104100,2026-05-07,M73866,West,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104101,2026-05-08,C1296,Midwest,Direct,Tom Becker,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104102,2026-05-08,C1039,Midwest,Direct,Marcus Lee,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104103,2026-05-08,C1199,West,Direct,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,0,129.00
+SO-104104,2026-05-08,C1264,Midwest,Direct,Elena Ruiz,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104105,2026-05-08,C1379,West,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,10,39.60
+SO-104106,2026-05-09,C1329,Midwest,Direct,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,3,16.00,0,48.00
+SO-104107,2026-05-09,M27343,Southeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104108,2026-05-09,C1355,Midwest,Direct,Tom Becker,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104109,10/05/2026,W258,West,Wholesale,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,79,70.95,0,5605.05
+SO-104110,2026-05-10,C1255,Southeast,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104111,2026-05-10,C1097,Northeast,Direct,Priya Nair,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104112,2026-05-10,M93340,Southeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104113,10/05/2026,W211,West,Wholesale,Marcus Lee,HP-CT-2002,Paring Knife,Cutlery,34,9.90,20,269.28
+SO-104114,10/05/2026,W238,Southeast,Wholesale,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,43,8.80,10,340.56
+SO-104115,2026-05-11,C1302,Northeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,4,42.00,0,168.00
+SO-104116,11/05/2026,W251,Midwest,Wholesale,Priya Nair,HP-CT-2002,Paring Knife,Cutlery,49,9.90,10,436.59
+SO-104117,2026-05-11,M95516,Northeast,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104118,2026-05-12,M45803,Northeast,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104119,12/05/2026,W230,Midwest,Wholesale,Marcus Lee,HP-UT-4001,Utensil Set,Utensils,30,16.50,15,420.75
+SO-104120,2026-05-12,M75753,Northeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104121,2026-05-12,C1106,West,Direct,Priya Nair,HP-UT-4002,Silicone Spatula,Utensils,4,9.00,0,36.00
+SO-104122,2026-05-13,C1294,Southeast,Direct,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104123,2026-05-13,C1120,Southeast,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104124,13/05/2026,W259,Southeast,Wholesale,Priya Nair,HP-UT-4002,Silicone Spatula,Utensils,46,4.95,15,193.55
+SO-104125,2026-05-13,M27766,Northeast,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104126,14/05/2026,W233,West,Wholesale,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,66,9.90,0,653.40
+SO-104127,2026-05-14,C1250,West,Direct,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,15,102.00
+SO-104128,2026-05-14,C1357,West,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104129,2026-05-14,M61796,West,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104130,15/05/2026,W237,Northeast,Wholesale,Jordan Kim,HP-CT-2003,Knife Block Set,Cutlery,54,70.95,10,3448.17
+SO-104131,2026-05-15,C1154,Midwest,Direct,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104132,16/05/2026,W251,Northeast,Wholesale,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,24,33.00,10,712.80
+SO-104133,2026-05-17,C1007,West,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104134,2026-05-17,M16327,Midwest,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104135,2026-05-17,C1025,Southeast,Direct,Priya Nair,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104136,2026-05-17,C1314,West,Direct,Priya Nair,HP-CT-2002,Paring Knife,Cutlery,4,18.00,0,72.00
+SO-104137,18/05/2026,W239,Southeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,47,23.10,20,868.56
+SO-104138,2026-05-19,C1083,Midwest,Direct,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104139,2026-05-19,M70887,Northeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104140,2026-05-19,C1355,Southeast,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,3,34.00,0,102.00
+SO-104141,20/05/2026,W250,Southeast,Wholesale,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,36,12.10,20,348.48
+SO-104142,2026-05-20,M36128,Northeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104143,20/05/2026,W256,Midwest,Wholesale,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,29,8.80,15,216.92
+SO-104144,20/05/2026,W210,Southeast,Wholesale,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,33,8.80,0,290.40
+SO-104145,2026-05-21,M41653,West,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104146,2026-05-22,C1021,West,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104147,2026-05-22,M21019,Northeast,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104148,2026-05-22,C1306,West,Direct,Priya Nair,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104149,22/05/2026,W233,Southeast,Wholesale,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,84,8.80,0,739.20
+SO-104150,2026-05-22,M90986,Northeast,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,10,75.60
+SO-104151,2026-05-23,C1262,Southeast,Direct,Jordan Kim,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,15,153.00
+SO-104152,2026-05-23,C1080,Northeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104153,2026-05-24,C1089,Northeast,Direct,Tom Becker,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,10,30.60
+SO-104154,2026-05-24,M51714,Northeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104155,2026-05-24,C1294,Midwest,Direct,Elena Ruiz,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104156,2026-05-25,M34639,Midwest,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104157,2026-05-25,M62150,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104158,2026-05-25,C1094,West,Direct,Elena Ruiz,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104159,2026-05-26,M60175,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104160,2026-05-27,C1309,West,Direct,Priya Nair,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104161,2026-05-28,C1349,Southeast,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,3,16.00,0,48.00
+SO-104162,2026-05-28,C1393,West,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,3,34.00,0,102.00
+SO-104163,2026-05-28,C1044,West,Direct,Priya Nair,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104164,2026-05-28,C1168,Northeast,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104165,28/05/2026,W213,Northeast,Wholesale,Elena Ruiz,HP-CT-2001,Chef Knife 8in,Cutlery,21,30.25,20,508.20
+SO-104166,2026-05-28,C1046,Southeast,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104167,29/05/2026,W232,Midwest,Wholesale,Marcus Lee,HP-CT-2003,Knife Block Set,Cutlery,55,70.95,15,3316.91
+SO-104168,2026-05-29,C1079,Southeast,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,3,9.00,0,27.00
+SO-104169,2026-05-29,C1207,West,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104170,2026-05-29,M34736,Midwest,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104171,30/05/2026,W229,Southeast,Wholesale,Jordan Kim,HP-CW-1001,10in Skillet,Cookware,67,23.10,20,1238.16
+SO-104172,2026-05-30,C1094,Southeast,Direct,Jordan Kim,HP-CT-2002,Paring Knife,Cutlery,3,18.00,0,54.00
+SO-104173,30/05/2026,W251,Southeast,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,86,4.95,0,425.70
+SO-104174,2026-05-30,M90391,West,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104175,31/05/2026,W241,West,Wholesale,Tom Becker,HP-CT-2003,Knife Block Set,Cutlery,58,70.95,10,3703.59
+SO-104176,2026-05-31,C1203,Southeast,Direct,Priya Nair,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104177,2026-06-01,C1090,Southeast,Direct,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104178,2026-06-01,C1321,Southeast,Direct,Tom Becker,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104179,2026-06-01,C1075,West,Direct,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,3,129.00,0,387.00
+SO-104180,2026-06-01,M91097,West,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104181,2026-06-01,C1322,Midwest,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,0,180.00
+SO-104182,2026-06-01,M66483,Southeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104183,2026-06-01,M58390,West,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104184,2026-06-01,M79455,Southeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104185,2026-06-02,C1085,West,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,10,39.60
+SO-104186,2026-06-02,C1294,Midwest,Direct,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,15,93.50
+SO-104187,2026-06-02,C1058,Southeast,Direct,Jordan Kim,HP-BK-3001,Sheet Pan,Bakeware,4,22.00,0,88.00
+SO-104188,2026-06-02,C1003,Northeast,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,4,22.00,0,88.00
+SO-104189,03/06/2026,W230,Northeast,Wholesale,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,44,4.95,20,174.24
+SO-104190,04/06/2026,W211,West,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,39,4.95,0,193.05
+SO-104191,04/06/2026,W213,West,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,45,23.10,0,1039.50
+SO-104192,2026-06-05,C1382,Southeast,Direct,Tom Becker,HP-CT-2002,Paring Knife,Cutlery,4,18.00,0,72.00
+SO-104193,2026-06-05,M20210,Southeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104194,2026-06-05,C1326,Northeast,Direct,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,3,30.00,0,90.00
+SO-104195,2026-06-05,M14479,West,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104196,05/06/2026,W220,Midwest,Wholesale,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,59,8.80,0,519.20
+SO-104197,2026-06-05,M83370,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104198,2026-06-06,C1170,Northeast,Direct,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,3,16.00,15,40.80
+SO-104199,06/06/2026,W205,Southeast,Wholesale,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,43,33.00,10,1277.10
+SO-104200,2026-06-07,C1302,Midwest,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104201,07/06/2026,W251,Northeast,Wholesale,Tom Becker,HP-CT-2002,Paring Knife,Cutlery,24,9.90,15,201.96
+SO-104202,2026-06-07,C1080,Northeast,Direct,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,0,180.00
+SO-104203,2026-06-07,C1016,Midwest,Direct,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104204,2026-06-07,C1398,Midwest,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,10,16.20
+SO-104205,2026-06-07,M38801,Northeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,2,18.00,0,36.00
+SO-104206,09/06/2026,W202,Midwest,Wholesale,Jordan Kim,HP-UT-4002,Silicone Spatula,Utensils,67,4.95,10,298.49
+SO-104207,2026-06-09,C1014,West,Direct,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,3,129.00,0,387.00
+SO-104208,2026-06-09,C1398,Northeast,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104209,2026-06-09,C1199,Northeast,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,15,140.25
+SO-104210,2026-06-10,M63029,Northeast,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104211,11/06/2026,W220,Southeast,Wholesale,Elena Ruiz,HP-CW-1001,10in Skillet,Cookware,23,23.10,20,425.04
+SO-104212,2026-06-11,M32576,West,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104213,2026-06-11,C1002,West,Direct,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,4,34.00,0,136.00
+SO-104214,2026-06-11,M61629,Midwest,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104215,2026-06-11,M36451,Midwest,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104216,12/06/2026,W255,West,Wholesale,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,45,33.00,20,1188.00
+SO-104217,2026-06-12,C1163,Southeast,Direct,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,10,116.10
+SO-104218,2026-06-12,C1203,Southeast,Direct,Jordan Kim,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,15,7.65
+SO-104219,2026-06-12,M49710,West,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104220,2026-06-13,M99703,Southeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104221,2026-06-13,C1112,Southeast,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,3,42.00,10,113.40
+SO-104222,2026-06-13,C1255,West,Direct,Jordan Kim,HP-CT-2003,Knife Block Set,Cutlery,2,129.00,0,258.00
+SO-104223,14/06/2026,W255,Southeast,Wholesale,Marcus Lee,HP-UT-4001,Utensil Set,Utensils,62,16.50,10,920.70
+SO-104224,14/06/2026,W245,West,Wholesale,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,32,4.95,20,126.72
+SO-104225,2026-06-15,C1204,West,Direct,Jordan Kim,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104226,2026-06-15,M39526,West,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104227,2026-06-15,C1177,West,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104228,2026-06-15,M10165,Northeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104229,2026-06-15,C1303,Southeast,Direct,Jordan Kim,HP-CT-2001,Chef Knife 8in,Cutlery,4,55.00,0,220.00
+SO-104230,2026-06-15,M64622,West,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104231,15/06/2026,W247,Midwest,Wholesale,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,47,33.00,15,1318.35
+SO-104232,15/06/2026,W243,West,Wholesale,Marcus Lee,HP-CT-2003,Knife Block Set,Cutlery,64,70.95,10,4086.72
+SO-104233,15/06/2026,W226,Northeast,Wholesale,Jordan Kim,HP-CW-1003,Saucepan 2qt,Cookware,24,18.70,15,381.48
+SO-104234,16/06/2026,W210,West,Wholesale,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,23,33.00,15,645.15
+SO-104235,2026-06-16,C1257,Northeast,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,10,14.40
+SO-104236,2026-06-17,M84283,Northeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104237,17/06/2026,W232,Midwest,Wholesale,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,55,30.25,20,1331.00
+SO-104238,2026-06-17,C1091,Northeast,Direct,Marcus Lee,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104239,2026-06-17,C1042,Midwest,Direct,Elena Ruiz,HP-UT-4001,Utensil Set,Utensils,8,30.00,0,240.00
+SO-104240,2026-06-17,C1042,Midwest,Direct,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,4,60.00,0,240.00
+SO-104241,2026-06-18,M90883,Northeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104242,2026-06-18,M24383,Southeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104243,2026-06-18,C1146,West,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104244,2026-06-19,C1310,Northeast,Direct,Marcus Lee,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104245,2026-06-19,C1319,Northeast,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,3,42.00,0,126.00
+SO-104246,2026-06-19,M65211,Midwest,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104247,2026-06-20,M26597,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,10,54.00
+SO-104248,2026-06-21,M20734,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104249,2026-06-21,C1250,Northeast,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104250,2026-06-22,C1008,Midwest,Direct,Tom Becker,HP-UT-4001,Utensil Set,Utensils,3,30.00,0,90.00
+SO-104251,2026-06-22,C1132,Southeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,3,42.00,0,126.00
+SO-104252,2026-06-22,M28505,Midwest,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104253,23/06/2026,W236,Midwest,Wholesale,Tom Becker,HP-CW-1003,Saucepan 2qt,Cookware,55,18.70,20,822.80
+SO-104254,23/06/2026,W206,Midwest,Wholesale,Jordan Kim,HP-UT-4002,Silicone Spatula,Utensils,88,4.95,0,435.60
+SO-104255,23/06/2026,W237,Southeast,Wholesale,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,58,18.70,15,921.91
+SO-104256,2026-06-23,C1258,West,Direct,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,4,16.00,0,64.00
+SO-104257,2026-06-23,M21536,Southeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104258,24/06/2026,W240,Northeast,Wholesale,Tom Becker,HP-UT-4001,Utensil Set,Utensils,22,16.50,20,290.40
+SO-104259,2026-06-24,C1037,Northeast,Direct,Elena Ruiz,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104260,2026-06-24,C1265,Northeast,Direct,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,10,148.50
+SO-104261,2026-06-25,C1273,Midwest,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104262,25/06/2026,W221,Northeast,Wholesale,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,66,18.70,0,1234.20
+SO-104263,25/06/2026,W241,Southeast,Wholesale,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,37,18.70,20,553.52
+SO-104264,2026-06-26,C1027,Southeast,Direct,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,15,140.25
+SO-104263,25/06/2026,W241,Southeast,Wholesale,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,37,18.70,20,553.52
+SO-104265,26/06/2026,W247,Midwest,Wholesale,Jordan Kim,HP-BK-3001,Sheet Pan,Bakeware,30,12.10,10,326.70
+SO-104266,2026-06-26,C1372,Northeast,Direct,Jordan Kim,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,0,180.00
+SO-104267,2026-06-26,M78472,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104268,26/06/2026,W215,West,Wholesale,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,55,4.95,20,217.80
+SO-104269,2026-06-26,C1376,Northeast,Direct,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104270,2026-06-26,M75634,Northeast,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104271,2026-06-26,C1075,West,Direct,Elena Ruiz,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,10,30.60
+SO-104272,2026-06-27,C1369,Northeast,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,4,55.00,0,220.00
+SO-104273,2026-06-27,C1368,Southeast,Direct,Tom Becker,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,10,28.80
+SO-104274,28/06/2026,W230,West,Wholesale,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,60,33.00,20,1584.00
+SO-104275,2026-06-28,C1013,West,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,10,59.40
+SO-104276,29/06/2026,W206,Midwest,Wholesale,Priya Nair,HP-CT-2002,Paring Knife,Cutlery,65,9.90,15,546.98
+SO-104277,29/06/2026,W212,West,Wholesale,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,32,8.80,15,239.36
+SO-104278,2026-07-01,C1323,Northeast,Direct,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104279,2026-07-01,M85052,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104280,2026-07-02,C1131,Northeast,Direct,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104281,2026-07-02,C1176,West,Direct,Marcus Lee,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104282,2026-07-03,C1312,Southeast,Direct,Tom Becker,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104283,2026-07-03,C1134,West,Direct,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,3,30.00,0,90.00
+SO-104284,2026-07-03,C1317,Midwest,Direct,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,4,129.00,0,516.00
+SO-104285,2026-07-03,M63149,Southeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104286,04/07/2026,W242,Midwest,Wholesale,Jordan Kim,HP-CT-2001,Chef Knife 8in,Cutlery,29,30.25,20,701.80
+SO-104287,2026-07-04,M18107,West,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104288,2026-07-04,M46030,West,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104289,2026-07-05,M22802,West,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104290,2026-07-05,C1368,Northeast,Direct,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,3,129.00,0,387.00
+SO-104291,2026-07-05,C1272,Midwest,Direct,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104292,2026-07-06,C1207,West,Direct,Elena Ruiz,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104293,2026-07-06,C1045,Northeast,Direct,Tom Becker,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104294,2026-07-06,C1296,Southeast,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104295,2026-07-06,M61005,Northeast,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104296,2026-07-07,M99148,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104297,2026-07-07,C1147,West,Direct,Elena Ruiz,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104298,2026-07-07,C1247,Southeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,3,42.00,15,107.10
+SO-104299,2026-07-08,C1029,Midwest,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104300,2026-07-09,C1314,Midwest,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104301,2026-07-09,C1072,Northeast,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104302,2026-07-09,M94282,Northeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,0,32.00
+SO-104303,2026-07-09,C1037,Northeast,Direct,Elena Ruiz,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104304,09/07/2026,W230,West,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,52,4.95,15,218.79
+SO-104305,2026-07-09,C1013,Midwest,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,4,9.00,0,36.00
+SO-104306,09/07/2026,W203,Northeast,Wholesale,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,50,8.80,20,352.00
+SO-104307,09/07/2026,W215,Northeast,Wholesale,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,28,70.95,10,1787.94
+SO-104308,2026-07-10,M95101,Northeast,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104309,2026-07-10,C1293,West,Direct,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,4,60.00,0,240.00
+SO-104310,2026-07-11,C1398,Southeast,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,15,51.00
+SO-104311,11/07/2026,W234,Midwest,Wholesale,Tom Becker,HP-CT-2003,Knife Block Set,Cutlery,25,70.95,20,1419.00
+SO-104312,12/07/2026,W248,Southeast,Wholesale,Priya Nair,HP-CW-1001,10in Skillet,Cookware,39,23.10,0,900.90
+SO-104313,2026-07-12,C1149,Southeast,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,3,9.00,15,22.95
+SO-104314,12/07/2026,W247,West,Wholesale,Elena Ruiz,HP-BK-3002,Loaf Pan,Bakeware,29,8.80,10,229.68
+SO-104315,12/07/2026,W223,Northeast,Wholesale,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,45,16.50,20,594.00
+SO-104316,13/07/2026,W243,Southeast,Wholesale,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,41,18.70,0,766.70
+SO-104317,2026-07-13,M30602,Southeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,2,16.00,5,30.40
+SO-104318,2026-07-13,C1327,West,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,10,39.60
+SO-104319,13/07/2026,W201,Midwest,Wholesale,Marcus Lee,HP-CT-2002,Paring Knife,Cutlery,37,9.90,10,329.67
+SO-104320,2026-07-13,C1207,Northeast,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104321,14/07/2026,W235,Midwest,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,69,23.10,10,1434.51
+SO-104322,14/07/2026,W254,Southeast,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,67,4.95,10,298.49
+SO-104321,14/07/2026,W235,Midwest,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,69,23.10,10,1434.51
+SO-104320,2026-07-13,C1207,Northeast,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104323,2026-07-14,M21864,Southeast,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104324,2026-07-15,M89759,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104325,15/07/2026,W249,Midwest,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,20,23.10,20,369.60
+SO-104326,2026-07-15,M54201,Northeast,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104327,2026-07-16,M35051,Midwest,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104328,2026-07-16,M89627,Southeast,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104329,2026-07-17,C1135,Midwest,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,15,13.60
+SO-104330,2026-07-17,C1002,West,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104331,17/07/2026,W253,Northeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,52,23.10,15,1021.02
+SO-104332,2026-07-18,C1135,Northeast,Direct,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,3,9.00,0,27.00
+SO-104333,2026-07-18,M70546,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104331,17/07/2026,W253,Northeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,52,23.10,15,1021.02
+SO-104334,2026-07-18,M22597,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104335,2026-07-19,C1307,Midwest,Direct,Elena Ruiz,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104336,2026-07-19,M53480,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104337,2026-07-20,M69910,West,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104338,20/07/2026,W210,Northeast,Wholesale,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,51,12.10,15,524.53
+SO-104338,20/07/2026,W210,Northeast,Wholesale,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,51,12.10,15,524.53
+SO-104339,2026-07-20,M22211,Northeast,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104340,2026-07-20,C1135,West,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,55.00
+SO-104341,2026-07-20,C1014,Midwest,Direct,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,4,129.00,0,516.00
+SO-104342,21/07/2026,W222,Midwest,Wholesale,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,47,33.00,20,1240.80
+SO-104343,2026-07-21,M85230,West,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104344,21/07/2026,W231,West,Wholesale,Key Accounts,HP-BK-3001,Sheet Pan,Bakeware,2300,12.10,0,27830.00
+SO-104345,2026-07-21,M77519,Northeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104346,2026-07-22,C1338,Midwest,Direct,Elena Ruiz,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104345,2026-07-21,M77519,Northeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104347,2026-07-22,C1113,Midwest,Direct,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104348,22/07/2026,W213,Midwest,Wholesale,Priya Nair,HP-BK-3001,Sheet Pan,Bakeware,38,12.10,0,459.80
+SO-104349,2026-07-22,M39469,West,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104350,2026-07-23,M38319,Southeast,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104351,2026-07-23,C1215,West,Direct,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104352,2026-07-23,C1190,Northeast,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104353,24/07/2026,W234,Northeast,Wholesale,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,72,33.00,0,2376.00
+SO-104353,24/07/2026,W234,Northeast,Wholesale,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,72,33.00,0,2376.00
+SO-104354,2026-07-24,C1148,Midwest,Direct,Tom Becker,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104355,2026-07-25,C1124,West,Direct,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,4,55.00,0,220.00
+SO-104356,25/07/2026,W245,Northeast,Wholesale,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,75,8.80,0,660.00
+SO-104357,2026-07-25,C1187,Northeast,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104358,2026-07-25,M51948,Northeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104359,2026-07-26,C1156,Southeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,1,42.00,15,35.70
+SO-104360,2026-07-26,C1363,West,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104361,26/07/2026,W218,Midwest,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,59,30.25,15,1517.04
+SO-104362,2026-07-27,C1327,Northeast,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,10,39.60
+SO-104363,2026-07-27,C1251,Southeast,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104361,26/07/2026,W218,Midwest,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,59,30.25,15,1517.04
+SO-104364,2026-07-27,C1106,Southeast,Direct,Tom Becker,HP-BK-3002,Loaf Pan,Bakeware,3,16.00,0,48.00
+SO-104365,2026-07-27,C1055,West,Direct,Tom Becker,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104366,2026-07-28,C1299,Midwest,Direct,Tom Becker,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,15,109.65
+SO-104367,2026-07-28,M76611,Northeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104368,2026-07-28,M47078,West,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104369,28/07/2026,W246,Southeast,Wholesale,Priya Nair,HP-CW-1001,10in Skillet,Cookware,64,23.10,15,1256.64
+SO-104370,2026-07-29,C1375,Northeast,Direct,Marcus Lee,HP-CT-2003,Knife Block Set,Cutlery,4,129.00,0,516.00
+SO-104371,2026-07-30,C1317,West,Direct,Elena Ruiz,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104372,2026-07-31,M50125,West,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104373,01/08/2026,W220,West,Wholesale,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,32,30.25,20,774.40
+SO-104374,2026-08-01,C1395,Southeast,Direct,Marcus Lee,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104375,01/08/2026,W254,Midwest,Wholesale,Tom Becker,HP-CW-1002,Dutch Oven 5qt,Cookware,67,33.00,10,1989.90
+SO-104376,01/08/2026,W204,Southeast,Wholesale,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,66,33.00,20,1742.40
+SO-104377,2026-08-02,M62118,Northeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,10,14.40
+SO-104378,02/08/2026,W236,West,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,50,30.25,20,1210.00
+SO-104378,02/08/2026,W236,West,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,50,30.25,20,1210.00
+SO-104379,2026-08-02,M99269,Southeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104380,2026-08-02,M42011,West,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104381,2026-08-03,C1367,Midwest,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,4,9.00,0,36.00
+SO-104382,2026-08-03,C1118,Southeast,Direct,Elena Ruiz,HP-CT-2003,Knife Block Set,Cutlery,1,129.00,0,129.00
+SO-104383,2026-08-04,C1146,Northeast,Direct,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,0,60.00
+SO-104384,2026-08-04,C1312,West,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,10,59.40
+SO-104385,2026-08-04,C1392,Southeast,Direct,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,10,162.00
+SO-104386,04/08/2026,W257,Midwest,Wholesale,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,55,70.95,10,3512.03
+SO-104387,2026-08-04,C1136,West,Direct,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104388,2026-08-05,C1038,Midwest,Direct,Elena Ruiz,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104389,2026-08-05,M76975,Southeast,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104390,06/08/2026,W234,West,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,56,30.25,15,1439.90
+SO-104391,2026-08-06,C1026,Southeast,Direct,Jordan Kim,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104390,06/08/2026,W234,West,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,56,30.25,15,1439.90
+SO-104392,2026-08-06,C1035,Midwest,Direct,Jordan Kim,HP-BK-3001,Sheet Pan,Bakeware,3,22.00,0,66.00
+SO-104393,2026-08-07,C1253,Southeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104394,2026-08-08,M99418,Southeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104395,2026-08-08,C1392,Southeast,Direct,Marcus Lee,HP-BK-3002,Loaf Pan,Bakeware,3,16.00,0,48.00
+SO-104396,2026-08-08,C1125,Midwest,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104397,2026-08-09,C1238,West,Direct,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,0,180.00
+SO-104398,2026-08-09,C1356,West,Direct,Tom Becker,HP-CT-2002,Paring Knife,Cutlery,3,18.00,10,48.60
+SO-104399,2026-08-09,M73289,West,Marketplace,House - Marketplace,HP-UT-4001,Utensil Set,Utensils,2,30.00,5,57.00
+SO-104400,2026-08-10,C1127,Northeast,Direct,Tom Becker,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104401,2026-08-10,C1185,Northeast,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,15,18.70
+SO-104402,2026-08-10,C1276,Northeast,Direct,Elena Ruiz,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104403,2026-08-11,C1003,West,Direct,Elena Ruiz,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,15,93.50
+SO-104404,12/08/2026,W215,Northeast,Wholesale,Tom Becker,HP-CT-2003,Knife Block Set,Cutlery,64,70.95,0,4540.80
+SO-104405,2026-08-12,M30936,Midwest,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,18.00
+SO-104406,12/08/2026,W248,West,Wholesale,Priya Nair,HP-BK-3002,Loaf Pan,Bakeware,45,8.80,10,356.40
+SO-104407,2026-08-12,M30039,Southeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,5,15.20
+SO-104408,12/08/2026,W236,West,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,38,4.95,15,159.88
+SO-104409,2026-08-13,C1324,West,Direct,Jordan Kim,HP-CT-2001,Chef Knife 8in,Cutlery,4,55.00,0,220.00
+SO-104410,2026-08-13,C1259,Northeast,Direct,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104411,2026-08-14,C1255,Midwest,Direct,Jordan Kim,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104412,2026-08-14,C1388,Northeast,Direct,Marcus Lee,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104413,2026-08-14,M72260,Northeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,18.00
+SO-104414,14/08/2026,W255,Southeast,Wholesale,Priya Nair,HP-UT-4002,Silicone Spatula,Utensils,69,4.95,10,307.40
+SO-104415,2026-08-14,C1141,Midwest,Direct,Tom Becker,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104416,2026-08-15,M34636,Midwest,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104417,2026-08-15,M28442,West,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104418,2026-08-15,C1177,Northeast,Direct,Jordan Kim,HP-CT-2002,Paring Knife,Cutlery,4,18.00,0,72.00
+SO-104419,2026-08-16,M53677,Southeast,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,2,18.00,0,36.00
+SO-104420,2026-08-17,C1106,Southeast,Direct,Jordan Kim,HP-CT-2003,Knife Block Set,Cutlery,3,129.00,0,387.00
+SO-104421,2026-08-17,M89424,West,Marketplace,House - Marketplace,HP-CW-1002,Dutch Oven 5qt,Cookware,2,60.00,0,120.00
+SO-104422,2026-08-17,M62649,Northeast,Marketplace,House - Marketplace,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104423,2026-08-18,C1136,Midwest,Direct,Elena Ruiz,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104424,2026-08-18,C1147,West,Direct,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104425,2026-08-18,C1251,Northeast,Direct,Tom Becker,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,16.00
+SO-104426,2026-08-20,C1345,Southeast,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,3,42.00,0,126.00
+SO-104427,2026-08-20,C1234,Southeast,Direct,Priya Nair,HP-UT-4001,Utensil Set,Utensils,3,30.00,15,76.50
+SO-104428,2026-08-20,C1295,Northeast,Direct,Elena Ruiz,HP-UT-4002,Silicone Spatula,Utensils,3,9.00,0,27.00
+SO-104429,20/08/2026,W225,Northeast,Wholesale,Tom Becker,HP-CT-2001,Chef Knife 8in,Cutlery,70,30.25,10,1905.75
+SO-104430,2026-08-21,C1281,Southeast,Direct,Jordan Kim,HP-CW-1003,Saucepan 2qt,Cookware,3,34.00,15,86.70
+SO-104431,2026-08-21,C1126,West,Direct,Priya Nair,HP-CW-1001,10in Skillet,Cookware,4,42.00,0,168.00
+SO-104432,2026-08-22,C1369,Southeast,Direct,Marcus Lee,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104433,2026-08-22,M83217,Northeast,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,1600
+SO-104434,2026-08-23,M73865,West,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,900
+SO-104435,2026-08-23,C1180,West,Direct,Marcus Lee,HP-CW-1002,Dutch Oven 5qt,Cookware,1,60.00,10,54.00
+SO-104436,24/08/2026,W207,Southeast,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,48,4.95,0,237.60
+SO-104437,2026-08-25,C1246,Southeast,Direct,Jordan Kim,HP-BK-3002,Loaf Pan,Bakeware,3,16.00,0,48.00
+SO-104438,2026-08-25,C1324,West,Direct,Priya Nair,HP-CT-2003,Knife Block Set,Cutlery,4,129.00,0,516.00
+SO-104439,2026-08-25,M83641,Northeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,1,55.00,0,5500
+SO-104440,2026-08-26,C1223,West,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,3,42.00,0,126.00
+SO-104441,2026-08-27,C1357,Northeast,Direct,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,3,34.00,0,102.00
+SO-104442,2026-08-27,M24288,Midwest,Marketplace,House - Marketplace,HP-CT-2002,Paring Knife,Cutlery,1,18.00,0,1800
+SO-104443,2026-08-27,M56749,West,Marketplace,House - Marketplace,HP-BK-3002,Loaf Pan,Bakeware,1,16.00,0,1600
+SO-104444,2026-08-27,C1343,Southeast,Direct,Tom Becker,HP-UT-4001,Utensil Set,Utensils,2,30.00,0,60.00
+SO-104445,2026-08-28,M80315,Southeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,11000
+SO-104446,2026-08-28,C1251,West,Direct,Marcus Lee,HP-UT-4001,Utensil Set,Utensils,4,30.00,0,120.00
+SO-104447,28/08/2026,W257,West,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,31,30.25,0,937.75
+SO-104448,2026-08-29,C1014,West,Direct,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,10,148.50
+SO-104447,28/08/2026,W257,West,Wholesale,Marcus Lee,HP-CT-2001,Chef Knife 8in,Cutlery,31,30.25,0,937.75
+SO-104449,29/08/2026,W233,West,Wholesale,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,44,18.70,20,658.24
+SO-104450,2026-08-29,M68764,West,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,2,9.00,0,1800
+SO-104451,29/08/2026,W215,Midwest,Wholesale,Tom Becker,HP-UT-4002,Silicone Spatula,Utensils,55,4.95,0,272.25
+SO-104449,29/08/2026,W233,West,Wholesale,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,44,18.70,20,658.24
+SO-104452,29/08/2026,W224,West,Wholesale,Priya Nair,HP-UT-4002,Silicone Spatula,Utensils,37,4.95,15,155.68
+SO-104453,2026-08-30,M14205,Southeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,4400
+SO-104454,31/08/2026,W213,Midwest,Wholesale,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,25,9.90,10,222.75
+SO-104455,2026-09-01,C1006,West,Direct,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104456,2026-09-01,C1220,Southeast,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,4,34.00,0,136.00
+SO-104457,2026-09-01,C1290,Southeast,Direct,Tom Becker,HP-CW-1001,10in Skillet,Cookware,1,42.00,0,42.00
+SO-104458,2026-09-01,M14456,Midwest,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104459,2026-09-02,C1071,Southeast,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104460,02/09/2026,W217,Midwest,Wholesale,Elena Ruiz,HP-BK-3001,Sheet Pan,Bakeware,86,12.10,0,1040.60
+SO-104461,02/09/2026,W224,Southeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,30,23.10,20,554.40
+SO-104461,02/09/2026,W224,Southeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,30,23.10,20,554.40
+SO-104462,2026-09-02,C1368,Midwest,Direct,Elena Ruiz,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,0,180.00
+SO-104463,02/09/2026,W244,Southeast,Wholesale,Priya Nair,HP-BK-3001,Sheet Pan,Bakeware,63,12.10,0,762.30
+SO-104464,2026-09-03,M17194,West,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104465,2026-09-04,C1393,Northeast,Direct,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,3,55.00,0,165.00
+SO-104466,2026-09-04,C1108,Northeast,Direct,Marcus Lee,HP-BK-3001,Sheet Pan,Bakeware,2,22.00,0,44.00
+SO-104467,2026-09-04,M10099,Southeast,Marketplace,House - Marketplace,HP-CW-1001,10in Skillet,Cookware,2,42.00,0,84.00
+SO-104468,2026-09-05,M10121,Northeast,Marketplace,House - Marketplace,HP-BK-3001,Sheet Pan,Bakeware,1,22.00,0,22.00
+SO-104469,2026-09-05,C1327,West,Direct,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104470,2026-09-05,C1213,Northeast,Direct,Tom Becker,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104471,05/09/2026,W222,Midwest,Wholesale,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,34,9.90,15,286.11
+SO-104472,2026-09-06,C1129,Southeast,Direct,Jordan Kim,HP-UT-4001,Utensil Set,Utensils,1,30.00,0,30.00
+SO-104473,06/09/2026,W239,Northeast,Wholesale,Marcus Lee,HP-UT-4002,Silicone Spatula,Utensils,37,4.95,15,155.68
+SO-104474,2026-09-06,C1014,Midwest,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,3,60.00,0,180.00
+SO-104475,2026-09-07,C1152,Southeast,Direct,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,3,18.00,10,48.60
+SO-104476,2026-09-08,C1169,West,Direct,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,0,34.00
+SO-104477,2026-09-08,C1280,Midwest,Direct,Elena Ruiz,HP-CT-2002,Paring Knife,Cutlery,4,18.00,0,72.00
+SO-104478,2026-09-09,C1033,Northeast,Direct,Jordan Kim,HP-CW-1001,10in Skillet,Cookware,4,42.00,0,168.00
+SO-104479,09/09/2026,W253,Southeast,Wholesale,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,66,30.25,0,1996.50
+SO-104480,2026-09-09,M69681,Northeast,Marketplace,House - Marketplace,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104481,2026-09-09,C1365,Midwest,Direct,Marcus Lee,HP-CW-1003,Saucepan 2qt,Cookware,2,34.00,0,68.00
+SO-104482,2026-09-11,M13105,Northeast,Marketplace,House - Marketplace,HP-UT-4002,Silicone Spatula,Utensils,1,9.00,0,9.00
+SO-104483,11/09/2026,W260,Southeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,65,23.10,15,1276.27
+SO-104484,11/09/2026,W208,Midwest,Wholesale,Priya Nair,HP-CT-2001,Chef Knife 8in,Cutlery,66,30.25,15,1697.02
+SO-104485,2026-09-11,C1124,West,Direct,Priya Nair,HP-CW-1003,Saucepan 2qt,Cookware,1,34.00,10,30.60
+SO-104483,11/09/2026,W260,Southeast,Wholesale,Marcus Lee,HP-CW-1001,10in Skillet,Cookware,65,23.10,15,1276.27
+SO-104486,2026-09-11,C1386,Southeast,Direct,Marcus Lee,HP-CT-2002,Paring Knife,Cutlery,2,18.00,15,30.60
+SO-104487,2026-09-12,C1119,Northeast,Direct,Priya Nair,HP-CW-1002,Dutch Oven 5qt,Cookware,4,60.00,0,240.00
+SO-104488,2026-09-12,C1086,Northeast,Direct,Elena Ruiz,HP-BN-5001,Starter Bundle,Bundles,1,149.00,0,149.00
+SO-104489,2026-09-12,C1285,Southeast,Direct,Jordan Kim,HP-CT-2001,Chef Knife 8in,Cutlery,2,55.00,0,110.00
+SO-104490,2026-09-12,C1258,Southeast,Direct,Elena Ruiz,HP-CW-1003,Saucepan 2qt,Cookware,3,34.00,0,102.00
+SO-104370,2026-07-29,C1375,NORTHEAST,Direct,Marcus Lee,HP-CT-2003 ,Knife Block Set,Cutlery,4,129.00,0,516.00
+SO-104325,15/07/2026,W249,MIDWEST,Wholesale,Marcus Lee,HP-CW-1001 ,10in Skillet,Cookware,20,23.10,20,369.60
+SO-104319,13/07/2026,W201,MIDWEST,Wholesale,Marcus Lee,HP-CT-2002 ,Paring Knife,Cutlery,37,9.90,10,329.67
+SO-104322,14/07/2026,W254,SOUTHEAST,Wholesale,Marcus Lee,HP-UT-4002 ,Silicone Spatula,Utensils,67,4.95,10,298.49
+SO-104436,24/08/2026,W207,SOUTHEAST,Wholesale,Marcus Lee,HP-UT-4002 ,Silicone Spatula,Utensils,48,4.95,0,237.60
+SO-104304,09/07/2026,W230,WEST,Wholesale,Marcus Lee,HP-UT-4002 ,Silicone Spatula,Utensils,52,4.95,15,218.79

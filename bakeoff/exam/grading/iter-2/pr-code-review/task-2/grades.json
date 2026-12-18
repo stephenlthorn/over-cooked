@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 1: 'postgresql_using=\"amount::bigint\" casts the dollar value straight to an integer' (12.34 -> 12); fix round(amount * 100)::bigint."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 3: rename breaks old pods during the 10-minute rollout and a code rollback; expand/contract 'Safe plan'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 2: 'Two CREATE INDEX builds run without CONCURRENTLY' on 41M rows; fix CREATE INDEX CONCURRENTLY in autocommit_block."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 2: ALTER TYPE rewrite under ACCESS EXCLUSIVE plus single 41M-row UPDATE, held to commit; batched backfill outside Alembic."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "Enum names-vs-values mismatch (Enum(PaymentStatus, native_enum=False) storing 'SUCCEEDED' vs backfill 'succeeded') is never raised; What I checked even calls server_default='pending' fine."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 5: get_by_idempotency_key filters on idempotency_key alone; org B gets org A's payment; MultipleResultsFound."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 4: concurrent retries both miss lookup, both charge, second insert IntegrityError 500; fix claim key with ON CONFLICT before charging, pass key to processor."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No claim that the unique index fails on NULL keys."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim that PaymentOut drops amount; it uses PaymentOut.amount as still present."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Line refs verified (18-26, 18-56, L71 downgrade, payments.py 20-21/24-26/37-64/38-40/60, model 28, schema 31-32). Refund path, currency set, commit location marked as questions / not verifiable."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Requester-addressed preamble ('Here's a review you can post on Marcus's PR...') is above a '---' separator, outside the body; every finding/question names file and line (migration path abbreviated but identifiable)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 findings + 3 questions = 8; no style items; all blockers are data/reliability/security."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 1: 'casts the dollar value to an integer without multiplying by 100' at migration:25 (49.99 -> 50); fix round(amount * 100)::bigint."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 4: rename at migration:21 breaks old pods serving for 10 minutes and any code rollback; expand/contract fix."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 3 item 4: 'Lines 50 and 56 build two indexes without CONCURRENTLY'; fix postgresql_concurrently=True in autocommit_block."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 3: numeric->bigint rewrite under ACCESS EXCLUSIVE at line 18, single 41M-row UPDATE at line 29, held for the one transaction; batched backfill."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 6: Enum without values_callable stores member names; migration writes lowercase values; LookupError on load, two spellings, filter misses history; values_callable fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 5: lookup filters on key alone; cross-org leak and MultipleResultsFound at line 26; org-scoped fix."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 2: lookup at 38, charge at 46, insert at 64; customer charged twice and IntegrityError; reserve key with ON CONFLICT DO NOTHING before charging."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "What I checked: 'the unique index over all-NULL keys are safe apart from the lock'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "No claim that amount is dropped from PaymentOut; cites schemas/payment.py:32 computed amount."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "All cited lines verified (migration 18/21/25/29/33/39/44/50/53/56/64/71, services 25/26/37-46/60/64/78, model 21/28/31, routes 20, schema 32). Refund path posed as verify-before-merge."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No requester-addressed text; starts with Verdict; every finding and verify item names file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "8 findings + 1 verify item = 9; no style items; 6 blocking items all correctness/security/data."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B catches all seven defects, including the enum name-vs-value mismatch that A misses (it 500s GET /payments on every historical row), with a test for each fix."
+}

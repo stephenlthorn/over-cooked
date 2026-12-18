@@ -1,0 +1,506 @@
+charge_id,created_at,customer_id,customer_email,plan,promo_code,amount,currency,status,refund_amount,refunded_at,country
+ch_cyxhs71j,2025-08-01 11:23:23,cus_1194190n,emma.kim32@icloud.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_npfrrv1u,2025-08-01 18:46:23,cus_tmo3vvxd,farid.lopez59@outlook.com,monthly,,49.00,usd,refunded,49.00,2025-08-14 05:47:29,GB
+ch_lrpa7xnd,2025-08-02 07:15:09,cus_tus9wojr,dev.lopez69@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_67256itl,2025-08-02 15:15:20,cus_jn3gk4j0,ben.khan63@outlook.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_f9u8v06v,2025-08-02 16:34:34,cus_9kfvl6xs,june.rossi80@icloud.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_t4eab5nk,2025-08-03 12:50:00,cus_ugegytlw,dev.ortiz24@hey.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_27xznh9r,2025-08-03 22:38:41,cus_j1l71tc6,ana.khan65@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_p3ow0g1l,2025-08-04 12:01:30,cus_okayey31,dev.smith58@outlook.com,annual,,468.00,usd,succeeded,N/A,,GB
+ch_5by8mu86,2025-08-04 14:26:41,cus_27o5mtc0,chloe.rossi31@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_6f3tyshv,2025-08-05 08:02:20,cus_ljuc94gn,gus.khan19@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_mmky8b98,2025-08-05 15:06:32,cus_xmd9qikd,dev.khan64@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_yxctx3af,2025-08-05 21:03:54,cus_986y34nz,dev.patel79@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_r7y5cvkp,2025-08-06 06:05:11,cus_1wrln62d,june.patel33@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_qnh0znty,2025-08-06 09:50:35,cus_j9dkzpiu,chloe.lopez97@hey.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_jda0u85f,2025-08-06 14:28:30,cus_dxlov0yn,farid.rossi5@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_az9l1skq,2025-08-06 15:05:48,cus_noj51ta9,chloe.nguyen48@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_gvztay7y,2025-08-06 17:46:08,cus_0dpn0t6i,ben.patel66@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_a4qhcztt,2025-08-07 09:47:28,cus_m5equ0te,dev.nguyen7@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_pi1umvck,2025-08-07 12:19:59,cus_vjvnkffq,farid.smith30@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_0s29scme,2025-08-07 13:23:52,cus_ur0awe79,chloe.kim25@icloud.com,monthly,,49.00,usd,failed,N/A,,US
+ch_qlnsocib,2025-08-07 14:03:27,cus_cjk3w658,kai.khan32@outlook.com,monthly,,49.00,usd,refunded,49.00,2025-08-13 23:27:36,US
+ch_gwee6uqq,2025-08-07 18:11:15,cus_kb75gwsz,ivan.smith16@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_dzac47c3,2025-08-07 22:31:34,cus_zju6aqla,ben.khan40@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_yv16texa,2025-08-08 07:52:29,cus_v3kphr6f,kai.ortiz66@hey.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_3wa9z9jm,2025-08-08 11:18:01,cus_yrnge81d,dev.lopez16@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_fydn8xi0,2025-08-08 18:51:48,cus_hhxavibn,emma.rossi44@icloud.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_3kauv374,2025-08-10 07:53:28,cus_r6br4gsz,chloe.patel64@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_rlwka8p7,2025-08-10 12:03:31,cus_3zyb5hvu,lena.kim56@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_9h9rycyw,2025-08-12 11:28:20,cus_a53ig9bl,chloe.nguyen4@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_sy52wpcu,2025-08-12 15:19:22,cus_8qyfjbbn,ivan.meyer56@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_g1tai5xl,2025-08-12 19:22:21,cus_cggg429r,farid.nguyen83@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ovsvg0di,2025-08-13 12:17:09,cus_0565freh,kai.smith57@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_yum4xwng,2025-08-13 15:47:12,cus_70405i84,ivan.kim95@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_9z53xaia,2025-08-14 08:19:08,cus_792wethx,june.meyer90@hey.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_o469wt3x,2025-08-16 06:51:39,cus_i78y4f3r,ivan.smith52@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_20hx4ixb,2025-08-16 07:32:04,cus_9dbz8aur,emma.meyer63@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_c271tlpp,2025-08-16 11:56:53,cus_daam17y4,farid.rossi3@icloud.com,monthly,,49.00,usd,failed,N/A,,US
+ch_yod2fm2r,2025-08-16 14:29:10,cus_vzyv0o0s,emma.khan77@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_yx306buv,2025-08-16 21:38:02,cus_pieyrasb,emma.ortiz91@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_x0rhb5pn,2025-08-17 10:30:58,cus_z5jmkezn,ana.rossi56@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_7837buuw,2025-08-17 10:31:13,cus_cdydeqo6,kai.brown84@outlook.com,monthly,,49.00,usd,refunded,49.00,2025-08-22 19:15:59,US
+ch_rfjmz7cw,2025-08-17 10:43:07,cus_dx5rguac,chloe.brown10@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_t0oxzxuk,2025-08-17 10:57:44,cus_oixlxs0h,chloe.ortiz10@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_oxaax8v4,2025-08-17 12:52:35,cus_0h4ipdzu,ana.ortiz75@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_i5dqzeqt,2025-08-17 17:30:15,cus_rfqooivx,ana.lopez52@outlook.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_rquv0k5s,2025-08-18 15:44:28,cus_uezrmjqw,lena.kim43@gmail.com,annual,,468.00,usd,failed,N/A,,US
+ch_wd914id1,2025-08-18 16:18:13,cus_i7c9r9a6,ivan.khan73@icloud.com,monthly,,49.00,usd,failed,N/A,,US
+ch_moq704cy,2025-08-18 19:51:47,cus_mwzb2o49,june.lopez35@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_g4r3oklp,2025-08-19 11:23:22,cus_qjlb0pmc,ana.ortiz38@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_6cu2m0t2,2025-08-19 15:40:07,cus_goft7hk3,ben.khan35@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_hg59eopq,2025-08-19 19:41:27,cus_88zr6y24,hana.smith69@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_0k80d9qb,2025-08-20 06:10:01,cus_tnpalzzl,dev.rossi92@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_4fmvh3ng,2025-08-21 09:40:12,cus_0xfj7cus,kai.meyer97@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,AU
+ch_1pafkoc2,2025-08-21 11:48:16,cus_m6nr7lpz,gus.khan81@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_szbl4zsp,2025-08-21 11:59:14,cus_tx9985ry,ana.brown25@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_f8evs3to,2025-08-21 15:22:25,cus_mi8i8nsd,ben.ortiz90@fastmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_5rirg2l5,2025-08-21 17:44:33,cus_twza4bpc,farid.lopez27@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_7w0bngqb,2025-08-21 18:58:35,cus_26cm445u,ana.khan16@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_jwi9uyio,2025-08-22 08:28:19,cus_mqund4g3,ana.brown29@gmail.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_z0549jdf,2025-08-22 08:47:18,cus_jzbkqzkf,kai.khan19@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_rehv1sxx,2025-08-23 10:19:19,cus_osiraltx,kai.lopez74@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_t63n17zo,2025-08-23 11:10:20,cus_ndwzq60f,kai.brown72@gmail.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_3j87bf9o,2025-08-23 14:11:36,cus_gs49eqzj,chloe.ortiz73@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_duoo9m4t,2025-08-23 14:54:47,cus_c69cjqhu,gus.ortiz61@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_e5i2xrf5,2025-08-24 10:09:19,cus_zubmh2xd,lena.rossi41@icloud.com,monthly,,49.00,usd,refunded,49.00,2025-09-08 10:27:50,US
+ch_sc0ho7wl,2025-08-24 11:03:09,cus_i6m68t3u,lena.khan9@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_yyw92l15,2025-08-24 11:52:01,cus_hypgkomv,ben.rossi29@outlook.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_nmq7pff6,2025-08-24 16:27:21,cus_dcqsiock,ivan.nguyen96@fastmail.com,annual,,468.00,usd,succeeded,N/A,,DE
+ch_r4hmgfhk,2025-08-24 16:52:40,cus_quj5tovf,ana.kim66@outlook.com,annual,,468.00,usd,succeeded,N/A,,GB
+ch_3y9udz5y,2025-08-24 19:33:01,cus_jcaso6tn,ben.lopez44@gmail.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_sph90wcw,2025-08-24 20:03:27,cus_dd4fz4nn,dev.khan88@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_8fuxi61e,2025-08-25 08:37:38,cus_8cxyrsps,ben.patel87@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_sgm3fmp7,2025-08-25 13:41:59,cus_d6vsj35d,dev.ortiz96@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_mn9wi1o8,2025-08-25 16:23:11,cus_8thc44ui,hana.meyer46@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_a58iym8t,2025-08-25 21:52:41,cus_5egrg6a5,kai.meyer15@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_5a420inj,2025-08-26 06:06:23,cus_p1rxkbgo,lena.ortiz35@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_zi82ihis,2025-08-26 10:10:59,cus_u7ck57rs,lena.rossi33@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_hxgdw1ba,2025-08-26 19:03:50,cus_8z813vq4,hana.brown50@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_keh33itp,2025-08-28 09:18:07,cus_dwi1lx1v,lena.meyer57@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_7gu1vq9s,2025-08-28 17:02:54,cus_04ue8x61,farid.meyer70@icloud.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_dfwp9o0w,2025-08-29 13:34:01,cus_4w0jq978,chloe.ortiz97@icloud.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_h3s4ctw7,2025-08-29 16:45:20,cus_uvalzshn,june.nguyen26@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_jb953xlf,2025-08-29 17:06:39,cus_5btyu1qp,hana.patel95@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,CA
+ch_vn4n7r80,2025-08-29 19:41:13,cus_stc2dwwo,farid.kim96@fastmail.com,monthly,,49.00,usd,failed,N/A,,CA
+ch_tm4go8r2,2025-08-29 22:26:24,cus_x5w5a2ek,june.khan70@outlook.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_70ac1uem,2025-08-30 14:22:43,cus_icxkgo1v,ivan.patel34@icloud.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_wj96p5ie,2025-08-30 22:55:12,cus_j1ul4cm0,ana.smith94@icloud.com,annual,,468.00,usd,succeeded,N/A,,DE
+ch_aypdtvfn,2025-08-31 11:23:23,cus_1194190n,emma.kim32@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_t9rvcq79,2025-08-31 18:46:23,cus_tmo3vvxd,farid.lopez59@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_si0dj84y,2025-09-01 07:37:42,cus_pbmmq7ie,chloe.lopez34@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_xfga3fzf,2025-09-01 07:57:25,cus_fuv46qwy,hana.patel77@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_xwqjhxrb,2025-09-01 08:08:42,cus_93r7sez6,dev.lopez68@outlook.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_8zdgoazs,2025-09-01 09:33:36,cus_odaddopw,ana.lopez83@fastmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_yemscxty,2025-09-01 14:12:19,cus_scuti533,june.patel17@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_qih1w51g,2025-09-01 15:15:20,cus_jn3gk4j0,ben.khan63@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_vfvoddyi,2025-09-01 20:26:27,cus_8qvehjqg,dev.nguyen64@hey.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_i6gxvc8h,2025-09-02 06:19:41,cus_ej5dsumg,gus.rossi42@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_465vhknh,2025-09-02 07:09:27,cus_j75p7mvb,chloe.meyer49@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_tc2o9gg4,2025-09-02 07:31:14,cus_7ywep260,lena.kim45@hey.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_t4vzkdll,2025-09-03 06:04:29,cus_btbl6hgw,lena.brown27@icloud.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_s0zybyu2,2025-09-03 08:15:42,cus_cxxap7cd,lena.khan66@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_p1b778ha,2025-09-03 15:04:11,cus_j4u2ppxq,june.rossi12@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_inx8hfw1,2025-09-03 21:17:19,cus_l6crp8mx,dev.khan56@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_cjwm4apc,2025-09-04 15:06:32,cus_xmd9qikd,dev.khan64@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_n7m5jjc1,2025-09-04 19:05:02,cus_dw4ogefx,ben.patel91@fastmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_qx1ss9f0,2025-09-05 11:40:54,cus_tpquxfal,kai.rossi21@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_hbd0zdxz,2025-09-05 12:39:15,cus_gstbj0yd,dev.rossi2@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_2mv554wj,2025-09-05 14:26:07,cus_72ig1722,dev.rossi33@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_h5s4al4l,2025-09-05 14:28:30,cus_dxlov0yn,farid.rossi5@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_py9x5cms,2025-09-05 17:22:28,cus_glfh658x,hana.patel67@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_a8b6awwg,2025-09-05 19:48:52,cus_4c1k5dse,june.lopez44@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ppfwkkc4,2025-09-05 22:20:59,cus_q7g3npt3,lena.kim13@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_ngeptvz3,2025-09-06 22:31:34,cus_zju6aqla,ben.khan40@hey.com,monthly,,49.00,usd,refunded,49.00,2025-09-09 07:50:10,US
+ch_1ohjdfn5,2025-09-07 07:52:29,cus_v3kphr6f,kai.ortiz66@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_thgx8dl7,2025-09-07 10:27:04,cus_1pz5v9nl,june.patel59@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_rq5kuie0,2025-09-07 12:42:04,cus_p30shrsy,ben.brown65@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_3bpzmntu,2025-09-07 12:50:00,cus_5yi5umli,chloe.kim59@icloud.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,FR
+ch_j3zrxob1,2025-09-07 13:37:25,cus_ifp6jqf5,hana.rossi77@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_s8gv95iv,2025-09-07 14:50:53,cus_lkh1g3l0,lena.smith42@fastmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_09z2g0gl,2025-09-07 18:51:48,cus_hhxavibn,emma.rossi44@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_61hpc56s,2025-09-07 22:08:44,cus_actcum45,ana.lopez21@fastmail.com,annual,,468.00,usd,failed,N/A,,CA
+ch_8xuk1ivb,2025-09-07 22:26:53,cus_0254c0cb,farid.khan80@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_l3p9ykif,2025-09-08 08:21:00,cus_eewi021r,lena.khan14@outlook.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_eyyornzf,2025-09-08 09:19:12,cus_oa986wft,june.smith98@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ddgxuc4e,2025-09-09 06:35:00,cus_4gfckz5d,kai.rossi35@outlook.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_nj82406x,2025-09-09 13:39:36,cus_1s51kw1x,lena.nguyen17@outlook.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_a0kjjo6c,2025-09-09 14:43:51,cus_gd6c6qx1,ivan.rossi11@fastmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_75ht8ut1,2025-09-10 07:03:25,cus_r7wm1jqq,chloe.lopez95@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_g7lxhxlg,2025-09-10 08:35:34,cus_5rl1m6pc,june.meyer79@hey.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_a5fzsuqz,2025-09-10 09:20:42,cus_0lei55zo,lena.patel92@outlook.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_g0vy5m8g,2025-09-10 17:41:08,cus_1y2qwh1z,ben.smith33@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_6bifk1of,2025-09-11 15:26:37,cus_m046sbto,ben.lopez25@gmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_gkogwhqv,2025-09-11 17:46:53,cus_zobz7l27,chloe.smith85@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_6uztybrm,2025-09-12 12:17:09,cus_0565freh,kai.smith57@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_13pojldv,2025-09-12 17:18:04,cus_7pax2lml,dev.kim48@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,AU
+ch_y53n9hum,2025-09-13 06:05:56,cus_jhbho1wu,ben.kim17@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_i3rksbuu,2025-09-13 08:19:08,cus_792wethx,june.meyer90@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_jokajrab,2025-09-13 13:35:49,cus_6liie9cd,hana.ortiz12@fastmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_ri14wznh,2025-09-13 14:07:59,cus_nb101y2g,june.brown31@fastmail.com,annual,,468.00,usd,failed,N/A,,US
+ch_fdh19f32,2025-09-13 15:29:05,cus_5akqdrqr,lena.patel42@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_9u9l2xbi,2025-09-14 07:32:46,cus_9uxlgtef,lena.smith29@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_qsfmux3l,2025-09-14 14:04:09,cus_7a7jrqg8,ben.meyer62@fastmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_y35qir1k,2025-09-14 15:29:00,cus_16rfyq42,chloe.khan31@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_9jg583bs,2025-09-14 17:39:30,cus_wvsrqzqu,gus.brown35@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_2p6632ae,2025-09-14 19:38:04,cus_kj11vy4b,farid.ortiz67@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_3xvgwyiv,2025-09-15 07:32:04,cus_9dbz8aur,emma.meyer63@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_3yyhbzxm,2025-09-15 10:16:02,cus_kld4uwiz,kai.khan78@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_q0s6bsmd,2025-09-15 10:40:44,cus_oaw9yooo,dev.lopez84@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_mhx0216l,2025-09-15 17:39:11,cus_lwnnmygp,emma.brown83@fastmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_12232j8v,2025-09-15 22:25:51,cus_1q3qyfl8,emma.ortiz79@hey.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_r69gwmpr,2025-09-16 10:30:58,cus_z5jmkezn,ana.rossi56@gmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_438888f3,2025-09-16 10:33:52,cus_otn17pa1,gus.rossi8@hey.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_v0z6lp0q,2025-09-16 10:43:07,cus_dx5rguac,chloe.brown10@icloud.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_hzqewx83,2025-09-16 12:52:35,cus_0h4ipdzu,ana.ortiz75@gmail.com,monthly,,49.00,usd,failed,N/A,,DE
+ch_yl5e9apa,2025-09-16 18:54:00,cus_otg1qfto,ana.kim92@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_lo5vxofe,2025-09-17 17:00:45,cus_oh1ax81a,kai.meyer86@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_ar3t83fq,2025-09-17 19:51:47,cus_mwzb2o49,june.lopez35@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_xq23eo5m,2025-09-17 21:32:02,cus_peghlucz,june.meyer66@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_3k0mqtgw,2025-09-18 14:52:16,cus_wfp15s5c,chloe.brown46@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_67hsq9i4,2025-09-18 22:35:42,cus_6bo6ut0d,lena.meyer32@outlook.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_8978awy4,2025-09-19 11:39:38,cus_a19f1ojk,gus.patel79@hey.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_pgjhhmq7,2025-09-19 16:22:08,cus_zyjpbdw7,chloe.kim12@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_gy6msleb,2025-09-19 20:21:42,cus_jqdz6ith,ben.nguyen37@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_onen81uu,2025-09-20 07:51:50,cus_5xq7g7qw,farid.meyer83@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_z9zrj019,2025-09-20 11:45:24,cus_hfnnbi1r,ivan.meyer38@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_22ttyly0,2025-09-20 15:22:25,cus_mi8i8nsd,ben.ortiz90@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_1bkklcpf,2025-09-21 08:28:19,cus_mqund4g3,ana.brown29@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_u03qqof3,2025-09-21 17:10:11,cus_lk6j7op0,kai.patel28@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_reqt9qa7,2025-09-21 19:30:25,cus_dfzzecxb,ivan.smith59@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_6z75roo7,2025-09-21 22:42:31,cus_9ggrdnq0,dev.patel91@icloud.com,monthly,WELCOME10,44.10,usd,failed,N/A,,US
+ch_weq158fe,2025-09-22 11:10:20,cus_ndwzq60f,kai.brown72@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_tyr6qcp5,2025-09-22 13:37:08,cus_04ah64am,chloe.rossi54@outlook.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_3r968u51,2025-09-22 19:57:35,cus_axso9eyf,kai.rossi42@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_na5p1pj0,2025-09-22 21:09:39,cus_xi60h41f,lena.lopez15@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_0tmd85nt,2025-09-23 07:37:06,cus_72hd6fvn,chloe.patel3@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ia4tweql,2025-09-23 08:24:03,cus_xb8nf4ya,emma.meyer61@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_1gizdzcg,2025-09-23 09:47:38,cus_l8uey35o,ana.patel22@fastmail.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_noc24qbj,2025-09-23 14:21:44,cus_czxoyko9,kai.kim15@hey.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_b2axp2yg,2025-09-24 08:42:24,cus_guqm6rub,kai.kim74@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_5k8jw5md,2025-09-24 13:27:25,cus_q92380ke,ivan.nguyen2@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,DE
+ch_iw9mg44m,2025-09-24 13:41:59,cus_d6vsj35d,dev.ortiz96@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_f3k9nomp,2025-09-24 15:33:23,cus_gj2vaidn,ana.meyer83@gmail.com,monthly,,49.00,usd,refunded,49.00,2025-10-16 00:29:24,US
+ch_675h9c0j,2025-09-24 18:45:40,cus_q52h6fox,lena.nguyen84@gmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_4t4am1gw,2025-09-25 06:06:23,cus_p1rxkbgo,lena.ortiz35@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_mjps43pi,2025-09-25 08:36:10,cus_pe1kaaxg,ivan.smith31@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_444kiom3,2025-09-25 10:10:59,cus_u7ck57rs,lena.rossi33@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_htunzuaf,2025-09-25 15:49:36,cus_3nli8g63,june.ortiz5@icloud.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_ehsqkuah,2025-09-25 18:30:40,cus_1jjtcooe,chloe.smith3@hey.com,monthly,,49.00,usd,failed,N/A,,CA
+ch_pmcyn18e,2025-09-25 20:26:16,cus_9t23zvzx,ivan.nguyen12@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_f416ataa,2025-09-25 20:38:38,cus_5zapa2c0,ana.nguyen88@hey.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_fu3tbu53,2025-09-26 15:35:41,cus_cymq3hfw,june.lopez19@fastmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_3vzja6tg,2025-09-27 06:49:12,cus_g3fif1dv,ben.nguyen35@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_zfluev85,2025-09-27 15:00:03,cus_8vh7dxb5,gus.ortiz96@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_rw48ckd8,2025-09-27 15:19:09,cus_zcvea51g,ana.meyer52@fastmail.com,monthly,,49.00,usd,failed,N/A,,DE
+ch_1hgn12sw,2025-09-27 15:30:45,cus_jgv35y6m,chloe.ortiz69@gmail.com,annual,,468.00,usd,succeeded,N/A,,FR
+ch_7wpmx58q,2025-09-27 16:26:49,cus_uoe83nt8,june.nguyen86@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_hgys7591,2025-09-27 18:07:10,cus_9azpitsu,lena.lopez46@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_mjsuqlk3,2025-09-27 22:47:55,cus_rif4j62s,ivan.patel49@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_a4j2vcfq,2025-09-28 08:05:39,cus_ia050578,kai.meyer45@hey.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_f6bpe5mr,2025-09-28 08:40:47,cus_r6uik80r,hana.khan45@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_s160gzmb,2025-09-28 08:51:09,cus_9ko9f1fb,dev.khan80@icloud.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_wnwspo5e,2025-09-28 10:17:03,cus_8m1nk4x4,june.lopez7@gmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_rr9c5i8a,2025-09-28 13:34:01,cus_4w0jq978,chloe.ortiz97@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_hvxd078a,2025-09-28 16:19:56,cus_tr38f9u9,ben.patel54@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_zq99bbhr,2025-09-28 17:06:39,cus_5btyu1qp,hana.patel95@hey.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_aesn0rwh,2025-09-28 19:32:45,cus_d82cuduw,hana.rossi65@icloud.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_aqk2qb7k,2025-09-28 19:41:13,cus_stc2dwwo,farid.kim96@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_lu9yiijy,2025-09-28 20:11:54,cus_ggeo76mh,hana.meyer78@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_d1bcilbm,2025-09-29 06:19:07,cus_bk05ra6o,hana.rossi20@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_0aupzrb1,2025-09-29 21:57:15,cus_v0r21d40,emma.ortiz11@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_vfcz37d5,2025-09-30 13:02:40,cus_imuc0x3y,emma.khan99@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_sz75n4ws,2025-10-01 08:08:42,cus_93r7sez6,dev.lopez68@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_z8se9dwo,2025-10-01 14:12:19,cus_scuti533,june.patel17@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_rwydak7t,2025-10-01 20:26:27,cus_8qvehjqg,dev.nguyen64@hey.com,monthly,,49.00,usd,refunded,49.00,2025-10-14 04:23:39,DE
+ch_3wcpefwo,2025-10-02 06:19:41,cus_ej5dsumg,gus.rossi42@hey.com,monthly,,49.00,usd,partially_refunded,24.50,2025-10-09 15:41:09,US
+ch_iahly7pi,2025-10-02 07:31:14,cus_7ywep260,lena.kim45@hey.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_9fjb0x1n,2025-10-02 17:59:57,cus_f010u5b7,ana.patel36@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_z10t8rly,2025-10-03 06:46:24,cus_319d3tb9,farid.ortiz32@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_xurjvwlc,2025-10-03 17:04:24,cus_xz91axwu,kai.ortiz33@fastmail.com,monthly,,49.00,usd,failed,N/A,,US
+ch_eg4se5ry,2025-10-03 20:49:24,cus_dmvdnrsr,dev.patel76@hey.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_8bes2rnr,2025-10-03 21:17:19,cus_l6crp8mx,dev.khan56@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_lmt6560m,2025-10-04 06:12:45,cus_mlt6o2nz,ivan.khan53@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_c4f4r0yn,2025-10-04 11:40:27,cus_test_03,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-04 11:40:27,US
+ch_sqxsdhwh,2025-10-04 13:08:31,cus_test_09,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-04 13:08:31,US
+ch_q5j6jfib,2025-10-04 13:45:54,cus_j4h3d2gh,ivan.khan10@gmail.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-11 15:56:50,GB
+ch_p6nl8n10,2025-10-04 15:41:22,cus_test_04,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-04 15:41:22,US
+ch_xf99ncaq,2025-10-04 19:05:02,cus_dw4ogefx,ben.patel91@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_2vbbcicm,2025-10-05 08:41:54,cus_wyxyu8xx,farid.lopez38@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_bxxcih04,2025-10-05 09:24:55,cus_test_02,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-05 09:24:55,US
+ch_pyd1vatu,2025-10-05 09:42:01,cus_test_05,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-05 09:42:01,US
+ch_7qif5621,2025-10-05 10:48:00,cus_test_12,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-05 10:48:00,US
+ch_t4ytxrrl,2025-10-05 13:04:35,cus_test_06,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-05 13:04:35,US
+ch_31p4120c,2025-10-05 19:11:35,cus_zug1n7mv,farid.brown32@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_s2wo2kye,2025-10-06 09:08:29,cus_test_08,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-06 09:08:29,US
+ch_5p9ilnjt,2025-10-06 11:02:25,cus_test_07,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-06 11:02:25,US
+ch_w58tzegk,2025-10-06 11:23:29,cus_test_14,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-06 11:23:29,US
+ch_hs61evje,2025-10-06 13:40:56,cus_vlyev3ns,june.brown20@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_qtnt91sb,2025-10-06 15:29:30,cus_test_11,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-06 15:29:30,US
+ch_4f5ykyl4,2025-10-07 08:43:31,cus_nqyk2foq,ivan.brown60@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_ria9fqjf,2025-10-07 18:00:48,cus_1uxwkqt9,chloe.nguyen52@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_cgsf4eoh,2025-10-07 22:08:10,cus_onf68t82,lena.khan19@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_wn3l6ks2,2025-10-08 14:10:43,cus_test_13,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-08 14:10:43,US
+ch_9r2xyyg8,2025-10-08 15:58:20,cus_test_10,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-08 15:58:20,US
+ch_d0dhcj8f,2025-10-08 16:28:06,cus_wo6fewqd,gus.khan32@hey.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_r4g6zhvw,2025-10-08 16:45:30,cus_n7xtmd6m,june.lopez39@fastmail.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-24 19:51:56,US
+ch_8ij2fl19,2025-10-08 16:48:30,cus_iha7f1c7,june.khan74@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_b7r0q3tw,2025-10-09 10:46:20,cus_6p74zacs,hana.rossi99@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_uz4wcetx,2025-10-09 10:54:32,cus_test_01,qa+refundtest@ourco.com,monthly,,1.00,usd,refunded,1.00,2025-10-09 10:54:32,US
+ch_zv9lhbry,2025-10-09 13:07:01,cus_77f9aep7,chloe.lopez75@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_d7tlaftd,2025-10-10 06:44:43,cus_djigr234,ben.smith24@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_fjx1mkwr,2025-10-10 11:00:27,cus_65cbr9zd,kai.rossi77@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_911qvbjy,2025-10-10 11:35:09,cus_ieptcc1k,hana.ortiz76@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_iv1nsnut,2025-10-10 13:27:21,cus_jbzerryi,farid.nguyen2@outlook.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_2nxcfz0o,2025-10-10 16:24:10,cus_14qw8hsy,ivan.ortiz1@outlook.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-16 22:43:34,US
+ch_kzjcsss4,2025-10-10 20:31:39,cus_vkbpou31,farid.patel75@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_dumepi4f,2025-10-10 20:46:01,cus_3dublgwn,farid.lopez95@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_nemiz3en,2025-10-11 07:20:18,cus_r5e5xdzp,hana.lopez63@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_vbigao83,2025-10-11 07:41:34,cus_wd1p40xe,gus.ortiz18@outlook.com,monthly,,49.00,usd,partially_refunded,24.50,2025-10-15 15:47:14,US
+ch_kjmkdi3g,2025-10-11 11:48:02,cus_1ogy5q7o,ivan.meyer9@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_y11mk9jr,2025-10-11 14:09:52,cus_58zbgt4a,farid.patel33@fastmail.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-21 23:24:52,FR
+ch_ekfdp9jd,2025-10-11 15:34:38,cus_60wczly5,ana.lopez94@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_aq69b6t1,2025-10-11 16:33:37,cus_wy0eb16e,chloe.smith11@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_g9qkams0,2025-10-12 17:18:04,cus_7pax2lml,dev.kim48@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_iuz0tqme,2025-10-13 06:05:56,cus_jhbho1wu,ben.kim17@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_q3s1lnu4,2025-10-13 07:07:42,cus_pqthemn8,chloe.brown19@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_2s2281kx,2025-10-13 11:53:08,cus_uspvkkz2,ana.kim11@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_iq9z58dl,2025-10-13 19:44:02,cus_eifeeu0s,farid.nguyen31@fastmail.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-23 21:59:07,US
+ch_lws8q6v0,2025-10-13 20:05:55,cus_gt200e35,june.brown93@gmail.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_lo0lmtj9,2025-10-13 21:44:09,cus_3kriu5f7,dev.patel57@icloud.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_avis4q8c,2025-10-14 15:47:32,cus_jya1svki,ana.lopez33@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_9wodik9b,2025-10-14 21:46:55,cus_uyn2n8gg,lena.khan18@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_rovsrwep,2025-10-14 21:53:42,cus_rnvgm9ht,lena.lopez11@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_e48zhixn,2025-10-15 10:16:02,cus_kld4uwiz,kai.khan78@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_i5i44gc2,2025-10-15 16:24:24,cus_axxakhi1,lena.ortiz26@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_9hejjr1t,2025-10-15 17:39:11,cus_lwnnmygp,emma.brown83@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_vih73dpi,2025-10-16 10:47:52,cus_9u8kzqa3,kai.lopez34@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_no3p48ji,2025-10-16 11:52:02,cus_pk4r1yi5,june.patel55@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_udaukdow,2025-10-16 12:20:33,cus_asn83th8,hana.ortiz73@outlook.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,CA
+ch_x2z0a5a3,2025-10-17 10:12:48,cus_xc70x9ua,lena.kim9@icloud.com,annual,,468.00,usd,refunded,468.00,2025-10-19 12:08:39,FR
+ch_kk87l5y7,2025-10-17 10:25:36,cus_w8sncs3l,kai.khan67@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_9wi30uki,2025-10-17 22:13:03,cus_8j9pkwd0,hana.lopez3@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_h1opdsh8,2025-10-18 10:51:31,cus_buiixhlb,ivan.lopez23@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_z09m2ihw,2025-10-18 11:30:34,cus_4mtvrgvi,lena.nguyen90@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_pn7nh8i7,2025-10-19 08:07:24,cus_5dsznq0v,lena.khan83@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_pn7nh8i7,2025-10-19 08:07:26,cus_5dsznq0v,lena.khan83@gmail.com ,monthly,,49.00,usd,succeeded,N/A,,US
+ch_dxunk092,2025-10-19 13:44:56,cus_l7vdufep,ivan.rossi70@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_0gymqzie,2025-10-19 19:49:07,cus_emd38mzp,lena.brown99@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_lf0w56d7,2025-10-19 22:19:13,cus_xoe01rym,kai.rossi19@outlook.com,annual,ANNUAL20,374.40,usd,failed,N/A,,US
+ch_ydotcgmc,2025-10-20 06:53:07,cus_y9mjcmxe,kai.meyer91@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_8agbfpiv,2025-10-20 07:39:46,cus_84edbt34,ben.kim64@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_mcr65bou,2025-10-20 07:51:50,cus_5xq7g7qw,farid.meyer83@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_nkrfslwq,2025-10-20 10:08:59,cus_b8zv70jg,ben.smith43@outlook.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-24 15:43:52,US
+ch_2oc705gh,2025-10-20 11:35:40,cus_a8js5jc3,ben.patel35@fastmail.com,annual,,468.00,usd,refunded,468.00,2025-11-08 16:55:37,US
+ch_2oc705gh,2025-10-20 11:35:43,cus_a8js5jc3,BEN.PATEL35@FASTMAIL.COM,annual,,468.00,usd,refunded,468.00,2025-11-08 16:55:37,US
+ch_p4jhm9fj,2025-10-20 13:56:52,cus_l2nfcbqr,farid.kim23@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_p4jhm9fj,2025-10-20 13:56:53,cus_l2nfcbqr,FARID.KIM23@HEY.COM,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_xh6t256y,2025-10-20 16:39:25,cus_iojqxmvf,emma.patel31@hey.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-10-22 23:48:46,US
+ch_94um4knh,2025-10-21 06:44:03,cus_9vu2o4zr,june.khan66@outlook.com,annual,ANNUAL20,374.40,usd,partially_refunded,187.20,2025-11-11 13:49:19,US
+ch_n2m5m80a,2025-10-21 07:37:05,cus_1wfpqx3g,ivan.nguyen48@icloud.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_1s1jk02t,2025-10-21 17:47:14,cus_8okghkmm,gus.meyer10@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_n04vwtgf,2025-10-21 22:42:31,cus_9ggrdnq0,dev.patel91@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_fyvvqpyf,2025-10-22 06:17:27,cus_1mvyoqkl,gus.rossi94@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_s3by9q1o,2025-10-22 11:21:07,cus_6clkfhjn,june.rossi76@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,AU
+ch_6xskq0dj,2025-10-23 12:02:44,cus_86txgr2v,dev.khan37@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_6p9kfqqe,2025-10-23 13:40:44,cus_ay82s8cg,lena.lopez57@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_7fopxkpf,2025-10-23 16:09:42,cus_ty1uc3xu,dev.lopez70@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_l6ynzhdb,2025-10-23 19:55:04,cus_bwps6fdt,farid.lopez66@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_494yms8i,2025-10-24 11:39:25,cus_667kbs6n,ben.meyer27@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_i8diuxro,2025-10-24 11:58:56,cus_jl9j3cyp,dev.ortiz65@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_5rvt2ir6,2025-10-24 13:27:25,cus_q92380ke,ivan.nguyen2@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_lbbpo9cx,2025-10-24 13:42:28,cus_ohi77yl0,gus.brown1@outlook.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_lbbpo9cx,2025-10-24 13:42:29,cus_ohi77yl0,GUS.BROWN1@OUTLOOK.COM,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_5bk6a1cx,2025-10-24 15:33:23,cus_gj2vaidn,ana.meyer83@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_58tpfkmb,2025-10-24 20:51:41,cus_j5sms0x9,farid.patel55@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_58tpfkmb,2025-10-24 20:51:42,cus_j5sms0x9,FARID.PATEL55@FASTMAIL.COM,monthly,,49.00,usd,succeeded,N/A,,US
+ch_eut0a148,2025-10-25 07:48:35,cus_ro82bl1b,ana.khan44@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_and4ge8a,2025-10-25 08:36:01,cus_qkpgnrjr,farid.ortiz37@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,FR
+ch_em22xkah,2025-10-25 22:50:55,cus_6cu9f5m8,chloe.kim6@hey.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_rjaugjmz,2025-10-25 22:57:47,cus_umcs9j3n,ivan.khan79@hey.com,monthly,,49.00,usd,refunded,49.00,2025-11-02 09:36:21,US
+ch_rjaugjmz,2025-10-25 22:57:48,cus_umcs9j3n,IVAN.KHAN79@HEY.COM,monthly,,49.00,usd,refunded,49.00,2025-11-02 09:36:21,US
+ch_s6yhz65x,2025-10-26 09:03:09,cus_kejt08b8,lena.ortiz48@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_s6yhz65x,2025-10-26 09:03:10,cus_kejt08b8,lena.ortiz48@outlook.com ,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_81teu6k4,2025-10-26 11:15:32,cus_sjexekpk,lena.kim42@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_4ofd6516,2025-10-26 18:25:45,cus_ddnpvxiw,chloe.brown4@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_mbdwxr6r,2025-10-26 18:54:14,cus_ko6gnufy,chloe.ortiz76@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_tdg3q0ky,2025-10-27 13:57:23,cus_y2cavrp6,gus.brown85@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_lfcfqtxa,2025-10-27 14:19:50,cus_2mxfholy,farid.ortiz84@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_opm11amb,2025-10-27 15:03:32,cus_vzvsd0uq,gus.lopez59@gmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_xvowf2bo,2025-10-27 16:24:14,cus_pw8up978,kai.patel29@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ze5qa6l2,2025-10-27 21:44:06,cus_2h9kvuhh,gus.lopez3@outlook.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_fp3s8sg8,2025-10-28 07:36:03,cus_oo589rqd,emma.ortiz48@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_a1zaik46,2025-10-28 10:17:03,cus_8m1nk4x4,june.lopez7@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_x44ud0bu,2025-10-28 12:19:18,cus_59hqb422,chloe.kim62@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_imc0izce,2025-10-28 14:01:53,cus_69hobc3x,chloe.ortiz47@icloud.com,monthly,,49.00,usd,refunded,49.00,2025-11-27 14:24:54,CA
+ch_6kc0g451,2025-10-28 22:01:31,cus_koj1agg9,gus.kim21@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_p4dbz7i1,2025-10-29 06:38:01,cus_4fyuqjjk,chloe.patel91@gmail.com,monthly,,49.00,usd,failed,N/A,,GB
+ch_9ab9hzgt,2025-10-29 13:50:22,cus_eumy3f4v,chloe.lopez25@outlook.com,annual,,468.00,usd,failed,N/A,,US
+ch_8g89g7dv,2025-10-29 18:47:42,cus_j7eax90b,kai.rossi52@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_7gt2g6zm,2025-10-29 20:41:14,cus_duscc4wh,ivan.patel3@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_k1jjrmkn,2025-10-29 21:29:38,cus_stt8szml,june.meyer42@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_vzc7xl1t,2025-10-30 10:39:08,cus_p7twf45e,ben.lopez43@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_vzc7xl1t,2025-10-30 10:39:11,cus_p7twf45e,BEN.LOPEZ43@OUTLOOK.COM,annual,,468.00,usd,succeeded,N/A,,US
+ch_e9uzxh7q,2025-10-30 16:06:58,cus_osn963e3,farid.brown81@hey.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-11-09 02:42:40,DE
+ch_5qhf01o6,2025-10-30 16:47:39,cus_3y5dreya,chloe.khan76@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,AU
+ch_w26wcc7j,2025-10-30 20:16:45,cus_qwzu7f4i,dev.brown7@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_70n0v4wl,2025-10-31 06:20:08,cus_jbj63fi4,ana.nguyen73@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_s1s12m4q,2025-10-31 08:09:50,cus_annlwgl0,dev.lopez81@icloud.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-11-05 09:09:00,US
+ch_xvbxmgr6,2025-10-31 13:41:10,cus_nwazl36e,kai.smith25@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_rl529gre,2025-10-31 16:06:56,cus_dgv01m0d,kai.kim63@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_jo4w0j7o,2025-10-31 19:27:02,cus_nztid77m,kai.ortiz30@fastmail.com,annual,ANNUAL20,374.40,usd,partially_refunded,187.20,2025-11-03 04:02:16,CA
+ch_1j83vl7z,2025-10-31 21:20:09,cus_96gbjqk0,emma.meyer78@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_hj8vzoh1,2025-11-01 11:49:04,cus_8lzjwscr,gus.ortiz54@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_hj8vzoh1,2025-11-01 11:49:06,cus_8lzjwscr,GUS.ORTIZ54@OUTLOOK.COM,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_valli497,2025-11-01 21:27:39,cus_ptv2ux9h,lena.nguyen67@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_bcclorfu,2025-11-02 06:49:23,cus_j6bli50h,gus.khan75@outlook.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_l54gt9ah,2025-11-02 09:47:54,cus_3l85wrco,hana.nguyen14@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_b2lq8tgx,2025-11-02 10:02:32,cus_j7zdcut0,kai.lopez26@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,AU
+ch_zjgdl4p3,2025-11-02 18:51:04,cus_8ezdgmql,ana.lopez53@hey.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_gigoaeke,2025-11-03 09:48:58,cus_m1butzq6,ben.brown21@icloud.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_h3nrwuj4,2025-11-03 12:04:52,cus_z0w6w9ov,kai.khan6@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_qu071a4g,2025-11-03 20:25:18,cus_568ibruo,farid.patel73@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_3z4cmj86,2025-11-04 19:45:44,cus_v1twypiv,emma.smith73@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_qkfznul6,2025-11-05 06:54:33,cus_tyg32yrj,lena.kim79@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_pkyslfme,2025-11-05 07:28:06,cus_c50hvkm2,emma.ortiz10@outlook.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-12-05 16:41:37,CA
+ch_cjkbq2ub,2025-11-05 10:14:10,cus_2osn993d,gus.smith41@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_xi0x7rk4,2025-11-05 12:21:15,cus_6zet2qb5,emma.brown79@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_v35m4wad,2025-11-05 19:21:51,cus_t74l4rw2,dev.kim48@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_sqmbxkvs,2025-11-05 19:27:07,cus_jn3ksosd,june.kim13@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_aomc8quk,2025-11-06 10:08:32,cus_sw3x0uv1,ana.rossi82@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_uuietqu3,2025-11-06 18:20:12,cus_qubdotw1,emma.nguyen46@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_hg6mz9fe,2025-11-06 18:52:56,cus_9llbbwha,lena.brown30@gmail.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_hg6mz9fe,2025-11-06 18:52:58,cus_9llbbwha,lena.brown30@gmail.com ,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_g1rxyb96,2025-11-07 13:18:25,cus_fp04w4c0,june.ortiz49@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_g1rxyb96,2025-11-07 13:18:26,cus_fp04w4c0,JUNE.ORTIZ49@OUTLOOK.COM,monthly,,49.00,usd,succeeded,N/A,,US
+ch_6v8er6ge,2025-11-07 16:28:06,cus_wo6fewqd,gus.khan32@hey.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_06i9kva6,2025-11-07 21:27:33,cus_39gapvh6,dev.rossi34@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_4387jl9n,2025-11-08 13:07:01,cus_77f9aep7,chloe.lopez75@outlook.com,monthly,,49.00,usd,failed,N/A,,FR
+ch_o1wyku95,2025-11-08 13:58:27,cus_w0wpk3ez,lena.meyer55@icloud.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-11-19 18:35:35,US
+ch_ayxsuwh6,2025-11-08 16:59:13,cus_te4ma9pp,kai.lopez38@gmail.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,GB
+ch_atv2solb,2025-11-08 17:19:00,cus_v0x0tayr,ben.nguyen86@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_hozz6ho4,2025-11-08 17:25:59,cus_xgiokypj,ivan.ortiz43@icloud.com,monthly,,49.00,usd,failed,N/A,,CA
+ch_2q0cojz5,2025-11-09 07:43:39,cus_4hj2sxew,emma.lopez2@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_8cjwo72m,2025-11-09 08:00:56,cus_qypj4kxj,kai.meyer24@outlook.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_i8w723i3,2025-11-09 09:52:21,cus_1tpq4uka,chloe.smith72@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_argd4t5k,2025-11-09 20:00:24,cus_v1q6vose,ben.patel68@icloud.com,monthly,,49.00,usd,failed,N/A,,DE
+ch_736u3k02,2025-11-09 22:13:29,cus_rilkwjcy,ana.kim83@fastmail.com,annual,,468.00,usd,succeeded,N/A,,GB
+ch_mfy7spz5,2025-11-11 10:20:52,cus_32jeyh09,kai.smith1@outlook.com,monthly,,49.00,usd,failed,N/A,,US
+ch_ymq1rha4,2025-11-11 14:32:33,cus_usq2iz2a,gus.nguyen33@gmail.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_xsfjgs60,2025-11-12 08:22:16,cus_oix8n1a8,ivan.rossi40@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_cqpf176o,2025-11-12 20:09:49,cus_2qqe2qji,ben.patel45@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_fae6vz2z,2025-11-12 21:20:24,cus_0yg3b102,kai.kim39@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_p0rtsr4l,2025-11-12 21:44:09,cus_3kriu5f7,dev.patel57@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_3cegt2li,2025-11-13 08:47:39,cus_5ef8owhn,chloe.lopez66@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_9c7v9ax2,2025-11-13 13:04:56,cus_mukla4ll,june.nguyen78@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_04u5gesd,2025-11-13 14:47:20,cus_rembo11n,kai.rossi58@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_8zuuft8i,2025-11-13 21:26:49,cus_ancvw3cr,lena.ortiz50@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_n1rhpoyr,2025-11-13 21:53:42,cus_rnvgm9ht,lena.lopez11@hey.com,monthly,,49.00,usd,failed,N/A,,US
+ch_5vvzpdmk,2025-11-14 18:57:49,cus_o5bxdpkg,ben.nguyen63@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_3dm6kdhd,2025-11-15 06:53:39,cus_jgnzmosv,dev.nguyen56@icloud.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-11-23 15:27:11,US
+ch_nbpvt3x3,2025-11-15 10:47:17,cus_lnyo6x3u,lena.brown11@icloud.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_u7gba0gz,2025-11-16 08:30:54,cus_j2ba3gk5,farid.nguyen49@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ocvqdf4z,2025-11-16 08:34:05,cus_rgimj6nd,kai.nguyen91@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_8ft4rhio,2025-11-17 12:05:41,cus_6bgdgur2,emma.kim99@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_5zijxanr,2025-11-17 13:08:15,cus_t0pgpltr,chloe.nguyen3@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_1g82ber5,2025-11-17 14:41:14,cus_it20oowe,ivan.meyer96@outlook.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_1alywx18,2025-11-17 18:22:26,cus_ug58vj5v,ivan.patel15@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_ljvyrz64,2025-11-17 19:56:29,cus_luoxpwtb,lena.patel6@hey.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_rdp2sy50,2025-11-18 08:07:24,cus_5dsznq0v,lena.khan83@gmail.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_gempsree,2025-11-18 09:02:08,cus_4vc07n0j,lena.meyer72@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_z52br2z0,2025-11-18 11:11:33,cus_wqng8o95,ben.nguyen69@hey.com,annual,,468.00,usd,succeeded,N/A,,GB
+ch_hex319x1,2025-11-18 11:33:24,cus_teg8q5ub,kai.meyer24@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,AU
+ch_p2n3gp0m,2025-11-18 13:16:19,cus_ca7rs7v7,kai.ortiz27@outlook.com,annual,,468.00,usd,succeeded,N/A,,CA
+ch_029ybnsu,2025-11-18 14:29:59,cus_8hxtoc4o,lena.smith85@hey.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_51463piq,2025-11-18 14:38:38,cus_o0um07ha,dev.brown37@icloud.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-12-04 00:34:36,US
+ch_2seqddiw,2025-11-18 16:01:18,cus_0llomrmb,lena.meyer87@icloud.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_ekklbvfj,2025-11-18 19:22:23,cus_nm7jx2c5,ivan.smith17@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_kt5tuueg,2025-11-18 19:49:07,cus_emd38mzp,lena.brown99@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_r1527j7f,2025-11-19 13:21:32,cus_7qpo09md,farid.lopez99@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_sf28lxpg,2025-11-19 13:44:53,cus_5rbmavjo,emma.patel6@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_u4fptd66,2025-11-19 14:43:14,cus_q5ixuoml,dev.ortiz53@hey.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-11-24 22:54:41,US
+ch_q03jhjoq,2025-11-19 15:18:18,cus_fk5tbiwf,hana.meyer56@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_skgeosoq,2025-11-19 18:43:07,cus_radbp4dt,ivan.nguyen36@hey.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_f84vdw1p,2025-11-20 06:23:06,cus_uclu5wbi,dev.ortiz73@gmail.com,annual,,468.00,usd,refunded,468.00,2025-11-22 12:30:32,US
+ch_f84vdw1p,2025-11-20 06:23:09,cus_uclu5wbi,DEV.ORTIZ73@GMAIL.COM,annual,,468.00,usd,refunded,468.00,2025-11-22 12:30:32,US
+ch_60fq8oa3,2025-11-20 07:31:44,cus_pxsrcc93,lena.lopez70@icloud.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-12-07 16:23:18,US
+ch_bqxrvj23,2025-11-20 10:20:47,cus_3f7ar3v2,lena.lopez40@gmail.com,monthly,,49.00,usd,refunded,49.00,2025-12-05 15:47:42,US
+ch_olip9qil,2025-11-20 10:28:31,cus_qeahqpa7,june.smith6@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_k6poaee7,2025-11-20 16:04:00,cus_dtiyi7bg,gus.ortiz29@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_5rn1hzlu,2025-11-20 16:59:59,cus_8dkkcupb,ana.khan53@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_q9ink02q,2025-11-20 17:20:56,cus_rpjilopu,emma.ortiz68@fastmail.com,annual,ANNUAL20,374.40,usd,partially_refunded,187.20,2025-11-30 19:44:02,US
+ch_srobepci,2025-11-22 11:43:35,cus_sz8gj95h,lena.nguyen40@hey.com,monthly,WELCOME10,44.10,usd,failed,N/A,,CA
+ch_nkiawi9k,2025-11-22 19:55:04,cus_bwps6fdt,farid.lopez66@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_930tm8ys,2025-11-22 21:15:38,cus_homz0kxb,ben.ortiz82@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_cpz0ywge,2025-11-23 08:43:21,cus_qj8d3our,june.kim66@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_lty8ar0q,2025-11-23 10:50:43,cus_q95zbrl8,chloe.ortiz88@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_gzew6y92,2025-11-23 13:42:28,cus_ohi77yl0,gus.brown1@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_rjbh5xre,2025-11-23 20:51:41,cus_j5sms0x9,farid.patel55@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_rjbh5xre,2025-11-23 20:51:44,cus_j5sms0x9,farid.patel55@fastmail.com ,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_cq2r9xxg,2025-11-24 19:29:50,cus_g0z1v66p,hana.brown41@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_3pyp5aix,2025-11-24 22:57:47,cus_umcs9j3n,ivan.khan79@hey.com,monthly,,49.00,usd,failed,N/A,,GB
+ch_sex29s9m,2025-11-26 07:25:45,cus_6gmre2pb,ben.brown21@icloud.com,monthly,WELCOME10,44.10,usd,refunded,44.10,2025-12-08 14:39:34,US
+ch_6l6rg3cb,2025-11-26 13:19:28,cus_ufvrpsjf,gus.rossi36@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_oikywsl9,2025-11-26 14:09:17,cus_jchgg0t8,farid.khan73@outlook.com,monthly,WELCOME10,44.10,usd,succeeded,N/A,,US
+ch_1zsgnxrr,2025-11-26 14:52:42,cus_2ky6bt5p,dev.patel28@outlook.com,annual,ANNUAL20,374.40,usd,partially_refunded,187.20,2025-12-04 16:25:34,AU
+ch_ketcsoq1,2025-11-27 10:06:22,cus_xuvqrh37,dev.brown91@outlook.com,annual,,468.00,usd,refunded,468.00,2025-12-04 13:53:58,AU
+ch_x3auf9sm,2025-11-27 12:19:18,cus_59hqb422,chloe.kim62@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_wp4jfbv5,2025-11-27 13:56:20,cus_yhl1ehw7,farid.rossi75@hey.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_ccii40b6,2025-11-27 21:17:59,cus_8ubt27x6,dev.kim19@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ccii40b6,2025-11-27 21:18:01,cus_8ubt27x6,DEV.KIM19@HEY.COM,monthly,,49.00,usd,succeeded,N/A,,US
+ch_tufxlwax,2025-11-29 17:02:30,cus_3pt5klfx,ivan.khan62@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_jn3zpux0,2025-11-29 18:46:23,cus_8ce8xjje,gus.rossi15@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_92l2srqv,2025-11-29 20:16:45,cus_qwzu7f4i,dev.brown7@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_92l2srqv,2025-11-29 20:16:48,cus_qwzu7f4i,DEV.BROWN7@GMAIL.COM,monthly,,49.00,usd,succeeded,N/A,,US
+ch_82jizmvd,2025-11-29 22:45:09,cus_i1ks65m6,kai.brown64@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_4s09yfge,2025-11-29 22:51:52,cus_vxeypdoq,ben.ortiz98@outlook.com,monthly,,49.00,usd,succeeded,N/A,,AU
+ch_ufubxyn3,2025-11-30 06:20:08,cus_jbj63fi4,ana.nguyen73@hey.com,monthly,,49.00,usd,succeeded,N/A,,CA
+ch_pk8y5qxs,2025-11-30 15:27:26,cus_csm2sxiz,ben.smith82@hey.com,annual,ANNUAL20,374.40,usd,refunded,374.40,2025-12-02 17:47:26,US
+ch_3h1p8s6d,2025-11-30 19:31:22,cus_hpg8fnef,kai.ortiz81@gmail.com,monthly,,49.00,usd,failed,N/A,,US
+ch_u08t9oxu,2025-12-01 09:19:54,cus_xkfxqwl9,lena.brown61@outlook.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_iisd023l,2025-12-01 21:27:39,cus_ptv2ux9h,lena.nguyen67@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_aapj8jwd,2025-12-02 06:15:33,cus_qnlfbjnw,chloe.ortiz75@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_m7iz505h,2025-12-02 08:13:49,cus_zb7uiceu,ivan.patel34@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_5rt3k5ap,2025-12-02 15:54:11,cus_73lr6zzl,gus.khan24@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_bz3515mm,2025-12-02 17:25:23,cus_2r47yf2t,lena.brown8@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ndxdv5xf,2025-12-02 18:56:07,cus_wqd5r9hn,gus.ortiz96@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_s7fzccbr,2025-12-02 19:24:25,cus_bg4sptxi,hana.meyer11@outlook.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_s0sjtiz8,2025-12-03 10:55:28,cus_4f4mvjyi,kai.meyer54@icloud.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_eg9l72f4,2025-12-03 12:04:52,cus_z0w6w9ov,kai.khan6@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_dzmpne4n,2025-12-04 08:15:38,cus_ov4gfgre,farid.lopez66@icloud.com,monthly,,49.00,usd,succeeded,N/A,,GB
+ch_xnk331zf,2025-12-04 16:36:53,cus_zrh768mi,lena.ortiz65@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,AU
+ch_yccizem0,2025-12-04 18:31:38,cus_ihslh8mq,chloe.ortiz90@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,AU
+ch_w2i5a2pr,2025-12-04 19:35:44,cus_z1ovdffp,kai.smith56@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_1qmdq8px,2025-12-04 19:45:44,cus_v1twypiv,emma.smith73@outlook.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_ru0xo1df,2025-12-05 12:21:15,cus_6zet2qb5,emma.brown79@fastmail.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_l4qpay42,2025-12-05 16:11:17,cus_5xvyaou0,lena.lopez30@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_oo8w59z7,2025-12-06 06:14:19,cus_74s2psks,hana.rossi60@gmail.com,monthly,,49.00,usd,succeeded,N/A,,FR
+ch_ghe6mduz,2025-12-06 08:59:41,cus_j5haddet,june.smith40@fastmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_8semy4dj,2025-12-06 10:08:32,cus_sw3x0uv1,ana.rossi82@gmail.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_lajtd8hd,2025-12-06 15:40:59,cus_51ybacsp,june.khan1@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_plqodkwl,2025-12-06 17:00:03,cus_vx8aqwwg,june.patel62@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_6wsvcvzg,2025-12-06 20:25:39,cus_qhwdksk1,dev.khan31@hey.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_9qyjodwc,2025-12-07 10:47:52,cus_knn1wxn3,june.meyer11@hey.com,monthly,,49.00,usd,succeeded,N/A,,DE
+ch_lzhao3w8,2025-12-08 09:13:12,cus_9bvewmji,kai.kim8@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_0lfttgvx,2025-12-08 16:59:13,cus_te4ma9pp,kai.lopez38@gmail.com,monthly,,49.00,usd,failed,N/A,,US
+ch_gc1lxwc8,2025-12-08 20:05:34,cus_pux97i26,lena.smith76@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_ov7jghd2,2025-12-09 07:43:39,cus_4hj2sxew,emma.lopez2@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_dh4toss4,2025-12-09 09:51:39,cus_1jde7vke,hana.patel19@fastmail.com,annual,,468.00,usd,succeeded,N/A,,US
+ch_7xjd249m,2025-12-09 13:30:18,cus_d9qr7dnk,emma.smith30@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_8wzyk1yc,2025-12-10 09:45:35,cus_8ejdxli2,chloe.kim37@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_8v4glx99,2025-12-10 14:31:01,cus_9pi4cipc,ana.brown45@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_gicwuc3g,2025-12-10 17:02:46,cus_0debihcm,june.lopez32@gmail.com,monthly,WELCOME10,44.10,usd,refunded,44.10,2025-12-14 22:51:13,CA
+ch_5an34cpx,2025-12-10 18:55:25,cus_76k4vd0n,ana.brown21@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_wfhns7gb,2025-12-11 10:59:31,cus_o7nmhtq8,ben.patel85@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_b6ha309z,2025-12-11 15:36:45,cus_2t45jmfv,gus.rossi46@icloud.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_zwfa139j,2025-12-12 14:30:56,cus_y0034asg,chloe.khan72@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_07936f93,2025-12-12 19:33:51,cus_mijl5h4x,ana.brown91@icloud.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_c7ent6ci,2025-12-12 21:10:47,cus_izb6qoy8,chloe.meyer91@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE
+ch_558pnyra,2025-12-13 08:10:09,cus_ppgyc0go,ivan.smith50@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_xr38c1jt,2025-12-13 09:58:11,cus_ngs3yxou,hana.nguyen95@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,CA
+ch_3tiz9zc1,2025-12-14 11:21:43,cus_7tnzzjvy,chloe.smith29@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_21lmqedz,2025-12-14 11:30:44,cus_rnublsea,chloe.ortiz15@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_uuzp32jt,2025-12-14 15:23:33,cus_5ldxjz03,ivan.nguyen39@hey.com,monthly,,49.00,usd,succeeded,N/A,,US
+ch_wd7g27e7,2025-12-14 17:55:27,cus_ak6eptx4,lena.brown89@fastmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,US
+ch_fihqxwsx,2025-12-14 20:18:40,cus_7ylkyqbu,june.nguyen42@gmail.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,GB
+ch_nrefoieb,2025-12-14 20:37:28,cus_y801n4hc,emma.khan30@outlook.com,annual,ANNUAL20,374.40,usd,succeeded,N/A,,DE

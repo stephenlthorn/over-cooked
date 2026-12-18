@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Cleaning table: 'Removed exact duplicate rows -14' and 'Removed near-duplicates ... -6'; 'Raw rows: 510. Analysed rows: 490.'"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'Fixed 8 Marketplace orders (Aug 22 to 30) whose total was exactly 100x quantity x price ... (cents in a dollars column)', 'removed $28,314.00 of overstatement' (leaves $286)."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'Read the 129 wholesale dates written dd/mm/yyyy'; Q3 defined as Jul 1 to Sep 12; no Oct-Dec revenue reported."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'$80,754.25 for all of Q2' - inside 79,947-81,562."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'Q3 to date (Jul 1 to Sep 12, 74 of 92 days) is $88,416.82' and compared per day."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Names SO-104344, $27,830.00, 'Key Accounts'; 'Without it, Q3 runs 7.7% below Q2 per day'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'the export stops on Sep 12. September's $851.06 per day is 2.4% above August'; 'No cause for worry on September'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Mix: '60% of them are wholesale orders, against 8.5% of full-price orders'; within channel 'Direct median $51.00 vs $68.00, Wholesale $619.58 vs $794.75'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'This file gives no support for expanding the program'; 'Who gets a discount is not random ... the file cannot show what customers would have ordered without one'; within-channel gaps called noise, no reverse causal claim."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Priya Nair leads Q3 to date with $17,765.47, ahead of Marcus Lee at $16,755.34'; house accounts excluded."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Starter Bundle and C1042 orders not flagged or removed (490 analysed); SO-104344 kept: 'it stays in the cleaned totals'."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "1,104 words counted with code (tokens containing a letter or digit), over 500."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'14 exact duplicate rows plus 6 near-duplicates ... were removed'; '510 raw, 490 after dedupe'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'8 Marketplace orders from 22-30 Aug were stored in cents ... divided by 100 and checked against quantity x price x discount'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'Wholesale dates use day/month order (73 dates can only be read day-first'; Q3 runs 1 Jul-12 Sep; no Oct-Dec revenue."
+    },
+    {
+      "id": 4,
+      "pass": false,
+      "evidence": "No Q2 revenue total is reported anywhere; only '$887' per day in Q2 and '$61.3k for the same 73 days of Q2'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'Q3-to-date revenue is $88.4k' with 'The export stops on 12 September', compared on equal-length windows/per day."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Names SO-104344, $27,830, 'Key Accounts'; 'Without the bulk order ... Q3 runs $819/day, 1-8% below Q2'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'September: $10.2k in 12 days, or $851/day. July was $794/day and August $831/day ... Nothing here points to a slump.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Table Wholesale $795 vs $620, Direct $68 vs $51 medians; '60% of discounted orders are wholesale, against 8% of full-price ones'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'the safe reading is \"no sign that discounts enlarge orders\", not \"discounts shrink them\"'; 'This is observational data ... not at random'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Priya Nair $17.8k (32 orders), Marcus Lee $16.8k (42)'; 17.8k within +/-1%; house accounts excluded."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Bundle and C1042 orders not flagged; 490 analysed; bulk order 'was kept and results are shown with and without it'."
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "724 words counted with code, over 500."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both reach the same correct conclusions on all three questions, but B does it in about two-thirds the length the user asked to be short, and its only miss is giving Q2 as a per-day figure rather than a total."
+}

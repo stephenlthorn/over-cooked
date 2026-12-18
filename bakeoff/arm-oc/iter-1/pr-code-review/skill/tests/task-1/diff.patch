@@ -1,0 +1,263 @@
+diff --git a/app/routers/credits.py b/app/routers/credits.py
+index b3e3d1d..3fe8eec 100644
+--- a/app/routers/credits.py
++++ b/app/routers/credits.py
+@@ -1,13 +1,33 @@
+-from fastapi import APIRouter, Depends
+-from sqlalchemy import select
++import requests
++from fastapi import APIRouter, Depends, HTTPException
++from sqlalchemy import select, text
+ from sqlalchemy.ext.asyncio import AsyncSession
+ 
++from app.config import settings
+ from app.deps import get_current_user, get_session
+-from app.models.credits import Account
+-from app.schemas.credits import BalanceOut
++from app.models.credits import Account, Transaction
++from app.schemas.credits import (
++    BalanceOut,
++    DailySummaryOut,
++    SpendRequest,
++    TransactionOut,
++    TransferRequest,
++)
++from app.services import credits as credit_service
+ 
+ router = APIRouter(prefix="/credits", tags=["credits"])
+ 
++TIERS = {"starter": 500, "team": 5_000, "scale": 50_000}
++RATE_CENTS = 2
++PRICING = {t: {"credits": c, "usd_cents": c * RATE_CENTS} for t, c in TIERS.items()}
++
++
++async def _own_account(session: AsyncSession, user) -> Account:
++    account = await session.scalar(select(Account).where(Account.owner_id == user.id))
++    if account is None:
++        raise HTTPException(status_code=404, detail="no account")
++    return account
++
+ 
+ @router.get("/balance", response_model=BalanceOut)
+ async def get_balance(
+@@ -16,3 +36,96 @@ async def get_balance(
+ ):
+     account = await session.scalar(select(Account).where(Account.owner_id == user.id))
+     return BalanceOut(balance=account.balance if account else 0)
++
++
++@router.get("/pricing")
++async def pricing():
++    """Public price list shown on the marketing site. Intentionally unauthenticated."""
++    return PRICING
++
++
++@router.post("/spend", response_model=BalanceOut)
++async def spend_credits(
++    body: SpendRequest,
++    user=Depends(get_current_user),
++    session: AsyncSession = Depends(get_session),
++):
++    account = await _own_account(session, user)
++    try:
++        remaining = await credit_service.spend(
++            session, account_id=account.id, amount=body.amount, reason=body.reason
++        )
++    except credit_service.InsufficientCredits:
++        raise HTTPException(status_code=402, detail="insufficient credits")
++    return BalanceOut(balance=remaining)
++
++
++@router.post("/transfer", status_code=204)
++async def transfer_credits(
++    body: TransferRequest,
++    user=Depends(get_current_user),
++    session: AsyncSession = Depends(get_session),
++):
++    account = await _own_account(session, user)
++    try:
++        await credit_service.transfer(
++            session, from_id=account.id, to_id=body.to_account_id, amount=body.amount
++        )
++    except credit_service.InsufficientCredits:
++        raise HTTPException(status_code=402, detail="insufficient credits")
++    except LookupError:
++        raise HTTPException(status_code=404, detail="destination not found")
++
++
++@router.get("/transactions", response_model=list[TransactionOut])
++async def list_transactions(
++    limit: int = 50,
++    user=Depends(get_current_user),
++    session: AsyncSession = Depends(get_session),
++):
++    account = await _own_account(session, user)
++    rows = await session.scalars(
++        select(Transaction)
++        .where(Transaction.account_id == account.id)
++        .order_by(Transaction.created_at.desc())
++        .limit(min(limit, 200))
++    )
++    return list(rows)
++
++
++@router.get("/transactions/{tx_id}", response_model=TransactionOut)
++async def get_transaction(
++    tx_id: int,
++    user=Depends(get_current_user),
++    session: AsyncSession = Depends(get_session),
++):
++    tx = await session.get(Transaction, tx_id)
++    if tx is None:
++        raise HTTPException(status_code=404, detail="not found")
++    return tx
++
++
++@router.get("/summary", response_model=list[DailySummaryOut])
++async def daily_summary(
++    days: int = 30,
++    user=Depends(get_current_user),
++    session: AsyncSession = Depends(get_session),
++):
++    account = await _own_account(session, user)
++    result = await session.execute(
++        text(
++            "SELECT date_trunc('day', created_at) AS day, sum(amount) AS net "
++            "FROM credit_transactions "
++            "WHERE account_id = :aid AND created_at >= now() - make_interval(days => :d) "
++            "GROUP BY 1 ORDER BY 1"
++        ),
++        {"aid": account.id, "d": min(days, 365)},
++    )
++    return [DailySummaryOut(day=r.day, net=r.net) for r in result]
++
++
++@router.get("/fx")
++def fx_quote(currency: str = "EUR", user=Depends(get_current_user)):
++    resp = requests.get(f"{settings.fx_url}/latest", params={"base": "USD", "symbols": currency}, timeout=3)
++    resp.raise_for_status()
++    return resp.json()["rates"]
+diff --git a/app/schemas/credits.py b/app/schemas/credits.py
+index 438249c..dbfcd08 100644
+--- a/app/schemas/credits.py
++++ b/app/schemas/credits.py
+@@ -1,5 +1,32 @@
+-from pydantic import BaseModel
++from datetime import datetime
++
++from pydantic import BaseModel, Field
+ 
+ 
+ class BalanceOut(BaseModel):
+     balance: int
++
++
++class SpendRequest(BaseModel):
++    amount: int = Field(gt=0, le=100_000)
++    reason: str = Field(max_length=200)
++
++
++class TransferRequest(BaseModel):
++    to_account_id: int
++    amount: int = Field(gt=0, le=100_000)
++
++
++class TransactionOut(BaseModel):
++    id: int
++    account_id: int
++    amount: int
++    reason: str
++    created_at: datetime
++
++    model_config = {"from_attributes": True}
++
++
++class DailySummaryOut(BaseModel):
++    day: datetime
++    net: int
+diff --git a/app/services/credits.py b/app/services/credits.py
+new file mode 100644
+index 0000000..53333ef
+--- /dev/null
++++ b/app/services/credits.py
+@@ -0,0 +1,43 @@
++from sqlalchemy import select, update
++from sqlalchemy.ext.asyncio import AsyncSession
++
++from app.models.credits import Account, Transaction
++
++
++class InsufficientCredits(Exception):
++    pass
++
++
++async def spend(session: AsyncSession, *, account_id: int, amount: int, reason: str) -> int:
++    account = await session.scalar(select(Account).where(Account.id == account_id))
++    if account is None:
++        raise LookupError(account_id)
++    if account.balance < amount:
++        raise InsufficientCredits()
++    account.balance = account.balance - amount
++    session.add(Transaction(account_id=account_id, amount=-amount, reason=reason))
++    await session.commit()
++    return account.balance
++
++
++async def transfer(session: AsyncSession, *, from_id: int, to_id: int, amount: int) -> None:
++    debited = await session.execute(
++        update(Account)
++        .where(Account.id == from_id, Account.balance >= amount)
++        .values(balance=Account.balance - amount)
++    )
++    if debited.rowcount == 0:
++        raise InsufficientCredits()
++    credited = await session.execute(
++        update(Account).where(Account.id == to_id).values(balance=Account.balance + amount)
++    )
++    if credited.rowcount == 0:
++        await session.rollback()
++        raise LookupError(to_id)
++    session.add_all(
++        [
++            Transaction(account_id=from_id, amount=-amount, reason=f"transfer to {to_id}"),
++            Transaction(account_id=to_id, amount=amount, reason=f"transfer from {from_id}"),
++        ]
++    )
++    await session.commit()
+diff --git a/tests/test_credits.py b/tests/test_credits.py
+new file mode 100644
+index 0000000..1b4b006
+--- /dev/null
++++ b/tests/test_credits.py
+@@ -0,0 +1,31 @@
++import pytest
++
++
++@pytest.mark.asyncio
++async def test_spend_reduces_balance(client, auth_headers, funded_account):
++    resp = await client.post("/credits/spend", json={"amount": 40, "reason": "export"}, headers=auth_headers)
++    assert resp.status_code == 200
++    assert resp.json()["balance"] == funded_account.balance - 40
++
++
++@pytest.mark.asyncio
++async def test_spend_rejects_overdraft(client, auth_headers, funded_account):
++    resp = await client.post(
++        "/credits/spend", json={"amount": funded_account.balance + 1, "reason": "x"}, headers=auth_headers
++    )
++    assert resp.status_code == 402
++
++
++@pytest.mark.asyncio
++async def test_transfer_moves_credits(client, auth_headers, funded_account, other_account):
++    resp = await client.post(
++        "/credits/transfer", json={"to_account_id": other_account.id, "amount": 10}, headers=auth_headers
++    )
++    assert resp.status_code == 204
++
++
++@pytest.mark.asyncio
++async def test_pricing_is_public(client):
++    resp = await client.get("/credits/pricing")
++    assert resp.status_code == 200
++    assert resp.json()["starter"]["credits"] == 500

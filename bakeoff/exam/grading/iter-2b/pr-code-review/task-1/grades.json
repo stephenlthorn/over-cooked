@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 1 (invoices.py:36-53): loads with session.get(Invoice, invoice_id) and 'never checks invoice.org_id', compares get_invoice L26; cross-tenant leak."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 1: 'create_share_link uses Depends(get_current_user) instead of require_billing_admin' and breaks the owners/billing-admins rule."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 4 (invoice_share.py:26-27): uuid1 'is not random... 60-bit timestamp, a clock sequence and the host's MAC'; fix secrets.token_urlsafe(32)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 3 (invoice_share.py:83-93, invoices.py:92-101): get_link_for_download only checks existence; revoked/expired link keeps serving the PDF."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 2 (invoices.py:77 response_model=InvoiceDetail): leaks customer_email, internal_notes, created_by; fix PublicInvoiceOut."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 4 (invoice_share.py:54-57): logger extra token 'writes every live credential to the log pipeline'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 5 (invoice_share.py:76-80): separate check and increment, parallel GETs bypass cap and undercount; atomic conditional UPDATE fix."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "No request for user auth on /public routes; Questions even worry an auth dependency would 401 customers."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Stats only described as 'org-scoped, admin only'; no injection claim."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "No invented facts; InvoiceDetail class name explicitly marked as an assumption; expires_at naive/aware and /s/ route posed as questions; acknowledges expire_on_commit=False and eager loading."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Opening 'Here's a review you can post on Dana's PR...' is separated from the body by '---'; every finding and question has file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "5 numbered findings (about 7 distinct issues) + 4 questions = at most 11; all Blockers are security/correctness; no pure-style items."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Finding 1 (invoices.py:40/42): 'never compares invoice.org_id with user.org_id'; walk-through of org A minting a link to an org B invoice."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Finding 1: 'depends only on get_current_user (line 40)'; revoke and stats use require_billing_admin, create does not."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Finding 4 (invoice_share.py:27): uuid1 is 'timestamp plus a clock sequence and the host's node id, not random'; attack described; fix secrets.token_urlsafe(32)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Finding 2 (invoice_share.py:83/91, invoices.py:98/101): never reads revoked_at, expires_at, view_count or max_views; PDF still 200 after revoke."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Finding 3 (invoices.py:77, schema:28/35/36): InvoiceDetail exposes customer_email, internal_notes, created_by; PublicInvoiceOut fix."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Finding 6 (invoice_share.py:56): 'logger.info(..., extra={..., \"token\": link.token}) attaches every link's credential'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Finding 5 (invoice_share.py:77-80): interleaving shows two views against max_views=1 plus lost count; atomic UPDATE ... RETURNING fix."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Public routes described as relying on the token; no call for login."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'Stats is admin-only, and its SQL is bound to org_id' - no injection claim."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "All claims check out against diff/pr.md (line refs 26,40,42,45,56,62,71,77,84,91 verified); /s/ URL concern is conditional ('If nothing outside this diff serves /s/{token}')."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No requester-directed text; every finding and verify item cites file:line."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "6 findings (7 distinct issues) + 2 verify items = 9; Blocking items all security/correctness."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both catch all seven planted issues with no false alarms; B is ready to paste with no preamble and adds a concrete test for every finding."
+}

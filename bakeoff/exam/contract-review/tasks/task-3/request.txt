@@ -1,0 +1,1 @@
+We're going to build the AI features in our product on Quillstream's API. Their terms and our order form are in input/agreement.md - what should I negotiate before signing?
