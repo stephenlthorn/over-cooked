@@ -84,6 +84,16 @@ The bake-off produced a handful of rules that are now in the skill:
 - **Make steps leave evidence.** Each important step writes a named file, and the final check fails if one is missing.
 - **Lose the reader, lose the round.** If graders prefer the baseline, the result is Burnt whatever the defect count says.
 
+## What changed in v6 (not yet measured)
+
+Round 3 showed the builder researching experts properly but never imitating one: in all seven domains it concluded nobody is *provably* best, blended several sources, and wrote the part that mattered most itself. That isn't what the skill promises. v6 changes:
+
+- **Always one expert.** Station 3 must end with a single name: the best-evidenced person, team or method with a documented process. "Nobody is provably best" changes how the pick is worded, not whether it's made. If evidence is weak for everyone, it picks the strongest reputation plus the most complete documented process and says so. If the field has no documented process at all, it imitates the leading expert of the nearest field, labelled as borrowed.
+- **The expert stays the backbone.** The plain 1x version is the expert's process, step for step, with nothing added. After the heat, every step is tagged `expert` or `added`. Added steps may not outnumber the expert's or replace one, and the recipe card shows the count.
+- **No invented length limits.** Only a word about size ("short", "one page") becomes a word limit. Words about readiness ("a reply I can send") become checks for placeholders and edits, never a word count. Round 3's builder had turned "a reply I can send" into a 400-word cap.
+
+None of this has been through a bake-off yet.
+
 ## What changed in v5
 
 Rounds 1 and 2 measured v2 to v4. v5 makes the two changes below, and round 3 is its only measurement so far (one domain):

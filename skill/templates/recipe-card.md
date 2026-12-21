@@ -14,7 +14,7 @@ Status: <Measured | Unmeasured: target only>
 
 ## The chef
 
-**Pick:** <name of the person, team, or method>
+**The expert being imitated:** <one name: the person, team, or codified method. Never "no single champion" or a list>
 
 **Verdict, as strongly as the evidence allows:** <for example "the most decorated practitioner whose process is public and has transferred to others">
 
@@ -54,6 +54,12 @@ Decision rules, quality bars, and things the master refuses to do:
 | Lever | What changed | Departure from the master? |
 |-------|--------------|----------------------------|
 | | | no / yes, because ... |
+
+**Spine check:** <n> steps from the expert, <m> added. Added steps must not outnumber the expert's or replace one of them.
+
+| Skill step | Origin |
+|------------|--------|
+| | expert / added (lever, and why) |
 
 ## Scorecard
 

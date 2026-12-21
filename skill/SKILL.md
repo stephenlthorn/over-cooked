@@ -1,15 +1,17 @@
 ---
 name: over-cooked
-description: Overly ambitious skill creator. Given a skill to build, it researches who or what has the best-evidenced claim to being the best at that task, checks that claim against evidence and counter-evidence, extracts their real documented process and the mistakes they catch, distills it into a Claude skill, then turns up the heat with a measured 10x target (faster, better, smaller, or cheaper) written into the skill itself. Use whenever the user says "over-cooked", "overcook", "mega-cook", "cook me a skill", "let it cook", or asks for a skill modeled on the best in the world, a world-class or 10x version of a skill, or "find who does X best and turn how they do it into a skill". Also use to re-cook an existing skill against a higher bar. For an ordinary skill with no exemplar research and no 10x bar, use skill-creator instead.
+description: Overly ambitious skill creator. Given a skill to build, it researches the world's leading expert at that task (the person, team or method with the best-evidenced claim), checks that claim against evidence and counter-evidence, then imitates that one expert: their real documented process, step for step, and the mistakes they catch, distilled into a Claude skill, then turns up the heat with a measured 10x target (faster, better, smaller, or cheaper) written into the skill itself. Use whenever the user says "over-cooked", "overcook", "mega-cook", "cook me a skill", "let it cook", or asks for a skill modeled on the best in the world, a world-class or 10x version of a skill, or "find who does X best and turn how they do it into a skill". Also use to re-cook an existing skill against a higher bar. For an ordinary skill with no exemplar research and no 10x bar, use skill-creator instead.
 ---
 
 # Over-cooked
 
-An ordinary skill writes down a decent way to do something. This one starts from the best way anyone has proven, then asks for ten times more.
+An ordinary skill writes down a decent way to do something. This one finds the world's leading expert at the task, imitates how they actually do it, then asks for ten times more.
+
+The imitation is the point. The finished skill is one named expert's documented process, step for step, with the heat added on top. It is not a blend of tips from everywhere, and it is not a process you invented and decorated with citations.
 
 Two things separate that from hype, and they are the hard part of the job:
 
-1. The "best in the world" claim has to survive checking. Fame is not evidence.
+1. The leading-expert pick has to survive checking. Fame is not evidence, and "best in the world" is rarely provable, so the pick is the best-evidenced expert, worded honestly.
 2. The 10x has to be measured, not announced.
 
 Over-cooked means the ambition was real and the numbers back it. Burnt means the ambition broke the dish. Know which one you are serving.
@@ -20,8 +22,8 @@ Over-cooked means the ambition was real and the numbers back it. Burnt means the
 |---|---------|--------|
 | 1 | Take the order | Task, order checklist, primary axis and its measure, test tasks |
 | 2 | Find the chef | Longlist of candidates |
-| 3 | Check the chef | A validated pick, in honest words |
-| 4 | Steal the recipe | The documented process and the failure catalogue, sourced |
+| 3 | Check the chef | One named expert, the best-evidenced, in honest words |
+| 4 | Steal the recipe | That expert's process, step for step, and their failure catalogue, sourced |
 | 5 | Plate it at 1x | A faithful skill, a rubric with headroom, a measured baseline |
 | 6 | Turn up the heat | The 10x target and the changes that chase it |
 | 7 | Taste test | Blind-measured multiple and a doneness verdict |
@@ -42,6 +44,7 @@ Pin down five things, inferring from the conversation first and asking only for 
 - **The order checklist.** Every explicit requirement in the user's words ("paste-ready for GitHub", "short", "say what it can't conclude") becomes a line item. These go into the finished skill's bar as must-pass checks. A skill that is brilliant on the craft and misses something the user plainly asked for has failed the order.
 - **The order is the spec, in both directions.** Nothing the user asked for may be dropped, and nothing they did not ask for may be imposed. Do not invent limits (a word cap, a maximum number of findings, a fixed template) tighter than the order implies. In testing, skills that gave themselves a tidy 350 or 450 word budget cut real findings, hedged answers and shipped unchecked numbers to fit it, and readers preferred the longer output that told them more.
 - **Turn the order's quality words into numbers.** The opposite mistake is just as costly: a skill told "no invented limits" dropped its length limit altogether and produced 1,100-word memos for a user who had asked for a short one, and readers preferred the shorter rival that said the same thing. Words like "short", "quick", "paste-ready" and "plain" are requirements. For each, write down what it means for the person who receives the output (a memo a manager reads between meetings is about a page; an email a busy owner reads on a phone is a screen), put that number in the bar as a must-pass check, and have the skill meet it by ranking what to include, never by cutting something that changes the answer. The number comes from the reader's situation, and it is as loose as that situation allows.
+- **Only a word about size becomes a size limit.** "Short", "brief", "quick to read", "one page" set a length. Words about readiness or quality ("a reply I can send", "paste-ready", "accurate", "plain") become checks of that quality (no placeholders, nothing to edit, every number traced), never a word count. In testing, a builder read "a reply I can send" as "at most 400 words": an invented limit dressed up as a translation. If the order has no size word, the skill has no size limit, and the gate's `max_words` stays out of `gate.json`.
 - **Name the outcome.** Write one line saying what the output is for ("get a reply", "stop a bad merge", "let the boss decide"). Every part of the output has to serve it, and it settles arguments later: when a borrowed rule or a house style works against the outcome, the outcome wins.
 - **The primary axis and how it is measured:** faster, better, smaller, or cheaper. If the user did not say, pick the one where their stated pain is and say which you picked. Measure it where the pain is. When the pain is a person's time, the unit is that person's remaining effort (minutes to read, fix and send), not agent seconds; an agent is already faster than the human, so agent seconds measure nothing the user feels. Write down any assumption inside the measure as an assumption.
 - **Test tasks, before any design.** You need a working set (three or more) and at least one held-back task used only for the final taste test. Real inputs from the user's world are best. When you must invent them, have a separate subagent write them from the order alone, before it or you know what the skill will look like: hard cases the field's experts say trip people up, mixed with look-alike cases that are actually fine. Test tasks written by the same mind that designed the levers flatter the result. Tell the test writer to reply with file paths only and keep answer keys in a folder you do not open; a reply that lists the planted traps has just shown them to the designer.
@@ -80,19 +83,25 @@ Rules of evidence:
 - A page you could not actually read (navigation only, a redirect, a paywall, a search snippet) is `not obtained`, however sure you are of what it says. Try one other route to it, then move on and say so.
 - Some fields measure nothing. If one of the four tests has no data for anyone, say that in the verdict and lean on the other three. Do not manufacture a result to fill the row.
 
+**Always commit to one expert.** The output of this station is a single name: the person, team or codified method with the strongest evidence that also has a documented process to imitate. "Nobody is provably the best" is almost always true and is never a reason to skip the pick. It changes how you word the pick, not whether you make one. In testing, builders allowed to conclude "no single champion" built a blend of five sources in every domain, and then wrote the part that mattered most themselves; the user had asked for the leading expert's way, and got none.
+
 **Word the verdict as strongly as the evidence allows and no stronger.** "Best in the world" is rarely provable. "The most decorated practitioner whose process is public and has transferred to other people" usually is. Write the provable form. The user asked for validation, and a superlative you could not back is the opposite of that.
+
+Rank the candidates by the four tests and take the top one that passes Documented process: a legend with no process to read cannot be imitated, however good they are.
 
 Edge cases:
 
 - *The best performer fails Transfer or Documented process.* Pick the strongest candidate who passes both, and record who was passed over and why.
-- *Two candidates are close.* Take the spine from one and borrow a named technique from the other. Ask the user only when the choice changes what kind of skill this is.
-- *Nothing validates* (a new or tiny field). Say so plainly, then use the best validated method from the nearest adjacent field, labelled as borrowed. Do not dress a guess up as a champion.
+- *Two candidates are close.* Pick one as the expert. The other may lend one named technique at station 6 (lever 9). Never split the spine between them. Ask the user only when the choice changes what kind of skill this is.
+- *The evidence is weak for everyone* (no measured results in the field, only reputation and published practice). Still pick one: the candidate with the strongest peer verdict and the most complete documented process. Say plainly that the field measures nothing and the pick rests on reputation and documentation.
+- *Nobody in the field has a documented process at all* (a new or tiny field). Pick the leading expert from the nearest adjacent field whose process transfers, label it as borrowed, and imitate that. Do not fall back to assembling your own process from scattered tips.
+- *The expert's process does not cover part of the user's pain.* Still imitate the expert for everything they do cover. Fill the gap at station 6 and mark each filled step as an addition, not as the expert's.
 
-Tell the user the verdict in about five lines (the pick, why, the strongest evidence, the strongest counter-evidence, who lost) and keep going unless they object.
+Tell the user the verdict in about five lines (the expert, why, the strongest evidence, the strongest counter-evidence, who lost) and keep going unless they object.
 
 ## 4. Steal the recipe
 
-Read the primary sources themselves, not summaries of them. Pull out two things.
+Read the chosen expert's primary sources themselves, not summaries of them. Everything in this station comes from that one expert; other sources wait until station 6. Pull out two things.
 
 **The process:**
 
@@ -117,7 +126,7 @@ Take the process, not the persona. The finished skill does not speak as the pers
 
 ## 5. Plate it at 1x
 
-Write the faithful version first: the master's process translated for an agent. What the human did by hand becomes tool calls. What they judged by taste becomes an explicit check.
+Write the faithful version first: the expert's process translated for an agent, in the expert's order, with nothing added. What the human did by hand becomes tool calls. What they judged by taste becomes an explicit check. Anyone who knows the expert's work should recognise it in this version. If a step here does not trace to the expert, it does not belong in the 1x.
 
 Follow normal skill-writing practice (skill-creator has the detail if it is installed): frontmatter with a `name` and a description that says when to trigger, imperative voice, the reason behind each instruction, a SKILL.md well under 500 lines with detail pushed into `references/`.
 
@@ -175,6 +184,8 @@ Heat sources. Reach for the ones that serve the primary axis, cheapest and safes
 
 If a lever removes something the master calls essential, either put it back or record the departure and the reason in the recipe card. Departures are allowed. Silent ones are not.
 
+**The expert stays the spine.** After the heat, the skill must still read as the expert's process with additions, not as a new process. Check it: list the skill's steps and tag each one `expert` or `added`. If the added steps outnumber the expert's, or an added step has replaced one of the expert's, you have drifted into writing your own skill. Pull the expert's steps back to the centre and keep the additions as checks around them.
+
 **The audit.** Every skill aimed at "better" ends its process with an audit, and the skill says it is not optional and why: in testing, a run that skipped it to save tokens shipped three wrong numbers, and a run that audited against the skill's own rules approved the very mistake those rules caused. The auditor is anchored on the user, not on the skill. It answers five questions, citing the input for each:
 
 1. Does the output answer everything the request asked, directly? Where the input supports an answer, is the answer given, not hedged?
@@ -187,7 +198,7 @@ Two refinements learned the hard way. The auditor tells a claim from a clearly m
 
 The run fixes what the audit finds and says in one line what changed. Where subagents are not available, the same five questions are answered in a separate pass that starts from the input.
 
-**Make the steps leave evidence.** A step written only as an instruction gets skipped under pressure: in testing, six runs out of six skipped the separate passes and the audit until a script refused to pass without the files those steps produce. So each step that matters writes a named file (the hunt passes, the audit, the facts the numbers came from), and the skill's final check fails if a file is missing or empty. Order-checklist items that can be counted (length, sections, placeholders) go in the same check. Do not write this gate from scratch: copy `templates/step_gate.py` from this skill's folder into the new skill's `scripts/`, and describe the steps and countable order items in a `gate.json` beside it (the script's docstring shows the format). Add domain checks the template cannot express, such as recomputing a number, as a separate script whose output file the gate requires.
+**Make the steps leave evidence.** A step written only as an instruction gets skipped under pressure: in testing, six runs out of six skipped the separate passes and the audit until a script refused to pass without the files those steps produce. So each step that matters writes a named file (the hunt passes, the audit, the facts the numbers came from), and the skill's final check fails if a file is missing or empty. Order-checklist items that can be counted (length when the order asked for it, sections, placeholders) go in the same check. Do not write this gate from scratch: copy `templates/step_gate.py` from this skill's folder into the new skill's `scripts/`, and describe the steps and countable order items in a `gate.json` beside it (the script's docstring shows the format). Add domain checks the template cannot express, such as recomputing a number, as a separate script whose output file the gate requires.
 
 Anything bundled gets tested against the skill's own examples. Twice in testing a bundled checker failed the skill's own suggested wording or its own template. Worked examples in the skill get the same evidence check as outputs, and none may be drawn from a test task.
 
@@ -233,8 +244,8 @@ Fill `references/recipe-card.md` from `templates/recipe-card.md` in this skill's
 
 Finish with a short report to the user:
 
-- the chef, and the one-line evidence for the pick
-- what was cut from the master's process and what was added
+- the expert being imitated, and the one-line evidence for the pick
+- what was cut from the expert's process and what was added, with the count of `expert` and `added` steps
 - a table of 1x, target, and measured, with the multiple
 - the doneness verdict
 - anything still `single-source`, `inferred` or `not obtained`
