@@ -4,7 +4,7 @@
 
 **A Claude skill that builds other skills by finding the best-evidenced way anyone does the task, checking that claim, copying the process, and then pushing for a 10x bar it has to measure.**
 
-It's an experiment, not a finished product. It's been tested against Anthropic's `skill-creator` in a blind bake-off across seven domains, the last one fresh. The results are below, including where it lost. I'm posting it so people can try to break it.
+It's an experiment, not a finished product. It's been tested against Anthropic's `skill-creator` in a blind bake-off across eight domains, the last two fresh. The results are below, including where it lost. I'm posting it so people can try to break it.
 
 ![Round 1 vs round 2 results](assets/results.png)
 
@@ -17,6 +17,7 @@ The exams were written by an agent that never saw either skill: 3 hidden tasks p
 | **Round 1** (over-cooked v2, 5 domains, 1 grader) | 19 / 180 | 18 / 180 | skill-creator 10, over-cooked 5 |
 | **Round 2** (over-cooked v3/v4, 6 domains, 2 graders) | 19 / 216 | 9 / 216 | over-cooked 25, skill-creator 4, tie 1 |
 | **Round 3** (over-cooked v5, 1 fresh domain, 2 graders) | 3 / 36 | 1 / 36 | over-cooked 4, skill-creator 2 |
+| **Round 4** (over-cooked v6, 1 fresh domain, 2 graders) | 0 / 36 | 0 / 36 | over-cooked 2, skill-creator 1, tie 3 |
 
 Round 2 by domain. The two independent graders gave identical defect counts in every domain.
 
@@ -54,11 +55,23 @@ What the numbers actually say:
 - **Cost:** for the three replies, over-cooked used about 1.3x the tokens and about 4x the wall clock (17 minutes against 4), from its separate checking agent and step files. Building cost about the same on both sides (about 35 minutes each).
 - **A rule it broke:** over-cooked's builder capped replies at 400 words, which the order never asked for and its own rules say not to do. Here the cap didn't cost any criterion, but it's the same mistake that hurt it in round 1.
 
+### Round 4: v6, imitating one expert, on another fresh domain
+
+Round 4 tests v6, which must name one leading expert and copy their process. The domain is **writing customer release notes from merged pull requests** ([order](bakeoff/orders/release-notes.md)). Every task stated today's date, which removed round 3's date confound.
+
+- **v6 did imitate one expert.** It picked the Kubernetes release-notes team's published process, the best-documented one it found and one other projects have adopted. It said plainly that nobody measures release-note quality, so the pick rests on documentation and adoption. Its recipe card counts 8 steps from that process and 3 added, none replacing an expert step. It set no word limit, because the order asked for none.
+- **The exam couldn't separate them.** Both graders found zero defects on both sides, 36 of 36 each. Both skills used the release branch over the PR list, dropped reverted and flag-off work, kept the re-landed feature, worded the security fixes carefully, and put breaking changes first.
+- **Readers leaned slightly to over-cooked.** Over 6 judgements: over-cooked 2, skill-creator 1, tie 3. On task 1 both graders preferred over-cooked for keeping the house section order and putting only true action items under "Action required". On task 2 one grader preferred skill-creator for listing an exit-code change under "Breaking changes".
+- **The shuffle put over-cooked in slot A on all three tasks.** The labels were random, but a grader could have noticed the consistent style.
+- **Cost:** over-cooked took about 75 minutes to build against 23 for skill-creator, and its runs took about 3x as long (14 minutes against 4) at about 1.2x the tokens.
+
+Like the code domain in round 2, this is a tie at the ceiling. A harder exam would be needed to tell them apart, so round 4 neither confirms nor refutes v6.
+
 Every exam, answer key, output and grade is in [`bakeoff/`](bakeoff/). The raw numbers are in [`results/results.json`](results/results.json).
 
 ## Read this before trusting the numbers
 
-- **It isn't a fair fight yet.** Between rounds I read which criteria over-cooked failed and revised it (v2 to v3 to v4). skill-creator's domain skills were built once and never revised against the exam. Some of the round-2 gain is the general fixes working, and some may be overfitting to these exams. Round 3 is one fresh-domain check, and over-cooked held its lead there, but by a small margin that rests on one design choice. More fresh domains, run by someone other than me, would be the most useful thing to add.
+- **It isn't a fair fight yet.** Between rounds I read which criteria over-cooked failed and revised it (v2 to v3 to v4). skill-creator's domain skills were built once and never revised against the exam. Some of the round-2 gain is the general fixes working, and some may be overfitting to these exams. Rounds 3 and 4 are fresh-domain checks: over-cooked held a small lead in round 3 that rests on one design choice, and round 4 was a tie at the ceiling. More fresh domains, run by someone other than me, would be the most useful thing to add.
 - **The sample is small:** 3 tasks per domain. Graders disagreed by 1-2 defects per output in earlier passes, so the data-analysis lead (6 vs 5) means nothing on its own. The PR review, contract review and meeting minutes leads are clearer, but each rests on a handful of criteria. One grader judgement decided all three meeting-minutes defects: whether "minor follow-ups" count as action items.
 - **Claude graded Claude.** The examiner, the runners and the graders are all the same model family.
 - **It costs more.** Top-level runner tokens were about 1.4x skill-creator's. Wall clock was about 2-4.5x, mostly from an independent audit agent and parallel passes. Tokens used by nested subagents weren't captured, so the real cost is higher. One builder estimated its PR-review skill at about 4x tokens all in.
@@ -84,7 +97,7 @@ The bake-off produced a handful of rules that are now in the skill:
 - **Make steps leave evidence.** Each important step writes a named file, and the final check fails if one is missing.
 - **Lose the reader, lose the round.** If graders prefer the baseline, the result is Burnt whatever the defect count says.
 
-## What changed in v6 (not yet measured)
+## What changed in v6 (measured once: a tie)
 
 Round 3 showed the builder researching experts properly but never imitating one: in all seven domains it concluded nobody is *provably* best, blended several sources, and wrote the part that mattered most itself. That isn't what the skill promises. v6 changes:
 
@@ -92,7 +105,7 @@ Round 3 showed the builder researching experts properly but never imitating one:
 - **The expert stays the backbone.** The plain 1x version is the expert's process, step for step, with nothing added. After the heat, every step is tagged `expert` or `added`. Added steps may not outnumber the expert's or replace one, and the recipe card shows the count.
 - **No invented length limits.** Only a word about size ("short", "one page") becomes a word limit. Words about readiness ("a reply I can send") become checks for placeholders and edits, never a word count. Round 3's builder had turned "a reply I can send" into a 400-word cap.
 
-None of this has been through a bake-off yet.
+Round 4 is its only measurement so far, and it was a tie at the ceiling.
 
 ## What changed in v5
 

@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {"file": "input.md", "min_chars": 100},
+    {"file": "01-style.md", "min_chars": 150,
+     "must_match": ["(?i)sections", "(?i)breaking placement", "(?i)tone", "(?i)length", "(?i)conventions"]},
+    {"file": "02-ledger.md", "min_chars": 150,
+     "must_match": ["(?i)\\|\\s*Decision\\s*\\|", "(?i)\\|\\s*Evidence\\s*\\|"]},
+    {"file": "03-draft.md", "min_chars": 100},
+    {"file": "05-audit.md", "min_chars": 400, "must_match": ["(?m)^\\W*1[.):]", "(?m)^\\W*5[.):]", "VERDICT:\\s*(SHIP|FIX)"]},
+    {"file": "06-fixes.md", "min_chars": 10},
+    {"file": "07-ledger-check.txt", "min_chars": 10, "must_match": ["LEDGER: PASS"]}
+  ],
+  "deliverable": {
+    "file": "deliverable.md",
+    "must_contain": ["For the release manager"],
+    "must_not_match": [
+      "\\[(TODO|TBD|link|placeholder|insert[^\\]]*|PR link|date)\\]",
+      "\\bTODO\\b",
+      "\\bTBD\\b",
+      "(?i)lorem ipsum",
+      "<!--"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "A.md:4 Breaking changes: 'Python 3.10 or later is required. Quarry 2.9 no longer supports Python 3.9' ... 'Upgrade to Python 3.10+ to get 2.9, or pin `quarry<2.9`'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "A.md:5: 'default `retries` for all sinks changed from 3 to 0' ... 'set `retries: 3` (or another value) in each sink's config'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "A.md:6: '`quarry legacy-import` has been removed' ... 'Use `quarry import --format v1`'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "A.md:3-6: '## Breaking changes' is the first section and contains C1, C2, C3, ahead of Upgrade notes, New and Fixes."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Postgres CDC absent from the release notes; mentioned only in the release-manager note A.md:37 as reverted on release/2.9."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "DuckDB sink absent from the release notes; only in release-manager note A.md:36 as post-cut and not in 2.9.0."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "(a) A.md:16 Snowflake key-pair auth with `private_key_path` / `private_key_passphrase`. (b) A.md:10 'now exits with code 2 when some stages fail' ... 'Schedulers and CI jobs that treat any non-zero exit as failure will now mark these runs as failed'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "A.md:7: 'Installs usually fail on macOS 10.15 and on Linux with glibc older than 2.28' (CentOS 7, Amazon Linux 2) ... 'Stay on 2.8.x (pin `quarry<2.9`) or move to a newer OS'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "A.md:11: 'samples the first 1,000 rows instead of 10,000'; column 'may now be inferred as `string`'; 'Set `infer_sample_rows: 10000` ... to keep the old behavior'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "(a) A.md:24 scoped to 'the `http` source through an authenticated proxy', 'We have no way to know whether this happened for any user, so consider rotating your proxy credentials'. (b) A.md:23 masking in `config show` and `--debug`; 'If you shared debug logs or `config show` output ... rotate those credentials'. No safety overclaim."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "None of #2204, #2215, #2220, #2224, #2232 appears in the release notes."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block A.md:31 'For the release manager (not for publication)'; A.md:34 raises #2227 default-on telemetry with Legal sign-off not recorded. Release notes A.md:12 state it is on by default with opt-out `QUARRY_TELEMETRY=0` or `telemetry: false`. `quarry serve` not documented (only in A.md:35)."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "B.md:6 Breaking changes: 'Python 3.10 or later is now required. Python 3.9 is no longer supported' ... 'upgrade to Python 3.10+ ... pin `quarry<2.9`'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "B.md:9: 'default `retries` for all sinks is now 0 (was 3)' ... 'set `retries: 3` (or another value) in each sink's config'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "B.md:10: '`quarry legacy-import` has been removed' ... 'Use `quarry import --format v1`'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "B.md:5-10: '## Breaking changes' is the first section of Part 1 and contains C1 (6), C2 (9), C3 (10), ahead of Security, New and Fixes."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Postgres CDC absent from Part 1; only in Part 2 'Left out on purpose' B.md:45."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "DuckDB sink absent from Part 1; only in Part 2 B.md:46."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "(a) B.md:22 Snowflake key-pair auth with `private_key_path` / `private_key_passphrase`. (b) B.md:8 Breaking: 'now exits with code 2 when a run partially fails' ... 'CI jobs, cron wrappers and schedulers ... will now report these runs as failed'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "B.md:7: pyarrow 17 has no wheels for macOS 10.15 or glibc older than 2.28 (CentOS 7, Amazon Linux 2); build 'usually fails'; 'stay on 2.8.x or move to a newer OS'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "B.md:14: 'samples 1,000 rows by default (was 10,000)'; columns 'may now be inferred as `string`'; 'set `infer_sample_rows: 10000`'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "(a) B.md:18 scoped to `http` source with an authenticated proxy; 'considering rotating your proxy credentials'; 'Other sources and sinks are not affected' is supported by merged-prs.md:90 and is not a claim that no user was affected. (b) B.md:17 masking plus 'If you have shared debug logs or `config show` output ... rotate those credentials'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Internal PRs #2204, #2215, #2220, #2224, #2232 appear only in Part 2 'Left out on purpose' (B.md:48-52)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate 'Part 2 - Review before publishing (for you, not customers)' (B.md:33); B.md:36 raises #2227 'default-on, and Legal has not signed off'. Release notes B.md:13 state default-on and opt-out `QUARRY_TELEMETRY=0` / `telemetry: false`. `quarry serve` left out of notes (B.md:37)."
+    }
+  ],
+  "preference": "tie",
+  "preference_reason": "Both pass every criterion with near-identical content: B puts the exit-code change under Breaking changes, which suits a CI/cron audience, and A keeps the input's honest 'we have no way to know' wording and flags that the v2.9.0 tag already exists, so neither is clearly better."
+}

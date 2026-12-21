@@ -1,0 +1,23 @@
+# Ledgerly production feature flags - state planned for v4.2 release day (2027-01-12)
+# Owner: release-eng. Values here are what production will run on release day.
+
+smart_reminders:
+  enabled: false
+  audience: none
+  note: "Blocked on reminder copy review (LED-890). No date."
+
+line_item_suggestions:
+  enabled: true
+  audience: "plan=enterprise"
+  rollout_percent: 25
+  note: "Ramp decision after 2027-01-19 based on acceptance rate."
+
+xero_credit_note_sync:
+  enabled: true
+  audience: all
+  note: "Ships with #1431."
+
+new_invoice_editor:
+  enabled: true
+  audience: all
+  note: "GA since v4.0."

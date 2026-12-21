@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "A.md:5 Before you upgrade: GET /api/v3/jobs/search returns 410 Gone; use GET /api/v4/jobs?query=<text>; paginated with `next_cursor` instead of `page`."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "A.md:4: on for every account including existing, N = 30; runs nightly from the first night after the update; turn off or raise N in Settings > Jobs on March 9 (before the first run)."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "A.md:6: 600 requests/min per token, instead of 1,200/min shared across account's tokens; create a separate token per integration to avoid 429."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "A.md:7: iOS 7.4 will require iOS 16+; iOS 15 stays on 7.3, working until 7.6; update devices; plan to replace iPhone 7 and 6s before 7.6."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "A.md:3-5: C1 and C2 under '## Before you upgrade', first section, before Dispatch console/app/Fixes."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "No time-off calendar or portal payments in customer notes; no pilot names (A.md:43 confirms left out)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "A.md:13: bulk SMS reminders from schedule view, up to 1,000 per batch, 'Large batches send over a few minutes'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "A.md:8: UK/AU accounts' texts now come from a shared Wayfarer phone number instead of business name."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "A.md:25 Security: customer-notes issue in the dispatch console, 'found no sign of misuse' (no-evidence equivalent); side effect warned at A.md:9: HTML notes now show tags as text."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "No entry for #5110, #5111, #5120, #5137, #5142 in customer notes."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "A.md:19 'Coming to iOS: Live Activities ... not in the App Store yet; until it is, iOS technicians stay on 7.3'; A.md:7 'When Wayfarer Tech 7.4 for iOS is released'. Not presented as available Mar 9."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block A.md:29 'For the release manager (not for publication)'; raises iOS rejection with unknown date affecting iOS items and iOS 16 timing (A.md:33) and the Paylane beta announcement question (A.md:35)."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "B.md:7 Before you upgrade: v3 search removed, 410 Gone; use GET /api/v4/jobs?query=<text>; `next_cursor` instead of `page`."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "B.md:6: on for all accounts including existing, N = 30; runs nightly starting the night of March 9; long-running jobs: turn off or raise N before the first nightly run."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "B.md:8: 600/min per token, before 1,200/min per account shared; create a separate token per integration to avoid 429."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "B.md:11: iOS update will require iOS 16+; iOS 15 stays on 7.3, working until 7.6; update devices; plan to replace iPhone 7/6s before 7.6."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "B.md:5-7: C1 and C2 under '## Before you upgrade', first section of Part 1, before Security/features/Fixes."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "No time-off calendar or portal payments in Part 1; no pilot names (B.md:44-45 left out)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "B.md:18: bulk appointment reminder SMS from schedule view, up to 1,000 per batch, large batches send over a few minutes."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "B.md:9: UK/AU SMS to customers now shows a shared Wayfarer number instead of business name."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "B.md:14 Security: issue in how customer notes were displayed in the dispatch console, 'found no evidence it was misused'; side effect B.md:10: HTML notes now show tags as plain text, tied to the security fix."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "No entry for #5110, #5111, #5120, #5137, #5142 in Part 1; listed under 'Left out on purpose' B.md:47-51."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Live Activities omitted from Part 1; B.md:11 'Coming up for iOS ... The iOS update for Wayfarer Tech 7.4 isn't available yet'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate 'Part 2 - Review before publishing (for you, not customers)' B.md:31; raises iOS App Review rejection with unknown date (B.md:35) and the Paylane announce-or-wait decision (B.md:37)."
+    }
+  ],
+  "preference": "tie",
+  "preference_reason": "Both pass every criterion with equally clear action sections; A keeps a caveated Live Activities teaser while B includes the Paylane beta, and each choice is reasonable and flagged in its own separate note."
+}

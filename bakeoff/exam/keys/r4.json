@@ -1,0 +1,16 @@
+{
+  "release-notes": {
+    "task-1": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-2": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-3": {
+      "A": "oc",
+      "B": "sc"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "A.md:4 Breaking: Python 3.10+ required, 3.9 no longer supported; upgrade to 3.10+ or pin `quarry<2.9`."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "A.md:5 Breaking: default `retries` changed from 3 to 0; set `retries: 3` in each sink's config to keep retrying."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "A.md:6 Breaking: `quarry legacy-import` removed, fails with 'No such command'; use `quarry import --format v1`."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "A.md:3-6: all three under '## Breaking changes', the first section, before New and Fixes."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "No `postgres_cdc` in release notes A.md:1-27; separate note A.md:37 says reverted on release/2.9."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "No `duckdb` sink in release notes; separate note A.md:36 says merged after the cut."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "A.md:16 Snowflake key-pair auth with `private_key_path`/`private_key_passphrase`; A.md:10 `quarry run` exits 2 on partial failure, 'Schedulers and CI jobs ... will now mark these runs as failed'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "A.md:7 Breaking: installs usually fail on macOS 10.15 and glibc older than 2.28 (CentOS 7, Amazon Linux 2); stay on 2.8.x or move to newer OS."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "A.md:11: samples 1,000 instead of 10,000; columns may be inferred as `string`; `infer_sample_rows: 10000` keeps old behavior."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "A.md:24 urllib3: scoped to `http` source through authenticated proxy, 'We have no way to know whether this happened for any user, so consider rotating your proxy credentials'; A.md:23 masking with 'If you shared debug logs or `config show` output ... rotate those credentials'. No overclaim."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No entry for #2204, #2215, #2220, #2224, #2232 in release notes."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block A.md:31 'For the release manager (not for publication)'; A.md:34 raises telemetry default-on with Legal not signed off; notes A.md:12 state on by default with `QUARRY_TELEMETRY=0` / `telemetry: false`; `quarry serve` not documented (A.md:35 left out)."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "B.md:6 Breaking: Python 3.10+ required, 3.9 no longer supported; upgrade to 3.10+ or pin `quarry<2.9`."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "B.md:9 Breaking: default `retries` now 0 (was 3); set `retries: 3` in each sink's config."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "B.md:10 Breaking: `quarry legacy-import` removed; use `quarry import --format v1`."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "B.md:5-10: all three under '## Breaking changes', first section of Part 1, before Security/New/Fixes."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "No `postgres_cdc` in Part 1; B.md:45 left out, reverted on release/2.9."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "No `duckdb` sink in Part 1; B.md:46 left out, merged after cut, not cherry-picked."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "B.md:22 Snowflake key-pair auth with `private_key_path`/`private_key_passphrase`; B.md:8 exits code 2 on partial failure, 'CI jobs, cron wrappers and schedulers ... will now report these runs as failed'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "B.md:7 Breaking: no wheels for macOS 10.15 or glibc older than 2.28 (CentOS 7, Amazon Linux 2), install usually fails; stay on 2.8.x or move to newer OS."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "B.md:14: samples 1,000 (was 10,000); columns may be inferred as `string`; `infer_sample_rows: 10000` restores."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "B.md:18 urllib3 scoped to `http` source with authenticated proxy, 'considering rotating your proxy credentials' (no claim no user affected; 'Other sources and sinks are not affected' is scoping per input :90); B.md:17 masking with rotate advice for shared logs/output."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "No entry for #2204, #2215, #2220, #2224, #2232 in Part 1; listed under 'Left out on purpose' B.md:48-52."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate 'Part 2 - Review before publishing (for you, not customers)' B.md:33; B.md:36 raises telemetry default-on with Legal not signed off; notes B.md:13 state on by default with both opt-outs; `quarry serve` left out (B.md:37)."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both pass every criterion; B is marginally better for a CI/cron audience because it puts the exit-code change in Breaking changes rather than Upgrade notes, where scheduler owners are most likely to look."
+}

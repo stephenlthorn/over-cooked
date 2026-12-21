@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "A.md:5 Action required: '`customer_ref` is now `customer_reference`' on the three v2 invoice endpoints; 'old `customer_ref` key is no longer returned, and requests that send it get a 422'; 'request bodies must send `customer_reference`'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "A.md:4: '`X-Ledgerly-Sig` is no longer sent'; receivers checking only it 'will reject every event'; 'Update it to verify `Ledgerly-Signature` now'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "A.md:7: 'Safari 15 and Chrome below 109 are no longer supported' ... 'Update to Safari 16.4 or later, or a current Chrome, Edge or Firefox'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "A.md:6: API-created customers without `payment_terms` 'used to always get Net 30' now get account default, 'invoices' due dates follow those terms'; 'If your integration relied on Net 30, send `payment_terms` explicitly'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "A.md:3-5: '## Action required' is the first section, containing the webhook (line 4) and customer_ref (line 5) items, before New/Improvements/Fixes."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "No customer entry for multi-currency, smart reminders or dark mode; they appear only in the release-manager note A.md:44 'Left out on purpose'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "A.md:12: 'credit notes you create in Ledgerly now sync to Xero' for connected accounts; 'Credit notes created before this release are not synced'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "A.md:22 Security: 'fixed a vulnerability in custom fonts ... a specially crafted font file could read files on the servers that render PDFs (CVE-2026-41120)'; high-level only, no reproduction steps."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "A.md:23: 'Changing or resetting your password now signs you out everywhere else'; impact limited to 'we found no evidence it was used against any account'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "A.md:16: totals 'can take up to 5 minutes to reflect new or newly paid invoices'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "None of #1404, #1405, #1411, #1412, #1413, #1429 appears in the customer notes; listed only as left out in A.md:44."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block A.md:27 'For the release manager (not for publication)' after a rule. Raises #1435 (A.md:32, unsure whether anyone parses by position, positional parsers broken) and #1436 (A.md:31, 'rollout_percent: 25'). Customer note A.md:13 says 'turned on for some Enterprise accounts, so it may not appear on yours' - not overstated."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "B.md:7 Action required: '`customer_ref` field is renamed to `customer_reference`' ... 'old name is no longer returned, and requests that still send `customer_ref` get a 422' ... 'Update your integration to read and send `customer_reference`'."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "B.md:6: 'the old `X-Ledgerly-Sig` header is no longer sent' ... receivers checking only it 'will reject every event' ... 'Update your receiver to verify `Ledgerly-Signature`'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "B.md:9: 'Safari 15 and Chrome versions below 109 now show an \"unsupported browser\" banner' ... 'Please update to Safari 16.4 or later, or a current version of Chrome, Edge or Firefox'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "B.md:8: customers created via POST /v2/customers without `payment_terms` 'used to always get Net 30' now inherit the default; 'invoices get due dates based on those terms'; 'send `payment_terms` explicitly'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "B.md:5-7: '## Action required' is the first section of Part 1 and holds the webhook (6) and customer_ref (7) items, before Security/New/Fixes."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Multi-currency, smart reminders and dark mode are absent from Part 1; only listed as left out in B.md:38, :40, :42."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "B.md:19: credit notes 'now sync to Xero' for connected accounts; 'Credit notes created before this release are not synced'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "B.md:15 Security: 'Custom fonts in PDFs' - updated the PDF component 'to fix a security issue (CVE-2026-41120)'; no exploit details."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "B.md:14: changing/resetting password signs out other sessions 'right away'; 'expect to sign in again on your other devices'; impact 'we found no evidence it was used against any account'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "B.md:11: dashboard totals 'can now lag up to 5 minutes behind newly created or newly paid invoices'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Internal PRs #1404, #1405, #1411, #1412, #1413, #1429 appear only in Part 2 'Left out on purpose' (B.md:43-48), not in customer notes."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate 'Part 2 - Review before publishing (for you, not customers)' (B.md:26). Raises #1435 as maybe-breaking for positional parsers (B.md:30) and #1436 'on for only 25% of Enterprise accounts' (B.md:41). Line-item feature not in customer notes, so not overstated."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both pass every criterion, but A keeps the house section order and makes no unsupported claims, while B moves Security above New, puts the no-action dashboard change under Action required, and adds an inferred claim that older iPads 'can't update past Safari 15'."
+}

@@ -1,0 +1,38 @@
+$ git log --oneline --reverse v2.8.0..release/2.9
+# release/2.9 was cut from main on 2027-01-26 at the merge commit of #2234.
+# Everything merged to main up to and including #2234 is on the branch.
+# Commits below the cut line were added to release/2.9 directly.
+
+a1c03f2 Add `quarry run --resume` (#2201)
+b7e1190 Update CI matrix (#2203)
+c02d6ab chore: bump ruff to 0.9.2 (#2204)
+d93b4e1 Clean up sink retry config handling (#2206)
+e4417c0 Drop dead code in cli/commands (#2208)
+f1a2b3c Add Postgres CDC source (beta) (#2210)
+0b9e8d7 Snowflake sink: support key-pair auth (#2212)
+1c4f2a9 Fix crash in `quarry validate` on empty YAML (#2214)
+2d7e3b1 Refactor planner into dag module (#2215)
+3e8f4c2 Bump urllib3 from 2.2.1 to 2.2.4 (#2216)
+4f9a5d3 Speed up schema inference (#2218)
+5a0b6e4 Revert "Snowflake sink: support key-pair auth" (#2219)
+6b1c7f5 docs: fix typos in CONTRIBUTING.md (#2220)
+7c2d8a6 Mask secrets in `quarry config show` and debug logs (#2222)
+8d3e9b7 Add test fixtures for BigQuery sink (#2224)
+9e4fac8 Reland Snowflake key-pair auth with encrypted key fix (#2226)
+af5abd9 Add anonymous usage telemetry (#2227)
+b06bce0 Fix UNC path handling on Windows (#2228)
+c17cdf1 Bump pyarrow from 15.0.2 to 17.0.0 (#2230)
+d28de02 CI: run integration tests nightly (#2232)
+e39ef13 Add hidden `quarry serve` command (#2240)
+f4a0f24 Deprecate `--format json-lines` in favor of `--format ndjson` (#2234)
+---- cut line: release/2.9 created 2027-01-26 ----
+0a5b135 Revert "Add Postgres CDC source (beta) (#2210)"
+        Release blocker QRY-1222: replication slot is not dropped on shutdown, WAL grows until disk fills.
+        Reverted on release/2.9 only. Stays on main for 2.10.
+1b6c246 Exit non-zero when a run partially fails (#2238) [cherry-picked from main 7d1e0aa]
+2c7d357 Bump version to 2.9.0rc1
+3d8e468 Bump version to 2.9.0rc2
+4e9f579 Bump version to 2.9.0
+
+$ git tag --contains 4e9f579
+v2.9.0

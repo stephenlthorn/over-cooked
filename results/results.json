@@ -229,5 +229,54 @@
         }
       }
     }
+  },
+  "round4": {
+    "over_cooked_version": "v6",
+    "graders_per_domain": 2,
+    "fresh_domain": true,
+    "note": "Ceiling: both graders found zero defects on both sides. Today's date stated in every task.",
+    "expert_imitated": "Kubernetes SIG Release release-notes team process (8 expert steps, 3 added)",
+    "domains": {
+      "release-notes": {
+        "grader_1": {
+          "skill_creator": 0,
+          "over_cooked": 0,
+          "preference": {
+            "skill_creator": 1,
+            "over_cooked": 1,
+            "tie": 1
+          }
+        },
+        "grader_2": {
+          "skill_creator": 0,
+          "over_cooked": 0,
+          "preference": {
+            "skill_creator": 0,
+            "over_cooked": 1,
+            "tie": 2
+          }
+        },
+        "run_cost": {
+          "skill_creator": {
+            "tokens": 139274,
+            "seconds": 261
+          },
+          "over_cooked": {
+            "tokens": 165472,
+            "seconds": 849
+          }
+        },
+        "build_cost": {
+          "skill_creator": {
+            "tokens": 236917,
+            "seconds": 1371
+          },
+          "over_cooked": {
+            "tokens": 255601,
+            "seconds": 4472
+          }
+        }
+      }
+    }
   }
 }

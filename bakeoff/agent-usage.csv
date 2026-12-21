@@ -67,3 +67,10 @@ run,sc,r3,support-replies,opus,126979,14,259
 run,oc,r3,support-replies,opus,166146,32,1032
 grade,-,r3b,support-replies,opus,143690,10,152
 grade,-,r3,support-replies,opus,144216,6,164
+exam,-,r4,release-notes,opus,157156,27,525
+build,sc,r4,release-notes,opus,236917,65,1371
+run,sc,r4,release-notes,opus,139274,14,261
+build,oc,r4,release-notes,opus,255601,123,4472
+run,oc,r4,release-notes,opus,165472,27,849
+grade,-,r4b,release-notes,opus,151372,8,148
+grade,-,r4,release-notes,opus,149480,8,177
