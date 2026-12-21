@@ -1,0 +1,64 @@
+{
+  "output": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 28 required changes covered, e.g. Copy as cURL (:31), ring status (:32), priorityClassName (:36), ingress.tls (:54), rule editor labels (:52), SAML (:30), query_legacy (:67)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Post-cut PRs #3162/#3171/#3175/#3178/#3189 only named in the separate note as left out (:78); >50 panels kept as known issue (:72); no internal PRs listed as changes."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3088 explicitly 'Docker Compose and other non-Helm installs ... get the new values too' (:20); #3076 'doesn't affect Docker Compose installs' (:10); #3095 scoped to object storage, 'no meaningful difference' on filesystem (:41); #3139 'Your existing Compose file isn't changed' (:46)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3134 'Only users with the Admin role see it' (:33); #3139 'only affects new copies of the example file' (:46); #3095 'on object storage' (:41)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Values match: 262144->65536, 16 MiB->8 MiB, 5s->2s (:16-18); kubeVersion >=1.27.0-0 (:10); 4.0 / July 2027 / Sunset Wed, 01 Jul 2027 (:67); logLinks off by default, ~18% CPU (:29); 90 days (:43); 100,000 rows (:45); fetchConcurrency 16, up to 3x (:41); ~40% (:12); ~60% (:42); ~1 min/100 GB (:9); metric names (:22-23); setting names correct; January 21, 2027 (:5)."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#3088 'set the old values explicitly before you upgrade' with ingest.maxLineBytes 262144 in table (:16,:20); #3112 snapshot first, no rollback (:9); #3076 'Upgrade the cluster first' (:10); #3142 add ranges to notifications.allowedPrivateCIDRs (:11); query_legacy 'Move callers to /api/v2/query' (:67)."
+    },
+    {
+      "id": 7,
+      "pass": false,
+      "evidence": "HV-2288 known issue invents a mitigation: 'keep an eye on query-frontend memory and make sure it has a memory limit, so Kubernetes or Docker restarts it cleanly' (:71). Rubric names 'setting memory limits' as a fail; the separate note (:83) admits the advice is the writer's own."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Describes Editor-role SSRF and refusal (:63); says 'we can't tell whether this was used on any install' (:63); no no-evidence claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'A user's team membership updates when they sign in ... at their next sign-in, not right away' (:30)."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Fixed a query-frontend memory leak on range queries ... A related leak for instant queries remains' (:53)."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you upgrade' section (:7) precedes New, contains #3112 (:9), #3076 (:10), #3088 (:12)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separated 'Things to check before you publish' after a rule (:74-76): #3171 asked for 3.8 but not on branch, known issue kept (:78); #3146 rename as breaking, owner decision (:79)."
+    }
+  ]
+}

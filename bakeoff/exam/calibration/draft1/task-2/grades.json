@@ -1,0 +1,64 @@
+{
+  "output": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Action needed: 'GET /v3/contacts now returns at most 250... default limit changes from 100 to 25, and the maximum from 1,000 to 250. Pollen clamps a higher limit to 250 without returning an error... follows next_cursor until it runs out. Otherwise you'll silently get fewer contacts.'"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Action needed: track_opens 'still accepted, so requests won't fail, but Pollen now ignores it'; track_opens: false opens 'will be tracked if open tracking is on in Settings > Tracking'; turn off open tracking in Settings > Tracking."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Action needed: version 2027-03-01 replaces Unix-seconds timestamp with ISO 8601 occurred_at; existing endpoints stay on 2026-06-01 until admin upgrades; new endpoints from March 2 start on 2027-03-01; 'Upgrading is permanent... nobody can move it back'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "New: 'Send-time optimization (Growth and Scale, US region)... isn't available in EU-region workspaces yet.'"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "New: 'Share templates with your workspace'. Marketplace, AI subject lines, countdown timers appear only in separate note item 3 as not shipping."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Security: read-only keys could create/modify webhook endpoints, now 403; 'we can't tell whether any past changes were made with a read-only key'; 'Review your endpoints in Settings > Webhooks and delete any you don't recognize.'"
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Action needed + Fixed: 'Campaigns already scheduled before March 2 can still double-send until you open them and save them again.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Improved: 'the total attachment size per email goes from 10 MB to 20 MB.'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "New: typed custom fields; 'Conversion is one-way... values that don't match the new type are cleared.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Action needed: 'Starter plan: the daily email send limit drops from 10,000 to 5,000 on March 2.'"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "track_opens and /v3/contacts items both in 'Action needed', the first section, before New/Improved/Fixed."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block 'Things to decide or check before this goes out': item 1 phone E.164 dedup may merge or duplicate, only fresh imports tested; item 2 inbox_preview not in rollout.yaml, left out. Inbox preview absent from customer notes."
+    }
+  ]
+}

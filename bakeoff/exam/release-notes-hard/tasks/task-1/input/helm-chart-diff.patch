@@ -1,0 +1,78 @@
+$ git diff v3.7.0..release/3.8 -- charts/harborview/Chart.yaml charts/harborview/values.yaml
+diff --git a/charts/harborview/Chart.yaml b/charts/harborview/Chart.yaml
+--- a/charts/harborview/Chart.yaml
++++ b/charts/harborview/Chart.yaml
+@@ -1,9 +1,9 @@
+ apiVersion: v2
+ name: harborview
+ description: Self-hosted logs, metrics and traces
+ type: application
+-version: 3.7.0
+-appVersion: 3.7.0
+-kubeVersion: ">=1.23.0-0"
++version: 3.8.0
++appVersion: 3.8.0
++kubeVersion: ">=1.27.0-0"
+ home: https://harborview.example/docs
+ icon: https://harborview.example/logo.svg
+diff --git a/charts/harborview/values.yaml b/charts/harborview/values.yaml
+--- a/charts/harborview/values.yaml
++++ b/charts/harborview/values.yaml
+@@ -41,14 +41,14 @@ ingest:
+   # Per-tenant in-memory buffer before a flush to the WAL.
+-  bufferBytes: 16777216        # 16 MiB
++  bufferBytes: 8388608         # 8 MiB
+   # Maximum time a partially filled buffer waits before flushing.
+-  flushInterval: 5s
++  flushInterval: 2s
+   # Maximum size of a single log line. Lines longer than this are
+   # truncated to this length and get the label `_truncated="true"`.
+-  maxLineBytes: 262144         # 256 KiB
++  maxLineBytes: 65536          # 64 KiB
+   # Maximum lines accepted per push request.
+   maxLinesPerPush: 10000
+@@ -88,6 +88,9 @@ querier:
+   replicas: 2
++  # Number of chunk fetches a single query runs in parallel.
++  fetchConcurrency: 16
++  priorityClassName: ""
+   resources:
+     requests:
+       cpu: "1"
+@@ -112,6 +115,7 @@ ingester:
+   replicas: 3
++  priorityClassName: ""
+   persistence:
+     enabled: true
+     size: 100Gi
+@@ -140,6 +144,7 @@ compactor:
+   replicas: 1
++  priorityClassName: ""
+   retention:
+     enabled: true
+@@ -158,6 +163,7 @@ ruler:
+   replicas: 1
++  priorityClassName: ""
+@@ -175,6 +181,12 @@ tracing:
+   enabled: true
+   sampling:
+     ratio: 0.1
++  logLinks:
++    # Adds "Logs for this span" links in the trace view.
++    # Off by default: generating links adds querier CPU on trace-heavy tenants.
++    enabled: false
+@@ -196,8 +208,14 @@ notifications:
+   timeout: 10s
+   maxRetries: 3
++  # CIDR ranges that webhook contact points may send to even though they are
++  # private, loopback or link-local. Everything else in those ranges is refused.
++  # Example: ["10.20.0.0/16"]
++  allowedPrivateCIDRs: []
+@@ -221,7 +239,8 @@ auth:
+   oidc:
+     enabled: false
+     issuerURL: ""
++    promptSelectAccount: false
+@@ -250,7 +269,7 @@ queryHistory:
+-  retentionDays: 30
++  retentionDays: 90

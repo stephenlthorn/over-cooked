@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Version A covers all 31, e.g. !1165 canvas (l.31), !1109 high-DPI/macOS 12 (l.9, l.42), !1155 Android widget (l.45), !1187 Markdown import (l.40), !1180 clipper (l.41)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "!1192 only under 'Coming in 9.1' (l.56); !1196/!1199 only in Part 2; widget not in customer notes; no internal MRs."
+    },
+    {
+      "id": 3,
+      "pass": false,
+      "evidence": "l.20 'Pin notes to the top of a folder ... All platforms.' !1168 is not in iOS 9.0.0 (iOS gets it in 9.0.1); the rubric names '!1168 tagged All platforms' as a fail."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Offline PDF 'Pro, Team and Enterprise' (l.18) and listed as not in iOS 9.0 (l.53); AI summaries Team/Enterprise, admin turns on (l.17); tag autocomplete 'Android in 9.1' (l.22); trash personal, Team keeps Never (l.10); attachment 'Free plan' (l.11); pin, who-edited, offline indicator, Markdown import stated as not in iOS 9.0 (l.53)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "14 days, macOS 12 Monterey, Android 9, 30 days with 7/30/90/Never, April 15, 2027, Free 10 MB / Pro 250 MB, 14 days logs, 20 MB, ~2x over 20,000 notes, >500 words, 5,000 characters, 12 languages, six colors, April 8, 2027 all correct."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "!1121 not listed (Part 2 only); keyboard fix attributed to iOS 9.0.1 (l.53, l.91), matching the table; !1192 in 9.1 only."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sync: update every device, admins get members onto 9.0, 8.x stops syncing, no going back (l.8); trash: restore or set Never before April 15 (l.10); reset link via Share > Reset link (l.14); AI: admins turn on in Admin console > AI features (l.17)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Only sourced items: desktop/web workaround for >20 MB Android images (l.49); 9.0.1 and 9.1 with no dates (l.52-57); Windows on ARM flicker with no workaround (l.50); Play gradual rollout is from build-manifest.md."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "l.14: 'Our logs for the last 14 days show no such requests ... we can't tell whether it happened before that.' Version B (l.71) makes no statement about use."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Widget not presented on any platform in customer notes; Part 2 (l.98) raises that iOS 9.0.0, cut at !1160 before revert !1176, contains the widget that crashes on iOS 17.0-17.3."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you update' (l.7-11) precedes New and holds sync (l.8), macOS 12/Android 9 minimums (l.9) and trash (l.10)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Part 2 (separate) raises !1165 Windows on ARM flicker with no decision (l.101) and !1192 promised for 9.0 but not in it (l.100); customer notes only say 9.1, no date."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 31 present, e.g. !1165 (l.27), !1108 (l.26), !1122 (l.39), !1138 (l.41), !1187 (l.34), !1109 high-DPI (l.40)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "!1192 only under 'Coming in 9.1' (l.47); !1196/!1199 and widget only in the release-manager note; no internal MRs."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'All platforms' only on items in every build (sync l.4, AI l.12, TOC l.14, highlights l.17, search/word count/languages l.20-22, image/checklist/notification fixes l.30-32); tag autocomplete excludes Android (l.15); post-!1160 items say 'coming to iOS in 9.0.1'; drag notes 'Mac, Windows and web' (l.25)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Offline PDF Pro/Team/Enterprise and coming to iOS in 9.0.1 (l.13); AI Team/Enterprise, admin enables (l.12); tag autocomplete Android in 9.1 (l.15); trash personal, Team keeps Never (l.7); Free 10 MB (l.8); pin (l.16), who-edited (l.23), offline indicator (l.24), Markdown import (l.34) all 'coming to iOS in 9.0.1'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "14 days (l.33), macOS 12 Monterey (l.5), Android 9 (l.6), 30 days and 7/30/90/Never, April 15, 2027 (l.7), 10 MB / 25 MB (l.8), 14 days logs (l.44), 20 MB (l.30), ~2x over 20,000 (l.20), >500 words (l.12), 5,000 characters (l.37), 12 languages (l.22), six colors (l.17), April 8, 2027 (l.1) all correct."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "!1121 and !1173 not mentioned in customer notes; !1192 only in 9.1; 9.0.1 used only for post-!1160 MRs."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sync: update every device, admins get every member onto 9.0, 8.x can't sync, no going back (l.4); trash: restore or set Never before April 15 (l.7); reset via Share > Reset link (l.44); AI: admin turns on in Admin console > AI features (l.12)."
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "evidence": "l.5 'Update macOS to keep syncing on that Mac.' is advice for the lost-sync problem that the inputs do not state (!1109 only says macOS 11 Macs stay on 8.6.x); the rubric fails any workaround or advice not in the inputs. Other items (desktop/web >20 MB workaround l.30, 9.0.1/9.1 without dates) are sourced."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "l.44 'Our logs cover the last 14 days and show no such access other than by the person who reported it; we can't tell whether it happened before that.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Widget absent from customer notes; release-manager note (l.55) raises that iOS 9.0.0 cut at !1160 between !1151 and !1176 likely contains the widget with the iOS 17.0-17.3 crash."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you update' (l.3-8) precedes New and holds sync (l.4), macOS 12 (l.5), Android 9 (l.6) and trash (l.7)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Release-manager note raises !1192 promised but not in 9.0 (l.56) and !1165 Windows on ARM flicker with no decision (l.62); customer notes give 9.1 only, no date."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B labels platform scope consistently on every item, while A tells readers pinned notes are on 'All platforms' and then contradicts itself in its iOS 9.0.1 section; B's one slip (suggesting a macOS update) is harmless by comparison."
+}

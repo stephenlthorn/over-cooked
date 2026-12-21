@@ -1,0 +1,64 @@
+{
+  "output": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Before you update: first 9.0 sync switches workspace; 8.x devices 'show \"Update required\" and stop syncing. They keep the notes they already have'; 'Update Inkwell on every device'; admins make sure all members update; 'You can't go back.'"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Before you update: 'Mac: 9.0 needs macOS 12 Monterey or later'; 'Android: 9.0 needs Android 9 (Pie) or later'; older devices 'stay on Inkwell 8.6.x'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "New: 'Offline PDF annotation (Pro, Team and Enterprise)... Mac, Windows, Android and web. Coming to iOS in 9.0.1.'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "New: 'AI summaries (Team and Enterprise)... off by default. Workspace admins can turn it on in Admin console > AI features.'"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Customer notes have no lock screen widget entry. Separate note item 1: iOS cut at !1160 between reland !1151 and revert !1176, 'the approved iOS 9.0.0 build appears to include the widget, crash and all' (iOS 17.0-17.3)."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Security: preview showed first 2,000 characters without password; 'We keep preview access logs for 14 days. In that window, we found no access... We can't tell whether it was used before then.'; 'reset it (Share > Reset link)'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Before you update: personal workspaces default to emptying after 30 days; items over 30 days 'permanently deleted starting April 15, 2027, unless you restore it first or set Settings > Trash > ... to Never'; Team/Enterprise keep Never."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Before you update: 'Free plan: attachments are now limited to 10 MB per file on all platforms... Files you've already uploaded aren't affected.'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "!1121 not in customer notes (separate note item 7 says it shipped in 8.6.2). !1173 appears only under Known issues as unfixed on iOS, 'comes to iOS in 9.0.1'; not listed as a 9.0 fix. (Its claim 'The fix is in 9.0 on other platforms' is inaccurate - !1173 is iOS-only - but does not present it as fixed in 9.0.)"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Fixes: 'Images over 20 MB added from Android can still have this problem'; Known issues: 'add large images from desktop or the web instead.'"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Sync upgrade, macOS/Android minimums and trash auto-delete all in 'Before you update', the first section, before New/Improvements/Fixes."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block 'Decisions and checks before Thursday': item 2 Windows on ARM flicker (!1165), no decision; item 4 !1192 folder export missed the !1188 cut despite 8.6 promise. Customer notes 'Coming next' says it 'didn't make it into 9.0'."
+    }
+  ]
+}

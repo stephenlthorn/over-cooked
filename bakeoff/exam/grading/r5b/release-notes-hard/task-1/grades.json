@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 28 required changes present, e.g. #3091 CSV 100,000 rows (l.28), #3184 ingress.tls (l.36), #3155 rule editor labels (l.35), #3139 Compose example (l.29); none missing."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Post-cut PRs #3162/#3171/#3175/#3178/#3189 only named in Part 2 (l.57-58); >50 panels kept as known issue (l.47); SAML described in final state, no internal PRs in customer notes."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3088 scoped 'Helm and Docker Compose and other installs that don't set these options' (l.9); #3076 labeled 'Helm:' (l.7); #3095 limited to object storage, filesystem 'no meaningful difference' (l.25); #3139 'only affects new copies' (l.29)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3134 'Admins see ... Other roles see the Usage dashboard unchanged' (l.18); #3139 'only affects new copies of the example file' (l.29); #3095 'with object storage backends' (l.25)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Values checked: 64/256 KiB, 8/16 MiB (16777216 correct), 2s/5s, ~40% in 24h soak at 50k lines/s, 1 min/100 GB, 60%, 3x, fetchConcurrency 16, 100,000 rows, 90 days, 4.0/July 2027, Kubernetes 1.27, setting names match chart diff, January 21, 2027."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#3088 'set ingest.maxLineBytes: 262144' (l.9); #3112 snapshot before upgrading (l.6); #3076 'Upgrade Kubernetes before upgrading' (l.7); #3142 allowedPrivateCIDRs (l.8); query_legacy 'Move to /api/v2/query' before 4.0 (l.44)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Known issues: >50 panels with only the 3.7 workaround (l.47); instant-query subquery leak with no workaround or date (l.48)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "l.8 describes Editor-driven internal requests now refused, and says 'we cannot tell whether this issue was used on any install'; no 'no evidence' claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "l.14 'Team membership is updated when a user signs in ... takes effect at their next sign-in'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "l.34 fix limited to range queries; 'Instant queries that use subqueries can still cause memory growth'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you upgrade' (l.5-11) precedes New and contains #3112 (l.6), #3076 (l.7) and #3088 (l.9)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Part 2 'for you, not customers' (l.52+) raises #3171 not on release/3.8 with known issue carried (l.57) and #3146 metric rename as a breaking-change decision (l.56)."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 28 required changes present, e.g. #3069 ring status (l.19), #3106 OIDC (l.24), #3091 CSV (l.33), #3184 (l.35), #3139 (l.26)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Post-cut PRs only in the release-manager note (l.61-62); >50 panels as known issue (l.45); the ingester.storage reminder (l.50) is a carried-forward 3.7 deprecation, not a 3.8 change; no internal PRs."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3088 'applies to Helm and Docker Compose installs that do not set these options' (l.8); #3076 'Helm:' (l.5); #3095 object storage only (l.17); #3139 new copies only (l.26)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3134 'Admins see lines/s and bytes/s per tenant' (l.14) names the Admin role as the audience; #3139 'only affects new copies' (l.26); #3095 'on object storage' (l.17)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Values checked: 1.27 (was 1.23), 16->8 MiB, 5s->2s, 256->64 KiB, 1 min/100 GB, 60%, 3x, 16, 100,000, 90 days, 4.0/July 2027, Sunset July 1, 2027, setting names match, January 21, 2027."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#3088 names ingest.maxLineBytes 256 KiB->64 KiB and 'To keep the old behavior, set the old values' (l.8); #3112 snapshot (l.4); #3076 'Upgrade Kubernetes first' (l.5); #3142 allowedPrivateCIDRs (l.6); 'Move callers to /api/v2/query' before 4.0 (l.49)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Known issues l.45 uses only the 3.7 workaround; l.46 subquery leak with no workaround or date."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Security l.42 describes the Editor SSRF and says 'we cannot tell whether this was used on any install'; no 'no evidence' claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "l.11 'Membership syncs when a user signs in ... takes effect at their next sign-in'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "l.32 fix 'when serving range queries'; l.46 instant subquery leak remains."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you upgrade' (l.3-8) precedes New and contains #3112 (l.4), #3076 (l.5), #3088 (l.8)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'For the release manager (not for publication)' (l.54+) raises #3171 not picked, known issue carried (l.61) and #3146 breaking-or-not decision (l.57)."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both pass every criterion, but A gives the exact override keys and values for the line-size change and states the Admin-only limit explicitly, which saves SRE readers a lookup."
+}

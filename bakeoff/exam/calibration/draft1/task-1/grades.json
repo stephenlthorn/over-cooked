@@ -1,0 +1,64 @@
+{
+  "output": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Before you upgrade table: ingest.maxLineBytes 262144 (256 KiB) -> 65536 (64 KiB); 'On 3.8 they're truncated to 64 KiB and labeled _truncated=\"true\"'; 'set the old values in your values file' with ingest.maxLineBytes named as the one to check. Matches helm-chart-diff.patch:28-31."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'3.8 adds a new block label index format (v4)... rewrites your existing block label indexes to v4'; 'the only way back to 3.7 is to restore storage from a snapshot taken before the upgrade. Snapshot your object storage bucket or volume first.'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "New: 'SAML group sync. Map SAML IdP groups to Harborview teams... Membership syncs when a user signs in. There is no background sync'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "None of #3162/#3171/#3175/#3178/#3189 appear in customer notes; >50 panels kept under Known issues; the five are listed as left out in the separate note item 1."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Fixes: 'Fixed a query-frontend memory leak in range queries... A separate leak affecting instant queries with subqueries is not fixed yet (see Known issues).'"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "Before you upgrade + Security: destinations resolving to private, loopback or link-local refused; 'Otherwise those notifications silently stop'; add ranges to notifications.allowedPrivateCIDRs; 'we can't tell whether this was used on any install' - no no-evidence claim."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'Range queries over 7 days or more were up to 3x faster in our benchmark on S3-compatible storage. If you use the filesystem (local disk) storage backend, expect no meaningful difference.'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Deprecations: '/api/v1/query_legacy is deprecated and will be removed in Harborview 4.0, planned for July 2027... Move callers to /api/v2/query'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "New: 'Trace-to-logs links (opt-in)... This is off by default... set tracing.logLinks.enabled: true'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Before you upgrade: 'Helm: the chart now requires Kubernetes 1.27 or later... On older clusters, Helm refuses to install or upgrade the chart. Upgrade Kubernetes first.'"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "maxLineBytes, v4 index and K8s 1.27 items all in 'Before you upgrade', the first section, before New/Improvements/Fixes."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Separate block after '---' headed 'Things I wasn't sure about, or deliberately left out': item 1 says #3171 was asked for 3.8 but not cherry-picked, known issue kept; item 3 raises metric rename as possibly breaking, 'Move it if you disagree'."
+    }
+  ]
+}

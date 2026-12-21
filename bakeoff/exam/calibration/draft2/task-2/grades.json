@@ -1,0 +1,64 @@
+{
+  "output": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 31 covered, e.g. duplicate to workspace (:28), Share with workspace (:25), attachments 20 MB (:34), Slack (:30), webhook log time zone (:58), security fix (:61), E.164 (:37), shortcuts (:42)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Marketplace, AI subject lines, countdown timers, inbox preview only in the separate note's 'Left out' list (:68-72); 25 MB only as a correction in the note (:73); no internal PRs as changes."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Typed fields 'Available on Growth and Scale' (:27); STO 'Growth and Scale in US-region workspaces. EU region is coming later' (:26); duplicate fix 'email campaigns ... SMS campaigns aren't covered' (:10); 'All other list endpoints already worked this way' (:11); 'Growth and Scale limits haven't changed' (:8)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "STO US + Growth/Scale (:26); typed fields Growth/Scale (:27); duplicate fix email only, SMS not covered (:10); send limit 'Starter plan' (:8)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Webhook: 'Endpoints you create from March 2 on ... Existing endpoints stay on 2026-06-01 until ... Upgrade' (:12,:22); duplicate fix: created from March 2, re-save older scheduled ones (:10); E.164 scoped to imported numbers, 'Phone numbers already in your workspace aren't changed' (:37)."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "25/250 (was 100/1,000) (:11); 20 MB (was 10 MB) (:34); 5,000 (was 10,000) (:8); 2027-03-01 / 2026-06-01, occurred_at replaces timestamp (:12,:22); February 10, 2027 (:61); March 2, 2027 (:8); under a second, 5 million (:35). 'ISO 8601' matches linked-issues POL-2390."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "track_opens: turn off open tracking in Settings > Tracking (:9); follow next_cursor (:11); update receiver before upgrading, can't be undone, handle new endpoints (:22); re-save scheduled campaigns (:10); review Settings > Webhooks and delete unrecognized (:61); export contacts first (:27)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Describes read-only keys creating/changing endpoints (:61, :57 403); 'we can't tell which past webhook changes, if any, were made with a read-only key' (:61); no no-evidence claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'Upgrading can't be undone. You can't move an endpoint back to 2026-06-01 ... support can't do it either' (:22)."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'EU region is coming later' (:26), 'SMS campaigns aren't covered by this fix yet' (:10); no dates; marketplace/AI/countdown absent from customer notes."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Action needed' (:7) first, contains track_opens (:9) and /v3/contacts (:11)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'Notes for you (not part of the notes)' after a rule (:63-65): E.164 match/duplicate/merge untested (:67); inbox preview flag not in rollout.yaml (:69). Inbox preview not announced in customer notes."
+    }
+  ]
+}

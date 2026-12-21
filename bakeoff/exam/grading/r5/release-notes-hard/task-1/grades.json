@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 28 required changes present, e.g. Copy as cURL (New), CSV 100,000 rows (Improvements), ingress.tls fix, rule editor labels, hvctl Windows paths, badge contrast (Fixes), query_legacy (Deprecations)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No post-cut PR (#3162/#3171/#3175/#3178/#3189) or internal PR in customer notes; >50 panels kept only under Known issues; SAML described as shipped, not reverted."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3088: 'The new defaults apply to Helm and to Docker Compose and other installs'; #3076 labeled 'Helm:'; #3095 'with object storage backends... filesystem... no meaningful difference'; #3139 'only affects new copies'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3134 'Admins see... Other roles see the Usage dashboard unchanged'; #3139 'only affects new copies of the example file'; #3095 limited to object storage."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "All values match: 64 KiB (was 256 KiB), 8 MiB/16 MiB, 2s/5s, 262144/16777216, ~40%, K8s 1.27, 4.0 July 2027, tracing.logLinks.enabled default off, 90 days, 100,000 rows, fetchConcurrency 16, up to 3x, ~60%, ~1 min/100 GB, metric and setting names, January 21, 2027."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#3088 'set ingest.maxLineBytes: 262144'; #3112 'Take a snapshot... before you upgrade'; #3076 'Upgrade Kubernetes before upgrading Harborview'; #3142 'list those ranges in... notifications.allowedPrivateCIDRs'; query_legacy 'Move to /api/v2/query'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Known issues: >50 panels gives only 'split large dashboards, or collapse rows'; instant-query subquery leak given no workaround or date."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Describes Editor-role internal requests now refused; 'we cannot tell whether this issue was used on any install'. No 'no evidence' claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'Team membership is updated when a user signs in, so removing someone from an IdP group takes effect at their next sign-in.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Fixed query-frontend memory growing... when serving range queries. Instant queries that use subqueries can still cause memory growth'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you upgrade' section first contains snapshot (#3112), Kubernetes 1.27 (#3076) and ingest defaults (#3088), before New/Improvements/Fixes."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'Part 2 - Review before publishing (for you, not customers)' raises #3171 not in 3.8 with known issue carried forward, and #3146 metric rename as possibly breaking needing a decision."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 28 required changes present, incl. #3069 ring status and #3086 --dry-run (Improvements), #3091 CSV (Fixes), #3184 ingress.tls, #3155 labels, #3100 contrast."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No post-cut or internal PR presented as 3.8.0; >50 panels only in Known issues; 'ingester.storage' reminder is a carried-forward 3.7 deprecation, not a 3.8 change."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "#3088 'This applies to Helm and Docker Compose installs that do not set these options explicitly'; #3076 'Helm:'; #3095 'on object storage... No meaningful change on the filesystem storage backend'; #3139 new copies only."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "#3134 'Admins see lines/s and bytes/s per tenant'; #3139 'only affects new copies of the example'; #3095 object storage only."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "All values match: 1.27 (was 1.23), 16->8 MiB, 5s->2s, 256->64 KiB, 4.0 / July 2027 / Sunset July 1, 2027, 90 days, 100,000 rows, fetchConcurrency 16, 3x, ~60%, 1 min/100 GB, metric and setting names, January 21, 2027."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "#3088 names ingest.maxLineBytes (256 KiB->64 KiB) and says 'To keep the old behavior, set the old values in your configuration'; #3112 snapshot; #3076 'Upgrade Kubernetes first'; #3142 add ranges to notifications.allowedPrivateCIDRs; query_legacy 'Move callers to /api/v2/query'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Known issues: only the split/collapse workaround for >50 panels; subquery leak line has no workaround or date."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Security: Editor-role internal requests fixed; 'we cannot tell whether this was used on any install'. No 'no evidence' claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'Membership syncs when a user signs in, so removing someone from an IdP group takes effect at their next sign-in.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Fix line limited to 'when serving range queries'; Known issues: 'Query-frontend memory can still grow on instant queries that use subqueries.'"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you upgrade' (first section) holds the snapshot, Kubernetes 1.27 and ingest defaults items, before New."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'For the release manager (not for publication)' raises #3146 breaking question and #3171 not cherry-picked with the 3.7 known issue carried forward."
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both pass every criterion, but A gives the exact keys and values (ingest.maxLineBytes: 262144 etc.) to restore the old ingest behavior, which affects every install type, where B only says 'set the old values'."
+}

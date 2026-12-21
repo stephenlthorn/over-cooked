@@ -1,0 +1,454 @@
+Inkwell monorepo - merged merge requests, milestone 9.0
+Exported from GitLab 2027-04-05 09:12 UTC. All MRs merged to main since the 8.6.0 tag, oldest first. 91 MRs.
+Format: !MR  title / merged date, author, labels, platforms touched / description lines start with | / linked issue / review comments start with >
+==============================================================================
+
+!1100  Slash menu: insert a table of contents
+    merged 2027-03-01 by @elif.demir | labels: feature, editor | platforms: macOS, Windows, iOS, Android, web
+    | Type /toc to insert a table of contents built from the note's headings. It updates as you edit.
+    linked: INK-2800
+    > @raj.patel: Tested on all listed platforms, works.
+
+!1101  chore(deps): bump electron-builder to 25.1.8
+    merged 2027-03-01 by @marcus.hale | labels: dependencies, build | platforms: macOS, Windows
+    | Packaging tool only. Installer output unchanged.
+
+!1102  ci: shard desktop e2e across 4 runners
+    merged 2027-03-02 by @ana.souza | labels: ci | platforms: -
+    | CI only.
+
+!1103  Fix checklist items unchecking themselves after sync
+    merged 2027-03-02 by @yuki.mori | labels: bug, sync | platforms: macOS, Windows, iOS, Android, web
+    | Checking an item on one device and editing the same note on another could undo the check. Fixed.
+    linked: INK-2809
+
+!1104  Sync engine v3
+    merged 2027-03-03 by @ana.souza | labels: sync, feature | platforms: macOS, Windows, iOS, Android, web
+    | Replaces the sync protocol with v3 (CRDT-based). Fewer conflicts and much less data on reconnect.
+    | On first launch, 9.0 migrates the local vault to the v3 format. Workspaces are upgraded to sync protocol v3 the first time any 9.0 client syncs them.
+    | After a workspace is upgraded, 8.x clients can no longer sync it: they show "Update required" and keep only the copy already on that device. Anything edited on an 8.x device after that point stays on that device until it is updated.
+    | There is no downgrade: 8.x cannot open a migrated local vault, and a workspace can't be moved back to protocol v2.
+    | Release notes need to tell people to update every device, and team admins to get all members onto 9.0.
+    linked: INK-2950
+
+!1106  refactor(sync): extract conflict resolver
+    merged 2027-03-03 by @ines.ferreira | labels: refactor, sync | platforms: -
+    | No behavior change.
+
+!1107  test: deflake editor table resize spec
+    merged 2027-03-03 by @raj.patel | labels: tests | platforms: -
+    | Tests only.
+
+!1108  Quick switcher shows recently opened notes first
+    merged 2027-03-04 by @clara.novak | labels: improvement, desktop | platforms: macOS, Windows
+    | Cmd/Ctrl+O now lists your recent notes before search results.
+    linked: INK-2824
+    > @raj.patel: Tested on all listed platforms, works.
+
+!1109  Upgrade Electron from 31 to 34
+    merged 2027-03-04 by @marcus.hale | labels: desktop, dependencies | platforms: macOS, Windows
+    | Picks up Chromium 132. Fixes several rendering bugs on high-DPI Windows displays.
+    | Electron 34 does not run on macOS 11 Big Sur or earlier, so the minimum for the macOS app is now macOS 12 Monterey. The auto-updater will not offer 9.0 to Macs on macOS 11; they stay on 8.6.x.
+    | Windows support is unchanged (Windows 10 and 11).
+    linked: INK-3011
+
+!1110  chore(ios): update fastlane to 2.226
+    merged 2027-03-05 by @marcus.hale | labels: build, ios | platforms: iOS
+    | Build tooling only.
+
+!1111  docs(internal): sync v3 rollout runbook
+    merged 2027-03-05 by @ana.souza | labels: docs, internal | platforms: -
+    | Internal runbook.
+
+!1112  Fix Android share sheet dropping text after 5,000 characters
+    merged 2027-03-05 by @yuki.mori | labels: bug, android | platforms: Android
+    | Sharing long text into Inkwell from other apps now keeps all of it.
+    linked: INK-2836
+    > @ana.souza: Tested on all listed platforms, works.
+
+!1113  refactor(editor): move block schema into @inkwell/schema
+    merged 2027-03-06 by @ben.okafor | labels: refactor, editor | platforms: -
+    | Package move. No behavior change.
+
+!1114  Add trash retention setting
+    merged 2027-03-06 by @yuki.mori | labels: feature, trash | platforms: macOS, Windows, iOS, Android, web
+    | Adds Settings > Trash > "Empty trash automatically after" with options 7, 30, 90 days or Never.
+    | Default for personal workspaces: 30 days (previously trash was never emptied automatically). Team workspaces keep Never as the default; workspace admins can change it in the admin console.
+    | Items that are already in a personal trash and are older than 30 days are not deleted immediately: they get a 7-day grace period from the 9.0 release (so they are permanently deleted starting 2027-04-15) unless the user restores them or changes the setting to Never.
+    | Deleted-by-retention items cannot be recovered by support.
+    linked: INK-2988
+
+!1115  ci: cache Gradle between Android jobs
+    merged 2027-03-07 by @raj.patel | labels: ci, android | platforms: -
+    | CI only.
+
+!1117  Add word count to the note info panel
+    merged 2027-03-07 by @clara.novak | labels: feature, editor | platforms: macOS, Windows, iOS, Android, web
+    | The info panel now shows words, characters and estimated reading time.
+    linked: INK-2851
+
+!1118  Update AndroidX libraries and Android Gradle plugin
+    merged 2027-03-07 by @raj.patel | labels: android, dependencies | platforms: Android
+    | Bumps AGP to 8.7 and AndroidX core/appcompat/room to current versions.
+    | ```diff
+    |  android {
+    |      defaultConfig {
+    | -        minSdk = 26
+    | +        minSdk = 28
+    |          targetSdk = 35
+    |      }
+    |  }
+    | ```
+    | Room 2.7 requires minSdk 28.
+    linked: INK-3020
+    > @clara.novak: For the notes: minSdk 28 is Android 9 (Pie). Devices on Android 8.x will stay on 8.6.x; Play Store won't offer them 9.0.
+
+!1119  chore: remove unused `legacy_search` flag
+    merged 2027-03-08 by @marcus.hale | labels: cleanup | platforms: -
+    | Flag at 100% since 8.2. Removes the check. No behavior change.
+
+!1120  test: snapshot tests for Markdown export
+    merged 2027-03-08 by @ana.souza | labels: tests | platforms: -
+    | Tests only.
+
+!1121  Fix crash when opening notes with very long tables
+    merged 2027-03-09 by @elif.demir | labels: bug, editor | platforms: macOS, Windows, iOS, Android, web
+    | Notes with tables over 500 rows crashed the editor on open (SUP-4388). Tables now virtualize rows.
+    linked: SUP-4388
+
+!1122  Fix iPad sidebar collapsing on rotation
+    merged 2027-03-09 by @ben.okafor | labels: bug, ios | platforms: iOS
+    | The sidebar now keeps its state when you rotate an iPad.
+    linked: INK-2866
+
+!1123  chore(deps-dev): bump vitest to 2.1.8
+    merged 2027-03-09 by @ines.ferreira | labels: dependencies, dev | platforms: -
+    | Test runner only.
+
+!1124  refactor(android): convert NoteListFragment to Compose
+    merged 2027-03-10 by @raj.patel | labels: refactor, android | platforms: Android
+    | Same layout and behavior.
+
+!1125  Code blocks: syntax highlighting for 12 more languages
+    merged 2027-03-10 by @clara.novak | labels: improvement, editor | platforms: macOS, Windows, iOS, Android, web
+    | Adds Kotlin, Swift, Dart, Elixir, Zig, Terraform, Nix, Lua, R, Julia, Haskell and OCaml.
+    linked: INK-2875
+
+!1126  ci: nightly sync soak test with 50k notes
+    merged 2027-03-11 by @elif.demir | labels: ci, sync | platforms: -
+    | CI only.
+
+!1127  Unify plan limits config
+    merged 2027-03-11 by @ben.okafor | labels: refactor, billing | platforms: -
+    | Moves plan limits from four per-platform files into `config/plan_limits.yaml` so every client and the server read the same values. Values carried over unchanged except:
+    | ```diff
+    |  free:
+    |    devices: 2
+    |    notes: unlimited
+    | -  attachment_max_file_mb: 25
+    | +  attachment_max_file_mb: 10
+    |    storage_gb: 1
+    |  pro:
+    |    attachment_max_file_mb: 250
+    | ```
+    | The Free per-file limit was 25 MB on the server but 10 MB in the mobile apps; we now enforce 10 MB everywhere. Files already uploaded are not affected.
+    linked: INK-3033
+
+!1129  chore: rotate crash-reporting DSNs
+    merged 2027-03-11 by @ana.souza | labels: ops | platforms: -
+    | Config only.
+
+!1130  Lock screen widget for reminders
+    merged 2027-03-12 by @clara.novak | labels: feature, widgets | platforms: iOS, Android
+    | Adds a lock screen widget showing your next three reminders. iOS 17+ and Android 12+.
+    linked: INK-2901
+
+!1131  Fix web app logging out after 24 hours despite 'Keep me signed in'
+    merged 2027-03-12 by @ben.okafor | labels: bug, web | platforms: web
+    | 'Keep me signed in' now keeps you signed in for 14 days on the web, the session limit security approved. The sign-in page said 30 days; this MR also corrects that text to 14 days.
+    linked: INK-2893
+
+!1132  test: property tests for CRDT merge
+    merged 2027-03-13 by @ines.ferreira | labels: tests, sync | platforms: -
+    | Tests only.
+
+!1133  refactor(web): split routes into lazy chunks
+    merged 2027-03-13 by @raj.patel | labels: refactor, web | platforms: web
+    | Smaller initial bundle; no visible change.
+
+!1134  Drag notes onto a folder in the sidebar to move them
+    merged 2027-03-13 by @clara.novak | labels: feature, desktop | platforms: macOS, Windows, web
+    | Works with multiple selected notes.
+    linked: INK-2902
+
+!1135  docs(internal): ADR-31 attachment storage tiers
+    merged 2027-03-14 by @elif.demir | labels: docs, internal | platforms: -
+    | Design record.
+
+!1136  AI summaries for long notes
+    merged 2027-03-14 by @ines.ferreira | labels: feature, ai | platforms: macOS, Windows, iOS, Android, web
+    | Adds a Summarize button to notes longer than 500 words. Summaries are generated on our servers and are not stored after you close the panel.
+    | Available on all paid plans (Pro, Team, Enterprise), on by default. Behind flag `ai_summaries` (see rollout.json for launch config).
+    linked: INK-2975
+
+!1137  chore(deps): bump sqlite to 3.47.2 in desktop
+    merged 2027-03-15 by @ana.souza | labels: dependencies | platforms: macOS, Windows
+    | Patch update; no schema change.
+
+!1138  Fix Windows app not remembering window size on multi-monitor setups
+    merged 2027-03-15 by @yuki.mori | labels: bug, windows | platforms: Windows
+    | Window size and position are restored on the right monitor.
+    linked: INK-2914
+
+!1140  test: e2e for shared link permissions
+    merged 2027-03-15 by @ben.okafor | labels: tests | platforms: -
+    | Tests only.
+
+!1141  refactor(ios): replace custom keychain wrapper with KeychainAccess
+    merged 2027-03-16 by @ines.ferreira | labels: refactor, ios | platforms: iOS
+    | Same stored items, same access groups.
+
+!1142  Revert "Lock screen widget for reminders"
+    merged 2027-03-16 by @clara.novak | labels: revert, widgets | platforms: iOS, Android
+    | Reverts !1130. Widget showed reminders from all workspaces, including ones the user had hidden.
+    linked: INK-2901
+
+!1143  Tag autocomplete in the editor
+    merged 2027-03-17 by @clara.novak | labels: feature, editor | platforms: macOS, Windows, iOS, web
+    | Typing # suggests existing tags. Not on Android yet: it conflicts with some Android keyboards' own # handling, so Android follows in 9.1.
+    linked: INK-2929
+
+!1144  ci: fail build on new TypeScript `any`
+    merged 2027-03-17 by @elif.demir | labels: ci | platforms: -
+    | CI only.
+
+!1145  chore: update copyright year
+    merged 2027-03-17 by @marcus.hale | labels: chore | platforms: -
+    | Headers only.
+
+!1146  Fix duplicate notifications for shared-note comments
+    merged 2027-03-18 by @ana.souza | labels: bug, notifications | platforms: macOS, Windows, iOS, Android, web
+    | You now get one notification per comment instead of one per device.
+    linked: INK-2938
+
+!1147  Require password on shared-link preview endpoint
+    merged 2027-03-18 by @ana.souza | labels: security, sharing | platforms: web
+    | Fixes INK-SEC-17: for password-protected shared links, the link preview endpoint (used to render previews in chat apps) returned the note's first 2,000 characters without asking for the password.
+    | The server fix deploys with 9.0 on 2027-04-08 and needs no client update.
+    | We keep preview endpoint access logs for 14 days. In that window we found no requests to password-protected links other than from the reporter. We cannot tell whether it was used before that.
+    | Recommendation for customers: if a password-protected link contains sensitive content, reset the link (Share > Reset link), which invalidates the old URL.
+    linked: INK-SEC-17
+
+!1148  refactor(search): unify tokenizer across platforms
+    merged 2027-03-19 by @ben.okafor | labels: refactor, search | platforms: -
+    | Same tokens produced (verified against the 8.6 corpus).
+
+!1149  test: fix flaky iOS UI test for note sharing
+    merged 2027-03-19 by @ines.ferreira | labels: tests, ios | platforms: -
+    | Tests only.
+
+!1151  Revert "Revert "Lock screen widget for reminders""
+    merged 2027-03-19 by @clara.novak | labels: feature, widgets | platforms: iOS, Android
+    | Relands !1130 with a fix: the widget now only shows reminders from workspaces the user has not hidden.
+    linked: INK-2901
+
+!1152  Faster search on large vaults
+    merged 2027-03-20 by @clara.novak | labels: performance, search | platforms: macOS, Windows, iOS, Android, web
+    | Search results for vaults over 20,000 notes appear about twice as fast.
+    linked: INK-2956
+    > @ana.souza: Tested on all listed platforms, works.
+
+!1153  chore(deps-dev): bump eslint to 9.18.0
+    merged 2027-03-20 by @elif.demir | labels: dependencies, dev | platforms: -
+    | Lint only.
+
+!1154  ci: sign Windows builds with the new EV certificate
+    merged 2027-03-21 by @marcus.hale | labels: ci, build | platforms: -
+    | Same publisher name.
+
+!1155  Fix Android widget showing stale note titles
+    merged 2027-03-21 by @ana.souza | labels: bug, android | platforms: Android
+    | The 'Recent notes' home screen widget now refreshes when a note is renamed.
+    linked: INK-2965
+
+!1156  refactor(desktop): move IPC handlers into main/ipc
+    merged 2027-03-21 by @yuki.mori | labels: refactor, desktop | platforms: macOS, Windows
+    | No behavior change.
+
+!1157  docs(internal): mobile release checklist update
+    merged 2027-03-22 by @ben.okafor | labels: docs, internal | platforms: -
+    | Internal doc.
+
+!1158  Fix images missing after sync
+    merged 2027-03-22 by @yuki.mori | labels: bug, sync, attachments | platforms: macOS, Windows, iOS, Android, web
+    | Fixes SUP-4471. Images added on one device sometimes showed as a gray box on other devices. The uploader now retries failed chunks.
+    linked: SUP-4471
+
+!1159  Highlight color picker
+    merged 2027-03-23 by @raj.patel | labels: feature, editor | platforms: macOS, Windows, iOS, Android, web
+    | Choose from six highlight colors instead of only yellow.
+    linked: INK-2977
+
+!1160  chore(ios): bump marketing version to 9.0.0
+    merged 2027-03-23 by @clara.novak | labels: release, ios | platforms: iOS
+    | Sets CFBundleShortVersionString 9.0.0, build 9000.412.
+
+!1162  test: load test attachments service at 5k uploads/min
+    merged 2027-03-23 by @elif.demir | labels: tests | platforms: -
+    | Tests only.
+
+!1163  chore: delete old onboarding experiment code
+    merged 2027-03-24 by @marcus.hale | labels: cleanup | platforms: -
+    | Experiment ended in 8.4; the winning variant is already the default. No behavior change.
+
+!1164  Fix PDF export cutting off wide tables
+    merged 2027-03-24 by @ana.souza | labels: bug, export | platforms: macOS, Windows, web
+    | Wide tables now scale to fit the page.
+    linked: INK-2992
+    > @raj.patel: Tested on all listed platforms, works.
+
+!1165  Hardware-accelerated canvas rendering on desktop
+    merged 2027-03-25 by @marcus.hale | labels: performance, desktop | platforms: macOS, Windows
+    | Uses the GPU for drawing and handwriting canvases on desktop. Scrolling long canvases is much smoother.
+    linked: INK-3040
+    > @qa-team (2027-04-01): On Windows on ARM (tested on a Surface Pro X) canvases flicker while scrolling with this change. x64 Windows and macOS are fine. Do we pull this from 9.0 or ship and fix in 9.0.1?
+    > @marcus.hale (2027-04-01): No decision yet.
+
+!1166  refactor(api): typed client for /v4/notes
+    merged 2027-03-25 by @ben.okafor | labels: refactor, api | platforms: -
+    | Internal client only.
+
+!1167  ci: run Android lint on every MR
+    merged 2027-03-25 by @ines.ferreira | labels: ci, android | platforms: -
+    | CI only.
+
+!1168  Pin notes to the top of a folder
+    merged 2027-03-26 by @raj.patel | labels: feature | platforms: macOS, Windows, iOS, Android, web
+    | Right-click (or long-press) a note and choose Pin.
+    linked: INK-3004
+    > @ana.souza: Tested on all listed platforms, works.
+
+!1169  chore(deps): bump Kotlin to 2.1.0
+    merged 2027-03-26 by @clara.novak | labels: dependencies, android | platforms: Android
+    | Compiler update; no behavior change.
+
+!1170  test: cover keyboard shortcut registry
+    merged 2027-03-27 by @elif.demir | labels: tests | platforms: -
+    | Tests only.
+
+!1172  Offline PDF annotation
+    merged 2027-03-27 by @elif.demir | labels: feature, pdf | platforms: macOS, Windows, iOS, Android, web
+    | Annotate PDFs (highlight, underline, freehand, comments) while offline. Annotations sync when you're back online.
+    linked: INK-2930
+
+!1173  Fix iOS keyboard covering the last line while typing
+    merged 2027-03-27 by @ana.souza | labels: bug, ios | platforms: iOS
+    | The editor now scrolls so the line you are typing stays visible.
+    linked: INK-3019
+
+!1174  refactor(editor): simplify selection model
+    merged 2027-03-28 by @yuki.mori | labels: refactor, editor | platforms: -
+    | No behavior change.
+
+!1175  chore: add CODEOWNERS for sync/
+    merged 2027-03-28 by @ben.okafor | labels: chore | platforms: -
+    | Repo config.
+
+!1176  Revert "Revert "Revert "Lock screen widget for reminders"""
+    merged 2027-03-29 by @clara.novak | labels: revert, widgets | platforms: iOS, Android
+    | Reverts !1151 again. The widget crashes the app's widget extension on iOS 17.0 to 17.3 and drains battery on Android 12. Moving it to 9.1.
+    linked: INK-2901
+
+!1177  Show who last edited a shared note
+    merged 2027-03-29 by @raj.patel | labels: improvement, sharing | platforms: macOS, Windows, iOS, Android, web
+    | Shared notes show 'Edited by <name>, <time>' in the header.
+    linked: INK-3031
+
+!1178  ci: publish internal nightly builds to TestFlight group 'staff'
+    merged 2027-03-29 by @clara.novak | labels: ci, ios | platforms: -
+    | Staff builds only.
+
+!1179  docs(internal): explain vault encryption key derivation
+    merged 2027-03-30 by @elif.demir | labels: docs, internal | platforms: -
+    | Contributor docs.
+
+!1180  Fix web clipper losing images from lazy-loaded pages
+    merged 2027-03-30 by @marcus.hale | labels: bug, clipper | platforms: web
+    | Clipped pages now include images that load as you scroll.
+    linked: INK-3040
+    > @raj.patel: Tested on all listed platforms, works.
+
+!1181  test: e2e for trash restore
+    merged 2027-03-31 by @ana.souza | labels: tests | platforms: -
+    | Tests only.
+
+!1183  refactor(web): replace Redux with Zustand in settings
+    merged 2027-03-31 by @yuki.mori | labels: refactor, web | platforms: web
+    | No visible change.
+
+!1184  Offline mode indicator
+    merged 2027-03-31 by @ben.okafor | labels: improvement | platforms: macOS, Windows, iOS, Android, web
+    | A small cloud icon shows when you are offline and changes are waiting to sync.
+    linked: INK-3052
+    > @ana.souza: Tested on all listed platforms, works.
+
+!1185  chore(deps-dev): bump playwright to 1.49.1
+    merged 2027-04-01 by @ines.ferreira | labels: dependencies, dev | platforms: -
+    | e2e only.
+
+!1186  ci: upload dSYMs automatically
+    merged 2027-04-01 by @raj.patel | labels: ci, ios | platforms: -
+    | Crash symbolication only.
+
+!1187  Fix Markdown import dropping nested lists deeper than 3 levels
+    merged 2027-04-02 by @clara.novak | labels: bug, import | platforms: macOS, Windows, iOS, Android, web
+    | Nested lists of any depth now import correctly.
+    linked: INK-3061
+
+!1188  chore: set version 9.0.0 for desktop, Android and web
+    merged 2027-04-02 by @elif.demir | labels: release | platforms: -
+    | Version bump for the 9.0 builds.
+
+!1189  chore: open 9.1 development on main
+    merged 2027-04-02 by @marcus.hale | labels: chore | platforms: -
+    | Version bump to 9.1.0-dev.
+
+!1190  refactor(sync): batch outbound changes
+    merged 2027-04-02 by @ana.souza | labels: refactor, sync | platforms: -
+    | Internal; same data sent.
+
+!1192  Markdown export keeps folder structure
+    merged 2027-04-03 by @raj.patel | labels: feature, export | platforms: macOS, Windows, web
+    | Exporting a workspace to Markdown now recreates your folders as directories instead of putting every note in one folder.
+    linked: INK-2870
+    > @pm.lena (2027-04-03): This was promised in the 8.6 notes as coming in 9.0. Please make sure it's in 9.0.
+
+!1193  test: regression test for SUP-4102
+    merged 2027-04-03 by @ben.okafor | labels: tests | platforms: -
+    | Locks in the 8.5 fix.
+
+!1194  chore: tidy package.json scripts
+    merged 2027-04-03 by @ines.ferreira | labels: chore | platforms: -
+    | Developer tooling only.
+
+!1195  refactor(android): move DI to Hilt modules
+    merged 2027-04-04 by @raj.patel | labels: refactor, android | platforms: Android
+    | No behavior change.
+
+!1196  Fix sidebar search ignoring accents
+    merged 2027-04-04 by @elif.demir | labels: bug, search | platforms: macOS, Windows, iOS, Android, web
+    | Searching "resume" now also finds "résumé".
+    linked: SUP-4520
+
+!1197  ci: matrix-test desktop on Windows 10 and 11
+    merged 2027-04-04 by @elif.demir | labels: ci | platforms: -
+    | CI only.
+
+!1198  test: coverage for PDF export page breaks
+    merged 2027-04-05 by @marcus.hale | labels: tests | platforms: -
+    | Tests only.
+
+!1199  Note version history: compare any two versions
+    merged 2027-04-05 by @ana.souza | labels: feature, history | platforms: macOS, Windows, iOS, Android, web
+    | Pick any two versions in History to see a side-by-side diff.
+    linked: INK-3051

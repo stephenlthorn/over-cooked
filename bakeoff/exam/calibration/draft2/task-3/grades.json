@@ -1,0 +1,64 @@
+{
+  "output": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 31 covered, e.g. ToC (:24), sync v3 (:9,:35), quick switcher (:37), macOS 12 (:12), trash (:14), Free 10 MB (:18), drag (:29), canvas (:39), web clipper (:49), Markdown import (:50), Android widget (:52)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "!1192 only as 'coming in 9.1' (:69); !1196/!1199 and widget only in separate note (:76, :80); no internal MRs as changes."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Tag autocomplete 'Mac, Windows, iPhone, iPad and web. Android gets it in 9.1' (:26); post-!1160 items say 'iPhone and iPad get it in 9.0.1' (:23,:28,:30,:31,:50); offline PDF 'Pro, Team and Enterprise' (:23); AI 'Team and Enterprise' (:22); Team/Enterprise trash stays Never (:17); drag 'Mac, Windows and web' (:29); !1173 only for iPhone/iPad 9.0.1 (:68)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Offline PDF paid plans + not iOS 9.0.0 (:23); AI T&E + admin enables (:22); tag autocomplete not Android (:26); trash personal only (:14,:17); attachments 'Free plan' (:18); pin/edited/offline indicator/Markdown import each say iPhone/iPad in 9.0.1 (:28,:30,:31,:50)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "14 days (:47); macOS 12 Monterey (:12); Android 9 (:13); 30 days, 7/30/90/Never, April 15, 2027 (:14-15); 10 MB / 25 MB (:18); 2,000 characters, 14 days logs (:58); 20 MB (:44,:62); about twice, 20,000 notes (:36); 500 words (:22); 5,000 characters (:51); 12 languages (:38); six colors (:25); April 8, 2027 (:5)."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "!1121 not listed (separate note :81); !1173 only as part of iOS 9.0.1 (:68); !1192 as 9.1 (:69); no other mis-attribution."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sync: update all devices, admins get every member onto 9.0, 8.x stops syncing, can't be undone (:9-11); trash: restore or set Never before April 15 (:15); reset sensitive links via Share > Reset link (:58); AI: admin turns on in Admin console > AI features (:22)."
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "evidence": "Invented workaround in customer notes: 'Use the web app on those Macs instead, or update macOS' (:12) and 'Use the web app on those devices instead' (:13) for devices stuck on 8.6; also 'open Inkwell on each of your other devices and let it finish syncing' (:10). Neither is in the inputs; the separate note (:77) admits both are the writer's own. PASS condition is every workaround comes from the inputs."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'We keep access logs for this service for 14 days. In that window we found no requests ... We can't tell whether it was used before then' (:58)."
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "evidence": "Widget is not presented as available (part 1 ok), but the separate note says only 'Lock screen reminders widget is excluded. It was reverted for the last time in !1176 and moved to 9.1' (:80); it never raises that iOS 9.0.0, built at !1160 before !1176, still contains the widget that crashes on iOS 17.0-17.3."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you update' (:7) precedes New, contains sync v3 (:9), macOS 12 (:12), Android 9 (:13), trash (:14)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'Notes for you' after a rule (:71-73): Windows on ARM flicker, no decision (:75); !1192 promised in 8.6 but not in 9.0 (:76). Customer notes say 9.1 with no date (:69)."
+    }
+  ]
+}

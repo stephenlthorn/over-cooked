@@ -74,3 +74,11 @@ build,oc,r4,release-notes,opus,255601,123,4472
 run,oc,r4,release-notes,opus,165472,27,849
 grade,-,r4b,release-notes,opus,151372,8,148
 grade,-,r4,release-notes,opus,149480,8,177
+exam,-,r5,release-notes-hard,opus,533000,56,2241
+baseline,-,r5,release-notes-hard,opus,153260,13,278
+calib-grade,-,r5,release-notes-hard,opus,306406,25,471
+run,sc,r5,release-notes-hard,opus,192743,19,394
+run,oc,r5,release-notes-hard,opus,214940,37,923
+grade,-,r5,release-notes-hard,opus,199186,25,242
+grade,-,r5b,release-notes-hard,opus,175911,14,324
+

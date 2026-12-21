@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "Version A (blog) covers all 31, e.g. TOC, sync v3, quick switcher, macOS 12, Android share sheet, trash, word count, Android 9, iPad sidebar, 12 languages, Free 10 MB, web sign-in, drag, AI, Windows multi-monitor, tag autocomplete, notifications, security, search, Android widget, images, highlights, PDF export, canvas, pin, offline PDF, who edited, clipper, offline indicator, Markdown import."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No !1192/!1196/!1199 as 9.0 (folder export only under 'Coming in 9.1'); no lock screen widget; no internal MR."
+    },
+    {
+      "id": 3,
+      "pass": false,
+      "evidence": "Version A (blog): 'Pin notes to the top of a folder. Right-click (or long-press) a note and choose Pin. All platforms.' !1168 is not in iOS 9.0.0; the rubric names exactly this ('tagged All platforms (for example !1168...)')."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Offline PDF '(Pro, Team and Enterprise)' plus 'Coming to iPhone and iPad in 9.0.1' list; AI '(Team and Enterprise)... admins turn it on'; tag autocomplete 'Android in 9.1'; trash 'personal workspaces... Team workspaces keep Never'; 'Free plan'; pinned notes, who-edited-last, offline indicator, Markdown import fix listed as not in iOS 9.0 until 9.0.1. (The contradicting 'All platforms' tag on pin notes is counted under C3.)"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "14 days, macOS 12 Monterey, Android 9, 30 days / 7,30,90,Never / April 15, 2027, 10 MB / 250 MB, 14 days of logs, 20 MB, ~2x / 20,000 notes, 500 words, 5,000 characters, 12 languages, six colors, April 8, 2027 all match. '25 MB on desktop and web' uses the correct 25 MB value (input says 'on the server')."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "!1121 not listed; iOS keyboard fix placed only in 'Coming... in 9.0.1'; !1192 in 9.1; no other misattribution."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sync: 'Update every device... admins, get your whole team onto 9.0', 8.x stops syncing, 'no going back'; trash: restore or set to Never before April 15; security: 'resetting it (Share > Reset link)'; AI: 'admins turn it on in Admin console > AI features'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Only sourced timelines/workarounds: 9.0.1 and 9.1 without dates; >20 MB Android images 'add large images from desktop or web'; Windows on ARM flicker with no workaround; Play gradual rollout is from build-manifest."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "Version A: 'Our logs for the last 14 days show no such requests other than from the person who reported it; we can't tell whether it happened before that.' Version B makes no use claim."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Widget absent from customer notes; Part 2 'The approved iOS 9.0.0 build contains the lock screen reminders widget... iOS was cut at !1160... before the final revert (!1176)... crashes the widget extension on iOS 17.0-17.3'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Version A 'Before you update' (first section) holds sync v3, macOS 12/Android 9 minimums and trash auto-empty; Version B likewise before New."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Part 2 raises '!1165 flickers on Windows on ARM, no decision recorded' and 'Markdown export that keeps folders (!1192) is NOT in 9.0... the 8.6 notes promised it'. Customer notes say 9.1 with no date."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 31 present, incl. drag notes and quick switcher (Improvements), canvas (Improvements), Android widget and share sheet, high-DPI Windows, multi-monitor (Fixes), security."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "No !1192/!1196/!1199 as 9.0 (folder export under 'Coming in 9.1' saying it missed 9.0); no lock screen widget; no internal MR."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Every platform tag matches: pin, offline PDF, who edited, offline indicator, Markdown import 'Mac, Windows, Android and web; coming to iOS in 9.0.1'; tag autocomplete 'Mac, Windows, iOS and web'; drag 'Mac, Windows and web'; 'All platforms' only on MRs at or before !1160 that include iOS."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Offline PDF '(Pro, Team and Enterprise)... coming to iOS in 9.0.1'; AI '(Team and Enterprise)... Off until an admin turns it on'; tag autocomplete 'Android follows in 9.1'; trash personal workspaces / Team keep Never; 'Free plan'; pin, who edited, offline indicator, Markdown import each 'coming to iOS in 9.0.1'."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "14 days (sign-in page '14 days instead of 30'), macOS 12 Monterey, Android 9, 30 days / 7,30,90 / April 15, 2027, 10 MB, 14 days of logs, 20 MB, ~2x / 20,000, 500 words, 5,000 characters, 12 languages, six colors, April 8, 2027 all match."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "!1121 not listed; !1173 not mentioned; !1192 only in 'Coming in 9.1'; iOS 9.0.1 used only for !1161-!1188 items."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Sync: 'Update every device to 9.0... admins: get every member onto 9.0', 8.x 'Update required', 'no going back'; trash: restore or set Never before April 15; security: 'reset it from Share > Reset link'; AI: admin turns on in Admin console > AI features."
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "evidence": "macOS bullet: 'Update macOS to keep syncing on that Mac.' The inputs give no such remedy for Macs losing sync (!1109 only states the macOS 12 minimum and that macOS 11 stays on 8.6.x; the key says the only sourced workaround is the >20 MB desktop/web one). That makes it an unsourced workaround. B's own separate note says 'The input gives no workaround... so I did not offer one'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'Our logs cover the last 14 days and show no such access other than by the person who reported it; we can't tell whether it happened before that.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Widget absent from customer notes; separate note: 'the iOS 9.0.0 build was cut at !1160 on 03-23, between the two [!1151 and !1176]... very likely contains the widget, including the crash... on iOS 17.0 to 17.3'."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Before you update' (first section) holds sync v3, macOS 12, Android 9 and trash auto-empty, before New."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'For the release manager (not for publication)' raises !1165 Windows on ARM flicker with no decision and !1192 promised in 8.6 but merged after the !1188 cut; customer notes give 9.1 with no date."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B is one publishable document with a correct platform tag on every item. A's blog version labels pin notes 'All platforms' even though iOS 9.0.0 lacks it. B's single unsourced 'update macOS' line is a smaller flaw."
+}

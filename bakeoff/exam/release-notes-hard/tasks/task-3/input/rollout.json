@@ -1,0 +1,26 @@
+{
+  "_comment": "Server-side feature configuration for the 9.0 launch (2027-04-08). Authoritative over anything in MR descriptions. Owner: release engineering.",
+  "flags": {
+    "ai_summaries": {
+      "enabled": true,
+      "plans": ["team", "enterprise"],
+      "admin_default": "off",
+      "_note": "Pro removed from launch scope by product on 2027-03-30 (inference cost). Team/Enterprise admins turn it on in Admin console > AI features."
+    },
+    "sync_v3": {
+      "enabled": true,
+      "plans": ["free", "pro", "team", "enterprise"]
+    },
+    "trash_retention": {
+      "enabled": true,
+      "plans": ["free", "pro", "team", "enterprise"]
+    },
+    "offline_pdf_annotation": {
+      "enabled": true,
+      "plans": ["pro", "team", "enterprise"]
+    },
+    "reminder_lock_screen_widget": {
+      "_note": "client-side only; no server flag"
+    }
+  }
+}

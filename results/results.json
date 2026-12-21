@@ -278,5 +278,54 @@
         }
       }
     }
+  },
+  "round5": {
+    "over_cooked_version": "v6",
+    "skills": "reused from round 4, not rebuilt",
+    "graders_per_domain": 2,
+    "fresh_domain": false,
+    "note": "Harder exam: whole-output checks against a per-PR fact table. Both graders made the same pass/fail call on every criterion. over-cooked's one defect counts only under the strict reading of task 3 C8.",
+    "calibration": {
+      "draft1_no_skill_defects": 0,
+      "draft2_no_skill_defects": 3,
+      "draft2_no_skill_per_task": [
+        1,
+        0,
+        2
+      ],
+      "target_per_task": "4-7"
+    },
+    "domains": {
+      "release-notes-hard": {
+        "grader_1": {
+          "skill_creator": 2,
+          "over_cooked": 1,
+          "preference": {
+            "skill_creator": 1,
+            "over_cooked": 2,
+            "tie": 0
+          }
+        },
+        "grader_2": {
+          "skill_creator": 2,
+          "over_cooked": 1,
+          "preference": {
+            "skill_creator": 1,
+            "over_cooked": 2,
+            "tie": 0
+          }
+        },
+        "run_cost": {
+          "skill_creator": {
+            "tokens": 192743,
+            "seconds": 394
+          },
+          "over_cooked": {
+            "tokens": 214940,
+            "seconds": 923
+          }
+        }
+      }
+    }
   }
 }

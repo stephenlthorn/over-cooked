@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 31 present, including #5185 under For developers (l.46), #5153 contact.tags (l.31), #5168 SMS counter (l.41), #5121 share with workspace (l.17)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Marketplace, AI subject lines, countdown timers, inbox preview and 25 MB appear only in Part 2 (l.57, 63-66); no internal PRs in customer notes."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Typed fields 'Growth and Scale' (l.19); STO 'US-region ... Growth and Scale' (l.18); dup fix email, 'SMS campaigns are not covered' (l.10); pagination only GET /v3/contacts (l.7); Growth/Scale send limits unchanged (l.9)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "STO US + Growth/Scale (l.18); typed fields Growth/Scale (l.19); dup fix email campaigns, SMS not covered (l.10); send limit 'Starter plan' (l.9)."
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "evidence": "l.11 says E.164 normalization 'fixes SMS sends failing for numbers stored without a country code' with no restriction to newly imported numbers; numbers already stored without a code are not changed and still fail, so this overclaims (answer key names this exact framing as a fail) even though the next sentence says existing contacts aren't changed."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "25/250 (was 100/1,000), 20 MB (was 10 MB), 5,000 (was 10,000), 2027-03-01/2026-06-01, occurred_at replacing timestamp, <1s up to 5 million, March 2 all correct."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "track_opens: review Settings > Tracking (l.6); follow next_cursor (l.7); handler reads occurred_at before new/upgrade, can't be undone (l.8); re-save scheduled campaigns (l.10); review/delete webhooks (l.14); export contacts first (l.19)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "l.14 describes read-only keys creating/modifying webhooks, now 403, and says 'We can't tell whether any past webhook changes were made with a read-only key'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "l.8 'Upgrading can't be undone: an upgraded endpoint can't be moved back to 2026-06-01, and support can't do it either.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "STO 'EU region later' (l.18), SMS dedup 'not covered by this fix yet' (l.10); no dates for EU, SMS dedup, marketplace, AI subject lines or timers."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Action needed' (l.5-11) is first and holds track_opens (l.6) and /v3/contacts pagination (l.7)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Part 2 'for you, not customers' raises E.164 dedup match/merge untested (l.53) and inbox_preview missing from rollout.yaml, left out (l.57); inbox preview not announced."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "All 31 present, including #5185 (l.40), #5174 (l.27), #5161 (l.30), #5153 (l.24), #5135 (l.22)."
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "Unshipped items only in the release-manager note (l.53, 62-63); no internal PRs in customer notes."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "Typed fields Growth/Scale (l.12); STO US Growth/Scale (l.11); dup fix 'email campaign', SMS not covered (l.30); pagination GET /v3/contacts (l.5); Growth/Scale unchanged (l.7)."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "STO US + Growth/Scale (l.11); typed fields Growth/Scale (l.12); dup fix email only, SMS not covered (l.30); Starter plan (l.7)."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "Webhook: new endpoints from March 2, existing stay on 2026-06-01 (l.6); dup fix: created from March 2, scheduled ones need re-save (l.30); E.164 'in new CSV and API imports ... Contacts already in your workspace are not changed' (l.27)."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "All values match: 25/250 (was 100/1,000), 20 MB (was 10), 5,000 (was 10,000), payload versions, occurred_at, February 10, 2027, <1s up to 5 million, March 2, 2027."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "track_opens: turn off tracking in Settings > Tracking (l.4); next_cursor (l.5); update handler before new/upgrade, cannot be undone (l.6); open and save scheduled campaigns (l.30); review/delete endpoints (l.46); export first (l.12)."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "l.46 describes the fix and says 'we can't tell whether this was used'; no 'no evidence' claim."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "l.6 'The upgrade cannot be undone, by you or by support.'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'EU region later' (l.11); 'SMS campaigns are not covered by this fix yet' (l.30); no dates."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'Action needed' (l.3-8) is first and holds track_opens (l.4) and pagination (l.5)."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "'For the release manager (not for publication)' raises inbox_preview absent from rollout.yaml (l.53) and E.164 import matching untested (l.54); inbox preview not announced."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B passes every criterion while A tells customers the E.164 change fixes SMS failures for already-stored numbers, which it does not."
+}
