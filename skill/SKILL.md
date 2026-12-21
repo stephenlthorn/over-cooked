@@ -1,6 +1,6 @@
 ---
 name: over-cooked
-description: Overly ambitious skill creator. Given a skill to build, it researches who or what is provably the best in the world at that task, validates the claim with evidence, extracts their real documented process and the mistakes they catch, distills it into a Claude skill, then turns up the heat with a measured 10x target (faster, better, smaller, or cheaper) written into the skill itself. Use whenever the user says "over-cooked", "overcook", "mega-cook", "cook me a skill", "let it cook", or asks for a skill modeled on the best in the world, a world-class or 10x version of a skill, or "find who does X best and turn how they do it into a skill". Also use to re-cook an existing skill against a higher bar. For an ordinary skill with no exemplar research and no 10x bar, use skill-creator instead.
+description: Overly ambitious skill creator. Given a skill to build, it researches who or what has the best-evidenced claim to being the best at that task, checks that claim against evidence and counter-evidence, extracts their real documented process and the mistakes they catch, distills it into a Claude skill, then turns up the heat with a measured 10x target (faster, better, smaller, or cheaper) written into the skill itself. Use whenever the user says "over-cooked", "overcook", "mega-cook", "cook me a skill", "let it cook", or asks for a skill modeled on the best in the world, a world-class or 10x version of a skill, or "find who does X best and turn how they do it into a skill". Also use to re-cook an existing skill against a higher bar. For an ordinary skill with no exemplar research and no 10x bar, use skill-creator instead.
 ---
 
 # Over-cooked
@@ -187,7 +187,7 @@ Two refinements learned the hard way. The auditor tells a claim from a clearly m
 
 The run fixes what the audit finds and says in one line what changed. Where subagents are not available, the same five questions are answered in a separate pass that starts from the input.
 
-**Make the steps leave evidence.** A step written only as an instruction gets skipped under pressure: in testing, six runs out of six skipped the separate passes and the audit until a script refused to pass without the files those steps produce. So each step that matters writes a named file (the hunt passes, the audit, the facts the numbers came from), and the skill's final check fails if a file is missing or empty. Order-checklist items that can be counted (length, sections, placeholders) go in the same check.
+**Make the steps leave evidence.** A step written only as an instruction gets skipped under pressure: in testing, six runs out of six skipped the separate passes and the audit until a script refused to pass without the files those steps produce. So each step that matters writes a named file (the hunt passes, the audit, the facts the numbers came from), and the skill's final check fails if a file is missing or empty. Order-checklist items that can be counted (length, sections, placeholders) go in the same check. Do not write this gate from scratch: copy `templates/step_gate.py` from this skill's folder into the new skill's `scripts/`, and describe the steps and countable order items in a `gate.json` beside it (the script's docstring shows the format). Add domain checks the template cannot express, such as recomputing a number, as a separate script whose output file the gate requires.
 
 Anything bundled gets tested against the skill's own examples. Twice in testing a bundled checker failed the skill's own suggested wording or its own template. Worked examples in the skill get the same evidence check as outputs, and none may be drawn from a test task.
 
@@ -226,7 +226,7 @@ Lay the skill out like this:
 ├── references/recipe-card.md   who was emulated, the evidence, the scorecard
 ├── references/rubric.md        the criteria used to score it
 ├── tests/                      the test tasks, so anyone can re-measure
-└── scripts/, assets/           whatever the precompute lever produced
+└── scripts/, assets/           step_gate.py + gate.json, and whatever the precompute lever produced
 ```
 
 Fill `references/recipe-card.md` from `templates/recipe-card.md` in this skill's folder. It is the provenance: anyone who doubts the skill can see who it came from, what was checked, what was changed, and what was measured.

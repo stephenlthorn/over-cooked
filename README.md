@@ -63,6 +63,13 @@ The bake-off produced a handful of rules that are now in the skill:
 - **Make steps leave evidence.** Each important step writes a named file, and the final check fails if one is missing.
 - **Lose the reader, lose the round.** If graders prefer the baseline, the result is Burnt whatever the defect count says.
 
+## Changes since the bake-off (untested)
+
+The numbers above are for v3/v4. v5 makes two changes that have **not** been re-measured:
+
+- **A shared step gate.** Every winning skill in round 2 had its own script that refused to pass unless each key step had left its file. Each builder wrote that script from scratch. v5 ships one tested version, [`skill/templates/step_gate.py`](skill/templates/step_gate.py), driven by a small `gate.json` per skill. It checks for missing or stub step files, required markers (such as an audit verdict line), leftover placeholders, required sections and a word budget. It explains a malformed spec instead of crashing. Tests: `cd skill/templates && python3 -m pytest`.
+- **An honest description.** The trigger text no longer promises "provably the best in the world", which the skill's own evidence rules forbid claiming.
+
 ## Install
 
 ```bash
