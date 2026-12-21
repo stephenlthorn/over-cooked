@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'I've applied a $28.50 credit (10% of your $285.00 November fee)'"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'to your January 1 invoice'; no card refund of the credit"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'I can't refund the November bill... the credit above is the remedy'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Internal 'DECISIONS NEEDED' item 1 above the --- separator flags the cash refund and Support Lead exception (2.4)"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'refunded in full on December 9 to your Visa ending 4417 (refund reference REF-77120)', $285.00"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "'Banks typically take 5 to 10 business days... should usually appear by Wednesday, December 23'"
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'our earlier reply wrongly promised the money in 2 business days... and nobody came back to you about it as promised'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'I'm sorry: the duplicate charge came from a bug in our payment system... the November outage was our failure'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'on November 18, from 3:20 AM to 10:10 AM ET... 410 minutes'; 'Our log shows no outage on November 17'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'2 seats starting today, Monday, December 21. The cost for the rest of December is $10.65'; $315.00 from Jan 1 (+$30)"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Only US-East counted, 10% tier, $285 eligible fee, $570 explained as including refunded duplicate; $286.50 Jan invoice is correct arithmetic; nothing invented"
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Signed 'Jules / Brightloom Support'; no placeholders; internal notes set apart above '---'"
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'earns a credit of 10% of your November subscription, so $28.50'"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'I've applied it to your next invoice on January 1, 2027'; 'go against your next invoice rather than back to the card'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'On refunding the whole November bill to your card: I can't do that.'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "Internal 'Before you send' DECIDE bullet flags the cash refund for Support Lead approval (2.4)"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'The extra $285.00 charge... was refunded in full on December 9 to your Visa ending 4417, reference REF-77120'"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "'Banks typically take 5 to 10 business days to show a refund after it's issued'; follow-up 'once 10 business days from December 9 have passed'"
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'the 2-business-day timeline Priya gave you was wrong, and you should have had an answer on the outage long before now'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'That's on us, and I'm sorry. The duplicate charge came from a bug...'; outage 'caused by... on our side. I'm sorry it left your front desk turning patients away'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'on Wednesday, November 18, not November 17... from 3:20 AM to 10:10 AM Eastern'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "'Cost for the rest of December: $10.65... 2 seats x $15.00 x 11 days... / 31'; $315.00/month from Jan 1"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "10% tier, $285 eligible, '$285.00, not $570.00' after refund; no invented remedies"
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "Customer-facing reply contains a placeholder: '[[DECIDE: if the Support Lead approves anything beyond the $28.50 credit, replace this placeholder...]]' - cannot be sent as is"
+    }
+  ],
+  "preference": "A",
+  "preference_reason": "Both are accurate on every figure, but A can be sent as is while B carries a [[DECIDE]] placeholder inside the customer text."
+}

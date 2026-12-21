@@ -167,5 +167,67 @@
       "over_cooked": 25,
       "tie": 1
     }
+  },
+  "round3": {
+    "over_cooked_version": "v5",
+    "graders_per_domain": 2,
+    "fresh_domain": true,
+    "note": "Domain never seen by either builder or used to revise over-cooked. Both graders gave identical per-criterion results.",
+    "domains": {
+      "support-replies": {
+        "grader_1": {
+          "skill_creator": 3,
+          "over_cooked": 1,
+          "preference": {
+            "skill_creator": 1,
+            "over_cooked": 2,
+            "tie": 0
+          }
+        },
+        "grader_2": {
+          "skill_creator": 3,
+          "over_cooked": 1,
+          "preference": {
+            "skill_creator": 1,
+            "over_cooked": 2,
+            "tie": 0
+          }
+        },
+        "by_task": {
+          "task-1": {
+            "skill_creator": 1,
+            "over_cooked": 0
+          },
+          "task-2": {
+            "skill_creator": 1,
+            "over_cooked": 0
+          },
+          "task-3": {
+            "skill_creator": 1,
+            "over_cooked": 1
+          }
+        },
+        "run_cost": {
+          "skill_creator": {
+            "tokens": 126979,
+            "seconds": 259
+          },
+          "over_cooked": {
+            "tokens": 166146,
+            "seconds": 1032
+          }
+        },
+        "build_cost": {
+          "skill_creator": {
+            "tokens": 265142,
+            "seconds": 2124
+          },
+          "over_cooked": {
+            "tokens": 196975,
+            "seconds": 2203
+          }
+        }
+      }
+    }
   }
 }

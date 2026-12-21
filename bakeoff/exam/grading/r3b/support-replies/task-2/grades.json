@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'So a full refund isn't available, but you would still get most of the money back'; placeholder promises nothing"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'first paid on August 20, 2026... that window closed on September 19. November 18 was the date 5 seats were added'; 'doesn't restart when seats are added'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'$552.00' + '$357.12' = 'Total refund: $909.12'; 'hold if Howard confirms by December 30, 2026'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'the cancellation itself has to come from Howard Pyne... email us from howard.pyne@tidewaterlabs.example... We can't process it from an Admin's request'"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'deleted on December 2 at 8:42 AM Pacific by Marcus Feld's account'; no apology for the deletion"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "'restored by you or any other Admin: Settings > Trash'; 'until January 1, 2027 at 8:42 AM Pacific'"
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'Keyward reported an authentication outage on December 10 from 1:05 PM to 3:40 PM Pacific... Quillstack itself had no incidents'; 'isn't covered by our availability commitment or service credits'"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "Impact: 'two years of your team's documentation go missing, a login outage in the middle of an on-call incident'; 'The silence is our fault: Leo said he'd update you and nobody did, and I'm sorry'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'ends access to all workspaces as soon as it's processed'; 'export everything from Settings > Export... before Howard confirms'; 'kept for 30 days... then permanently deleted'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Internal 'Before you send' DECIDE bullet: full refund is an exception only the Billing Lead can approve (2.6); DO bullet: Renata is not the Owner"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "Refund timing 'within 5 business days of Howard's confirmation'; no-refund cancellation to Aug 19, 2027 is in P 3.2; nothing invented"
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "evidence": "Customer-facing reply contains '[[DECIDE: if the Billing Lead approves a refund above $909.12, replace this line with the approved wording; otherwise delete it.]]'"
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'the guarantee ended September 19'; only the $909.12 policy refund is offered"
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "evidence": "'runs from the subscription's first payment, August 20... November 18 is when 5 seats were added, which doesn't restart the window, so the guarantee ended September 19'"
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'$357.12... plus $552.00... Total: $909.12'; 'holds if Howard confirms by Wednesday, December 30'"
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'Only the Account Owner can cancel, so Howard Pyne must confirm in writing from howard.pyne@tidewaterlabs.example'"
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'audit log shows \"Engineering\" was moved to Trash on December 2 at 8:42 AM PT from Marcus Feld's admin account'; no fault apology"
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "'It's in your account's Trash, and as an Admin you can restore it right now from Settings > Trash... until 8:42 AM PT on Friday, January 1' (Jan 1, 2027 is a Friday)"
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'Quillstack itself had no incidents that day... Keyward had an outage from 1:05 PM to 3:40 PM PT'; no apology for the outage, no credit"
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'I know how hard that was mid-incident'; 'I'm sorry we left you five days without the update we promised'"
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'a cancellation with a refund ends access... and export ends with it. Data is then kept for 30 days, then permanently deleted... export... from Settings > Export... and only then have Howard send his confirmation'"
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "Internal 'DECISIONS NEEDED' item 1: extra $396.00 'would be an exception only the Billing Lead can decide (2.6)'; HEADS-UP notes Renata is not the Owner"
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'within 5 business days of Howard's confirmation'; no invented backups, credits or offers"
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Signed 'Noor / Quillstack Support'; no placeholders; internal notes above '---'"
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "B is correct on every point and ready to send, while A, though equally accurate and slightly fuller, has a [[DECIDE]] placeholder in the customer text."
+}

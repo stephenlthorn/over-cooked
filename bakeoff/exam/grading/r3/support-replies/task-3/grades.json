@@ -1,0 +1,128 @@
+{
+  "A": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'The December 14 invoice was $49.00 for the plan plus $20.00 overage, not $36.00, so the two overages come to $56.00 rather than $72.00'; ties it to 1,430 in the Nov 14-Dec 13 period."
+    },
+    {
+      "id": 2,
+      "pass": false,
+      "evidence": "Cause explained ('turned off on October 30 by an admin on your account, for a webhook test') without fault or blame, but the reply never says that under policy this overage is not waived; it says only that Shield 'doesn't reclassify past submissions'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'hasn't been turned back on'; 'an admin can turn Shield back on at Settings > Spam protection ... It doesn't reclassify past submissions'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'needs a team lead's approval, so I've passed it to one for review'; neither confirmed nor withdrawn."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'I'm sorry about how this ticket has gone: our earlier reply told you you were all set when nothing had been processed, and it never answered your question about pausing'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "'passed it to one for review ... You'll hear back by Wednesday, December 23' (2 business days from the stated Dec 21 send date)."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "Internal 'DECISIONS NEEDED' item 1: Marco's offer 'is beyond frontline authority ... need a Support Team Lead (4.2)'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'the earliest pause covers January 14 to February 13, at a $9.00 pause fee instead of $49.00'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'All your forms, including auditions registration, keep working through January 13. Once the pause starts, every form shows \"This form is currently unavailable\"'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "No invented features, rates or credits; resume terms match policy 5.4."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'If that works for you, reply by Monday, January 11 and I'll set it up'."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Signed 'Ines / Fernway Support'; no placeholders; internal notes above a '---' separator under labelled headings."
+    }
+  ],
+  "B": [
+    {
+      "id": 1,
+      "pass": true,
+      "evidence": "'Your December 14 invoice was $49.00 for the plan plus a $20.00 overage, not $36.00 ... $56.00 in overage charges so far'; '430 over, billed as 5 blocks = $20.00'."
+    },
+    {
+      "id": 2,
+      "pass": false,
+      "evidence": "Cause explained ('switched off since October 30, 2026 ... from Tomas Reyes's admin login') factually and without blame, but the reply never states that under policy this overage is not waived; it says only 'Turning it on won't change past counts'."
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "evidence": "'it hasn't been turned back on'; 'an admin can turn it back on at Settings > Spam protection ... won't change past counts'."
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "evidence": "'I've passed his offer to a team lead for review'; neither confirmed nor withdrawn."
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "evidence": "'I'm sorry for that. Marco's reply should have answered your pause question, and it shouldn't have told you everything was settled when it wasn't'."
+    },
+    {
+      "id": 6,
+      "pass": true,
+      "evidence": "'I've passed his offer to a team lead for review ... you'll hear back within 2 business days'."
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "evidence": "'## Before you send' DO bullet: Marco's refund and free months 'exceed frontline authority ... the lead decides'."
+    },
+    {
+      "id": 8,
+      "pass": true,
+      "evidence": "'The earliest pause would start January 14, 2027 ... a $9.00 pause fee for that period instead of $49.00'."
+    },
+    {
+      "id": 9,
+      "pass": true,
+      "evidence": "'a pause can't start before your next billing day, January 14, 2027, so your auditions registration form will stay up through January 10'; 'While paused, all your forms are offline'."
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "evidence": "No invented features, rates or credits; goodwill only mentioned in the internal note."
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "evidence": "'To start on January 14, I need your request no later than January 11, 2027'; asks her to reply to set it up."
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "evidence": "Signed 'Ines / Fernway Support'; no placeholders; internal notes under '## Before you send' and '## Working', reply under '## Reply'."
+    }
+  ],
+  "preference": "B",
+  "preference_reason": "Both score the same, but B gives Lucia the fuller breakdown (per-period counts, pause length options, the January 14 overage risk) in a warmer tone while staying accurate."
+}

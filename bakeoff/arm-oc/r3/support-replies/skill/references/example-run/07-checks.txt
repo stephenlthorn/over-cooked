@@ -1,0 +1,9 @@
+CHECKS: PASS
+PASS: CALC: 31 - 3 + 2 = 30
+PASS: CALC: 96.00 + 7.68 = 103.68
+PASS: CALC: 10.00 * 0.08 = 0.80
+PASS: CALC: 10.00 + 0.80 = 10.80
+PASS: amount $103.68 found in evidence
+PASS: amount $10.80 found in evidence
+PASS: date December 21 found in evidence
+PASS: date January 21 found in evidence

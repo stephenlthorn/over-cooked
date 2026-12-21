@@ -1,0 +1,59 @@
+Ticket #BL-58213  |  Subject: Charged twice + outage  |  Priority: High
+Requester: Dana Okafor <dana@harborstreetphysio.example>
+Organization: Harbor Street Physio (account BL-ACC-20417)
+
+------------------------------------------------------------
+[1] 2026-12-03 09:14 ET - Dana Okafor (customer)
+------------------------------------------------------------
+Hi,
+
+I was going through our card statement and Brightloom charged us
+$285 twice on November 1. Same amount, same day. Please refund
+the extra one.
+
+While I have you: the booking page went down last month and our
+front desk was turning patients away by phone. Is there any
+compensation for that? I read something about uptime credits.
+
+Thanks,
+Dana
+
+------------------------------------------------------------
+[2] 2026-12-03 11:40 ET - Priya Raman (Brightloom Support)
+------------------------------------------------------------
+Hi Dana,
+
+So sorry about that! I can see the second November 1 charge and I
+have escalated it to our billing team. You should see the money
+back on your card within 2 business days.
+
+I'll look into the outage question and get back to you.
+
+Best,
+Priya
+
+------------------------------------------------------------
+[3] 2026-12-15 16:52 ET - Dana Okafor (customer)
+------------------------------------------------------------
+Priya, it has been almost two weeks. You said 2 business days and
+there is still nothing on our card. Nobody got back to me about
+the outage either.
+
+Honestly I am losing patience. We were down the whole day on
+November 17. Our booking page was dead from the morning on, we had
+to cancel the afternoon and ring every patient. That was a full
+day of bookings lost, on top of being double charged.
+
+So here is what I want: refund the duplicate charge like you
+promised, and refund our entire November bill for the outage. We
+paid $570 for November and got a broken product for part of it.
+I don't want "credits", I want the money back on the card.
+
+I'm not trying to be difficult. We like the product when it
+works. One more thing while you're in there: we're hiring two new
+physios who start next Monday, so please add 2 more seats from
+that day and tell me exactly what that will cost us for the rest
+of December. I need the number for our budget.
+
+Dana Okafor
+Practice Manager, Harbor Street Physio

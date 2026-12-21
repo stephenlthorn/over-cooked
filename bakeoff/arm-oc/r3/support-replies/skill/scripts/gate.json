@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {"file": "01-facts.md", "min_chars": 200},
+    {"file": "02-asks.md", "min_chars": 40, "must_match": ["^\\s*[-*]?\\s*\\**Q1\\b"]},
+    {"file": "03-numbers.md", "min_chars": 20, "must_match": ["CALC:|NO CALCULATIONS NEEDED"]},
+    {"file": "04-decisions.md", "min_chars": 60, "must_match": ["FAULT:", "POLICY:", "HUMAN:"]},
+    {"file": "05-draft.md", "min_chars": 200},
+    {"file": "06-audit.md", "min_chars": 120, "must_match": ["VERDICT:\\s*(SHIP|FIXED)"]},
+    {"file": "07-checks.txt", "min_chars": 12, "must_match": ["\\ACHECKS: PASS"]},
+    {"file": "08-note.md", "min_chars": 18, "must_match": ["\\A\\s*(DECISIONS NEEDED:|NO DECISIONS NEEDED)"]}
+  ],
+  "deliverable": {
+    "file": "09-reply.md",
+    "min_chars": 150,
+    "max_words": 400,
+    "must_not_match": [
+      "\\[[^\\]]*\\]",
+      "\\{\\{|\\}\\}",
+      "<[A-Za-z][^>]*>",
+      "\\b(TODO|TBD|XX+|INSERT|PLACEHOLDER)\\b",
+      "(?i)note (to|for) (you|the user|self)",
+      "(?i)DECISIONS NEEDED|HEADS-UP"
+    ]
+  }
+}

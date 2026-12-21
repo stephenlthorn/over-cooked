@@ -4,7 +4,7 @@
 
 **A Claude skill that builds other skills by finding the best-evidenced way anyone does the task, checking that claim, copying the process, and then pushing for a 10x bar it has to measure.**
 
-It's an experiment, not a finished product. It's been tested against Anthropic's `skill-creator` in a blind bake-off across six domains. The results are below, including where it lost. I'm posting it so people can try to break it.
+It's an experiment, not a finished product. It's been tested against Anthropic's `skill-creator` in a blind bake-off across seven domains, the last one fresh. The results are below, including where it lost. I'm posting it so people can try to break it.
 
 ![Round 1 vs round 2 results](assets/results.png)
 
@@ -16,6 +16,7 @@ The exams were written by an agent that never saw either skill: 3 hidden tasks p
 |---|---|---|---|
 | **Round 1** (over-cooked v2, 5 domains, 1 grader) | 19 / 180 | 18 / 180 | skill-creator 10, over-cooked 5 |
 | **Round 2** (over-cooked v3/v4, 6 domains, 2 graders) | 19 / 216 | 9 / 216 | over-cooked 25, skill-creator 4, tie 1 |
+| **Round 3** (over-cooked v5, 1 fresh domain, 2 graders) | 3 / 36 | 1 / 36 | over-cooked 4, skill-creator 2 |
 
 Round 2 by domain. The two independent graders gave identical defect counts in every domain.
 
@@ -33,11 +34,31 @@ In plain terms:
 - **Round 2 has about half the defects** and wins reader preference. That's roughly 2x, **not 10x**. The 10x target in the name is what the skill aims for inside each skill it builds, not what it achieved against the baseline.
 - **The code domain is a tie at the ceiling.** Both sides passed 30 of 30 machine-run hidden tests, named the planted spec contradiction, and delivered passing tests. A harder exam is needed to separate them there.
 
+### Round 3: a domain neither side had seen
+
+The biggest hole in rounds 1 and 2 was that over-cooked had been revised against those exams and skill-creator hadn't. Round 3 uses a domain neither builder had seen and that over-cooked was never tuned on: **drafting customer support replies** from a ticket thread, a policy doc and account details. The order is in [`bakeoff/orders/support-replies.md`](bakeoff/orders/support-replies.md). Both skills were built once, from the same order, with no revision after seeing the exam.
+
+| Task | skill-creator | over-cooked | Preferred (both graders) |
+|---|---|---|---|
+| 1: outage credit, seat proration, a wrong promise by an earlier agent | 1 | 0 | over-cooked |
+| 2: workspace deleted by the customer's own admin, refund window | 1 | 0 | over-cooked |
+| 3: an agent's unauthorized offer, overage, pause dates | 1 | 1 | skill-creator |
+
+The two graders failed exactly the same criteria on every output.
+
+What the numbers actually say:
+- **Accuracy was a tie.** Both sides got every refund, credit, proration and date right, caught the customer-caused and third-party-caused problems, and flagged the decisions that needed a human.
+- **The whole gap is one design choice.** skill-creator's skill puts a `[[DECIDE: ...]]` placeholder inside the customer-facing reply when a manager decision is pending. The rubric counts that as not ready to send, which is what the order asked for. That is 2 of skill-creator's 3 defects. The third, missing "the overage isn't waived under policy", both sides shared.
+- **1 vs 3 is not "3x better".** It's a small sample, and a different rubric might not penalize the placeholder at all. Read it as: on a fresh domain over-cooked did not fall behind, and it won where the order's "a reply I can send" was taken literally.
+- **Confound:** no ticket stated today's date. skill-creator dated replies from the last message in the thread; over-cooked used the real date, Dec 21. Graders passed both under the answer key, but on task 3 one grader preferred skill-creator partly because its deadline didn't depend on the send date.
+- **Cost:** for the three replies, over-cooked used about 1.3x the tokens and about 4x the wall clock (17 minutes against 4), from its separate checking agent and step files. Building cost about the same on both sides (about 35 minutes each).
+- **A rule it broke:** over-cooked's builder capped replies at 400 words, which the order never asked for and its own rules say not to do. Here the cap didn't cost any criterion, but it's the same mistake that hurt it in round 1.
+
 Every exam, answer key, output and grade is in [`bakeoff/`](bakeoff/). The raw numbers are in [`results/results.json`](results/results.json).
 
 ## Read this before trusting the numbers
 
-- **It isn't a fair fight yet.** Between rounds I read which criteria over-cooked failed and revised it (v2 to v3 to v4). skill-creator's domain skills were built once and never revised against the exam. Some of the round-2 gain is the general fixes working, and some may be overfitting to these exams. **No fresh-domain confirmation has been run.** That's the most useful thing someone else could do.
+- **It isn't a fair fight yet.** Between rounds I read which criteria over-cooked failed and revised it (v2 to v3 to v4). skill-creator's domain skills were built once and never revised against the exam. Some of the round-2 gain is the general fixes working, and some may be overfitting to these exams. Round 3 is one fresh-domain check, and over-cooked held its lead there, but by a small margin that rests on one design choice. More fresh domains, run by someone other than me, would be the most useful thing to add.
 - **The sample is small:** 3 tasks per domain. Graders disagreed by 1-2 defects per output in earlier passes, so the data-analysis lead (6 vs 5) means nothing on its own. The PR review, contract review and meeting minutes leads are clearer, but each rests on a handful of criteria. One grader judgement decided all three meeting-minutes defects: whether "minor follow-ups" count as action items.
 - **Claude graded Claude.** The examiner, the runners and the graders are all the same model family.
 - **It costs more.** Top-level runner tokens were about 1.4x skill-creator's. Wall clock was about 2-4.5x, mostly from an independent audit agent and parallel passes. Tokens used by nested subagents weren't captured, so the real cost is higher. One builder estimated its PR-review skill at about 4x tokens all in.
@@ -63,9 +84,9 @@ The bake-off produced a handful of rules that are now in the skill:
 - **Make steps leave evidence.** Each important step writes a named file, and the final check fails if one is missing.
 - **Lose the reader, lose the round.** If graders prefer the baseline, the result is Burnt whatever the defect count says.
 
-## Changes since the bake-off (untested)
+## What changed in v5
 
-The numbers above are for v3/v4. v5 makes two changes that have **not** been re-measured:
+Rounds 1 and 2 measured v2 to v4. v5 makes the two changes below, and round 3 is its only measurement so far (one domain):
 
 - **A shared step gate.** Every winning skill in round 2 had its own script that refused to pass unless each key step had left its file. Each builder wrote that script from scratch. v5 ships one tested version, [`skill/templates/step_gate.py`](skill/templates/step_gate.py), driven by a small `gate.json` per skill. It checks for missing or stub step files, required markers (such as an audit verdict line), leftover placeholders, required sections and a word budget. It explains a malformed spec instead of crashing. Tests: `cd skill/templates && python3 -m pytest`.
 - **An honest description.** The trigger text no longer promises "provably the best in the world", which the skill's own evidence rules forbid claiming.

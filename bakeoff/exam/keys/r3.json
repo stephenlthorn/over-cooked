@@ -1,0 +1,16 @@
+{
+  "support-replies": {
+    "task-1": {
+      "A": "oc",
+      "B": "sc"
+    },
+    "task-2": {
+      "A": "sc",
+      "B": "oc"
+    },
+    "task-3": {
+      "A": "oc",
+      "B": "sc"
+    }
+  }
+}

@@ -61,3 +61,9 @@ grade,-,iter-2b,meeting-minutes,opus,144308,11,159
 build,oc,iter-2,contract-review,opus,260448,28,2497
 run,oc,iter-2,python-implementation,opus,175834,39,1952
 run,oc,iter-2,contract-review,opus,349979,50,2798
+build,sc,r3,support-replies,opus,265142,97,2124
+build,oc,r3,support-replies,opus,196975,68,2203
+run,sc,r3,support-replies,opus,126979,14,259
+run,oc,r3,support-replies,opus,166146,32,1032
+grade,-,r3b,support-replies,opus,143690,10,152
+grade,-,r3,support-replies,opus,144216,6,164

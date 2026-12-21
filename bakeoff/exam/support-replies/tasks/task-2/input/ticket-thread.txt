@@ -1,0 +1,62 @@
+Ticket #QS-30871  |  Subject: Engineering workspace GONE  |  Priority: Urgent
+Requester: Renata Solis <renata.solis@tidewaterlabs.example>
+Organization: Tidewater Labs (account QS-ORG-8842)
+
+------------------------------------------------------------
+[1] 2026-12-11 10:02 PT - Renata Solis (customer)
+------------------------------------------------------------
+Hello,
+
+Our entire Engineering workspace has disappeared from Quillstack.
+Two years of runbooks, onboarding docs, architecture notes, all of
+it. Nobody on my team touched it. This is your app deleting our
+data and I need it back today.
+
+And as if that wasn't enough, yesterday afternoon (the 10th) none
+of us could log in for a couple of hours. Every login through SSO
+just failed. We had an on-call incident and our engineers couldn't
+open the runbooks.
+
+I'm escalating this internally. Our leadership is already asking
+whether we should move to another tool. If we end up leaving, does
+everything get deleted the moment we cancel? We would have to
+export all our docs first for compliance reasons, so I need to
+know how that works before anyone pulls the trigger.
+
+Renata Solis
+IT Operations Manager, Tidewater Labs
+
+------------------------------------------------------------
+[2] 2026-12-11 12:47 PT - Leo Hartmann (Quillstack Support)
+------------------------------------------------------------
+Hi Renata,
+
+Thanks for reaching out, and I'm sorry for the stress. I'm looking
+into the Engineering workspace now and will update you as soon as
+I know more. Could you confirm the exact workspace name as it
+appeared in your sidebar?
+
+Leo
+
+------------------------------------------------------------
+[3] 2026-12-11 13:05 PT - Renata Solis (customer)
+------------------------------------------------------------
+It was called "Engineering". Just that.
+
+------------------------------------------------------------
+[4] 2026-12-16 09:31 PT - Renata Solis (customer)
+------------------------------------------------------------
+Five days and no update. Leadership has made the call.
+
+Your product deleted our Engineering workspace and then locked my
+whole team out on the 10th. We are done. Cancel our Quillstack
+subscription and refund us in full.
+
+Before you tell me about some policy: we signed up on November 18,
+so we are well inside your 30-day money-back guarantee. I checked.
+
+I also expect a proper apology for the outage. It hit us in the
+middle of a production incident.
+
+Renata Solis
+IT Operations Manager, Tidewater Labs

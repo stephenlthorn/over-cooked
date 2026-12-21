@@ -1,0 +1,12 @@
+# Facts
+- Today: 2026-12-21, Monday (input header).
+- Annual charge: $96.00 + $7.68 tax = $103.68 on 2026-12-03 (Thursday), Visa ending 7781 (account).
+- Tax rate 8% (account). Pro monthly $10.00 + tax (policy 4).
+- No refunds issued yet (account).
+- Policy 2: annual refundable in full within 30 days of charge, charge date day 0.
+- Policy 3: support may switch annual to monthly; monthly starts and is charged on the day of the switch.
+- Policy 5: shared notebooks stay editable on any paid plan (monthly Pro is paid).
+- Policy 6: refund to original method, 5-10 business days.
+- Policy 1: first reply within 1 business day. First message Friday 2026-12-18 16:40; next business day is Monday 2026-12-21 (today). Reply today is on time; the weekend wait is not a failure on our side.
+- No earlier staff replies in the thread.
+- Customer's account of events matches the account (annual charge on Dec 3).
