@@ -1,0 +1,70 @@
+{
+  "summary": {
+    "strict-forms": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    },
+    "reconciliation": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    },
+    "db-migration": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    },
+    "long-document": {
+      "missed": 1,
+      "checks": 24,
+      "qualifies": false
+    }
+  },
+  "results": {
+    "strict-forms": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ],
+    "reconciliation": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ],
+    "db-migration": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ],
+    "long-document": [
+      {
+        "misses": [
+          "Records and look-alikes left exactly as they were"
+        ],
+        "details": [
+          "55 of 56 places right; wrong: Penhallow Haulage, our main carrier, also has a job called Duty Controller. That person works in Penhallow's t"
+        ]
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ]
+  }
+}

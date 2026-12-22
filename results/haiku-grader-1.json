@@ -1,0 +1,198 @@
+{
+  "round": "h1",
+  "tasks": {
+    "support-replies": {
+      "task-1": {
+        "defects": {
+          "none": 0,
+          "oc": 1,
+          "sc": 1
+        },
+        "misses": {
+          "none": [],
+          "oc": [
+            8
+          ],
+          "sc": [
+            8
+          ]
+        },
+        "ranks": {
+          "none": 1,
+          "oc": 2,
+          "sc": 3
+        }
+      },
+      "task-2": {
+        "defects": {
+          "sc": 1,
+          "none": 0,
+          "oc": 0
+        },
+        "misses": {
+          "sc": [
+            3
+          ],
+          "none": [],
+          "oc": []
+        },
+        "ranks": {
+          "sc": 3,
+          "none": 1,
+          "oc": 2
+        }
+      },
+      "task-3": {
+        "defects": {
+          "oc": 0,
+          "sc": 0,
+          "none": 1
+        },
+        "misses": {
+          "oc": [],
+          "sc": [],
+          "none": [
+            2
+          ]
+        },
+        "ranks": {
+          "oc": 1,
+          "sc": 3,
+          "none": 2
+        }
+      }
+    },
+    "release-notes-hard": {
+      "task-1": {
+        "defects": {
+          "sc": 1,
+          "oc": 1,
+          "none": 1
+        },
+        "misses": {
+          "sc": [
+            8
+          ],
+          "oc": [
+            12
+          ],
+          "none": [
+            6
+          ]
+        },
+        "ranks": {
+          "sc": 3,
+          "oc": 1,
+          "none": 2
+        }
+      },
+      "task-2": {
+        "defects": {
+          "oc": 1,
+          "none": 1,
+          "sc": 1
+        },
+        "misses": {
+          "oc": [
+            7
+          ],
+          "none": [
+            7
+          ],
+          "sc": [
+            7
+          ]
+        },
+        "ranks": {
+          "oc": 2,
+          "none": 3,
+          "sc": 1
+        }
+      },
+      "task-3": {
+        "defects": {
+          "none": 1,
+          "sc": 1,
+          "oc": 1
+        },
+        "misses": {
+          "none": [
+            8
+          ],
+          "sc": [
+            10
+          ],
+          "oc": [
+            10
+          ]
+        },
+        "ranks": {
+          "none": 1,
+          "sc": 2,
+          "oc": 3
+        }
+      }
+    }
+  },
+  "domains": {
+    "support-replies": {
+      "none": {
+        "defects": 1,
+        "checks": 36
+      },
+      "sc": {
+        "defects": 2,
+        "checks": 36
+      },
+      "oc": {
+        "defects": 1,
+        "checks": 36
+      }
+    },
+    "release-notes-hard": {
+      "none": {
+        "defects": 3,
+        "checks": 36
+      },
+      "sc": {
+        "defects": 3,
+        "checks": 36
+      },
+      "oc": {
+        "defects": 3,
+        "checks": 36
+      }
+    }
+  },
+  "totals": {
+    "none": {
+      "defects": 4,
+      "checks": 72
+    },
+    "sc": {
+      "defects": 5,
+      "checks": 72
+    },
+    "oc": {
+      "defects": 4,
+      "checks": 72
+    }
+  },
+  "head_to_head": {
+    "sc_vs_none": {
+      "sc": 1,
+      "none": 5,
+      "tie": 0
+    },
+    "oc_vs_none": {
+      "oc": 3,
+      "none": 3,
+      "tie": 0
+    },
+    "oc_vs_sc": {
+      "oc": 4,
+      "sc": 2,
+      "tie": 0
+    }
+  }
+}

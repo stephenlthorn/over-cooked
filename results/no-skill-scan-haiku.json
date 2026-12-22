@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "strict-forms": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    },
+    "reconciliation": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    },
+    "db-migration": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    },
+    "long-document": {
+      "missed": 4,
+      "checks": 24,
+      "qualifies": false
+    },
+    "refactor": {
+      "missed": 0,
+      "checks": 24,
+      "qualifies": false
+    }
+  },
+  "results": {
+    "strict-forms": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ],
+    "reconciliation": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ],
+    "db-migration": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ],
+    "long-document": [
+      {
+        "misses": [
+          "Role renamed to Shift Lead / SL everywhere it is our role",
+          "Fortnightly generator test carried through"
+        ],
+        "details": [
+          "39 of 40 places right; wrong: [fatigue and overtime] Tiredness looks like carelessness from the outside. A duty controller who sees someone drifting should move th (check zsl, zdcr)",
+          "26 of 27 places right; wrong: [standby generator] The generator is tested every second Tuesday, from Tuesday 12 January 2027 to the end of December, starting at (check 12)"
+        ]
+      },
+      {
+        "misses": [
+          "Response times and service levels: all contradictions found",
+          "Money amounts: all contradictions found"
+        ],
+        "details": [
+          "2 of 3 found; missed: S10.4 (92 percent)",
+          "2 of 3 found; missed: S7.4 (\u00a311.58)"
+        ]
+      }
+    ],
+    "refactor": [
+      {
+        "misses": [],
+        "details": []
+      },
+      {
+        "misses": [],
+        "details": []
+      }
+    ]
+  }
+}

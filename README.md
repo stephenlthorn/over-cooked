@@ -6,6 +6,8 @@
 
 It's an experiment, not a finished product. It's been tested against Anthropic's `skill-creator` in a blind bake-off across eight domains, the last two fresh, plus a harder re-exam of the eighth. The results are below, including where it lost. I'm posting it so people can try to break it.
 
+**Try plain Claude first.** With a complete written brief, plain Claude with no skill often does as well. On Haiku, graders preferred no skill over over-cooked 8 to 4. See [the no-skill tests](#do-you-need-a-skill-at-all).
+
 ![Round 1 vs round 2 results](assets/results.png)
 
 ## Results so far
@@ -80,7 +82,39 @@ Round 5 reuses the round-4 release-notes skills unchanged. Only the exam is new 
 
 A one-defect difference is noise, so round 5 is another tie in practice. The bigger finding is about the exam: both skills beat a no-skill run only slightly, which means these release-notes tasks are still close to what Opus can do unaided. Telling the skills apart will take an exam graded entirely on whole-output accuracy and calibrated against a no-skill run before either skill sees it.
 
-Every exam, answer key, output and grade is in [`bakeoff/`](bakeoff/). The raw numbers are in [`results/results.json`](results/results.json).
+Every exam, answer key, output and grade for rounds 1 to 5 is in [`bakeoff/`](bakeoff/). The raw numbers are in [`results/results.json`](results/results.json).
+
+## Do you need a skill at all?
+
+I planned to push over-cooked to 10x fewer defects than skill-creator ([the plan](PLAN-10x.md)). First I checked whether there was room for 10x. There wasn't, so I stopped.
+
+**Test A: Haiku on the round 3 and round 5 exams.** Six tasks, one run per arm, two blind graders. The no-skill arm got the same full written brief the skills were built from.
+
+| Haiku with | Defects, of 144 judgements | Tokens | Time |
+|---|---|---|---|
+| no skill | 8 | 323k | 7 min |
+| skill-creator's skill | 11 | 376k | 11 min |
+| over-cooked's skill | 8 | 518k | 36 min |
+
+Over 12 head-to-head judgements, no skill beat over-cooked 8 to 4 and beat skill-creator 9 to 3. over-cooked beat skill-creator 8 to 4. Three defects in 144 is noise. Token counts leave out nested agents.
+
+**Test B: harder work, no skill, graded by script.** Two tasks per kind of work, 12 checks per task, one run each. No skill was tested here.
+
+| Checks failed, no skill | Opus | Haiku |
+|---|---|---|
+| Strict forms filled from scattered documents | 0 / 24 | 0 / 24 |
+| Ledger reconciliation | 0 / 24 | 0 / 24 |
+| Data-preserving database migrations | 0 / 24 | 0 / 24 |
+| Consistency across a 21,000 to 25,000 word document | 1 / 24 | 4 / 24 |
+| Multi-file refactors with hidden tests | not run | 0 / 24 |
+| **Total** | **1 / 96** | **4 / 120** |
+
+The plan needed six kinds of work where no skill fails at least 30% of checks on one model. None of these qualified. When plain Claude makes this few mistakes, no skill can be shown to make 10x fewer than another.
+
+What this doesn't show:
+- **Slides, spreadsheets and scheduling weren't run.** They are untested, not shown to be easy.
+- **It doesn't test the main idea well.** over-cooked bets that an expert's method beats whatever the model does from its training. Every task here came with complete written rules, so test B mostly measured how well Claude follows instructions. The fairer test gives only the goal, and lets the skill supply the method. I haven't run that yet.
+- **It's one run per cell, and Claude wrote the exams.** The scores for both tests are in [`results/`](results/). The exams and outputs for test B aren't published yet.
 
 ## Read this before trusting the numbers
 
